@@ -1,28 +1,28 @@
 ---
 navigation:
-  title: Getting Started
+  title: Começando
   position: 10
   parent: /index.md
 ---
 
-# Quick Start
+# Início Rápido
 
-# Simple Storage Network
-To get you easily started with AE2, let's first build a simple storage network to achieve AE2's basic function: storage.
+# Rede de Armazenamento Simples
+Para que você comece a usar o AE2 com facilidade, vamos primeiro montar uma rede de armazenamento simples, a fim de realizar a função básica do AE2: o armazenamento.
 
-## Prerequisites
-Applied Energistics 2 is effectively alien technology. You can find [Meteorites](./ae2_mechanics/meteorites.md) scattered across the world. In their centers, there may be a <ItemLink id="appliedenergistics2:tile.BlockSkyChest" showIcon="true"/>. Inside these chests, you have a chance to find core AE2 items: <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:13" showIcon="true"/>, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:14" showIcon="true"/>, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:15" showIcon="true"/>, and <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:19" showIcon="true"/>. You need these to craft AE2 components and blocks. In GTNH, AE2 is also integrated into GregTech, so you must reach EV and obtain Titanium before you can build an AE system.
+## Pré-requisitos
+Applied Energistics 2 é, na prática, tecnologia alienígena. Você pode encontrar [Meteoritos](./ae2_mechanics/meteorites.md) espalhados pelo mundo. Em seu centro, pode haver um <ItemLink id="appliedenergistics2:tile.BlockSkyChest" showIcon="true"/>. Dentro desses baús, você tem a chance de encontrar itens essenciais do AE2: <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:13" showIcon="true"/>, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:14" showIcon="true"/>, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:15" showIcon="true"/>, e <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:19" showIcon="true"/>. Você precisa desses itens para fabricar componentes e blocos do AE2. No GTNH, o AE2 também está integrado ao GregTech; portanto, é necessário atingir o nível EV e obter titânio antes de conseguir construir um sistema AE.
 
-## Materials
-Once you have reached the technological level required to build an AE system, you will also need the following materials:
+## Materiais
+Assim que você atingir o nível tecnológico necessário para construir um sistema AE, também precisará dos seguintes materiais:
 - <ItemImage id="gregtech:gt.blockores2:516" label="right"/>
-  - We need to obtain <ItemImage id="gregtech:gt.metaitem.01:2516"  label="right"/> and <ItemImage id="gregtech:gt.metaitem.01:8516" label="right"/> from this, which are important raw materials for crafting AE items and blocks.
+  - Precisamos obter <ItemImage id="gregtech:gt.metaitem.01:2516"  label="right"/> e <ItemImage id="gregtech:gt.metaitem.01:8516" label="right"/> a partir disso, que são matérias-primas importantes para a criação de itens e blocos do AE2.
 - <ItemImage id="gregtech:gt.blockores2:28" label="right"/>
-  - Many AE blocks require <ItemImage id="gregtech:gt.metaitem.01:17028" label="right" /> to craft.
-- Other basic materials such as <ItemImage id="minecraft:redstone" label="right" />, <ItemImage id="minecraft:diamond" label="right"/>, and <ItemImage id="dreamcraft:CircuitHV"  label="right"/>. You have certainly encountered these materials on your way to the EV tier, so they will not be elaborated on here.
+  - Muitos blocos AE2 requer <ItemImage id="gregtech:gt.metaitem.01:17028" label="right" /> criar.
+- Outros materiais básicos, como <ItemImage id="minecraft:redstone" label="right" />, <ItemImage id="minecraft:diamond" label="right"/>, e <ItemImage id="dreamcraft:CircuitHV"  label="right"/>. Você certamente já se deparou com esses materiais ao longo da sua trajetória até o nível EV; por isso, não entraremos em detalhes sobre eles aqui.
 
-## Construction
-Once everything is ready, let's build the simple storage network below. You need to set up the following scene.
+## Construção
+Assim que tudo estiver pronto, vamos montar a rede de armazenamento simples apresentada abaixo. Você precisa configurar o seguinte cenário.
 
 <GameScene zoom="5" interactive={true} width="400" height="300">
   <ImportStructure src="../assets/structures/getting_started.snbt" />
@@ -32,17 +32,17 @@ Once everything is ready, let's build the simple storage network below. You need
   </BlockAnnotation>
 </GameScene>
 
-The AE system in the scene relies on the GT power grid on the left for power. This AE system implements basic item storage functionality:
-- The <ItemLink id="appliedenergistics2:tile.BlockController" showIcon="true"/> provides [Channels](./ae2_mechanics/channels.md) to the entire network.
-- <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" showIcon="true"/> connects all components in the network.
-- An <ItemLink id="appliedenergistics2:item.ItemBasicStorageCell.1k" showIcon="true"/> is placed inside the <ItemLink id="appliedenergistics2:tile.BlockDrive" showIcon="true"/> to provide storage space.
-- An <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" showIcon="true"/> is placed against a chest to integrate the chest's storage space into the AE network.
-- An <ItemLink id="appliedenergistics2:item.ItemMultiPart:380" showIcon="true"/> provides a channel for players to interact with the internal space of the AE network.
+O sistema AE2 na cena depende da rede elétrica GT, à esquerda, para obter energia. Esse sistema AE2 implementa uma funcionalidade básica de armazenamento de itens:
+- O <ItemLink id="appliedenergistics2:tile.BlockController" showIcon="true"/> fornece [Canais](./ae2_mechanics/channels.md) para toda a rede.
+- <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" showIcon="true"/> conecta todos os componentes na rede.
+- Um <ItemLink id="appliedenergistics2:item.ItemBasicStorageCell.1k" showIcon="true"/> é colocado dentro do <ItemLink id="appliedenergistics2:tile.BlockDrive" showIcon="true"/> para oferecer espaço de armazenamento.
+- Um <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" showIcon="true"/> é posicionado junto a um baú para integrar o espaço de armazenamento do baú à rede AE2.
+- Um <ItemLink id="appliedenergistics2:item.ItemMultiPart:380" showIcon="true"/> oferece um canal para que os jogadores interajam com o espaço interno da rede AE2.
 
-Now you can right-click the terminal to open the AE storage network, inserting or extracting items from the terminal just like you would normally use a chest. Items manually placed into the chest will also be displayed in the AE terminal. At this point, you have successfully built an AE storage network, but this is only the tip of the iceberg for AE networks. Please continue exploring this guide for more content.
+Agora, você pode clicar com o botão direito no terminal para abrir a rede de armazenamento AE2, inserindo ou extraindo itens do terminal da mesma forma que faria com um baú comum. Itens colocados manualmente no baú também aparecerão no terminal AE2. Com isso, você construiu com sucesso uma rede de armazenamento AE2, mas isso é apenas a ponta do iceberg no que diz respeito às redes AE2. Continue explorando este guia para conferir mais conteúdo.
 
-[Items and Blocks](items_blocks_index.md)
+[Itens e blocos](items_blocks_index.md)
 
-[AE2 Mechanics](ae2_mechanics_index.md)
+[Mecânicas do AE2](ae2_mechanics_index.md)
 
-[Tips and Practical Examples](tricks_example_index.md)
+[Dicas e exemplos práticos](tricks_example_index.md)

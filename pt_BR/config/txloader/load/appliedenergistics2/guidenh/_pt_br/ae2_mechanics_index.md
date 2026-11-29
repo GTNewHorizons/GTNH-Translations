@@ -1,11 +1,11 @@
 ---
 navigation:
-  title: AE2 Mechanics
+  title: Mecânicas do AE2
   icon: appliedenergistics2:item.ToolCertusQuartzWrench
   position: 3
   parent: /index.md
 ---
 
-# AE2 Mechanics
+# Mecânicas do AE2
 
 <SubPages />

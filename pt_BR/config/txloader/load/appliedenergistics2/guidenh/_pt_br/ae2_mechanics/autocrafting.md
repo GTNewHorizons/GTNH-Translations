@@ -1,13 +1,13 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Autocrafting
+  title: Fabricação Automática
   icon: appliedenergistics2:item.ItemEncodedPattern
 ---
 
-# Autocrafting
+# Fabricação Automática
 
-### The Big One
+### O Grandão
 
 <GameScene zoom="4" interactive={true}>
   <ImportStructure src="../assets/structures/autocraft_setup_greebles.snbt" />
@@ -15,108 +15,89 @@ navigation:
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-Autocrafting is one of the primary functions of AE2. Instead of manually having to craft the correct number of each sub-ingredient
-and labor away like some sort of *plebian*, you can ask your ME system to do it for you. Or automatically craft items and export them somewhere.
-Or automatically keep certain amounts of items in stock through clever emergent behavior. It also works with fluids, and, if you have
-certain addons for extra mod material types, like Thaumcraft essentia, those materials too. It's pretty great.
+A autocriação é uma das principais funcionalidades do AE2. Em vez de ter que fabricar manualmente a quantidade correta de cada subcomponente, e se matar de trabalhar como um mero *plebeu*, você pode solicitar que o seu sistema ME faça isso por você. É possível, inclusive, fabricar itens automaticamente e enviá-los para outro local, ou manter quantidades específicas de itens em estoque por meio de um comportamento inteligente e autônomo. O sistema também funciona com fluidos e, caso você utilize complementos (addons) que adicionam outros tipos de materiais, como o *essentia* do mod Thaumcraft, ele também consegue lidar com esses itens. É simplesmente excelente.
 
-It is quite a complex topic, so strap in and let's go.
+É um tema bastante complexo, então prepare-se e vamos nessa.
 
-An autocrafting setup consists of 3 things:
-- The thing sending the crafting request
-- The crafting CPU
-- The <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
+Um sistema de fabricação automática consiste em 3 elementos:
+- O elemento que envia a solicitação de criação
+- A CPU de criação
+- O <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
 
-Here is what happens:
+É isto que acontece:
 
-1.  Something creates a crafting request. This can be you in the terminal clicking on something autocraftable,
-    or an export bus or interface with a crafting card requesting one of the items they're set to export/stock.
+1.  Algo gera uma solicitação de fabricação. Isso pode ser você, no terminal, clicando em um item que pode ser fabricado automaticamente,
+    ou um barramento de exportação ou uma interface equipada com um cartão de fabricação solicitando um dos itens configurados para exportação ou armazenamento.
 
-*   (**IMPORTANT:** use whatever you have bound to "pick block" (usually middle-mouse) to request crafts of something you already have in stock, this can conflict with inventory sorting mods),
+*   (**IMPORTANTE:** Use o comando que você tiver atribuído a selecionar bloco (geralmente o botão do meio do mouse) para solicitar a fabricação de um item que você já tem no inventário, isso pode entrar em conflito com mods de organização de inventário.
 
-2.  The ME system calculates the required ingredients and prerequisite crafting steps to fulfill the request, and stores them in the selected crafting CPU
+2.  O sistema ME calcula os ingredientes necessários e as etapas de fabricação pré-requisitas para atender à solicitação, e os armazena na CPU de fabricação selecionada.
 
-3.  The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> with the relevant [pattern](../items_blocks/patterns.md) pushes the ingredients specified in the pattern to any adjacent inventory.
-    In the case of a crafting table recipe (a "crafting pattern") this will be a <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" />.
-    In the case of a non-crafting recipe (a "processing pattern") this will be some other block or machine or elaborate redstone-controlled setup.
+3.  O <ItemLink id="appliedenergistics2:tile.BlockInterface" /> com o(s) pertinente(s) [padrão](../items_blocks/patterns.md) transfere os ingredientes especificados no padrão para qualquer inventário adjacente.
+    No caso de uma receita de bancada de trabalho (um "padrão de criação") isto será um <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" />.
+    No caso de uma receita que não envolve fabricação (um "padrão de processamento") Isso será algum outro bloco, máquina ou um mecanismo elaborado controlado por redstone.
 
-4.  The result of the craft is returned to the system somehow, be it by import bus, interface, or pushing the result back into an interface.
-    **Note that an "item entering system" event must occur, you can't just pipe the result into a chest with a <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> on it.**
+4.  O resultado da produção é devolvido ao sistema de alguma forma, seja por meio de um barramento de importação, de uma interface ou inserindo o resultado de volta em uma interface.
+    **Observe que um "item que entra no sistema" O evento deve ocorrer; você não pode simplesmente canalizar o resultado para um baú com um <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> nisso.**
 
-5.  If that craft is a prerequisite for another craft in the request, the items are stored in that crafting CPU and then used in that craft.
+5.  Se esse processo de fabricação for um pré-requisito para outro processo na solicitação, os itens serão armazenados na respectiva unidade de processamento de fabricação e, em seguida, utilizados nesse processo.
 
-## Recursive Recipes
+## Receitas Recursivas
 
-One thing the autocrafting algorithm *cannot* handle is recursive recipes. For example, duplication recipes like
-"1 redstone dust = 2 redstone dust", from throwing redstone in a Botania manapool. However, there is [a way to handle these recipes.](../tricks_example/recursive_crafting_setup.md)
+Uma coisa que o algoritmo de criação automática não consegue lidar são receitas recursivas. Por exemplo, receitas de duplicação como
+"1 Pó de redstone = 2 Pó de redstone", a partir do lançamento de redstone em uma piscina de mana do Botania. No entanto, existe uma maneira de lidar com essas receitas.(../tricks_example/recursive_crafting_setup.md)
 
-# Patterns
+# Padrões
 
 <ItemImage id="appliedenergistics2:item.ItemEncodedPattern" scale="4" />
 
-Patterns are made in a <ItemLink id="appliedenergistics2:item.ItemMultiPart:340" /> out of blank patterns.
+Padrões são criados em um <ItemLink id="appliedenergistics2:item.ItemMultiPart:340" /> sem modelos em branco.
 
-There are several different types of pattern for different things:
+Existem vários tipos diferentes de padrão para coisas diferentes:
 
-*   <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />s encode recipes made by a crafting table. They can be put directly in a <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> to make it
-    craft the result whenever given the ingredients, but their main use is in a <ItemLink id="appliedenergistics2:tile.BlockInterface" /> next to a molecular assembler.
-    ME Interfaces have special behavior in this case, and will send the relevant pattern along with the ingredients to adjacent assemblers.
-    Since assemblers auto-eject the results of crafts to adjacent inventories, an assembler on an interface is all that is needed to automate crafting patterns.
+*   <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" /> codificam receitas criadas em uma mesa de trabalho. Elas podem ser colocadas diretamente em um <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> para conseguir
+    eles podem criar o resultado sempre que tiverem os ingredientes, mas seu principal uso é em um <ItemLink id="appliedenergistics2:tile.BlockInterface" /> ao lado de um montador molecular.
+    As ME Interfaces apresentam um comportamento especial nesse caso e enviarão o padrão correspondente, juntamente com os ingredientes, para os montadores adjacentes.
+    Como os montadores ejetam automaticamente os resultados das produções para inventários adjacentes, basta um montador conectado a uma interface para automatizar padrões de fabricação.
 
 ***
 
-*   <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s are where a lot of flexibility in autocrafting comes from. They are the most generalized type, simply
-    saying "if an interface pushes these ingredients to adjacent inventories, the ME system will receive these items at some point in the
-    near or distant future". They are how you will autocraft with almost any modded machine, or furnaces and the like. Because they are so
-    general in use and do not care what happens between pushing ingredients and receiving the result, you can do some really funky stuff, like inputting
-    the ingredients into an entire complex factory production chain which will sort out stuff, take in other ingredients from infinitely-producing
-    farms, print the entirety of the Bee Movie script, the ME system does not care as long as it gets the result the pattern specifies. In fact,
-    it doesn't even care if the ingredients are in any way related to the result. You could tell it "1 cherry wood planks = 1 nether star" and have
-    your wither farm kill a wither upon receiving cherry wood planks and it would work.
+*   <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" /> são a fonte de grande parte da flexibilidade na automação de fabricação. Eles representam o tipo mais genérico, indicando simplesmente "se uma interface enviar estes ingredientes para inventários adjacentes, o sistema ME receberá os itens resultantes em algum momento, seja em um futuro próximo ou distante". É por meio deles que você pode automatizar a fabricação usando praticamente qualquer máquina proveniente de mods, além de fornalhas e dispositivos similares. Como sua aplicação é bastante abrangente sem se importar com o que ocorre entre o envio dos ingredientes e o recebimento do resultado , é possível realizar operações bastante inusitadas, como, por exemplo, você pode inserir ingredientes em uma complexa cadeia de produção industrial, que organiza itens, recebe insumos de fazendas com produção infinita ou até mesmo imprime o roteiro completo do filme Bee Movie, e o sistema ME não se importa, desde que o resultado final corresponda ao padrão especificado. Na verdade, o sistema nem sequer leva em conta se os ingredientes têm qualquer relação com o resultado. Você poderia definir, por exemplo, que "1 tábua de madeira de cerejeira = 1 estrela do Nether" e fazer com que sua fazenda de Wither elimine um Wither sempre que receber tábuas de madeira de cerejeira; o sistema funcionaria perfeitamente.
 
-The source also registers <ItemLink id="appliedenergistics2:item.ItemTunnelPattern" />, a processing-pattern variant used only by tunnel-pattern setups.
+A fonte também registra <ItemLink id="appliedenergistics2:item.ItemTunnelPattern" />, uma variante de padrão de processamento utilizada apenas por configurações do tipo túnel.
 
-Multiple <ItemLink id="appliedenergistics2:tile.BlockInterface" />s with identical patterns are supported and work in parallel. Additionally, you can have a pattern say,
-for example, 8 cobblestone = 8 stone instead of 1 cobblestone = 1 stone, and the interface will insert 8 cobblestone into
-your smelting setup every operation instead of one at a time.
+Múltiplos <ItemLink id="appliedenergistics2:tile.BlockInterface" /> Padrões idênticos são suportados e funcionam em paralelo. Além disso, você pode ter um padrão, Por exemplo, 8 blocos de pedra bruta equivalem a 8 unidades de pedra, em vez de 1 bloco de pedra bruta equivaler a 1 unidade de pedra, além disso, a interface inserirá 8 blocos de pedra bruta no seu sistema de fundição a cada operação, em vez de um por vez.
 
-With a [Pattern Optimization Matrix](../items_blocks/pattern_optimization_matrix.md) connected to the network, the crafting confirmation screen can optimize pattern batch sizes. The interface must also have **Allow pattern optimization** enabled.
+Com um [Matriz de Otimização de Padrões](../items_blocks/pattern_optimization_matrix.md) quando conectada à rede, a tela de confirmação de fabricação pode otimizar o tamanho dos lotes de esquemas. A interface também deve estar com a opção **Permitir otimização de esquemas** ativada.
 
-## The Most General Form of "Pattern"
+## A forma mais geral de "padrão"
 
-There is actually an even more "general" form of "pattern" than a processing pattern. A <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> with a crafting card can be set
-to emit a redstone signal in order to craft something. This "pattern" does not define, or even care about ingredients.
-All it says is "If you emit redstone from this level emitter, the ME system will receive this item at some point in the
-near or distant future". This is usually used to activate and deactivate infinite farms which require no input ingredients,
-or to activate a system that handles recursive recipes (which standard autocrafting cannot understand) like, for example, "1 cobblestone = 2 cobblestone"
-if you have a machine that duplicates cobblestone.
+Na verdade, existe uma forma ainda mais "geral" de "padrão" do que um padrão de processamento. Um <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> pode ser configurado com um cartão de criação emitir um sinal de redstone para realizar uma fabricação. Esse "padrão" não define e nem leva em conta os ingredientes necessários.
+Ele apenas indica: "Se você emitir um sinal de redstone a partir deste emissor de nível, o sistema ME receberá este item em algum momento, seja em um futuro próximo ou distante". Isso é geralmente utilizado para ativar e desativar fazendas automáticas infinitas que não exigem insumos, ou para acionar um sistema que lida com receitas recursivas (as quais o sistema de autocrafting padrão não consegue processar), como, por exemplo, "1 pedregulho = 2 pedregulho"
+se você tiver uma máquina que duplica pedregulhos.
 
-# The Crafting CPU
+# A CPU de Criação
 
 <GameScene zoom="4" showBackground={false}>
   <ImportStructure src="../assets/structures/crafting_cpus.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-Crafting CPUs manage crafting requests/jobs. They store the intermediate ingredients while crafting jobs with multiple steps are
-being carried out, and affect how big jobs can be, and to some degree how fast they are completed. They are multiblocks, and
-must be rectangular prisms with at least 1 crafting storage.
+As CPUs de processamento gerenciam solicitações ou tarefas de fabricação. Elas armazenam os ingredientes intermediários enquanto tarefas de fabricação com múltiplas etapas estão sendo executadas, além disso, determinam a dimensão máxima dessas tarefas e, até certo ponto, a velocidade com que são concluídas. Elas são estruturas do tipo multibloco e devem ter o formato de um prisma retangular, contendo pelo menos um componente de armazenamento de fabricação.
 
-Crafting CPUs are made out of:
+CPUs são fabricadas a partir de:
 
-*   (Required) [Crafting storages](../items_blocks/crafting_cpu.md), available in all the standard cell sizes (1k, 4k, 16k, 64k, 256k). They store the ingredients and
-    intermediate ingredients involved in a craft, so larger or more storages are required for the CPU to handle crafting jobs
-    with more ingredients.
-*   (Optional) <ItemLink id="appliedenergistics2:tile.BlockAdvancedCraftingUnit" />s, they make the system send out ingredient batches from interfaces more often.
-    This allows, say, an interface surrounded by 6 molecular assemblers to send ingredients to (and thus use) all 6 at once instead of just one.
-*   (Optional) <ItemLink id="appliedenergistics2:tile.BlockCraftingMonitor" />s, they display the job the CPU is handling at the moment. They can be colored via a <ItemLink id="appliedenergistics2:item.ToolColorApplicator" />
-*   (Optional) <ItemLink id="appliedenergistics2:tile.BlockCraftingUnit" />s, they simply fill space in order to make the CPU a rectangular prism.
+*   (Requer) [Criação de espaços de armazenamento](../items_blocks/crafting_cpu.md), disponível em todos os tamanhos de célula padrão (1k, 4k, 16k, 64k, 256k). eles armazenam os ingredientes e
+    ingredientes intermediários envolvidos em uma produção, por isso, são necessários espaços de armazenamento maiores ou em maior quantidade para que a CPU possa processar tarefas de produção que envolvam mais ingredientes.
+*   (Opcional) <ItemLink id="appliedenergistics2:tile.BlockAdvancedCraftingUnit" />, Eles fazem com que o sistema envie lotes de ingredientes a partir de interfaces com maior frequência. Isso permite, por exemplo, que uma interface cercada por 6 montadores moleculares envie ingredientes para todos os 6 de uma só vez e, assim, os utilize, em vez de apenas um.
+*   (Opcional) <ItemLink id="appliedenergistics2:tile.BlockCraftingMonitor" />, Eles exibem a tarefa que a CPU está executando no momento. Podem ser coloridos através de um <ItemLink id="appliedenergistics2:item.ToolColorApplicator" />
+*   (Opcional) <ItemLink id="appliedenergistics2:tile.BlockCraftingUnit" />, Eles simplesmente preenchem o espaço a fim de tornar a CPU um prisma retangular.
 
-Each crafting CPU handles 1 request or job, so if you want to request both a calculation processor and 256 smooth stone at once, you need 2 CPU multiblocks.
+Cada CPU de processamento lida com 1 solicitação ou tarefa; portanto, se você quiser solicitar tanto um processador de cálculos quanto 256 blocos de pedra lisa de uma só vez, precisará de 2 multiblocos de CPU.
 
-They can be set to handle requests from players, automation (export busses and interfaces), or both.
+Eles podem ser configurados para lidar com solicitações provenientes de jogadores, de automação (barramentos de exportação e interfaces) ou de ambos.
 
-# ME Interfaces
+# Interfaces ME
 
 <Row>
 <BlockImage id="appliedenergistics2:tile.BlockInterface" scale="4" />
@@ -128,58 +109,43 @@ They can be set to handle requests from players, automation (export busses and i
 </GameScene>
 </Row>
 
-<ItemLink id="appliedenergistics2:tile.BlockInterface" />s are the primary way in which your autocrafting system interacts with the world. They push the ingredients in
-their [patterns](../items_blocks/patterns.md) to adjacent inventories, and items can be inserted into them in order to insert them into the network. Often
-a channel can be saved by piping the output of a machine back into a nearby interface (often the one that pushed the ingredients)
-instead of using an <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> to pull the output of the machine into the network.
+<ItemLink id="appliedenergistics2:tile.BlockInterface" /> são a principal forma pela qual seu sistema de fabricação automática interage com o mundo. Eles empurram os ingredientes para dentro seus [padrões](../items_blocks/patterns.md) para inventários adjacentes, e itens podem ser inseridos neles para inseri-los na rede. Frequentemente um canal pode ser economizado direcionando a saída de uma máquina de volta para uma interface próxima (geralmente aquela que enviou os ingredientes) em vez de usar um <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> trazer a saída da máquina para dentro da rede.
 
-Of note, since they push the ingredients directly from the [crafting storage](../items_blocks/crafting_cpu.md#crafting-storage) in a crafting CPU, they
-never actually contain the ingredients in their inventory, so you cannot pipe out from them. You have to have the interface push
-to another inventory (like a barrel) then pipe from that.
+Vale destacar que, como eles fornecem os ingredientes diretamente do [armazenamento para materiais](../items_blocks/crafting_cpu.md#crafting-storage) em uma CPU de fabricação, na verdade, eles nunca contêm os ingredientes em seu inventário, por isso não é possível extrair itens deles por meio de tubulações. É necessário usar uma interface para transferir os itens para outro inventário (como um barril) e, então, realizar a extração a partir dele.
 
-Also of note, the interface has to push ALL of the ingredients at once, it can't push half-batches. This is useful
-to exploit.
+Vale ressaltar também que a interface precisa processar TODOS os ingredientes de uma só vez, ela não consegue lidar com lotes parciais. Isso é algo que pode ser aproveitado.
 
-ME Interfaces have a special interaction with interfaces on [subnets](subnetworks.md): if the interface is unmodified (nothing in the request slots)
-the interface will skip the interface entirely and push directly to that subnet's [storage](../ae2_mechanics/import_export_storage.md),
-skipping the interface and not filling it with recipe batches, and more importantly, not inserting the next batch until there's space in storage.
+As interfaces ME têm uma interação especial com as interfaces em [sub-redes](subnetworks.md): se a interface não estiver modificada (nada nos campos de solicitação) a interface irá ignorar completamente a interface anterior e encaminhar a mensagem diretamente para a sub-rede. [armazenamento](../ae2_mechanics/import_export_storage.md), ignorando a interface e não a preenchendo com lotes de receitas e, mais importante, não inserindo o próximo lote enquanto não houver espaço no armazenamento.
 
-Multiple interfaces with identical patterns are supported and work in parallel.
+Múltiplas interfaces com padrões idênticos são suportadas e operam em paralelo.
 
-ME Interfaces will attempt to round-robin their batches to all of their faces, thus using all attached machines in parallel.
+As ME Interfaces tentarão distribuir seus lotes de forma cíclica por todas as suas faces, utilizando, assim, todas as máquinas conectadas em paralelo.
 
-## Variants
+## Variantes
 
-This branch does not have the normal, directional, and flat interface blocks found in newer AE2. Its interface block connects to the network and imports or exports from its faces; the flat interface is a cable subpart that allows compact placement and does not provide a network connection on its front face. Normal and flat interfaces can be converted in a crafting grid.
+Esta variante não conta com os blocos de interface padrão, direcionais e planos presentes nas versões mais recentes do AE2. O bloco de interface conecta-se à rede e realiza a importação ou exportação a partir de suas faces, a interface plana, por sua vez, é um componente acoplado a cabos que permite uma instalação mais compacta, não oferecendo conexão com a rede em sua face frontal. É possível converter interfaces padrão em interfaces planas (e vice-versa) utilizando uma grade de fabricação.
 
-## Settings
+## Configurações
 
-ME Interfaces have a variety of modes:
+As interfaces ME possuem diversos modos:
 
-*   **Blocking Mode** stops the interface from pushing a new batch of ingredients if there are already
-    ingredients in the machine.
-*   **Lock Crafting** can lock the interface under various redstone conditions, or until the result of the
-    previous craft is inserted into that specific interface.
-*   The interface can be shown or hidden on <ItemLink id="appliedenergistics2:item.ItemMultiPart:480" />s.
+*   O **Modo de Bloqueio** impede que a interface envie um novo lote de ingredientes caso já existam ingredientes na máquina.
+*   O **Fabricação de Fechaduras** permite bloquear a interface sob diversas condições de redstone, ou até que o resultado da
+    criação anterior seja inserido nessa interface específica.
+*   A interface pode ser exibida ou ocultada em <ItemLink id="appliedenergistics2:item.ItemMultiPart:480" />.
 
-## Priority
+## Prioridade
 
-Priorities can be set by clicking the wrench in the top-right of the GUI. In the case of several [patterns](../items_blocks/patterns.md)
-for the same item, patterns in interface with higher priority will be used over patterns in interface with lower priority,
-unless the network does not have the ingredients for the higher priority pattern.
+É possível definir prioridades clicando no ícone de chave inglesa no canto superior direito da interface gráfica. No caso de várias prioridades [padrões](../items_blocks/patterns.md)
+Para um mesmo item, padrões em uma interface de maior prioridade serão utilizados em detrimento de padrões em uma interface de menor prioridade, a menos que a rede não disponha dos elementos necessários para o padrão de maior prioridade.
 
-# Molecular Assemblers
+# Montadores Moleculares
 
 <BlockImage id="appliedenergistics2:tile.BlockMolecularAssembler" scale="4" />
 
-The <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> takes items input into it and carries out the operation defined by an adjacent <ItemLink id="appliedenergistics2:tile.BlockInterface" />,
-or the inserted <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />,
-then pushes the result to adjacent inventories.
+O <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> recebe os itens inseridos e executa a operação definida por uma função adjacente. <ItemLink id="appliedenergistics2:tile.BlockInterface" />, ou o elemento inserido <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />, em seguida, envia o resultado para inventários adjacentes.
 
-Their main use is next to a <ItemLink id="appliedenergistics2:tile.BlockInterface" />. ME Interfaces have special behavior in this case,
-and will send information about the relevant pattern along with the ingredients to adjacent assemblers. Since assemblers auto-eject the results of
-crafts to adjacent inventories (and thus into the return slots of the interface), an assembler on an interface
-is all that is needed to automate crafting patterns.
+Sua principal utilização é ao lado de um <ItemLink id="appliedenergistics2:tile.BlockInterface" />. As interfaces ME têm um comportamento especial neste caso. e enviará informações sobre o padrão correspondente, juntamente com os ingredientes, para os montadores adjacentes. Como os montadores ejetam automaticamente os resultados das produções para inventários adjacentes (e, consequentemente, para os espaços de retorno da interface), basta um montador conectado a uma interface para automatizar padrões de produção.
 
 <GameScene zoom="4" showBackground={false}>
   <ImportStructure src="../assets/structures/assembler_tower.snbt" />

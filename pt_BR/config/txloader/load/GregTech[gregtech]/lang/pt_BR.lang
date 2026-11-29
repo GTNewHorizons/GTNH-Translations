@@ -198,20 +198,20 @@ gt.oreprefix.carton=Carton
 gt.oreprefix.chad=Chad
 gt.oreprefix.cooked_mince_meat=Cooked Mince Meat
 gt.oreprefix.crushed_ice=Crushed Ice
-gt.oreprefix.flour=Flour
+gt.oreprefix.flour=Farinha
 gt.oreprefix.mince_meat=Mince Meat
 gt.oreprefix.paperboard=Paperboard
 gt.oreprefix.small_pile_of_bone_meal=Small Pile of Bone Meal
 gt.oreprefix.small_pile_of_chad=Small Pile of Chad
 gt.oreprefix.small_pile_of_cooked_mince_meat=Small Pile of Cooked Mince Meat
 gt.oreprefix.small_pile_of_crushed_ice=Small Pile of Crushed Ice
-gt.oreprefix.small_pile_of_flour=Small Pile of Flour
+gt.oreprefix.small_pile_of_flour=Pequeno monte de farinha
 gt.oreprefix.thick_cardboard=Thick Cardboard
 gt.oreprefix.tiny_pile_of_bone_meal=Tiny Pile of Bone Meal
 gt.oreprefix.tiny_pile_of_chad=Tiny Pile of Chad
 gt.oreprefix.tiny_pile_of_cooked_mince_meat=Tiny Pile of Cooked Mince Meat
 gt.oreprefix.tiny_pile_of_crushed_ice=Tiny Pile of Crushed Ice
-gt.oreprefix.tiny_pile_of_flour=Tiny Pile of Flour
+gt.oreprefix.tiny_pile_of_flour=Pequeno monte de farinha
 gt.oreprefix.tiny_pile_of_mince_meat=Tiny Pile of Mince Meat
 
 #BlockMachines
@@ -260,7 +260,7 @@ gt.voltage.tier=-tier
 gt.blockmachines.slot_count.desc=%s Slots
 gt.blockmachines.recipe_output_limit.desc=Only produce the first §e%s§7 item output of each recipe
 gt.blockmachines.recipe_output_limit_plural.desc=Produce the first §e%s§7 item outputs of each recipe
-gt.blockmachines.cable.desc=Max Voltage: %s\nMax Amperage: %s\nLoss/Meter/Ampere: %s
+gt.blockmachines.cable.desc=Voltagem Máxima: %s\nAmperagem Máxima: %s\nPerda/Metro/Ampere: %s
 gt.blockmachines.gt_frame.desc.format=Just something you can put covers on.
 gt.blockmachines.transformer.desc=%s -> %s (Use Soft Mallet to invert)
 gt.blockmachines.transformer_advanced.desc=Accepts %sA and outputs %sA\nToggle %sA/%sA half-mode with Screwdriver
@@ -1198,7 +1198,7 @@ gt.behaviour.paintspray.chain=If used while sneaking it will spray a chain of bl
 gt.behaviour.paintspray.chain_amount=Sprays up to %s blocks, in the direction you're looking at
 gt.behaviour.paintspray.tooltip=Can Color things in %s
 gt.behaviour.paintspray.solvent.tooltip=Can remove paint from things
-gt.behaviour.softmallet=Activates and Deactivates Machines
+gt.behaviour.softmallet=Martelo macio de uso único
 gt.behaviour.sensorkit.tooltip=Used to display Information using the Mod Nuclear Control
 gt.behaviour.scoop=Catches Butterflies on Leftclick
 gt.behaviour.scanning=Can scan Blocks in World
@@ -1280,8 +1280,8 @@ gt.item.desc.stored_heat=Stored Heat: %s
 gt.item.desc.durability=Durability: §a%s / %s
 gt.item.desc.tier=%s:§e Tier %s
 gt.item.desc.level=%s§e lvl %s
-gt.item.desc.damage=Attack Damage: §9%s
-gt.item.desc.mine_speed=Mining Speed: §6%s
+gt.item.desc.damage=Dano de ataque: §9%s
+gt.item.desc.mine_speed=Velocidade de mineração: §6%s
 gt.item.desc.base_eff=Base Efficiency: §9%s
 gt.item.desc.fuel_eff=Fuel | Optimal Flow > EU/t Produced | Efficiency
 gt.item.desc.gas_energy=Energy from Optimal Gas Flow: %s EU/t
@@ -1321,7 +1321,7 @@ gt.interact.desc.deny_i_invert_o=Deny input, Invert output
 gt.interact.desc.any_i_filter_o=Permit any input, Filter output
 gt.interact.desc.any_i_invert_o=Permit any input, Invert output
 gt.interact.desc.unknown=UNKNOWN
-gt.interact.desc.mb.idle.1=Hit with Soft Mallet
+gt.interact.desc.mb.idle.1=Bater com um martelo macio
 gt.interact.desc.mb.idle.2= to (re-)start the Machine
 gt.interact.desc.mb.idle.3= if it doesn't start.
 gt.interact.desc.mb.running=Running perfectly.
@@ -1769,7 +1769,7 @@ GTPP.tooltip.fish_trap.3=1/1000 chance to produce triple loot.
 
 # Circuit Table
 GTPP.tooltip.circuit_table.0=Easy Circuit Configuration
-GTPP.tooltip.circuit_table.1=Change default setting with a Screwdriver
+GTPP.tooltip.circuit_table.1=Altere a configuração padrão usando uma chave de fenda
 GTPP.tooltip.circuit_table.2=Default is used to select slot for auto-insertion
 
 # Decayables Chest
@@ -2887,13 +2887,13 @@ gt.nei.tgs.3=Saplings are made instead.
 gt.nei.tgs.sapling=Output if %s is provided
 gt.nei.tgs.tooltip.sapling=Place in machine controller slot
 gt.nei.tgs.tooltip.saw=Place in an input bus to harvest logs
-gt.nei.tgs.tooltip.needsSaw=Requires a Saw to harvest
+gt.nei.tgs.tooltip.needsSaw=Requer uma serra para coletar
 gt.nei.tgs.tooltip.cutter=Place in an input bus to harvest saplings
 gt.nei.tgs.tooltip.needsCutter=Requires a Branch Cutter to harvest
 gt.nei.tgs.tooltip.shears=Place in an input bus to harvest leaves
 gt.nei.tgs.tooltip.needsShears=Requires Shears to harvest
 gt.nei.tgs.tooltip.knife=Place in an input bus to harvest fruit
-gt.nei.tgs.tooltip.needsKnife=Requires a Knife to harvest
+gt.nei.tgs.tooltip.needsKnife=Requer uma faca para colher
 gt.nei.tgs.tooltip.multiplier=Output multiplier:
 gt.nei.tgs.info-1=Output is further boosted
 gt.nei.tgs.info-2=by machine energy tier
@@ -2977,14 +2977,14 @@ GT5U.machines.select_shape.tooltip.2=§7Shift left click to open GUI
 GT5U.machines.select_shape=Configure Shape
 GT5U.machines.extra_tooltips_toggle.tooltip=Additional information
 GT5U.machines.fluid_transfer.tooltip=Fluid Auto-Output
-GT5U.machines.fluid_transfer.tooltip.extended=§6Screwdriver:§7 Right click machine to
+GT5U.machines.fluid_transfer.tooltip.extended=§6Chave de fenda:§7 Clique com o botão direito do mouse na máquina para
 GT5U.machines.fluid_transfer.tooltip.extended.1=§7toggle output-side item input; with
 GT5U.machines.fluid_transfer.tooltip.extended.2=§7shift to toggle the input filter.
 GT5U.machines.fluid_transfer.tooltip.extended.3=§6Soldering iron:§7 Right click to toggle
 GT5U.machines.fluid_transfer.tooltip.extended.4=§7redstone strength; also hold
 GT5U.machines.fluid_transfer.tooltip.extended.5=§7shift to toggle multi-stack input.
 GT5U.machines.item_transfer.tooltip=Item Auto-Output
-GT5U.machines.item_transfer.tooltip.extended=§6Screwdriver:§7 Right click machine to
+GT5U.machines.item_transfer.tooltip.extended=§6Chave de fenda:§7 Clique com o botão direito do mouse na máquina para
 GT5U.machines.item_transfer.tooltip.extended.1=§7toggle output-side item input; with
 GT5U.machines.item_transfer.tooltip.extended.2=§7shift to toggle the input filter.
 GT5U.machines.item_transfer.tooltip.extended.3=§6Soldering iron:§7 Right click to toggle
@@ -3634,7 +3634,7 @@ GT5U.gui.text.powerfail_events=Eventos de falha de energia
 GT5U.gui.text.too_uncertain=Too Uncertain.
 GT5U.gui.text.invalid_parameters=Invalid Parameters.
 GT5U.gui.text.enabled=§aEnabled§f
-GT5U.gui.text.disabled=§cDisabled§f
+GT5U.gui.text.disabled=§cDesativado§f
 GT5U.gui.text.lma_craftingfx=Show Crafting Effects
 GT5U.gui.text.repair_info=Right-click hatch with Duct Tape\nor a filled Tool Box to repair all issues.
 GT5U.gui.text.autorepair_info=Consumes 4 Duct Tape, 2 Lubricant Cells,\n4 Steel Screws, and 2 HV Circuits\nfor each autorepair.
@@ -4171,7 +4171,7 @@ GT5U.gui.tooltip.drone_production_search=Filter machines, items and fluids. Also
 GT5U.gui.tooltip.drone_key=Prioritize connecting to the drone centre with the same key
 
 GT5U.gui.tooltip.purification_plant.debug_mode=Toggle debug mode.
-GT5U.gui.text.purification_plant.hit_to_start=Hit with Soft Mallet to start.
+GT5U.gui.text.purification_plant.hit_to_start=Comece batendo com um martelo macio.
 
 GT5U.gui.tooltip.redstone_circuit.toggle_output=Toggle EU Output
 GT5U.gui.tooltip.redstone_circuit.toggle_active=Toggle Active State
@@ -4424,9 +4424,9 @@ GT5U.chat.ore.set_ore_natural_flag=Set ore natural flag to %s
 
 GT5U.gui.text.toolbox.title=Field Engineer's Toolbox
 GT5U.gui.text.toolbox.slot_title.wrench=Wrench
-GT5U.gui.text.toolbox.slot_title.wire_cutter=Wire Cutter
-GT5U.gui.text.toolbox.slot_title.screwdriver=Screwdriver
-GT5U.gui.text.toolbox.slot_title.soft_mallet=Soft Mallet
+GT5U.gui.text.toolbox.slot_title.wire_cutter=Alicate de corte
+GT5U.gui.text.toolbox.slot_title.screwdriver=Chave de Fenda
+GT5U.gui.text.toolbox.slot_title.soft_mallet=Martelo macio
 GT5U.gui.text.toolbox.slot_title.battery=Battery
 GT5U.gui.text.toolbox.slot_title.hard_hammer=Hard Hammer
 GT5U.gui.text.toolbox.slot_title.crowbar=Crowbar
@@ -4546,10 +4546,10 @@ GT5U.item.programmed_circuit.select.header=Reprogram Circuit
 
 GT5U.item.programmed_circuit.tooltip.0=Configuration %s
 GT5U.item.programmed_circuit.tooltip.1=Right click to reconfigure
-GT5U.item.programmed_circuit.tooltip.2=Needs a screwdriver or programming tool
+GT5U.item.programmed_circuit.tooltip.2=Requer uma chave de fenda ou ferramenta de programação
 
-GT5U.item.cable.max_voltage=Max Voltage
-GT5U.item.cable.max_amperage=Max Amperage
+GT5U.item.cable.max_voltage=Máxima Voltagem
+GT5U.item.cable.max_amperage=Amperagem máxima
 GT5U.item.cable.loss=Loss/Meter/Ampere
 GT5U.item.cable.loss.eu_volt=%s EU-Volt
 GT5U.item.cable.connected=Connected
@@ -7139,7 +7139,7 @@ GT5U.waila.mvf.speedboost=Current Speed Modifier: §a%s
 GT5U.waila.mvf.cryotheum=Current Cryotheum Drain: §3%s§r/s
 GT5U.waila.mvf.subspace=Current Subspace Cooling: §d%s§r/s of §a%s
 
-achievement.gettingstartedwithgt=Getting Started with GT
+achievement.gettingstartedwithgt=Primeiros passos com o GT
 achievement.gettingstartedwithgt.desc=Craft a wooden pickaxe
 achievement.tools=More Tools
 achievement.tools.desc=Craft a Hammer
@@ -7951,7 +7951,7 @@ fluid.boricacid=Boric Acid
 fluid.butanol=Butanol
 fluid.cadaverine=Cadaverine
 fluid.carbondisulfide=Carbon Disulfide
-fluid.creosote=Creosote Oil
+fluid.creosote=Óleo de creosoto
 fluid.cryotheum=Gelid Cryotheum
 fluid.cyclohexane=Cyclohexane
 fluid.cyclohexanone=Cyclohexanone
@@ -8295,8 +8295,8 @@ key.gt.toggle_magnet=Toggle Magnet
 key.gt.open_radial_menu=Open Radial Menu
 
 # Tooltips for GT Tools
-gt.softmallet.tooltip=Activates and Deactivates Machines
-gt.softmallet.tooltip.mode=Mode Cycles Between Toggle/Activate/Deactivate
+gt.softmallet.tooltip=Martelo macio de uso único
+gt.softmallet.tooltip.mode=O modo alterna entre alternar/ativar/desativar
 
 #Tool modes
 key.gt.tool_mode_switch=Tool Mode Switch
@@ -8346,7 +8346,7 @@ GT5U.gui.text.recipe_result.no_lava=§7Missing lava
 GT5U.gui.text.recipe_result.no_air=§7Missing air
 GT5U.gui.text.recipe_result.no_co2=§7Missing CO2
 GT5U.gui.text.recipe_result.no_li2bef4=§7Missing Li2BeF4
-GT5U.gui.text.no_saw=§7Missing saw
+GT5U.gui.text.no_saw=§7Serra ausente
 GT5U.gui.text.recipe_result.no_sapling=§7Missing sapling
 GT5U.gui.text.recipe_result.no_oxygen=§7Missing oxygen
 GT5U.gui.text.recipe_result.fuel_blacklisted=§7Fuel blacklisted
@@ -8447,7 +8447,7 @@ GTPP.info.eu=EU
 GTPP.info.euInfo=EU Information
 GTPP.info.inputLimit=Input Limit
 GTPP.info.currentPower=Current Power
-GTPP.info.hidden=Hidden
+GTPP.info.hidden=Oculto
 
 # Some Time Words
 GTPP.time.ticks=Ticks
@@ -8548,7 +8548,7 @@ GT5U.tooltip.volumetric_flask.set_volume=Rightclick on air to set volume (only w
 
 GT5U.tooltip.purify.1=Throw into Cauldron to get clean Dust
 GT5U.tooltip.purify.2=Throw into Cauldron to get clean crushed Ore
-GT5U.tooltip.flour.cauldron=Throw into Cauldron with Water to make Dough
+GT5U.tooltip.flour.cauldron=Coloque no caldeirão com água para fazer a massa.
 GT5U.tooltip.nqgen=Can be used as Enriched Naquadah Fuel Substitute
 
 # Scanner info
@@ -9998,7 +9998,7 @@ gt.blockstones.15.name=Smooth Basalt
 gt.blockfencemetal.0.name=Iron Fence
 
 # Book
-gt.book.credits=Credits to %s for writing this Book. This was Book Nr. %d at its creation. Gotta get 'em all
+gt.book.credits=Créditos a %s pela autoria deste livro. Este era o livro nº %d no momento de sua criação. É preciso pegar todos!
 
 # Items — LoaderGTBlockFluid
 # Sensor Cards
@@ -10634,23 +10634,23 @@ gt.blockmachines.hatch.dataaccess.desc=Data Access for Multiblocks\nAdds %s extr
 gt.metatool.empty.name=%s (Empty)
 gt.metatool.empty.tooltip=You need to recharge it
 
-gt.metatool.01.10.name=Saw
+gt.metatool.01.10.name=Serra
 gt.metatool.01.10.tooltip=Can also harvest ice
 gt.metatool.01.12.name=Hammer
 gt.metatool.01.12.tooltip=Crushes ores instead of harvesting them
-gt.metatool.01.14.name=Soft Mallet
+gt.metatool.01.14.name=Martelo macio
 gt.metatool.01.16.name=Wrench
 gt.metatool.01.16.tooltip=Hold left-click to dismantle machines
 gt.metatool.01.18.name=File
 gt.metatool.01.20.name=Crowbar
 gt.metatool.01.20.tooltip=Dismounts covers and rotates rails
-gt.metatool.01.22.name=Screwdriver
-gt.metatool.01.22.tooltip=Adjusts covers and machines
-gt.metatool.01.24.name=Mortar
-gt.metatool.01.26.name=Wire Cutter
+gt.metatool.01.22.name=Chave de Fenda
+gt.metatool.01.22.tooltip=Ajusta proteções e máquinas
+gt.metatool.01.24.name=Pilão
+gt.metatool.01.26.name=Alicate de corte
 gt.metatool.01.28.name=Scoop
 gt.metatool.01.30.name=Branch Cutter
-gt.metatool.01.34.name=Knife
+gt.metatool.01.34.name=Faca
 gt.metatool.01.36.name=Butchery Knife
 gt.metatool.01.36.tooltip=Has a slow attack rate
 gt.metatool.01.44.name=Plunger
@@ -10664,8 +10664,8 @@ gt.metatool.01.jackhammer.name=JackHammer (%s)
 gt.metatool.01.jackhammer.tooltip=Breaks rocks into pieces
 gt.metatool.01.buzzsaw.name=Buzzsaw (%s)
 gt.metatool.01.buzzsaw.tooltip=Not suitable for harvesting blocks
-gt.metatool.01.screwdriver.name=Screwdriver (%s)
-gt.metatool.01.screwdriver.tooltip=Adjusts covers and machines
+gt.metatool.01.screwdriver.name=Chave de fenda (%s)
+gt.metatool.01.screwdriver.tooltip=Ajusta proteções e máquinas
 gt.metatool.01.soldering_iron.name=Soldering Iron (%s)
 gt.metatool.01.soldering_iron.tooltip=Fixes burned out circuits. Needs soldering material in inventory.
 gt.metatool.01.170.name=Small Turbine
@@ -10684,10 +10684,10 @@ gt.metatool.01.186.name=Pocket Multitool (Knife)
 gt.metatool.01.188.name=Pocket Multitool (Saw)
 gt.metatool.01.188.tooltip=Can also harvest ice
 gt.metatool.01.190.name=Pocket Multitool (Screwdriver)
-gt.metatool.01.190.tooltip=Adjusts covers and machines
+gt.metatool.01.190.tooltip=Ajusta proteções e máquinas
 gt.metatool.01.192.name=Pocket Multitool (Wire Cutter)
 gt.metatool.01.194.name=Decorator's Trowel
-gt.metatool.01.wire_cutter.name=Wire Cutter (%s)
+gt.metatool.01.wire_cutter.name=Cortador de fios (%s)
 gt.metatool.01.wire_cutter.tooltip=Hand-held electric wire cutter
 gt.metatool.01.file.name=File (%s)
 gt.metatool.01.file.tooltip=Hand-held electric filing device
