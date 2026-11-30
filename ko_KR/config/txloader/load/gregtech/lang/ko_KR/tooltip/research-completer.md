@@ -1,2 +1,2 @@
-Completes Thaumcraft research notes using {EU} and {color_key:Thaumcraft Nodes}
-Place nodes in the center row
+{EU}와 {color_key:사움크래프트 노드}를 사용해 사움크래프트 연구 노트를 완성합니다.
+노드를 중앙 행에 배치하십시오.

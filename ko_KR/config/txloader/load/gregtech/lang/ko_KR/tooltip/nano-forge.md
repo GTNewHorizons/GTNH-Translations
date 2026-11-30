@@ -1,5 +1,5 @@
-Requires insane amounts of power to create nanites
-The {color_name:Nanite} in the controller slot determines Machine Tier
-{color_note:Tier 4 has additional mechanics, check the controller}
+나나이트를 생성하려면 엄청난 양의 전력이 필요합니다.
+컨트롤러 슬롯의 {color_name:나나이트}가 기계 티어를 결정합니다.
+{color_note:티어 4에는 추가 메커니즘이 있습니다. 컨트롤러를 확인하십시오.}
 {hr}
-{color_mechanic:Performs 4/4 Perfect Overclocks} on lower-tier recipes
+{color_mechanic:하위 티어 레시피에 4/4 퍼펙트 오버클럭을 수행합니다.}

@@ -1,3 +1,3 @@
-Runs gases through depleted {color_hot:Molten Salts} to extract precious fluids
-Works the same way as the {color_name:Distillation Tower}, but with a fixed height of {var:height}
-Fluids are output one per layer based on their slot number in {color_name:NEI}
+귀중한 유체를 추출하기 위해 기체를 고갈된 {color_hot:용융염}에 통과시킵니다.
+{color_name:증류탑}과 같은 방식으로 작동하지만, 높이가 {var:height}로 고정되어 있습니다.
+유체는 {color_name:NEI}의 슬롯 번호를 기준으로 레이어당 하나씩 출력됩니다.

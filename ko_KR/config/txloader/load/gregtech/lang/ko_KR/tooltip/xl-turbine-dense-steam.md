@@ -1,1 +1,1 @@
-Dense types of steam are so energy packed, they only require 1/1000th of the original flow
+고밀도 증기는 에너지 밀도가 매우 높아 원래 유량의 1/1000만 필요합니다.

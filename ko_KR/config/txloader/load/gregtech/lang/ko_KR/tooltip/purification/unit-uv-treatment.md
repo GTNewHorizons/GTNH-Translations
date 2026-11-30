@@ -1,18 +1,18 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:물 티어: }}{color_tier:{var:tier}}
+작동하려면 {color_name:{item:gregtech:gt.metaitem.01:32708}}을 사용하여 정화 플랜트에 연결해야 합니다.
 {hr}
-During operation, swap the lens in the {color_name:{var:housing}}
-The multiblock will output a signal through the {color_name:{var:indicator}}
-when the current lens must be swapped
-Lens swaps will be requested in random intervals of {color_time:{var:min_swap}} to {color_time:{var:max_swap} seconds}
+작동 중에는 {color_name:{var:housing}}의 렌즈를 교체하십시오.
+멀티블록은 현재 렌즈를 교체해야 할 때
+{color_name:{var:indicator}}를 통해 신호를 출력합니다.
+렌즈 교체 요청은 무작위 간격으로 {color_time:{var:min_swap}}초에서 {color_time:{var:max_swap}초 사이에 발생합니다.
 {hr}
-Success chance is boosted by {color_misc:{var:success}%} for each successful swap performed
-Removing a lens too early will fail the recipe
-Find the order of lenses in the recipe in NEI,
-or use a portable scanner to view the currently requested lens
-The recipe always starts at the {color_key:{var:first_lens}}
+렌즈를 성공적으로 교체할 때마다 성공 확률이 {color_misc:{var:success}%} 증가합니다.
+렌즈를 너무 일찍 제거하면 조합법이 실패합니다.
+NEI에서 조합법에 표시된 렌즈 순서를 확인하거나,
+휴대용 스캐너를 사용해 현재 요청된 렌즈를 확인하십시오.
+조합법은 항상 {color_key:{var:first_lens}}부터 시작합니다.
 {hr}
-{aqua:{italic:The sixth step of water purification involves identifying any remaining negatively charged ions within}}
-{aqua:{italic:the water which may cause electrical faults in future wafer manufacturing. Bombarding the water with varying}}
-{aqua:{italic:wavelengths of photon beams will impart energy into outer-shell electrons, causing them to detach from the}}
-{aqua:{italic:atoms themselves and pass through the walls of the tank, ensuring the water is perfectly electrically polar.}}
+{aqua:{italic:물 정화의 여섯 번째 단계에서는 물속에 남아 있을 수 있는 음전하를 띤 이온을 식별합니다.}}
+{aqua:{italic:이 이온은 향후 웨이퍼 제조 과정에서 전기적 결함을 일으킬 수 있습니다. 물에 다양한}}
+{aqua:{italic:파장의 광자 빔을 조사하면 외각 전자에 에너지가 전달되어 전자가}}
+{aqua:{italic:원자에서 분리되어 탱크 벽을 통과하게 되며, 물이 완벽하게 전기적 극성을 띠도록 합니다.}}

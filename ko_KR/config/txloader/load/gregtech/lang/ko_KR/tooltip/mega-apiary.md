@@ -1,32 +1,23 @@
-벌을 위한 이상적인 보금자리입니다
-드라이버를 사용해 기본 모드(INPUT/OUTPUT/OPERATING)를 변경합니다
-드라이버와 Shift 키를 함께 사용해 작동 모드(NORMAL/SWARMER)를 변경합니다
-{gray:{hr}}
-{gold:입력 모드:}
-- 전력을 사용하지 않습니다
-- 여왕벌을 입력 버스에 넣으면 내부 버퍼에 보관됩니다
-{gray:{hr}}
-{gold:출력 모드:}
-- 전력을 사용하지 않습니다
-- 벌을 출력 버스로 돌려보냅니다
-{gray:{hr}}
-{gold:작동 모드:}
-- NORMAL:
-  - 처리 시간: 5초
-  - 여왕벌당 {var:voltageTier6} 티어 전력 1암페어를 사용합니다
-  - 모든 벌의 속도가 64배 빨라집니다
-  - 생산 업그레이드 8개가 적용됩니다
-  - 유전 안정기 업그레이드가 적용됩니다
-  - 벌에게 완벽한 환경을 구현합니다
-  - 추가로 로열 젤리를 넣어 생산량을 늘릴 수 있습니다:
-    - 로열 젤리 1개당 벌 한 마리의 생산량이 5% 증가합니다
-    - 작동이 시작될 때마다 로열 젤리가 소모됩니다
-    - 해당 작동에만 보너스가 적용됩니다
-    - 최대 보너스: 200%
-- SWARMER:
-  - 여왕벌은 1마리만 넣을 수 있습니다
-  - 서서히 열등한 공주벌을 생산합니다
-  - 작동당 로열 젤리 100개를 소모합니다
-  - 기본 처리 시간: 1분
-  - {var:voltageTier5} 티어 전력 1암페어를 사용합니다
-  - 오버클럭할 수 있습니다
+당신의 벌에게 이상적인 보금자리입니다.
+{color_mode:입력 모드}:
+- 전력을 소비하지 않습니다. 여왕벌을 {color_name:입력 버스}에 넣어 내부 버퍼에 저장합니다.
+{hr}
+{color_mode:출력 모드}:
+- 전력을 소비하지 않습니다. 벌을 {color_name:출력 버스}로 반환합니다.
+- {color_note:주의하십시오. 벌을 쉽게 소멸시킬 수 있습니다.}
+{hr}
+{color_mode:작동 모드}:
+- {color_mechanic:일반}:
+  - 작동당 {color_time:{var:normal_seconds}초}, 벌 속도 {color_amount:{var:bee_acceleration}배}
+  - 여왕벌당 {color_amperage:1} {VNF:normalTier} 암페어를 사용합니다.
+  - 생산 업그레이드 {color_amount:8}개와 {color_name:유전 안정제}가 적용됩니다.
+  - 완벽한 환경을 시뮬레이션합니다.
+  - {color_key:로열 젤리}는 젤리당 {color_amount:{var:jelly_bonus}%}의 산출량을 제공하며, 최대 {color_amount:{var:max_jelly_bonus}%}까지 적용됩니다. (작동할 때마다 벌마다 소비됩니다.)
+- {color_mechanic:분봉}:
+  - 여왕벌 {color_amount:1}마리만 가능하며, {color_name:비천한 공주벌}을 천천히 생산합니다.
+  - 작동당 {color_amount:{var:swarmer_jelly_cost}} {color_key:로열 젤리}
+  - 기본 시간 {color_time:{var:swarmer_seconds}초}, {color_amperage:1} {VNF:swarmerTier} 암페어
+  - {color_mechanic:오버클럭 가능}
+{hr}
+{color_name:드라이버}로 컨트롤러를 우클릭하여 {color_mode:모드}(입력/출력/작동)를 변경합니다.
+{color_name:드라이버}로 컨트롤러를 Shift-우클릭하여 {color_mechanic:작동 모드}(일반/분봉)를 변경합니다.
