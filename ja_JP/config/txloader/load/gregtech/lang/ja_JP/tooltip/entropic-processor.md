@@ -1,9 +1,9 @@
-Processes substances by increasing or decreasing their entropy
+物質のエントロピーを増加/減少させます
 {hr}
-Has {color_parallel:{var:base}} parallels by default
-Advanced Alchemical Constructs increase parallels to {color_parallel:{var:max}}
+並列数: {color_parallel:{var:base_parallels}}
+{color_key:改良型錬金構造体}を使うことで並列数が{color_parallel:{var:advanced_parallels}}増加します
 {hr}
-Mixes fluids or solids with a magical catalyst
-The catalyst is consumed by the recipe, then returned upon completion
+流体または固体を魔術的触媒と混ぜる
+触媒はレシピによって消費され、完了時に帰って来る
 {hr}
-Performs one {color_mechanic:perfect overclock} per Casing Tier (Thaumium = 1 perfect overclock)
+{color_name:筐体}のTier毎に{color_mechanic:1 4/4 オーバークロック}が利用できます({color_name:魔導金属} = 1パーフェクトOC)
