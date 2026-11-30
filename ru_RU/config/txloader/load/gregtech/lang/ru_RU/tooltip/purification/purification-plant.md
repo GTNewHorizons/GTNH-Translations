@@ -1,23 +1,23 @@
-Main controller block for the Water Purification Plant
-Freely place {color_name:Purification Units} within {color_range:{var:distance}} blocks along each axis
-Left click this controller with a {color_name:{item:gregtech:gt.metaitem.01:32708}}, then right click a purification unit to link
-Supplies power to linked purification units
+Главный блок-контроллер водоочистной станции
+Свободно размещайте {color_name:Очистные установки} в пределах {color_range:{var:distance}} блоков вдоль каждой оси
+Щёлкните ЛКМ по этому контроллеру предметом {color_name:{item:gregtech:gt.metaitem.01:32708}}, затем ПКМ по очистной установке, чтобы связать их
+Подаёт энергию на связанные очистные установки
 {hr}
-Works in fixed time processing cycles of {color_time:{var:cycle} seconds}
-All linked units follow this cycle
+Работает фиксированными циклами по {color_time:{var:cycle} секунд}
+Все связанные установки следуют этому циклу
 {hr}
-Every recipe has a base chance of success. Success rate can be boosted
-by using a portion of the target output as a secondary input
-{color_amount:{var:boost_fluid}%} of output yield will be consumed in exchange for an
-additive {color_misc:{var:boost_chance}%} increase to success
-On recipe failure, each purification unit has a {color_misc:50%} chance
-to return water of the same quality as the input or lower
+Каждый рецепт имеет базовый шанс на успех. Вероятность успеха можно повысить,
+подавая часть целевого продукта как дополнительное сырьё
+{color_amount:{var:boost_fluid}%} выхода будет израсходовано в обмен на
+дополнительную прибавку {color_misc:{var:boost_chance}%} к успеху
+При неудаче рецепта каждая очистная установка с шансом {color_misc:50%}
+вернёт воду того же качества, что и на входе, или ниже
 {hr}
-Every purification unit has a configuration window to configure maximum parallel amount
-This will only scale purified water input, ALL fluid output and power usage. Other catalysts and outputs are unchanged
-Toggle debug mode to reduce cycle time to {color_time:{var:debug_cycle} seconds} but disable water I/O
+У каждой очистной установки есть окно настройки максимального числа параллелей
+Оно масштабирует только вход очищенной воды, ВЕСЬ выход жидкостей и потребление энергии. Прочие катализаторы и выходы не меняются
+Режим отладки сокращает цикл до {color_time:{var:debug_cycle} секунд}, но отключает ввод/вывод воды
 {hr}
-{aqua:{italic:Contaminants and ionized particles in water can cause significant imperfections in delicate}}
-{aqua:{italic:processes related to the cutting and engraving of silicon wafers and chips. It is crucial that}}
-{aqua:{italic:the water is systematically purified through a series of increasingly precise and complex}}
-{aqua:{italic:purification processes, and this multiblock is the heart of the operation}}
+{aqua:{italic:Загрязнения и ионизированные частицы в воде могут стать причиной значительных дефектов в деликатных}}
+{aqua:{italic:процессах, связанных с резкой и гравировкой кремниевых пластин и чипов. Очень важно, чтобы}}
+{aqua:{italic:вода систематически очищалась с помощью ряда всё более точных и сложных}}
+{aqua:{italic:процессов очистки, и этот мультиблок является сердцем операции}}

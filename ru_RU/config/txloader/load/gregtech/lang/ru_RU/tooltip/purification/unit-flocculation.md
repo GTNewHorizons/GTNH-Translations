@@ -1,15 +1,15 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Тир воды: }}{color_tier:{var:tier}}
+Для работы привяжите установку к очистной станции предметом {color_name:{item:gregtech:gt.metaitem.01:32708}}
 {hr}
-Supply with {color_name:{var:input}} to operate
-Outputs {color_name:{var:waste}} that can be recycled
+Для работы подавайте {color_name:{var:input}}
+Выдаёт {color_name:{var:waste}}, которые можно переработать
 {hr}
-During operation, will consume ALL {color_name:{var:input}} in the input hatch
-At the end of the recipe, for every {white:{var:per_level} {L}} of {white:{var:input}} consumed
-gain an additive {color_misc:{var:success}%} increase to success. If total fluid supplied is not
-a multiple of {color_amount:{var:per_level} {L}}, a penalty to success is applied using the following formula:
-{color_misc:Success}{color_formula: = Success * 2^(-10 * Overflow ratio)}
+Во время работы потребляет ВСЁ вещество {color_name:{var:input}} во входном шлюзе
+В конце рецепта за каждые {white:{var:per_level} {L}} израсходованного вещества {white:{var:input}}
+шанс успеха растёт на {color_misc:{var:success}%}. Если общий объём поданной жидкости
+не кратен {color_amount:{var:per_level} {L}}, к успеху применяется штраф по формуле:
+{color_misc:Успех}{color_formula: = Успех * 2^(-10 * Коэффициент переполнения)}
 {hr}
-{aqua:{italic:Step three in purifying water is to remove microscopic contaminants such as dusts, microplastics and other}}
-{aqua:{italic:pollutants using a clarifying agent (In this case, polyaluminium chloride) to cause flocculation - the process}}
-{aqua:{italic:of aggregating dispersed suspended particles from a solution into larger clumps for further filtration.}}
+{aqua:{italic:На третьем этапе очистки воды удаляются микроскопические загрязнения, такие как пыль, микропластик и другие}}
+{aqua:{italic:загрязнители, с помощью коагулянта (в данном случае гидроксохлорида алюминия), вызывающего флокуляцию: процесс}}
+{aqua:{italic:объединения взвешенных частиц раствора в более крупные хлопья для дальнейшей фильтрации.}}

@@ -1,7 +1,7 @@
-Can be equipped with up to {color_amount:12} Space Elevator Modules
-{color_name:Motor Tier} limits module Tier and amount of possible modules
-Each module has its own space for IO, except energy
-Energy is supplied to this controller and gets distributed
-Starting from {light_purple:Motor Mk-III} the structure can be expanded to fit {color_amount:24} modules
-Max module amount is {green:6}/{blue:12}/{light_purple:15}/{gold:18}/{red:24} for {green:Mk-I}/{blue:Mk-II}/{light_purple:Mk-III}/{gold:Mk-IV}/{red:Mk-V} motors correspondingly
-Disabling this controller also pauses all modules
+Может быть оснащёно до §a12 §7модулей космического лифта
+Тир мотора ограничивает уровень модуля и количество возможных модулей
+Каждый модуль имеет своё собственное пространство для ввода-вывода, за исключением энергии
+Энергия поступает на этот контроллер и распределяется
+Начиная с §dMK-III Моторов§7, структура может быть расширена до §a24 §7модулей
+Макс. количество модулей составляет §a6§7/§912§7/§d15§7/§618§7/§c24§7 для моторов §aMK-I§7/§9MK-II§7/§dMK-III§7/§6MK-IV§7/§cMK-V§7 соответственно
+Отключение этого контроллера также приостанавливает работу всех модулей

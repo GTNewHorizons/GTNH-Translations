@@ -1,10 +1,10 @@
-Supplies nanites, power, and condensate to {gold:{item:gregtech:gt.blockmachines:15757}s}
-Nanites must be stored in a {gold:{item:gregtech:gt.blockmachines:9415}}
-Different types of nanites can be mixed, but the effective tier is the {underline:lowest} of all provided nanites
-Only {gold:{var:max-nanites}} nanites can be provided at once - any additional nanites are ignored
+Снабжает {gold:{item:gregtech:gt.blockmachines:15757}} нанитами, энергией и конденсатом.
+Наниты должны храниться в {gold:{item:gregtech:gt.blockmachines:9415}}.
+Разные типы нанитов можно смешивать, но эффективным тиром будет {underline:самый низкий} из всех поданных.
+Одновременно можно подать только {gold:{var:max-nanites}} нанитов, лишние будут проигнорированы.
 {dark_gray:{hr}}
-{gold:{item:gregtech:gt.blockmachines:15757}s} stall if they request more power than the Observation Array can provide
-A recipe's condensate can be supplied at any time during its crafting
-The recipe fails and voids if condensate is not supplied by the end
-Crafting speed is reduced if the network contains condensate that is not requested by the recipe
-If there are more than {red:3} unrequested condensates in the network while a teleportation node is running, then the craft {red:{underline:immediately fails}}
+{gold:{item:gregtech:gt.blockmachines:15757}} остановится, если запросит больше энергии, чем может дать массив наблюдения.
+Конденсат для рецепта можно подать в любой момент крафта.
+Рецепт провалится, если к концу конденсат не будет подан.
+Скорость крафта снижается, если в сети есть конденсат, не запрошенный рецептом.
+Если во время работы узла телепортации в сети больше {red:3} незапрошенных конденсатов, крафт {red:{underline:сразу провалится}}.

@@ -1,21 +1,21 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Тир воды: }}{color_tier:{var:tier}}
+Для работы привяжите установку к очистной станции предметом {color_name:{item:gregtech:gt.metaitem.01:32708}}
 {hr}
-Insert {color_key:Quark Releasing Catalysts} into the input bus while running
-Every recipe cycle, a different combination of {color_amount:2} different {color_key:Quark Releasing Catalysts}
-will correctly identify the lone quark and succeed the recipe
-The order of catalysts in the combination does not matter, so {blue:Up}/{light_purple:Down} can be identified by inserting {light_purple:Down}/{blue:Up}
+Во время работы подавайте {color_key:катализаторы высвобождения кварков} во входной люк
+В каждом цикле рецепта своя комбинация из {color_amount:2} разных {color_key:катализаторов высвобождения кварков}
+правильно определит одинокий кварк, и рецепт будет успешным
+Порядок катализаторов в комбинации не важен, поэтому {blue:Верхний}/{light_purple:Нижний} можно определить, подав {light_purple:Нижний}/{blue:Верхний}
 {hr}
-Every {color_time:{var:interval}} ticks, consumes ALL catalysts in the input bus
-The base cost of inserting a catalyst is {color_name:{var:catalyst_cost} {L}} of {color_name:{var:catalyst_fluid}}
-For every duplicate occurrence of an inserted catalyst in the sequence, this cost is doubled
+Каждые {color_time:{var:interval}} тиков расходует ВСЕ катализаторы во входном люке
+Базовая стоимость подачи катализатора: {color_name:{var:catalyst_cost} {L}} вещества {color_name:{var:catalyst_fluid}}
+За каждое повторение поданного катализатора в последовательности эта стоимость удваивается
 {hr}
-Keeps track of the entire sequence of catalysts inserted this recipe
-If the correct catalyst combination is in the sequence of inserted catalysts, immediately outputs {color_name:{var:output} {L}} of {color_name:{var:output_fluid}}
-At the end of a successful recipe, outputs additional {color_name:{var:extra_output} {L}} of {color_name:{var:output_fluid}} per parallel
-At the end of the recipe, returns all incorrectly inserted catalysts in the output bus
+Отслеживает всю последовательность катализаторов, поданных в этом рецепте
+Если в последовательности есть нужная комбинация катализаторов, сразу выдаёт {color_name:{var:output} {L}} вещества {color_name:{var:output_fluid}}
+В конце успешного рецепта дополнительно выдаёт {color_name:{var:extra_output} {L}} вещества {color_name:{var:output_fluid}} на параллель
+В конце рецепта возвращает все неверно поданные катализаторы в выходной люк
 {hr}
-{aqua:{italic:The final stage of water purification goes beyond subatomic particles and identifies the smallest}}
-{aqua:{italic:possible imperfections within the baryons themselves. By correctly identifying which pairs of quark}}
-{aqua:{italic:flavors are required, the unit will activate the catalysts, stabilizing the errant particles.}}
-{aqua:{italic:This ultimately creates both Stabilised Baryonic Matter and, most importantly, absolutely perfectly purified water.}}
+{aqua:{italic:Последний этап очистки воды выходит за пределы субатомных частиц и находит мельчайшие}}
+{aqua:{italic:несовершенства в самих барионах. Правильно определив, какие пары ароматов кварков}}
+{aqua:{italic:нужны, установка задействует катализаторы и стабилизирует отклонившиеся частицы.}}
+{aqua:{italic:В итоге получается стабилизированная барионная материя и, главное, абсолютно идеально очищенная вода.}}

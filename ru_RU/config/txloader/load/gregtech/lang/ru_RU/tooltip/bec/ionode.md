@@ -1,18 +1,18 @@
-Teleports items into and out of the {gold:{item:gregtech:gt.blockmachines:15756}}
-Recipe logic is the same as all other multiblocks
-Condensate does not have to be present for a recipe to start
-Link it to {gold:{item:gregtech:gt.blockmachines:15756}} using {gold:{item:gregtech:gt.blockmachines:15481}}
+Телепортирует предметы в {gold:{item:gregtech:gt.blockmachines:15756}} и обратно.
+Логика рецептов такая же, как у остальных мультиблоков.
+Для запуска рецепта конденсат не обязателен.
+Свяжите с {gold:{item:gregtech:gt.blockmachines:15756}} через {gold:{item:gregtech:gt.blockmachines:15481}}.
 {dark_gray:{hr}}
-Each item slot in a recipe has an associated Nanite Tier
-For the Teleportation Node to progress through an item slot, it must receive a nanite with the same or higher tier
-Excess nanites linearly increase the speed at which recipes are crafted
-Providing a higher tier nanite than is requested slows progress by {italic:2^(provided tier - requested tier)} times
-This multiblock's {EU/t} remains constant even when it is paused, stalled, or slowed down
-Each recipe crafted in parallel increases the {EU/t} consumed linearly
-This multiblock does not overclock
+У каждого слота предмета в рецепте есть свой тир нанитов.
+Чтобы пройти слот предмета, узел телепортации должен получить нанит того же или более высокого тира.
+Лишние наниты линейно ускоряют крафт.
+Нанит выше запрошенного тира замедляет прогресс в {italic:2^(поданный тир - запрошенный тир)} раз.
+EU/t этого мультиблока не меняется, даже когда он на паузе, остановлен или замедлен.
+Каждый параллельный рецепт линейно увеличивает потребляемую EU/t.
+Этот мультиблок не разгоняется.
 {dark_gray:{hr}}
-The min and max parallels can be configured in the parameters to guarantee exact recipe timings
-Recipes can be forcefully slowed down to compensate for slow automation by the {gold:{lang:GT5U.gui.text.bec-speed-divisor}} parameter
+Минимум и максимум параллелей настраиваются в параметрах, чтобы точно задать время рецепта.
+Параметр {gold:{lang:GT5U.gui.text.bec-speed-divisor}} принудительно замедляет рецепты под медленную автоматизацию.
 {dark_gray:{hr}}
-The {gold:{item:gregtech:gt.blockmachines:15758}} can be used to detect the Teleportation Node's requested nanites
-The {gold:{item:gregtech:gt.blockmachines:15759}} can be used to temporarily pause the Teleportation Node
+{gold:{item:gregtech:gt.blockmachines:15758}} определяет наниты, запрошенные узлом телепортации.
+{gold:{item:gregtech:gt.blockmachines:15759}} временно приостанавливает узел телепортации.

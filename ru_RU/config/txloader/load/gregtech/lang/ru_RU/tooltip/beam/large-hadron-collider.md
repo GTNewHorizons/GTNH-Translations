@@ -1,34 +1,34 @@
-Accelerates particles to high energies and then collides them to generate new particles
-Electrically neutral particles are unaffected
-Set the {color_electron_volt:Target Beam Energy} (up to {color_electron_volt:{var:max_energy} {TeV}}) and the {light_purple:maximum number of cycles}
-Cycles every second
+Ускоряет частицы до высоких энергий, а затем сталкивает их, порождая новые частицы
+Электрически нейтральные частицы не ускоряются
+Задайте {color_electron_volt:целевую энергию пучка} (до {color_electron_volt:{var:max_energy} {TeV}}) и {light_purple:максимальное число циклов}
+Один цикл в секунду
 {hr}
-{color_mode:Accelerator mode}
-Accelerates the beam in the smaller LHC ring
-Each cycle increases the {color_electron_volt:Beam Energy} by {color_eu_usage:{EU} consumed in cycle} * {color_electron_volt:{var:ev_per_eu} {eV}} / {gold:Beam Rate}
-until the {color_electron_volt:Target Beam Energy} or the {light_purple:maximum number of cycles} is reached
-If the {color_electron_volt:Target Beam Energy} is reached, adds {color_formula:{var:rate_gain}} * {gold:Beam Rate} to the current {gold:Beam Rate}
-Above a {gold:Beam Rate} of {color_formula:{var:nerf_cutoff}}, adds ({color_formula:{var:rate_gain}} * {gold:Beam Rate})^{dark_red:{var:nerf_power}} instead
-{color_eu_usage:Power} cost starts at {color_amperage:1A} of {VNF:tier} per {gold:Beam Rate} and grows quadratically with the {light_purple:number of completed cycles}
+{color_mode:Режим ускорителя}
+Ускоряет пучок в малом кольце LHC
+Каждый цикл повышает {color_electron_volt:энергию пучка} на {color_eu_usage:{EU}, потреблённые за цикл} * {color_electron_volt:{var:ev_per_eu} {eV}} / {gold:интенсивность пучка}
+пока не будет достигнута {color_electron_volt:целевая энергия пучка} или {light_purple:максимальное число циклов}
+Когда {color_electron_volt:целевая энергия пучка} достигнута, к текущей {gold:интенсивности пучка} добавляется {color_formula:{var:rate_gain}} * {gold:интенсивность пучка}
+При {gold:интенсивности пучка} выше {color_formula:{var:nerf_cutoff}} вместо этого добавляется ({color_formula:{var:rate_gain}} * {gold:интенсивность пучка})^{dark_red:{var:nerf_power}}
+{color_eu_usage:Мощность} начинается с {color_amperage:1A} {VNF:tier} на единицу {gold:интенсивности пучка} и растёт квадратично с {light_purple:числом завершённых циклов}
 {color_eu_usage:P} = ({color_amperage:1A} {VNF:tier}) * {gold:R} * ({light_purple:N}+1)^2
-Switches to Collider mode automatically when the {light_purple:maximum number of cycles} is reached
+Переключается в режим коллайдера, когда достигнуто {light_purple:максимальное число циклов}
 {hr}
-{color_mode:Collider mode}
-Splits the beam into {color_formula:two} beams that go in opposite directions in the larger LHC ring and collide to generate new particles
-The {color_electron_volt:Collision Energy} is {color_formula:{var:collision_multiplier}} times the {color_electron_volt:Beam Energy}
-A particle appears in the outputs once the {color_electron_volt:Collision Energy} exceeds its rest mass
-{color_name:Filtered Beam Output Hatches} and the Probability Table show the list of possible outputs and let you filter them
+{color_mode:Режим коллайдера}
+Делит пучок на {color_formula:два}, которые летят навстречу друг другу в большом кольце LHC и сталкиваются, порождая новые частицы
+{color_electron_volt:Энергия столкновения} в {color_formula:{var:collision_multiplier}} раза больше {color_electron_volt:энергии пучка}
+Частица появляется на выходе, когда {color_electron_volt:энергия столкновения} превышает её массу покоя
+{color_name:Выходные шлюзы фильтруемого пучка} и таблица вероятностей показывают список возможных выходов и позволяют их отфильтровать
 {hr}
-{color_mode:Booster Fluids}
-{color_name:Booster Fluids} raise the {dark_red:scaling exponent} for {gold:Beam Rates} above {color_formula:{var:nerf_cutoff}}
-{color_name:No fluid}: {dark_red:{var:nerf_power}}
+{color_mode:Усиливающие жидкости}
+{color_name:Усиливающие жидкости} повышают {dark_red:показатель масштабирования} при {gold:интенсивности пучка} выше {color_formula:{var:nerf_cutoff}}
+{color_name:Без жидкости}: {dark_red:{var:nerf_power}}
 {color_name:{fluid:quarkgluonplasma}}: {dark_red:{var:nerf_power_qgp}}
 {color_name:{fluid:molten.magmatter}}: {dark_red:{var:nerf_power_magmatter}}
-With a booster, the {color_electron_volt:Beam Energy} is set to {color_electron_volt:{var:max_energy} {TeV}} at once, and {gold:Beam Rate {L}} of fluid is consumed every cycle
-If the supplied {color_name:Booster Fluid} changes, the beam must be re-accelerated from scratch
+С усилителем {color_electron_volt:энергия пучка} сразу становится {color_electron_volt:{var:max_energy} {TeV}}, а каждый цикл расходуется {gold:интенсивность пучка {L}} жидкости
+Если сменить {color_name:усиливающую жидкость}, пучок придётся разгонять заново
 {hr}
-There are four LHC modules, marked by the letter on top of the module:
-{aqua:E - Electromagnetism}: Charged Matter Sensor ({aqua:CMS})
-{dark_green:W - Weak Interaction}: Advanced Total Lepton Assimilation Snare ({dark_green:ATLAS})
-{white:S - Strong Force}: Absolute Lattice Integrated Chromodynamic Encapsulator ({white:ALICE})
-{dark_purple:G - Gravity}: Localized Horizon Curvature Binder ({dark_purple:LHCb})
+Модулей LHC четыре, каждый отмечен буквой на верхней грани:
+{aqua:E - Электромагнетизм}: Детектор заряженной материи ({aqua:CMS})
+{dark_green:W - Слабое взаимодействие}: Улучшенная ловушка ассимиляции полных лептонов ({dark_green:ATLAS})
+{white:S - Сильное взаимодействие}: Абсолютный решёточный интегрированный хромодинамический инкапсулятор ({white:ALICE})
+{dark_purple:G - Гравитация}: Локализованный связующий элемент кривизны горизонта ({dark_purple:LHCb})
