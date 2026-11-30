@@ -1,15 +1,15 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Devices
+  title: Dispositivos
   icon: appliedenergistics2:tile.BlockInterface
 ---
 
-# Devices
+# Dispositivos
 
-A "Device" refers to an AE2 network component that performs some function related to the network itself. They almost always require a channel, with some exceptions, such as [Level Emitters](../items_blocks/level_emitter.md) or [Molecular Assemblers](../items_blocks/molecular_assembler.md).
+Um "Dispositivo" refere-se a um componente de rede do AE2 que desempenha alguma função relacionada à própria rede. Eles quase sempre exigem um canal, com algumas exceções, como [Emissores de nível](../items_blocks/level_emitter.md) ou [Montadores moleculares](../items_blocks/molecular_assembler.md).
 
-Some examples include:
+Alguns exemplos incluem:
 
 *   <ItemLink id="appliedenergistics2:tile.BlockInterface" showIcon="left" />
 *   <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" showIcon="left" />

@@ -1,6 +1,6 @@
 #Group names
 itemGroup.ThaumicEnergistics=Thaumic Energistics
-thaumicenergistics.group.essentia.transport=ME Essentia Import/Export Bus
+thaumicenergistics.group.essentia.transport=ME Essência Importar/Exportar Barramento
 
 #Blocks
 thaumicenergistics.block.essentia.provider.name=Essentia Provider
@@ -15,12 +15,12 @@ thaumicenergistics.block.distillation.encoder.name=Distillation Pattern Encoder
 
 #Cable parts
 thaumicenergistics.item.aeparts.name=Essentia Bus/Terminal/Interface
-thaumicenergistics.aeparts.essentia.ImportBus.name=Essentia Import Bus
-thaumicenergistics.aeparts.essentia.ExportBus.name=Essentia Export Bus
-thaumicenergistics.aeparts.essentia.StorageBus.name=Essentia Storage Bus
-thaumicenergistics.aeparts.arcane.crafting.terminal.name=Arcane Crafting Terminal
-thaumicenergistics.aeparts.vis.interface.name=Vis Relay Interface
-thaumicenergistics.aeparts.vis.interface_creative.name=Creative Vis Relay Interface
+thaumicenergistics.aeparts.essentia.ImportBus.name=Ônibus de Importação Essentia
+thaumicenergistics.aeparts.essentia.ExportBus.name=Barramento de Exportação Essentia
+thaumicenergistics.aeparts.essentia.StorageBus.name=Barramento de Armazenamento de Essentia
+thaumicenergistics.aeparts.arcane.crafting.terminal.name=Terminal de Criação Arcano
+thaumicenergistics.aeparts.vis.interface.name=Interface de Relé Vis
+thaumicenergistics.aeparts.vis.interface_creative.name=Interface de Relé para Visualização Criativa
 
 #Items
 item.itemCraftingAspect.name=Aspect
@@ -128,7 +128,7 @@ thaumicenergistics.research_page.TEIO.1=Now that you know how to digitize essent
 thaumicenergistics.research_page.TEIO.2=§lStorage Bus§r<BR>Combining the import and export buses into a single device allows you to use external essentia containers as network storage.<BR>As well as storage, the bus can also be used to remove excess essentia from the network by using a void jar or ME Condenser. If using a void jar, you must select the allow void button in the GUI. Setting a low priority on the storage bus is recommended here.
 
 # Research Arcane crafting terminal
-tc.research_name.thaumicenergistics.TEARCANETERM=Arcane Crafting Terminal
+tc.research_name.thaumicenergistics.TEARCANETERM=Terminal de Criação Arcano
 tc.research_text.thaumicenergistics.TEARCANETERM=Crafting with magic §oand technology§r
 thaumicenergistics.research_page.TEARCANETERM.1=You have discovered that using primal aspects to bind a §lTerminal§r to an §lArcane Worktable§r allows you to imbue the terminal with the worktable's ability to craft arcane items.<BR>The terminal retains its ability to access items on the ME network allowing faster and more plentiful crafting, as well as store and swap a set of armor for when you need a quick vis discount.
 
@@ -149,7 +149,7 @@ tc.research_text.thaumicenergistics.TEADVINFPROV=Easiest Infusion
 thaumicenergistics.research_page.TEADVINFPROV.1=As you continue to optimize your ME network autocrafting, you've been vexed by the slow speed of infusion recipes countless times.<BR>The §lAdvanced Infusion Provider§r will instantly inject all required essentia into active infusions and automatically order the exact amount of any essentia that is missing. It can bind to any number of infusion matrices up to 12 blocks away horizontally (on both axes) and 5 blocks away vertically.
 
 # Research Vis Interface
-tc.research_name.thaumicenergistics.TEVISINT=Vis Relay Interface
+tc.research_name.thaumicenergistics.TEVISINT=Interface de Relé Vis
 tc.research_text.thaumicenergistics.TEVISINT=Using Vis Digitally
 thaumicenergistics.research_page.TEVISINT.1=Having discovered the vis power network, you now pursue the means of linking your digital system to this network.<BR>After observing how vis flows through the network of §lvis relays§r, you believe you can construct a digital device to harness the vis. By utilizing the peer-to-peer capabilities of the digital network, vis can be imported, tunneled, and used by your digital devices.<BR>Storing it however, will require more research.
 thaumicenergistics.research_page.TEVISINT.2=To use the §lVis Relay Interface§r, attach it to the digital network and place a vis relay on it. The base of the relay must be against the interface.<BR>In order for a device to receive vis it must be linked with the interface. Linking other devices to the interface will require the use of a §lMemory Card§r. Each device can only be linked with one interface.<BR>Shift right-click on the interface with a memory card, then right-click on a device to create the link.<BR>Right clicking the other device with a blank memory card will remove the link.

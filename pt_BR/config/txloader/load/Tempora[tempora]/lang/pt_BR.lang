@@ -32,7 +32,7 @@ tempora.duration.hour.many=%s hours
 tempora.duration.minute.one=%s minuto
 tempora.duration.minute.many=%s minutos
 tempora.duration.second.one=%s second
-tempora.duration.second.many=%s seconds
+tempora.duration.second.many=%s segundos
 tempora.duration.tick.one=%s tick
 tempora.duration.tick.many=%s ticks
 
@@ -189,7 +189,7 @@ tempora.weather.thunder=thunderstorm
 
 # Commands
 # Each command has .description, and .arg0, .arg1 etc for its args in order, shown by /tempora help
-tempora.command.usage=Usage: %s
+tempora.command.usage=Uso: %s
 tempora.command.usage.hint=See %s for details.
 tempora.command.usage.hint.hover=Click to show it.
 tempora.command.unknown=There is no Tempora command called '%s'.
@@ -210,7 +210,7 @@ tempora.command.bad_sort='%s' isn't a way to sort. Choices are: %s.
 tempora.command.help.description=Lists every Tempora command, or shows how to use one, e.g. /tempora help region set. A ? after any command shows the same, e.g. /tempora lookup ?
 tempora.command.help.arg0=Optional. The command to explain, e.g. lookup or region set.
 tempora.command.help.label.description=Description: %s
-tempora.command.help.label.usage=Usage: %s
+tempora.command.help.label.usage=Uso: %s
 tempora.command.help.label.example=Example: %s
 
 # /tempora lookup

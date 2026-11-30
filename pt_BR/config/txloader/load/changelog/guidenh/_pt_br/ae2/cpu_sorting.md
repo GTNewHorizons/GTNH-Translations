@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: CPU Sorting
+  title: Classificação por CPU
   parent: ae2.md
   icon: appliedenergistics2:tile.BlockAdvancedCraftingUnit:3
 categories:
@@ -9,14 +9,14 @@ author: Skorched
 date: 2026-05-27
 ---
 
-# CPU Sorting
-Ever wished you could sort your CPUs without being limited to just sorting by name? Well now you can!
+# Classificação por CPU
+Já desejou poder organizar suas CPUs sem ficar limitado apenas à ordenação por nome? Pois agora você pode!
 
-CPUs can now be sorted by a variety of metrics as follows:
-- CPU Name
-- Storage Memory
-- Number of Co-Processors
-- Crafting Status
-- Automation (Player, Mixed, Non-Player)
+As CPUs agora podem ser classificadas por meio de diversas métricas, conforme a seguir:
+- Nome da CPU
+- Memória de armazenamento
+- Número de Co-processadores
+- Status de Fabricação
+- Automação (jogador, misto, não jogador)
 
-They can also be sorted as Ascending or Descending on any of those categories!
+Elas também podem ser ordenadas de forma crescente ou decrescente em qualquer uma dessas categorias!

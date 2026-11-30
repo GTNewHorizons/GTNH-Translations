@@ -1,10 +1,10 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Upgrade Cards
+  title: Cartões de aprimoramento
   icon: appliedenergistics2:item.ItemMultiPart:16
 ---
 
-# Upgrade Cards
+# Cartões de aprimoramento
 
-See [Upgrade Cards](../items_blocks/upgrade_cards.md).
+Olhe [Cartões de aprimoramento](../items_blocks/upgrade_cards.md).

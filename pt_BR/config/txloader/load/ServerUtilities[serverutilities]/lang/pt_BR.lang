@@ -6,18 +6,18 @@ serverutilities.lang.kickme=Você se arrependeu amargamente!
 serverutilities.lang.upload_crash=Enviar relatório de falha
 serverutilities.lang.uploaded_crash=Relatório de falha enviado! %s
 serverutilities.lang.nickname_changed=Apelido alterado para '%s'
-serverutilities.lang.nickname_reset=Nickname reset
-serverutilities.lang.unmuted= %s has been unmuted
-serverutilities.lang.muted= %s has been muted
-serverutilities.lang.fly_on=Fly turned on for %s
-serverutilities.lang.fly_off=Fly turned off for %s
-serverutilities.lang.god_on=God mode turned on for %s
-serverutilities.lang.god_off=God mode turned off for %s
-serverutilities.lang.heal=%s has been healed
-serverutilities.lang.permissions_dumped=%s permissions successfully dumped to file at: %s.
-serverutilities.disabled.config=Disabled in config
+serverutilities.lang.nickname_reset=Redefinição de apelido
+serverutilities.lang.unmuted=O som de %s foi reativado
+serverutilities.lang.muted=%s foi silenciado(a)
+serverutilities.lang.fly_on=Fly ativado para %s
+serverutilities.lang.fly_off=Fly desativado para %s
+serverutilities.lang.god_on=Modo Deus ativado para %s
+serverutilities.lang.god_off=Modo Deus desativado para %s
+serverutilities.lang.heal=%s foi curado
+serverutilities.lang.permissions_dumped=Permissões de %s exportadas com sucesso para o arquivo em: %s.
+serverutilities.disabled.config=Desativado nas configuração
 serverutilities.disabled.server=Disabled by server
-serverutilities.navigator.button=Show Server Utilities Claims Overlay
+serverutilities.navigator.button=Exibir sobreposição de declarações dos utilitários do servidor
 serverutilities.unsaved_changes.title=Unsaved Changes
 serverutilities.unsaved_changes=You have unsaved changes. Do you want to save them?
 serverutilities.command_overview=Command Overview
@@ -25,8 +25,8 @@ serverutilities.command_overview=Command Overview
 serverutilities.stat.time_afk=Tempo AFK
 serverutilities.stat.time_afk_percent=Percentage of time spent AFK
 serverutilities.stat.time_active=Time actively playing (not AFK)
-serverutilities.stat.dph=Deaths Per Hour
-serverutilities.stat.last_seen=Last Seen
+serverutilities.stat.dph=Mortes por hora
+serverutilities.stat.last_seen=Visto por último
 serverutilities.stat.killed_by=Deaths by %s
 serverutilities.stat.entities_killed=%ss killed
 
@@ -37,7 +37,7 @@ error=Error: %s
 owner=Owner: %s
 delete_item=Do you want to delete '%s'?
 commands=Commands
-key.categories.serverutilities=Server Utilities
+key.categories.serverutilities=Utilitários de servidor
 stand_still=Please, stand still for %d seconds.
 teleporting=Teleporting...
 cant_use_now_cooldown=Can't use that right now! Cooldown: %s
@@ -82,17 +82,17 @@ serverutilities.world.dimension.end=The End
 serverutilities.world.dimension.nether=Nether
 
 # Config
-serverutilities=Server Utilities
+serverutilities=Utilitários de servidor
 serverutilities.config.enabled=Enabled
-serverutilities.config.enabled_singleplayer=Enabled in Singleplayer
+serverutilities.config.enabled_singleplayer=Ativado no modo um jogador
 
 serverutilities.auto_shutdown=Auto Shutdown
-serverutilities.auto_shutdown.enabled_singleplayer=Enabled in Singleplayer
+serverutilities.auto_shutdown.enabled_singleplayer=Ativado no modo um jogador
 serverutilities.auto_shutdown.times=Shutdown Times
 
 serverutilities.afk=AFK
 serverutilities.afk_kicked=You will be kicked after: %s
-serverutilities.afk.enabled_singleplayer=Enabled in Singleplayer
+serverutilities.afk.enabled_singleplayer=Ativado no modo um jogador
 serverutilities.afk.notification_timer=Notification Timer
 serverutilities.afk.log_afk=Log AFK
 
@@ -168,7 +168,7 @@ serverutilities.world.show_playtime=Show Playtime in Top-Left Corner
 serverutilities.world.players_sleeping=§f%s§6 is now sleeping. %s/%s (%s%%)
 serverutilities.world.vampires_sleeping=§f%s§4 is resting in a coffin. %s/%s (%s%%)
 serverutilities.world.enable_explosions=Enable Explosion in Claimed Chunks
-serverutilities.world.enable_endermen=Enable Endermen in Claimed Chunks
+serverutilities.world.enable_endermen=Permitir Enderman em chunks reivindicados
 serverutilities.world.enable_pvp=Enable PvP
 serverutilities.world.disabled_right_click_items=Disabled Right Click Items
 serverutilities.world.enable_player_sleeping_percentage=Enable Player Sleeping Percentage
@@ -360,14 +360,14 @@ team_config.serverutilities.display.desc=Description
 team_config.serverutilities.display.desc.tooltip=Displays under Title
 team_config.serverutilities.free_to_join=Free to Join
 team_config.serverutilities.free_to_join.tooltip=Anyone can join without invitation
-team_config.serverutilities.blocks_edit=Required Level for Block Editing
-team_config.serverutilities.blocks_interact=Required Level for Block Interactions
-team_config.serverutilities.attack_entities=Required Level for Attacking Entities
-team_config.serverutilities.use_items=Required Level for Using Items
-team_config.serverutilities.explosions=Enable Explosions in Claimed Chunks
-team_config.serverutilities.endermen=Enable Endermen Interacting With Blocks in Claimed Chunks
+team_config.serverutilities.blocks_edit=Nível necessário para edição em bloco
+team_config.serverutilities.blocks_interact=Nível necessário para interações com blocos
+team_config.serverutilities.attack_entities=Nível necessário para atacar entidades
+team_config.serverutilities.use_items=Nível necessário para usar itens
+team_config.serverutilities.explosions=Ativar explosões em chunks reivindicados
+team_config.serverutilities.endermen=Permitir que Enderman interajam com blocos em chunks reivindicados
 team_config.serverutilities.fake_players=Allow Fake Players to Interact With Blocks
-team_config.serverutilities.mob_spawning=Disable Mob Spawns Within Claimed Chunks
+team_config.serverutilities.mob_spawning=Desativar o surgimento de criaturas em chunks reivindicados
 team_config.serverutilities.blocked_creatures=Creature Types To Block Within Claimed Chunks
 
 # Sidebar Buttons
@@ -376,7 +376,7 @@ sidebar_button.serverutilities.my_team=Meu Time
 sidebar_button.serverutilities.my_team.tooltip=Opens a GUI where you can manage your team
 sidebar_button.serverutilities.settings=Configurações do Cliente
 sidebar_button.serverutilities.settings.tooltip=Edit client-side-only settings
-sidebar_button.serverutilities.notifications=Notifications
+sidebar_button.serverutilities.notifications=Notificações
 sidebar_button.serverutilities.admin_panel=Admin Panel
 sidebar_button.serverutilities.chats=Chats
 sidebar_button.serverutilities.chats.general=General Chat
@@ -531,7 +531,7 @@ commands.team.info.usage=/team info <team>
 commands.team.info.id=ID: %s
 commands.team.info.uid=UID: %s
 commands.team.info.owner=Owner: %s
-commands.team.info.members=Members: %s
+commands.team.info.members=Membros: %s
 commands.team.get.usage=/team get <player>
 commands.team.list.usage=/team list
 commands.team.list.teams=List of all teams (%d):
@@ -706,25 +706,25 @@ commands.pause_when_empty.mask.usage=/pause_when_empty mask <seconds> (temporary
 
 # Gui
 ## Buttons
-gui.accept=Accept
-gui.add=Add
-gui.remove=Remove
-gui.close=Close
-gui.saved=Saved
-gui.loaded=Loaded
-gui.info=Info
-gui.collapse_all=Collapse All
-gui.expand_all=Expand All
+gui.accept=Aceitar
+gui.add=Adicionar
+gui.remove=Remover
+gui.close=Fechar
+gui.saved=Salvo
+gui.loaded=Carregado
+gui.info=Informações
+gui.collapse_all=Recolher tudo
+gui.expand_all=Expandir tudo
 gui.update=Atualizar
-gui.active=Active
-gui.inactive=Inactive
-gui.settings=Settings
-gui.rename=Rename
+gui.active=Ativo
+gui.inactive=Inativo
+gui.settings=Configurações
+gui.rename=Renomear
 gui.search_box=Procurar...
-gui.copy=Copy
+gui.copy=Copiar
 
 ## Labels
-gui.other=Other
+gui.other=Outro
 gui.online=Online
 gui.color=Color
 
@@ -763,11 +763,11 @@ serverutilities.lang.team.notification.hide=Hide this Message
 
 team_action.serverutilities.select_team=Select Team to Join
 team_action.serverutilities.create_team=Create a New Team
-team_action.serverutilities.members=Members
-team_action.serverutilities.allies=Allies
-team_action.serverutilities.moderators=Moderators
-team_action.serverutilities.enemies=Enemies
-team_action.serverutilities.leave=Leave Team
+team_action.serverutilities.members=Membros
+team_action.serverutilities.allies=Aliados
+team_action.serverutilities.moderators=Moderadores
+team_action.serverutilities.enemies=Inimigos
+team_action.serverutilities.leave=Sair da equipe
 team_action.serverutilities.leave.confirmation=Warning! You may lose quest progress and other things if you do!
 team_action.serverutilities.transfer_ownership=Transfer Ownership
 
@@ -775,23 +775,23 @@ serverutilities.lang.team.gui.join_team=Click to join '%s'
 serverutilities.lang.team.gui.request_invite=Click to request invite to '%s'
 serverutilities.lang.team.gui.members.invite=Click to invite to your team
 serverutilities.lang.team.gui.members.requesting_invite=This player is requesting invite
-serverutilities.lang.team.gui.members.deny_request=Right-click to deny request
-serverutilities.lang.team.gui.members.cancel_invite=Right-click to cancel invite
-serverutilities.lang.team.gui.members.kick=Right-click to kick member
+serverutilities.lang.team.gui.members.deny_request=Clique com o botão direito para recusar a solicitação
+serverutilities.lang.team.gui.members.cancel_invite=Clique com o botão direito para cancelar o convite
+serverutilities.lang.team.gui.members.kick=Clique com o botão direito para expulsar o membro.
 
-serverutilities.lang.team_status.enemy=Enemy
+serverutilities.lang.team_status.enemy=Inimigo
 serverutilities.lang.team_status.none=Nenhum
 serverutilities.lang.team_status.requesting_invite=Requesting Invite
 serverutilities.lang.team_status.invited=Invited
-serverutilities.lang.team_status.ally=Ally
-serverutilities.lang.team_status.member=Member
-serverutilities.lang.team_status.mod=Moderator
-serverutilities.lang.team_status.owner=Owner
+serverutilities.lang.team_status.ally=Aliado
+serverutilities.lang.team_status.member=Membro
+serverutilities.lang.team_status.mod=Moderador
+serverutilities.lang.team_status.owner=Dono
 
 # Privacy Level
-privacy.public=Public
-privacy.private=Private
-privacy.team=Team
+privacy.public=Público
+privacy.private=Privado
+privacy.team=Time
 
 # Redstone Mode
 redstone_mode=Redstone Mode
@@ -812,7 +812,7 @@ click_action.url=Open URL
 click_action.file=Open File
 
 # Aurora
-aurora=Server Utilities Aurora
+aurora=Utilitários de Servidor Aurora
 
 # JourneyMap
 serverutilities.jm.own_team=Your Team

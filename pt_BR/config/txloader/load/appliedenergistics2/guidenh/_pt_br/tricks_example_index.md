@@ -1,9 +1,9 @@
 ---
 navigation:
-  title: Tips and Examples
+  title: Dicas e Exemplos
   icon: appliedenergistics2:tile.BlockSkyCompass
   position: 2
   parent: /index.md
 ---
-# Tips and Examples
-This page collects various AE tips and practical examples from the guide. Use them to help plan and build your GTNH systems.
+# Dicas e Exemplos
+Esta página reúne diversas dicas e exemplos práticos sobre AE2, extraídos do guia. Utilize-os para auxiliar no planejamento e na construção dos seus sistemas no GTNH.

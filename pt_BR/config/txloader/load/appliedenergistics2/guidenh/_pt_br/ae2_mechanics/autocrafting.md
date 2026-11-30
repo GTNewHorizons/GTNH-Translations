@@ -45,7 +45,7 @@ Um sistema de fabricação automática consiste em 3 elementos:
 ## Receitas Recursivas
 
 Uma coisa que o algoritmo de criação automática não consegue lidar são receitas recursivas. Por exemplo, receitas de duplicação como
-"1 Pó de redstone = 2 Pó de redstone", a partir do lançamento de redstone em uma piscina de mana do Botania. No entanto, existe uma maneira de lidar com essas receitas.(../tricks_example/recursive_crafting_setup.md)
+"1 Pó de redstone = 2 Pó de redstone", a partir do lançamento de redstone em uma piscina de mana do Botania. No entanto, [existe uma maneira de lidar com essas receitas.](../tricks_example/recursive_crafting_setup.md)
 
 # Padrões
 

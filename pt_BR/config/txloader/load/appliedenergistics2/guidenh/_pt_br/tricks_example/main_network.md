@@ -1,93 +1,84 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: An Example "Main Network"
+  title: Um exemplo de "Rede Principal"
   icon: appliedenergistics2:tile.BlockController
 ---
 
-# An Example "Main Network"
+# Um exemplo de "Rede Principal"
 
-Many other setups reference a "Main Network". You might also ask how all these [devices](../ae2_mechanics/devices.md) come
-together into a functional system. Here is an example:
+Muitas outras configurações fazem referência a uma "Rede Principal". Você também pode se perguntar como todos esses [dispositivos](../ae2_mechanics/devices.md) se integram para formar um sistema funcional. Eis um exemplo:
 
 <GameScene zoom="2.5" interactive={true}>
   <ImportStructure src="../assets/structures/small_base_network.snbt" />
 
   <BoxAnnotation color="#33dd33" min="3 1 5" max="7 7 9">
-  A big cluster of ME Interfaces and assemblers provides a lot of space for crafting patterns.
-  The checkerboard pattern allows interfaces to utilize multiple assemblers in parallel while keeping it compact.
-  Groups of 8 make it impossible for channels to route incorrectly.
+  Um grande conjunto de Interfaces ME e montadores oferece bastante espaço para padrões de fabricação.
+  A disposição em estilo xadrez permite que as interfaces utilizem múltiplos montadores em paralelo, mantendo a estrutura compacta.
+  Agrupamentos de 8 unidades impedem que os canais sejam roteados incorretamente.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="3 10 13" max="5 11 14">
-  You don't actually need that big of a controller, all those huge rings and cubes designs you see in people's bases
-  are mainly just to look cool.
+  Na verdade, você não precisa de um controlador tão grande assim; todos aqueles designs com anéis e cubos enormes que você vê nas bases dos outros servem, basicamente, apenas para deixar o visual mais legal.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="3 12 13" max="4 13 14">
-  Every good network has an energy cell, to allow higher energy input per gametick and
-  smooth out power fluctuations.
+  Toda boa rede conta com uma célula de energia, para permitir um maior aporte de energia por *gametick* e suavizar flutuações de potência.
   </BoxAnnotation>
     
   <BoxAnnotation color="#33dd33" min="4 1 2" max="7 4 4">
-  You probably want to use some other mod's power source, a reactor or solar panel or generator or
-  whatever. Vibration Chambers are ok-ish but AE2 is designed to be used in a modpack and use your
-  base's main power generator.
+  Provavelmente, você vai querer usar a fonte de energia de outro mod, seja um reator, um painel solar, um gerador ou qualquer outra coisa. As "Vibration Chambers" até que funcionam, mas o AE2 foi projetado para ser utilizado em um modpack, aproveitando o gerador de energia principal da sua base.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="3 1 15" max="8 3 16">
-  Facades can be used to hide stuff behind walls.
+  Fachadas podem ser usadas para esconder coisas atrás de paredes.
   </BoxAnnotation>
   <BoxAnnotation color="#33dd33" min="3 3 15" max="5 10 16">
-  Facades can be used to hide stuff behind walls.
+  Fachadas podem ser usadas para esconder coisas atrás de paredes.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="8 9 13" max="10 10 14">
-  You don't need that many drive bays and cells for your general storage, 2-4 Drives worth of 4k or 16k
-  cells is almost always enough.
+  Você não precisa de tantos compartimentos de unidade e células para o seu armazenamento geral, o equivalente a 2 a 4 unidades, com células de 4k ou 16k, é quase sempre suficiente.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="6 9 13" max="7 11 14">
-  For bulk storage, you want big cells filtered to specific items, in separate drives set to a higher
-  priority.
+  Para armazenamento em massa, recomenda-se utilizar grandes células filtradas para itens específicos, em unidades separadas configuradas com uma prioridade mais alta.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="3 9 10" max="4 13 11.7">
-  Interface-based auto-stocking.
+  Reposição automática baseada em interface.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="2 10 6" max="5 12 9">
-  The logical expansion of the charger automation setup to multiple chargers.
+  A expansão lógica da configuração de automação de carregadores para múltiplos carregadores.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="2 9 2" max="5 10 5">
-  Processor automation using pipe subnets to connect the inscribers.
+  Automação de processadores utilizando sub-redes de canalização para conectar os dispositivos de gravação.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="6 9 3" max="7 11 4">
-  Processor automation using pipe subnets to connect the inscribers.
+  Automação de processamento utilizando sub-redes de tubulações para conectar os gravadores.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="8.2 9.2 7.2" max="8.8 10 7.8">
-  The wireless access point is in the middle because its range is spherical.
+  O ponto de acesso sem fio fica no centro, pois seu alcance é esférico.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="10 1 14" max="15 5 16">
-  Typically you'll have 1-2 big crafting CPUs for big jobs and a few smaller ones to handle secondary
-  jobs while the big CPUs are busy.
+  Normalmente, você terá uma ou duas CPUs de processamento de grande porte para tarefas extensas, além de algumas menores para lidar com tarefas secundárias enquanto as CPUs maiores estiverem ocupadas.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="10 3 5" max="11 4 6">
-  Sometimes subnets might need their own controller if there are more than 8 devices (like distributing to more
-  than 8 places).
+  Às vezes, as sub-redes podem precisar de seu próprio controlador caso haja mais de 8 dispositivos (como, por exemplo, na distribuição para mais de 8 locais).
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="11 1 7" max="14 4 9">
-  Cobblestone farm.
+  Farm de pedregulho.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="12 1 10.3" max="14.7 3.7 12.7">
-  Throwing-In-Water automation.
+  Automação de lançamento na água.
   </BoxAnnotation>
 
   <IsometricCamera yaw="220" pitch="15" />

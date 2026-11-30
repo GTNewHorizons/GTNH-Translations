@@ -1,19 +1,19 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Meteorites
+  title: Meteoritos
   icon: appliedenergistics2:tile.BlockSkyStone
 ---
 
-# Meteorites
+# Meteoritos
 
-Meteorites are the starting point for AE2. Most importantly, there is a <ItemLink id="appliedenergistics2:tile.BlockSkyChest" showIcon="left"/> at the center, which may contain one of the Inscriber Presses.
+Os meteoritos são o ponto de partida para AE2. Mais importante ainda, existe um <ItemLink id="appliedenergistics2:tile.BlockSkyChest" showIcon="left"/> no centro, que pode conter uma das Prensas Gravadoras.
 
-[Getting Started](../getting_started.md) will provide info on what to do once you find one.
+[Começando](../getting_started.md) fornecerá informações sobre o que fazer assim que você encontrar um.
 
-## Finding Meteorites
+## Encontrando Meteoritos
 
-Meteorites are fairly common. Some generate on the surface, but many are buried underground.
-You can use an <ItemLink id="appliedenergistics2:tile.BlockSkyCompass" showIcon="left" /> to find them. However, the Meteorite Compass only tells you that a meteorite exists in the current chunk; it does not point you precisely to its location.
+Os meteoritos são bastante comuns. Alguns se formam na superfície, mas muitos ficam enterrados no subsolo.
+Você pode usar um <ItemLink id="appliedenergistics2:tile.BlockSkyCompass" showIcon="left" /> Para encontrá-los. No entanto, a Bússola de Meteoritos apenas informa que um meteorito existe no bloco atual; ela não aponta precisamente para sua localização.
 
-![Meteorite Crater](../assets/images/meteorite_crater.png)
+![Cratera de meteorito](../assets/images/meteorite_crater.png)
