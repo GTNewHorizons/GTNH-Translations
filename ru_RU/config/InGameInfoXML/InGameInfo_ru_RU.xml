@@ -111,7 +111,10 @@
             <str> Варп: </str>
             <op>
                 <str>ge</str>
-                <var>tcwarptotal</var>
+                <add>
+                    <var>tcwarptotal</var>
+                    <var>tcwarpequipped</var>
+                </add>
                 <num>80</num>
                 <num>50</num>
                 <num>30</num>
@@ -123,7 +126,11 @@
                 <str>{yellow}</str>
                 <str>{green}</str>
             </op>
-            <str>{tcwarptotal}{white} ({gold}T{yellow}{tcwarptemp}{white} {gold}S{yellow}{tcwarpsticky}{white} {gold}P{yellow}{tcwarpperm}{white})</str>
+            <add>
+                <var>tcwarptotal</var>
+                <var>tcwarpequipped</var>
+            </add>
+            <str>{white} ({gold}T{yellow}{tcwarptemp}{white} {gold}S{yellow}{tcwarpsticky}{white} {gold}P{yellow}{tcwarpperm}{white} {gold}E{yellow}{tcwarpequipped}{white})</str>
 
         </line>
 
