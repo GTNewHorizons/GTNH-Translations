@@ -1,18 +1,18 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Тир воды: }}{color_tier:{var:tier}}
+Для работы привяжите установку к очистной станции предметом {color_name:{item:gregtech:gt.metaitem.01:32708}}
 {hr}
-During operation, swap the lens in the {color_name:{var:housing}}
-The multiblock will output a signal through the {color_name:{var:indicator}}
-when the current lens must be swapped
-Lens swaps will be requested in random intervals of {color_time:{var:min_swap}} to {color_time:{var:max_swap} seconds}
+Во время работы меняйте линзы в {color_name:{var:housing}}
+Мультиблок подаст сигнал через {color_name:{var:indicator}},
+когда текущую линзу нужно заменить
+Запросы на замену линзы приходят через случайные интервалы от {color_time:{var:min_swap}} до {color_time:{var:max_swap} секунд}
 {hr}
-Success chance is boosted by {color_misc:{var:success}%} for each successful swap performed
-Removing a lens too early will fail the recipe
-Find the order of lenses in the recipe in NEI,
-or use a portable scanner to view the currently requested lens
-The recipe always starts at the {color_key:{var:first_lens}}
+Шанс успеха растёт на {color_misc:{var:success}%} за каждую успешную замену
+Если извлечь линзу слишком рано, рецепт провалится
+Порядок линз в рецепте можно посмотреть в NEI
+или узнать запрашиваемую линзу портативным сканером
+Рецепт всегда начинается с линзы {color_key:{var:first_lens}}
 {hr}
-{aqua:{italic:The sixth step of water purification involves identifying any remaining negatively charged ions within}}
-{aqua:{italic:the water which may cause electrical faults in future wafer manufacturing. Bombarding the water with varying}}
-{aqua:{italic:wavelengths of photon beams will impart energy into outer-shell electrons, causing them to detach from the}}
-{aqua:{italic:atoms themselves and pass through the walls of the tank, ensuring the water is perfectly electrically polar.}}
+{aqua:{italic:Шестой этап очистки воды: найти оставшиеся в воде отрицательно заряженные ионы,}}
+{aqua:{italic:которые могут вызвать электрические дефекты при будущем производстве пластин. Облучение воды пучками}}
+{aqua:{italic:фотонов разной длины волны передаёт энергию электронам внешней оболочки, и те отрываются}}
+{aqua:{italic:от атомов и проходят сквозь стенки резервуара, делая воду идеально электрически полярной.}}

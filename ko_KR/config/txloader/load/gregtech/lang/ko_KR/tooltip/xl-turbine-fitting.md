@@ -1,2 +1,2 @@
-Use a screwdriver to adjust the fitting of the turbines
-Loose fit increases flow in exchange for efficiency
+드라이버를 사용하여 터빈의 조임을 조정합니다
+느슨하게 조이면 효율이 낮아지는 대신 유량이 증가합니다

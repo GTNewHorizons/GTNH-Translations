@@ -2,7 +2,7 @@
 item_ids:
   - minecraft:dirt
 navigation:
-  title: What's New (2.9.0)
+  title: O que há de novo (2.9.0)
   position: 0
 author: Skorched
 date: 2026-05-15

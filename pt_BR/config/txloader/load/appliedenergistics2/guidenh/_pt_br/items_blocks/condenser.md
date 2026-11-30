@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Condenser
+  title: Condensador
   icon: appliedenergistics2:tile.BlockCondenser
   position: 310
 categories:
@@ -11,4 +11,4 @@ item_ids:
 ---
 <ItemImage id="appliedenergistics2:tile.BlockCondenser" scale="4"/>
 
-The Condenser can destroy unwanted items fed into it, or convert them into <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:6" showIcon="left" /> or <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:47" showIcon="left" />. The former is ammunition for the <ItemLink id="appliedenergistics2:item.ToolMassCannon" showIcon="left" />, while the latter is an important item for a [Quantum Ring](../ae2_mechanics/quantum_bridge.md) setup.
+O Condensador pode destruir itens indesejados que lhe são inseridos ou convertê-los em <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:6" showIcon="left" /> ou <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:47" showIcon="left" />. O primeiro é munição para o <ItemLink id="appliedenergistics2:item.ToolMassCannon" showIcon="left" />, enquanto este último é um item importante para um [Quantum Ring](../ae2_mechanics/quantum_bridge.md) configurar

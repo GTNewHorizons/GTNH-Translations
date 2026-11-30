@@ -1,3 +1,2 @@
-{gold:불화물}과 {gold:우라늄}을 정제하여 {white:LFTR}용 핵연료를 만듭니다.
-{white:LFTR 연료 2}와 {white:LFTR 연료 3}에는 훨씬 효율적인 대체 조합법이 있습니다.
-{yellow:이 멀티의 조합법은 시간이 매우 오래 걸립니다}
+{color_name:불화물}와 {color_name:우라늄}을 {color_name:LFTR}용 {color_key:용융염}로 정제합니다
+{color_key:LFTR 연료 2}와 {color_key:LFTR 연료 3}에는 대체 레시피가 있으며, 훨씬 더 효율적입니다

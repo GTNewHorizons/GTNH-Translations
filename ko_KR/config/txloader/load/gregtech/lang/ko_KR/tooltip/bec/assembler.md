@@ -1,10 +1,10 @@
-Supplies nanites, power, and condensate to {gold:{item:gregtech:gt.blockmachines:15757}s}
-Nanites must be stored in a {gold:{item:gregtech:gt.blockmachines:9415}}
-Different types of nanites can be mixed, but the effective tier is the {underline:lowest} of all provided nanites
-Only {gold:{var:max-nanites}} nanites can be provided at once - any additional nanites are ignored
+{gold:{item:gregtech:gt.blockmachines:15757}s}에 나노나이트, 전력 및 응축물을 공급합니다.
+나노나이트는 {gold:{item:gregtech:gt.blockmachines:9415}}에 보관해야 합니다.
+서로 다른 종류의 나노나이트를 혼합할 수 있지만, 유효 티어는 제공된 나노나이트 중 {underline:가장 낮은 티어}입니다.
+한 번에 {gold:{var:max-nanites}}개의 나노나이트만 제공할 수 있으며, 초과분은 무시됩니다.
 {dark_gray:{hr}}
-{gold:{item:gregtech:gt.blockmachines:15757}s} stall if they request more power than the Observation Array can provide
-A recipe's condensate can be supplied at any time during its crafting
-The recipe fails and voids if condensate is not supplied by the end
-Crafting speed is reduced if the network contains condensate that is not requested by the recipe
-If there are more than {red:3} unrequested condensates in the network while a teleportation node is running, then the craft {red:{underline:immediately fails}}
+{gold:{item:gregtech:gt.blockmachines:15757}s}에서 관측 배열이 공급할 수 있는 양보다 많은 전력을 요청하면 작동이 중단됩니다.
+조합법에 필요한 응축물은 조합이 진행되는 동안 언제든지 공급할 수 있습니다.
+조합이 끝날 때까지 응축물이 공급되지 않으면 조합법이 실패하고 결과물이 소멸합니다.
+네트워크에 조합법에서 요구하지 않는 응축물이 있으면 조합 속도가 감소합니다.
+텔레포테이션 노드가 작동 중일 때 네트워크에 요구되지 않는 응축물이 {red:3}개를 초과하면 조합이 {red:{underline:즉시 실패합니다}}.

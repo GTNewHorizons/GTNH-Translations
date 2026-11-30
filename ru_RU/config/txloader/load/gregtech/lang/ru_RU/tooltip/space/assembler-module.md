@@ -1,4 +1,4 @@
-Module that adds the Space Assembler to the Space Elevator
+Модуль, добавляющий космический сборщик к космическому лифту
 {light_purple:{bold:{lang-eval:gt.blockmachines.multimachine.project.ig.assembler.t{var:moduleTier}.lore}}}
-Runs at {VNF:voltageTier} at {color_speed:{var:speed}%} with up to {color_parallel:{var:parallels}} parallels
+Работает в {VNF:voltageTier} со скоростью {color_speed:{var:speed}%} до {color_parallel:{var:parallels}} параллелей
 {lang-eval:gt.blockmachines.multimachine.project.ig.motorT{var:motorTier}}

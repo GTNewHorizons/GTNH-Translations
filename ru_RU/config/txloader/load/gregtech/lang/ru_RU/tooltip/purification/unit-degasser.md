@@ -1,35 +1,35 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Тир воды: }}{color_tier:{var:tier}}
+Для работы привяжите установку к очистной станции предметом {color_name:{item:gregtech:gt.metaitem.01:32708}}
 {hr}
-At the start of the operation, the {color_name:{var:control_hatch}} will output a redstone signal
-To succeed the recipe, you will need to successfully decode the instructions in the signal
-To decode the signal, interpret the signal strength as a 4-bit number from 0-15
-Denote the lowest bit as bit 1, and the highest as bit 4
+В начале операции {color_name:{var:control_hatch}} выдаст сигнал красного камня
+Для успешного рецепта нужно ПРАВИЛЬНО расшифровать инструкции в сигнале
+Чтобы расшифровать сигнал, считайте его силу 4-битным числом от 0 до 15
+Младший бит обозначим как бит 1, старший как бит 4
 {hr}
-{white:{bold:Bit 1: }}{color_misc:{bold:Ozone Sparging by Inert Gas}}
-If this bit is on, you must insert an {color_name:inert gas} into the machine
-To determine which gas to insert, interpret bits {color_misc:2-3} as a 2-bit number
+{white:{bold:Бит 1: }}{color_misc:{bold:Барботаж инертным газом}}
+Если этот бит включён, в механизм нужно подать {color_name:инертный газ}
+Чтобы узнать, какой газ подать, считайте биты {color_misc:2-3} 2-битным числом
 0: {white:{var:gas0_amount} {L} {var:gas0}} / 1: {white:{var:gas1_amount} {L} {var:gas1}} / 2: {white:{var:gas2_amount} {L} {var:gas2}} / 3: {white:{var:gas3_amount} {L} {var:gas3}}
 {hr}
-{white:{bold:Bit 2: }}{color_misc:{bold:Superconductive Deionization}}
-If this bit is on, you must insert {white:{var:supercon_amount} {L}} of {white:Molten Superconductor Base}
-Using higher tier superconductor provides bonus output
-Output multiplier: {tier-color-name:tier0}: {white:{var:mult0}x} / {tier-color-name:tier1}: {white:{var:mult1}x} / {tier-color-name:tier2}: {white:{var:mult2}x} / {tier-color-name:tier3}: {white:{var:mult3}x} / {tier-color-name:tier4}: {white:{var:mult4}x}
+{white:{bold:Бит 2: }}{color_misc:{bold:Деионизация сверхпроводником}}
+Если этот бит включён, нужно подать {white:{var:supercon_amount} {L}} {white:расплавленной основы сверхпроводника}
+Сверхпроводник более высокого тира даёт бонус к выходу
+Множитель выхода: {tier-color-name:tier0}: {white:{var:mult0}x} / {tier-color-name:tier1}: {white:{var:mult1}x} / {tier-color-name:tier2}: {white:{var:mult2}x} / {tier-color-name:tier3}: {white:{var:mult3}x} / {tier-color-name:tier4}: {white:{var:mult4}x}
 {hr}
-{white:{bold:Bit 3: }}{color_misc:{bold:Gravitationally-Generated Differential Vacuum Extraction}}
-If this bit is on, you must insert {white:{var:catalyst_amount} {L}} of {white:{var:catalyst}}
+{white:{bold:Бит 3: }}{color_misc:{bold:Гравитационная дифференциальная вакуумная экстракция}}
+Если этот бит включён, нужно подать {white:{var:catalyst_amount} {L}} вещества {white:{var:catalyst}}
 {hr}
-{white:{bold:Bit 4: }}{color_misc:{bold:Seldonian Settlement Process}}
-If this bit is on, {color_note:DISREGARD} all other bits and do not insert anything
+{white:{bold:Бит 4: }}{color_misc:{bold:Селдоновский процесс урегулирования}}
+Если этот бит включён, {color_note:ИГНОРИРУЙТЕ} все остальные биты и ничего не подавайте
 {hr}
-{white:{bold:No bits: }}{color_misc:{bold:Machine Overload}}
-In rare cases, the machine may overload and output no control signal at all
-To prevent machine damage, insert {color_cold:{var:coolant_amount} {L}} of {color_cold:{var:coolant}}
+{white:{bold:Нет битов: }}{color_misc:{bold:Перегрузка механизма}}
+В редких случаях механизм может перегрузиться и вообще не выдать управляющий сигнал
+Чтобы не повредить механизм, подайте {color_cold:{var:coolant_amount} {L}} вещества {color_cold:{var:coolant}}
 {hr}
-The recipe can only succeed if the entire signal is decoded correctly
-Inserting any fluid not requested by the signal will always void the recipe
+Рецепт успешен, только если весь сигнал расшифрован правильно
+Подача любой жидкости, которую сигнал не запрашивал, всегда аннулирует рецепт
 {hr}
-{aqua:{italic:The penultimate stage of water purification, step seven, is an irregular series of complex}}
-{aqua:{italic:processes designed to remove any residual materials left by the decontaminants from the previous}}
-{aqua:{italic:steps such as any energetic ions, acids, clarifiers, or gasses. Depending on what the Degasser}}
-{aqua:{italic:detects in the water, it will request various materials to complete the processes listed above.}}
+{aqua:{italic:Предпоследний, седьмой этап очистки воды: нерегулярная серия сложных}}
+{aqua:{italic:процессов, удаляющих остатки веществ, которые оставили обеззараживающие агенты предыдущих}}
+{aqua:{italic:этапов: заряженные ионы, кислоты, осветлители или газы. В зависимости от того, что дегазатор}}
+{aqua:{italic:обнаружит в воде, он запросит разные материалы для выполнения перечисленных процессов.}}

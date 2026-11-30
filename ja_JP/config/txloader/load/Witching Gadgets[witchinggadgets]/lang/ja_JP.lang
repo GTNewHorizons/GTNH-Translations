@@ -45,12 +45,12 @@ tile.WG_CustomAir.name=Glimmer of Light
 #
 # -- Items --
 item.WG_Material.name=Material
-item.WG_Material.threadSimple.name=Yarn
-item.WG_Material.threadGold.name=Golden Thread
-item.WG_Material.threadThaumium.name=Thaumium Thread
+item.WG_Material.threadSimple.name=より糸
+item.WG_Material.threadGold.name=金の糸
+item.WG_Material.threadThaumium.name=魔導金属の糸
 item.WG_Material.clothSpace.name=Cloth of Spacious Folds
 item.WG_Material.clothGolden.name=Golden Fabric
-item.WG_Material.clothBewitched.name=Bewitched Fleece
+item.WG_Material.clothBewitched.name=魔法にかけられたフリース
 item.WG_Material.wolfPelt.name=オオカミの毛皮
 item.WG_Material.calculator.name=神秘の算盤
 item.WG_Material.cuttingTools.name=Gemcutter's Tools
@@ -78,8 +78,8 @@ item.WG_MagicFood.name=Magic Food
 item.WG_MagicFood.sweetwart.name=スイート・ウォート
 item.WG_MagicFood.nethercake.name=ネザーパイ
 item.WG_MagicFood.brainjerky.name=脳みそジャーキー
-item.WG_AdvancedRobeChest.name=Bewitched Robe
-item.WG_AdvancedRobeLegs.name=Bewitched Leggings
+item.WG_AdvancedRobeChest.name=魔法にかけられたローブ
+item.WG_AdvancedRobeLegs.name=魔法にかけられたレギンス
 
 item.WG_AdvancedScribingTools.name=Illuminated Scribing Tools
 
@@ -267,13 +267,13 @@ witchinggadgets_research_name.AGEINGSTONE=Ageing Stone
 witchinggadgets_research_text.AGEINGSTONE=[WG] Time flies when you're having fun!
 witchinggadgets_research_page.AGEINGSTONE.1=Every young Thaumaturge can't wait to grow up! But that would rob you of too many wonderful experiences. So instead you have decided to channel your knowledge of such time dilating arts into another form of Arcane Stone.<BR>The Ageing Stone will accelerate the ageing of most common creatures, making lambs, calves and piglets grow up much faster when exposed to it's magical energies.<BR>The Ageing Stone will apply this effect to all creatures in a 7x7x5 area centered around itself, with more blocks increasing the effect.
 #
-witchinggadgets_research_name.SPINNINGWHEEL=Spinning
-witchinggadgets_research_text.SPINNINGWHEEL=[WG] Don't prick yourself
-witchinggadgets_research_page.SPINNINGWHEEL.1=While many great Wizards neglect the practice of spinning and weaving, many of them do that by underestimating its true power. A number of magical artifacts are the product of clothwork, including every thaumaturge's robes. Some witches will testify that spellcrafting in itself even has a lot in common with weaving, requiring careful handling of the respective components; be it raw magic in its aspects or thread.
-witchinggadgets_research_page.SPINNINGWHEEL.2=Every practitioners start into the field should be made by creating their very own §lSpinning Wheel§r. It will be used if in acquiring yarn, be it mundane, of exquisite material or some enhanced with magic. This yarn will then later be used to weave the fabric from which to craft various garments or magic artifacts-
-witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§lYarn§r
-witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§lGolden Thread§r
-witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§lThaumium Thread§r
+witchinggadgets_research_name.SPINNINGWHEEL=糸紡ぎ
+witchinggadgets_research_text.SPINNINGWHEEL=[WG] 指を刺さないように
+witchinggadgets_research_page.SPINNINGWHEEL.1=多くの偉大な魔術師が糸紡ぎや織りの修行をないがしろにしている一方で、その真の力を過小評価しているためにそうしている者も少なくない。数多くの魔法のアーティファクトは布細工の産物であり、魔導師のローブもその例に漏れない。一部の魔女たちは、呪文の構築そのものが織りとの共通点を多く持ち、それぞれの構成要素――それが魔法の素の側面であれ、糸であれ――を慎重に扱う必要があると証言するだろう。
+witchinggadgets_research_page.SPINNINGWHEEL.2=この分野に足を踏み入れるすべての実践者は、まず自分だけの§l糸車§rを作るべきである。それは、ありふれた糸であれ、上質な素材の糸であれ、あるいは魔法が込められた糸であれ、糸を手に入れる際に用いられる。この糸は後に、さまざまな衣服や魔法のアーティファクトを製作するための布を織るために使われることになる-
+witchinggadgets_research_page.SPINNINGWHEEL.r1=<IMG>witchinggadgets:textures/gui/research/spinningRecipes1.png:0:0:255:255:0.5</IMG>§lより糸§r
+witchinggadgets_research_page.SPINNINGWHEEL.r2=<IMG>witchinggadgets:textures/gui/research/spinningRecipes2.png:0:0:255:255:0.5</IMG>§l金の糸§r
+witchinggadgets_research_page.SPINNINGWHEEL.r3=<IMG>witchinggadgets:textures/gui/research/spinningRecipes3.png:0:0:255:255:0.5</IMG>§l魔導金属の糸§r
 #
 
 witchinggadgets_research_name.CALCULATOR=神秘の算盤
@@ -313,10 +313,10 @@ witchinggadgets_research_page.VOIDBAG.1=Don't you just hate picking up all that 
 #
 
 
-witchinggadgets_research_name.ADVANCEDROBES=Bewitched Fleece
-witchinggadgets_research_text.ADVANCEDROBES=[WG] Sizzling with Magic
-witchinggadgets_research_page.ADVANCEDROBES.1=The dark side of Thaumaturgy holds a lot of power. By slightly tapping into that power, you can weave a fabric much more rich of magic. With that, you can now make yourself better garments strengthened in their magic potential.
-witchinggadgets_research_page.ADVANCEDROBES.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes4.png:0:0:255:255:0.5</IMG>§lBewitched Fleece§r
+witchinggadgets_research_name.ADVANCEDROBES=魔法にかけられたフリース
+witchinggadgets_research_text.ADVANCEDROBES=[WG] 魔法であったか
+witchinggadgets_research_page.ADVANCEDROBES.1=魔導学のダークサイドには膨大な力が秘められている。その力にほんの少し接触することで、より魔力のこもった織物を紡ぎ出すことができる。それにより、魔法の潜在能力が強化された、より優れた衣服を作り出すことが可能になるのだ。
+witchinggadgets_research_page.ADVANCEDROBES.r1=<IMG>witchinggadgets:textures/gui/research/weavingRecipes4.png:0:0:255:255:0.5</IMG>§l魔法にかけられたフリース§r
 #
 
 

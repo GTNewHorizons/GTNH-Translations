@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Matter Ball
+  title: Esfera de Matéria
   icon: appliedenergistics2:item.ItemMultiMaterial:6
   position: 010
 categories:
@@ -10,14 +10,14 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:6
 ---
 
-# Matter Balls
+# Esfera de Matéria
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:6" scale="4" />
 
-A ball of generic matter, useful as ammunition for a <ItemLink id="appliedenergistics2:item.ToolMassCannon" /> or for producing [paintballs](paintballs.md).
+Uma bola de matéria genérica, útil como munição para um <ItemLink id="appliedenergistics2:item.ToolMassCannon" /> ou para produzir [bolinhas de tinta](paintballs.md).
 
-Made with 256 items or buckets in a <ItemLink id="appliedenergistics2:tile.BlockCondenser" /> in matter-ball mode.
+Feito com 256 itens ou baldes em um <ItemLink id="appliedenergistics2:tile.BlockCondenser" /> no modo bola de matéria.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockCondenser" />

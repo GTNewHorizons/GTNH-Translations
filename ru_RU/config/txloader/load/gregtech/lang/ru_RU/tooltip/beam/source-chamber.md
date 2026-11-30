@@ -1,15 +1,15 @@
-Generates particle beams from specific {color_mechanic:source materials}
+Создаёт пучки частиц из определённых §dисходных материалов
 {lang:gtnhlanth.tt.beaminfo}
-{hr}
-NEI has the list of {color_mechanic:source materials} and their stats
-Recipes are all one second long and output a single beam packet
-Increasing the power above the {color_eu_usage:{EU/t} Required} asymptotically approaches the {light_purple:Max Material Energy}
-{hr}
-Particle beams have a {dark_purple:particle type}, {blue:energy}, {dark_green:focus}, and {gold:rate}
-{dark_purple:Type} determines the charge, rest mass, and §9Max Particle Energy
-{blue:Energy} is the energy of the particle beam in electron volts (eV)
-{dark_green:Focus} is the width of the particle beam
-{gold:Rate} is the amount of particles per packet
-{hr}
-{blue:Output Beam Energy}{color_formula: = min({blue:Max Particle Energy}, {color_note:aeV})}
-where {color_note:aeV}{color_formula: = {light_purple:Max Material Energy} * (1 - 1.001^({blue:-Energy Ratio} * ({color_eu_usage:{EU/t} Provided} - {color_eu_usage:{EU/t} Required})))}
+{gray:{hr}}
+Список §dисходных материалов§7 и их характеристик есть в NEI
+Все рецепты длятся одну секунду и выдают один пакет пучка
+Повышение мощности сверх §3требуемого EU/t§7 асимптотически приближает к §dМакс. энергии материала
+{gray:{hr}}
+У пучков частиц есть §5тип частиц§7, §9энергия§7, §2фокус§7 и §6скорость
+§5Тип§7 определяет заряд, массу покоя и §9Макс. энергию частиц
+§9Энергия§7 задаёт энергию пучка частиц в электронвольтах (эВ)
+§2Фокус§7 задаёт ширину пучка частиц
+§6Скорость§7 задаёт количество частиц в пакете
+{gray:{hr}}
+§9Энергия выходного пучка§f = мин.(§9Макс. энергия частиц§7, §eaeV§f)
+где §eaeV§f = §dМакс. энергия материала§f * (1 - 1.001^(§9-Коэффициент энергии§f * (§3подаваемый EU/t§f - §3требуемый EU/t§f)))

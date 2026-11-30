@@ -1,1 +1,1 @@
-Highly Advanced Assembling Machine
+고도로 발전된 조립 기계

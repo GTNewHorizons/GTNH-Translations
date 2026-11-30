@@ -1,12 +1,12 @@
-TRISO 페블의 방사성 붕괴를 이용해 냉각재를 가열합니다
-시작하려면 최소 {gold:100,000개의 페블}과 {yellow:730,000L의 헬륨}을 투입하십시오
-페블 수가 최대치인 675,000개보다 적으면 효율이 감소합니다
-{gray:{hr}}
-효율이 낮을수록 전력 소모량이 증가하고 고온 냉각재 생산량이 감소합니다
-{white:전력 소모량 (EU/t) =} {aqua:3,840 / 효율}
-{white:고온 냉각재 (L/t) =} {red:4,800 * 효율}
-{gray:{hr}}
-각 작업은 페블 수와 관계없이 {light_purple:9시간} 동안 진행됩니다
-작업 시작 시 저장된 {gold:페블}의 최대 {gold:0.5%}와 {yellow:헬륨} 전량을 소비합니다
+TRISO 페블의 방사성 붕괴를 이용해 냉각수를 가열합니다
+가동을 시작하려면 최소 {gold:{var:min_pebbles}개 페블}와 {yellow:{var:helium} {L} 헬륨}을 넣으십시오
+최대 {var:max_pebbles}개보다 적은 페블을 넣으면 효율이 감소합니다
+{hr}
+효율이 낮을수록 전력 소모량이 증가하고 고온 냉각수 생산량은 감소합니다
+{color_eu_usage:전력 소모량 ({EU/t})}{color_formula: = {var:power_usage} / 효율}
+{color_hot:고온 냉각수 ({L}/t)}{color_formula: = {var:coolant_rate} * 효율}
+{hr}
+페블 양과 관계없이 작업 시간은 {light_purple:{var:duration}시간}입니다
+작업 시작 시 저장된 {gold:페블}의 최대 {gold:{var:consumption}%}와 모든 {yellow:헬륨}을 소비합니다
 작업이 끝나면 연소된 TRISO 페블을 출력합니다
-작업 중 냉각재가 고갈되어도 불이익은 없습니다
+가동 중 냉각수가 바닥나도 불이익은 없습니다

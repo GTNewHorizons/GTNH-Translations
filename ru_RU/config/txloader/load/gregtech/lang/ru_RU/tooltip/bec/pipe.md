@@ -1,4 +1,6 @@
-Connects BEC multiblocks together into a network
-Attaches to a {gold:{item:gregtech:gt.blockmachines:15476}} on BEC multiblocks
-Can split and turn but only connects to conduits and hatches that match its color
-Use a {gold:{item:gregtech:gt.blockmachines:15760}} to control the visibility/flow of condensate
+Тип механизма: {yellow:BEC кондуит}
+Соединяет несколько мультиблоков конденсата Бозе-Эйнштейна в сеть.
+Мультиблоки должны иметь {gold:{item:gregtech:gt.blockmachines:15476}}, соединённый с кондуитом, чтобы подключиться к сети.
+Используйте {gold:{item:gregtech:gt.blockmachines:15760}} для управления потоком конденсата.
+Может разветвляться и поворачивать, мультиблокам достаточно быть соединёнными.
+Подключается только к трубам и шлюзам своего цвета.

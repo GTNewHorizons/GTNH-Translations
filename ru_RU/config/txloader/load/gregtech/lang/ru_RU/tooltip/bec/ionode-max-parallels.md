@@ -1,1 +1,1 @@
-Equivalent to the Power Panel option.
+То же, что опция в Power Panel.

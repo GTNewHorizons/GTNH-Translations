@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Crank
+  title: Manivela
   icon: appliedenergistics2:item.ItemMultiMaterial:46
   position: 310
 categories:
@@ -10,11 +10,11 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:46
 ---
 
-# The Crank
+# A Manivela
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:46" scale="4" />
 
-The crank is used to power machines when you do not otherwise have access to power (or an <ItemLink id="appliedenergistics2:tile.BlockEnergyAcceptor" />). Early-game struggles, am I right?
+A manivela é usada para acionar máquinas quando não se tem acesso a outra fonte de energia. (ou um <ItemLink id="appliedenergistics2:tile.BlockEnergyAcceptor" />). Dificuldades no início do jogo, né?
 
 ## Recipe
 

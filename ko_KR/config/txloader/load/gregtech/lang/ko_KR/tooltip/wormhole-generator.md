@@ -1,8 +1,8 @@
-Transfers {EU} between two wormhole generators
-Wormholes are linked by placing an {color_key:AE2 Entangled Singularity} in each controller
-The transfer rate is limited by the wormhole size, and the wormhole size is governed by the transfer rate
-If the transfer rate is completely stable, the transfer efficiency is {color_efficiency:{var:transfer_efficiency}%}
-{EU} will only be transferred if there is space in the laser source hatch
-Each laser target must have a laser source on the {color_name:other} controller, on the {color_name:opposite} side
-Consumes an {color_key:AE2 Singularity} from an input bus each time the wormhole is kick-started
-Right-click with a {color_name:Screwdriver} to disable overclocking (max {var:overclock_limit} overclocks)
+두 웜홀 생성기 사이에서 {EU}를 전송합니다
+각 컨트롤러에 {color_key:AE2 얽힌 특이점}를 배치하면 웜홀이 연결됩니다
+전송 속도는 웜홀 크기에 의해 제한되며, 웜홀 크기는 전송 속도에 따라 결정됩니다
+전송 속도가 완전히 안정적이면 전송 효율은 {color_efficiency:{var:transfer_efficiency}%}입니다
+레이저 소스 해치에 공간이 있을 때만 {EU}가 전송됩니다
+각 레이저 타겟에는 {color_name:other} 컨트롤러의 {color_name:반대쪽}에 레이저 소스가 있어야 합니다
+웜홀을 시동할 때마다 입력 버스에서 {color_key:AE2 특이점}를 소모합니다
+드라이버로 우클릭하여 오버클럭을 비활성화합니다 (최대 {var:overclock_limit}회 오버클럭)

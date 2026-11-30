@@ -1,23 +1,23 @@
-Main controller block for the Water Purification Plant
-Freely place {color_name:Purification Units} within {color_range:{var:distance}} blocks along each axis
-Left click this controller with a {color_name:{item:gregtech:gt.metaitem.01:32708}}, then right click a purification unit to link
-Supplies power to linked purification units
+정수장의 메인 컨트롤러 블록입니다
+각 축을 따라 {color_range:{var:distance}} 블록 이내에 {color_name:정제 유닛}을 자유롭게 배치할 수 있습니다
+이 컨트롤러를 {color_name:{item:gregtech:gt.metaitem.01:32708}}로 좌클릭한 다음, 정화 장치를 우클릭하여 연결하십시오
+연결된 정화 장치에 전력을 공급합니다
 {hr}
-Works in fixed time processing cycles of {color_time:{var:cycle} seconds}
-All linked units follow this cycle
+{color_time:{var:cycle} seconds}의 고정된 처리 주기로 작동합니다
+연결된 모든 장치가 이 주기를 따릅니다
 {hr}
-Every recipe has a base chance of success. Success rate can be boosted
-by using a portion of the target output as a secondary input
-{color_amount:{var:boost_fluid}%} of output yield will be consumed in exchange for an
-additive {color_misc:{var:boost_chance}%} increase to success
-On recipe failure, each purification unit has a {color_misc:50%} chance
-to return water of the same quality as the input or lower
+모든 조합법에는 기본 성공 확률이 있습니다. 성공률은
+목표 출력의 일부를 보조 입력으로 사용하여 높일 수 있습니다
+출력 수율의 {color_amount:{var:boost_fluid}%}를 소모하는 대신
+성공 확률이 {color_misc:{var:boost_chance}%}만큼 추가로 증가합니다
+조합법 실패 시 각 정화 장치는 {color_misc:50%} 확률로
+입력과 동일하거나 더 낮은 품질의 물을 반환합니다
 {hr}
-Every purification unit has a configuration window to configure maximum parallel amount
-This will only scale purified water input, ALL fluid output and power usage. Other catalysts and outputs are unchanged
-Toggle debug mode to reduce cycle time to {color_time:{var:debug_cycle} seconds} but disable water I/O
+각 정화 장치에는 최대 병렬 개수를 설정할 수 있는 구성 창이 있습니다
+이 설정은 정제수 입력량, 모든 유체 출력량 및 전력 사용량에만 적용됩니다. 다른 촉매와 출력은 변경되지 않습니다
+디버그 모드를 켜면 물 입출력이 비활성화되는 대신 주기가 {color_time:{var:debug_cycle} seconds}로 단축됩니다
 {hr}
-{aqua:{italic:Contaminants and ionized particles in water can cause significant imperfections in delicate}}
-{aqua:{italic:processes related to the cutting and engraving of silicon wafers and chips. It is crucial that}}
-{aqua:{italic:the water is systematically purified through a series of increasingly precise and complex}}
-{aqua:{italic:purification processes, and this multiblock is the heart of the operation}}
+{aqua:{italic:물속의 오염 물질과 이온화된 입자는 섬세한}}
+{aqua:{italic:규소 웨이퍼와 칩의 절단 및 식각 관련 공정에 심각한 결함을 일으킬 수 있습니다. 물은 반드시}}
+{aqua:{italic:점점 더 정밀하고 복잡해지는 일련의 정화 과정을 통해 체계적으로 정수해야 하며,}}
+{aqua:{italic:이 멀티블록은 이 작업의 핵심입니다}}

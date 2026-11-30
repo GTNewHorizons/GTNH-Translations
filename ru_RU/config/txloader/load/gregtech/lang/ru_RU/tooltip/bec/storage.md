@@ -1,12 +1,13 @@
-Contained condensate is exposed to all Observation Arrays on the current network
-Condensate routing can be controlled by using a {gold:{item:gregtech:gt.blockmachines:15760}}
+Хранимый конденсат доступен всем массивам наблюдения в текущей сети.
+Маршрутом конденсата можно управлять через {gold:{item:gregtech:gt.blockmachines:15760}}.
 {dark_gray:{hr}}
-Storage capacity is controlled by the field strength
-The field strength is configurable in the UI and can also be set by a computer
-{gold:1} unit of field strength can store {gold:1L} of condensate, and consumes {gold:1} {EU/t}
-When multiple Containment Fields are present on a network, injected condensate is split proportionally to their field strengths
+Ёмкость хранилища задаётся напряжённостью поля.
+Напряжённость поля настраивается в интерфейсе или компьютером.
+{gold:1} единица напряжённости хранит {gold:1L} конденсата и потребляет {gold:1} EU/t.
+Если в сети несколько полей удержания, подаваемый конденсат делится пропорционально их ёмкости.
 {dark_gray:{hr}}
-When a Containment Field is overfilled, {red:{underline:11%}} of every condensate is deleted each second
-If a Containment Field shuts down at any point, its contents are {red:{underline:immediately voided}}
+Лишний конденсат можно поместить в поле удержания, но он быстро {red:{underline:уничтожается}}.
+При переполнении поле удержания каждую секунду теряет {red:{underline:11%}} конденсата.
+Если поле удержания хоть раз отключится, его содержимое {red:{underline:уничтожается}}.
 {dark_gray:{hr}}
-The {gold:{item:gregtech:gt.blockmachines:15761}} can be used to detect stored condensate levels
+{gold:{item:gregtech:gt.blockmachines:15761}} определяет уровень хранимого конденсата.

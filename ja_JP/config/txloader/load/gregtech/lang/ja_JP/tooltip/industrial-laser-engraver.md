@@ -1,10 +1,10 @@
-{color_parallel:Laser Source Amperage^(1/3)} Parallels
-{color_speed:{var:speed}%} Speed
-{color_efficiency:{var:eu_eff}%} {EU} Usage
+並列処理数: {color_parallel:レーザーソースアンペア数^(1/3)}
+速度: {color_speed:{var:speed}%}
+消費電力量: {color_efficiency:{var:eu_eff}%}
 {hr}
-Recipes and overclocks limited to {color_amount:(Laser Source Tier + 1)}
-A {var:tier}+ Laser Source allows for a single {color_hatch:Multi-Amp Energy Hatch}
+レシピとオーバークロックは{color_amount:(レーザーソースTier + 1)}に制限されます
+{tier-color:glass_tier_for_laser:{VN:glass_tier_for_laser}+}のレーザーソース使用時、{color_hatch:複数アンペアハッチ}を1台使用可能
 {hr}
-{color_name:Glass} tier determines maximum Laser Source Tier
-Use {color_name:Wire Cutters} on the controller to straighten the laser
-Use a {color_name:Screwdriver} on the controller disable animations
+最高レーザーソースTierは{color_name:ガラス}Tierによって決まります
+{color_name:ワイヤーカッター}で本体に右クリックすると、レーザーがまっすぐになります
+{color_name:ドライバー}で本体に右クリックすると、レーザーの描画が無効になります

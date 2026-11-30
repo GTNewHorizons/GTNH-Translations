@@ -179,8 +179,8 @@ gt.blockmachines.transformer.ha.tier.13.name=Extended Mega Ultimate Hi-Amp Trans
 gt.blockmachines.transformer.ha.tier.13.desc=MAX -> UXV (Use Martelo Macio para inverter)
 
 #Hatches
-tt.base.emhatch.desc.0=Max stacks amount:
-tt.base.emhatch.desc.1=Stack capacity:
+tt.base.emhatch.desc.0=Quantidade máxima de pilhas:
+tt.base.emhatch.desc.1=Capacidade da pilha:
 tt.base.emhatch.desc.2=Place Overflow Hatch behind,on top or below
 tt.base.emhatch.desc.3=to provide overflow protection while this block
 tt.base.emhatch.desc.4=is not attached to multi block.
@@ -231,7 +231,7 @@ gt.blockmachines.hatch.energymulti.desc.1=Amperes In
 gt.blockmachines.hatch.energymulti.desc.2=Accepts up to %d Amps from energy network
 gt.blockmachines.hatch.energymulti.desc.3=Provides up to %d Amps to the multiblock
 
-achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.04=EV 4A Wireless Energy Hatch
+achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.04=EV 4A Compartimento de Energia Sem Fio
 achievement.gt.blockmachines.hatch.energywirelessmulti16.tier.04=EV 16A Wireless Energy Hatch
 achievement.gt.blockmachines.hatch.energywirelessmulti64.tier.04=EV 64A Wireless Energy Hatch
 achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.05=IV 4A Wireless Energy Hatch
@@ -249,7 +249,7 @@ achievement.gt.blockmachines.hatch.energywirelessmulti64.tier.08=UV 64A Wireless
 achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.09=UHV 4A Wireless Energy Hatch
 achievement.gt.blockmachines.hatch.energywirelessmulti16.tier.09=UHV 16A Wireless Energy Hatch
 achievement.gt.blockmachines.hatch.energywirelessmulti64.tier.09=UHV 64A Wireless Energy Hatch
-achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.10=UEV 4A Wireless Energy Hatch
+achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.10=UEV 4A Válvula de Energia Sem Fio
 achievement.gt.blockmachines.hatch.energywirelessmulti16.tier.10=UEV 16A Wireless Energy Hatch
 achievement.gt.blockmachines.hatch.energywirelessmulti64.tier.10=UEV 64A Wireless Energy Hatch
 achievement.gt.blockmachines.hatch.energywirelessmulti04.tier.11=UIV 4A Wireless Energy Hatch
@@ -380,7 +380,7 @@ gt.blockmachines.hatch.energytunnel6.tier.13.name=Válvula de Destino do Laser U
 gt.blockmachines.hatch.energytunnel7.tier.13.name=Válvula de Destino do Laser UXV 1.048.576A/t
 gt.blockmachines.hatch.energytunnel.tier.14.name=Válvula de Destino do Laser Lendária
 gt.blockmachines.hatch.energytunnel.desc.0=Energy injecting terminal for Multiblocks
-gt.blockmachines.hatch.energytunnel.desc.1=Throughput
+gt.blockmachines.hatch.energytunnel.desc.1=Vazão
 
 gt.blockmachines.hatch.dynamomulti04.tier.05.name=Válvula de Dínamo IV 4A
 gt.blockmachines.hatch.dynamomulti16.tier.05.name=Válvula de Dínamo IV 16A
@@ -477,7 +477,7 @@ gt.blockmachines.hatch.dynamotunnel6.tier.13.name=Válvula de Origem do Laser UX
 gt.blockmachines.hatch.dynamotunnel7.tier.13.name=Válvula de Origem do Laser UXV 1.048.576A/t
 gt.blockmachines.hatch.dynamotunnel.tier.14.name=Válvula de Origem do Laser Lendária
 gt.blockmachines.hatch.dynamotunnel.desc.0=Energy extracting terminal for Multiblocks
-gt.blockmachines.hatch.dynamotunnel.desc.1=Throughput
+gt.blockmachines.hatch.dynamotunnel.desc.1=Vazão
 
 gt.blockmachines.emin.tier.08.name=UV Elemental Input Hatch
 gt.blockmachines.emin.tier.09.name=UHV Elemental Input Hatch
@@ -538,7 +538,7 @@ gt.blockmachines.hatch.capacitor.desc.0=For Tesla Tower
 gt.blockmachines.hatch.capacitor.desc.1=Stores 'nergy! (for a while)
 
 #Casings
-gt.blockcasingsNH.10.name=UEV Machine Casing
+gt.blockcasingsNH.10.name=Invólucro da máquina UEV
 gt.blockcasingsNH.11.name=UIV Machine Casing
 gt.blockcasingsNH.12.name=UMV Machine Casing
 gt.blockcasingsNH.13.name=UXV Machine Casing
@@ -1008,8 +1008,8 @@ gt.blockmachines.multimachine.FOG.fueltype=Click to Select Fuel Type
 gt.blockmachines.multimachine.FOG.fuelusage=Fuel Usage
 gt.blockmachines.multimachine.FOG.plasmamultistep=Plasma Multi-passo
 gt.blockmachines.multimachine.FOG.plasmarecipetier=Nível de Fusão
-gt.blockmachines.multimachine.FOG.storedfuel=Stored fuel amount:
-gt.blockmachines.multimachine.FOG.storedstartupfuel=Star Fuel amount:
+gt.blockmachines.multimachine.FOG.storedfuel=Quantidade de combustível armazenado:
+gt.blockmachines.multimachine.FOG.storedstartupfuel=Quantidade de Star Fuel:
 gt.blockmachines.multimachine.FOG.batteryinfo=Set battery size
 gt.blockmachines.multimachine.FOG.shardcost=Graviton Shard cost:
 gt.blockmachines.multimachine.FOG.availableshards=Available Graviton Shards:
@@ -1216,7 +1216,7 @@ tt.keyword.Structure.ElementalOutput=Elemental Output Hatch
 tt.keyword.Structure.Elemental=Elemental Hatch
 tt.keyword.Structure.ElementalOverflow=Elemental Overflow Hatch
 tt.keyword.Structure.ElementalInput=Elemental Input Hatch
-tt.keyword.Structure.EssentiaStorage=Essentia Storage
+tt.keyword.Structure.EssentiaStorage=Armazenamento Essentia
 tt.keyword.Structure.DataConnector=Data Connector
 tt.keyword.Structure.SuperconductingCoilBlock=Superconducting Coil Block
 tt.keyword.Structure.StainlessSteelCasing=Stainless Steel Casing

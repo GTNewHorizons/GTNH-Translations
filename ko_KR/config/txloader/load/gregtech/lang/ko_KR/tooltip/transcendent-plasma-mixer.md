@@ -1,4 +1,4 @@
-Assisting in all your DTPF needs!
-Set the number of {color_parallel:parallels} in the controller menu
-All inputs scale, except time...
-{color_note:Power is only pulled from wireless networks}
+모든 DTPF 관련 요구 사항을 지원합니다!
+컨트롤러 메뉴에서 {color_parallel:병렬 작업} 개수를 설정하십시오
+시간을 제외한 모든 입력값이 배율에 따라 증가합니다...
+{color_note:전력은 무선 네트워크에서만 끌어옵니다}

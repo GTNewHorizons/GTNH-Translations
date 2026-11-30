@@ -1,11 +1,11 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Bytes and Types
+  title: Bytes e Tipos
   icon: appliedenergistics2:item.ItemExtremeStorageCell.Universe
 ---
 
-# Bytes and Types
+# Bytes e Tipos
 
 <Column>
   <Row>
@@ -29,41 +29,29 @@ navigation:
   </Row>
 </Column>
 
-[Storage Cells](../items_blocks/storage_cells.md) are defined by both *bytes* and *types*. Bytes, like in
-your actual computer, are a measure of the total amount of "stuff" in a storage cell. Types are a measure of how many different,
-well, *types* of things are stored in a cell. Each type represents a unique item, so 4,096 cobblestone is 1 type but 16 different
-swords with different enchantments are 16 types.
+[Células de armazenamento](../items_blocks/storage_cells.md) são definidos tanto por bytes quanto por tipos. Bytes, assim como no seu computador, são uma medida da quantidade total de "coisas" em uma célula de armazenamento. Tipos são uma medida de quantos tipos diferentes de itens estão armazenados em uma célula. Cada tipo representa um item único, portanto, 4.096 blocos de pedregulho contam como 1 tipo, enquanto 16 espadas diferentes, com encantamentos distintos, contam como 16 tipos.
 
-Each storage cell can store a fixed amount
-of data. Each type consumes a number of bytes upfront (which varies with the cell
-size), and each item consumes one bit of storage, so eight items consume one
-byte, and a full stack of 64 consumes 8 bytes, regardless of how the item
-would stack outside an ME network. For instance, 64 identical saddles don't
-take up more space than 64 stone.
+Cada célula de armazenamento pode guardar uma quantidade fixa
+de dados. Cada tipo consome um certo número de bytes de antemão (o que varia conforme o
+tamanho da célula), e cada item consome um bit de armazenamento; portanto, oito itens consomem um
+byte, e uma pilha completa de 64 itens consome 8 bytes, independentemente de como o item
+se empilharia fora de uma rede ME. Por exemplo, 64 selas idênticas não
+ocupam mais espaço do que 64 unidades de pedra.
 
-Again, each item is 1 bit, so 8 items equals 1 byte. For fluid cells, this is 2,048 mB per byte.
+Novamente, cada item equivale a 1 bit, portanto, 8 itens equivalem a 1 byte. No caso de células de fluido, isso corresponde a 2.048 mB por byte..
 
-Many people complain about the limited number of types a cell can hold, but they are a ***necessary limitation***.
-Cells store their data in an NBT tag on the item itself, which makes them rather stable. However, this means putting too much
-data on a cell can cause too much data to be sent to a player, causing an effect similar to "Book Banning" in vanilla minecraft.
-Additionally, having too many different types in your system increases the load on sorting and item handling. However, this
-limitation does not end up being very restrictive. One <ItemLink id="appliedenergistics2:tile.BlockDrive" /> bay full of cells is 630 types which is actually
-quite a lot as long as you don't store loads of unique unstackable items.
+Muitas pessoas reclamam do número limitado de tipos de células que uma célula pode conter, mas elas são ***limitação necessária***. As células armazenam seus dados em uma tag NBT no próprio item, o que as torna bastante estáveis. No entanto, isso significa que colocar muitos dados em uma célula pode fazer com que muitos dados sejam enviados para um jogador, causando um efeito semelhante ao "Proibição de livros" no Minecraft vanilla. Além disso, ter muitos tipos diferentes em seu sistema aumenta a carga na classificação e no processamento de itens. No entanto, essa limitação não acaba sendo muito restritiva. Um <ItemLink id="appliedenergistics2:tile.BlockDrive" /> compartimento repleto de células comporta 630 tipos, o que é, na verdade, uma quantidade considerável, desde que você não armazene muitos itens exclusivos que não podem ser empilhados.
 
-For this reason, types exist to "firmly discourage" you from dumping the hundreds of randomly damaged armor and tools from
-a mob farm directly into your ME system. Each armor piece with unique damage and enchantments has to be stored as a separate entry,
-causing bloat. It is recommended to filter them out of the item stream before they touch your system.
+Por esse motivo, existem os "ipos, que servem para "desencorajar fortemente" que você despeje centenas de armaduras e ferramentas com níveis de dano aleatórios, provenientes de uma mob farm, diretamente no seu sistema ME. Como cada peça de armadura possui um nível de dano e encantamentos únicos, ela precisa ser armazenada como uma entrada separada, o que causa um inchaço no sistema. Recomenda-se filtrar esses itens do fluxo antes que eles cheguem ao seu sistema.
 
-Gunning straight for top tier storage cells is generally not the best idea,
-since you use more resources but don't get any extra type storage. This means that all sizes of cell are still useful even
-lategame, as they have tradeoffs.
+Tentar obter diretamente as células de armazenamento de nível mais alto geralmente não é a melhor ideia,
+já que você consome mais recursos sem ganhar capacidade adicional para tipos de itens. Isso significa que células de todos os tamanhos continuam sendo úteis, mesmo nos estágios avançados do jogo, pois cada uma apresenta suas próprias vantagens e desvantagens.
 
-Below is a table comparing the different tiers of storage cells, how much they store, and
-a rough estimate of their cost.
+Abaixo, apresenta-se uma tabela que compara os diferentes níveis de células de armazenamento, sua capacidade de armazenamento e uma estimativa aproximada de seu custo.
 
-## Storage Cell Contents Vs Cost
+## Conteúdo da célula de armazenamento versus custo
 
-| Cell | Bytes | Types | Bytes Per Type |
+| Célulaa | Bytes | Tipos | Bytes por tipo |
 | --- | ---: | ---: | ---: |
 | <ItemLink id="appliedenergistics2:item.ItemBasicStorageCell.1k" scale="4" />        |      1,024 | 63 |       8 |
 | <ItemLink id="appliedenergistics2:item.ItemBasicStorageCell.4k" scale="4" />        |      4,096 | 63 |      32 |
@@ -96,11 +84,11 @@ a rough estimate of their cost.
   </Row>
 </Column>
 
-## Storage Capacity with Varying Type Count
+## Capacidade de armazenamento com contagem variável de tipos
 
-The upfront cost of types is such that a cell holding 1 type can hold 2x as much as a cell with all 63 types in use.
+O custo inicial dos tipos é tal que uma célula que contém apenas 1 tipo pode comportar o dobro da quantidade que uma célula com todos os 63 tipos em uso.
 
-| Cell | Total Capacity of Cell With 1 Type In Use | Total Capacity of Cell With 63 Types In Use |
+| Célula | Capacidade total da célula com um tipo em uso | Capacidade total da célula com 63 tipos em uso |
 | --- | ---: | ---: |
 | <ItemLink id="appliedenergistics2:item.ItemBasicStorageCell.1k" scale="4" />            |       8,128 |      4,160 |
 | <ItemLink id="appliedenergistics2:item.ItemBasicStorageCell.4k" scale="4" />            |      32,512 |     16,640 |
@@ -111,6 +99,6 @@ The upfront cost of types is such that a cell holding 1 type can hold 2x as much
 | <ItemLink id="appliedenergistics2:item.ItemAdvancedStorageCell.4096k" scale="4" />      |  33,292,288 | 17,039,360 |
 | <ItemLink id="appliedenergistics2:item.ItemAdvancedStorageCell.16384k" scale="4" />     | 133,169,152 | 68,157,440 |
 
-![A Cell With 1 Type](../assets/images/1_type_cell.png)
+![Uma célula com 1 tipo](../assets/images/1_type_cell.png)
 
-![A Cell With 63 Types](../assets/images/63_type_cell.png)
+![Uma célula com 63 tipos](../assets/images/63_type_cell.png)

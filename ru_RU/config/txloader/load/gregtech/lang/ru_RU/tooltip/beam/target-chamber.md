@@ -1,8 +1,10 @@
-Engraves wafers with a photon beam and distinct {color_mechanic:Masks} or templates
+Гравирует вафли фотонным пучком и особыми §dМасками§7 или шаблонами
 {lang:gtnhlanth.tt.beaminfo}
-{hr}
-Engraving recipes all have their own suitable {blue:Beam Energy} range,
-minimum {dark_green:Beam Focus}, minimum {gold:Beam Rate}, and minimum {color_eu_usage:{EU/t} Requirement}
-{hr}
-Processing speed is determined solely by the {gold:Beam Rate}, not the {color_eu_usage:{EU/t} Provided}
-{color_time:Recipe Duration}{color_formula: = 5 seconds * {gold:Required Beam Rate} / {gold:Input Beam Rate}}
+{gray:{hr}}
+У каждого рецепта гравировки свой подходящий диапазон §9Энергии пучка§7,
+минимальный §2Фокус пучка§7, минимальная §6Скорость пучка§7 и минимальное §3требование к EU/t
+У §dМасок§7 ограниченная прочность, каждая гравировка расходует 1 единицу
+{gray:{hr}}
+Скорость обработки зависит только от §6Скорости пучка§7, но не от §3подаваемого EU/t
+§fДлительность рецепта = 5 секунд * §6Требуемая скорость пучка§f / §6Скорость входного пучка
+Может обработать всю прочность всех §dМасок§7 одного типа за один тик

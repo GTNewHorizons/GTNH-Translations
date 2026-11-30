@@ -157,8 +157,8 @@ gt.ore.stone.blackgranite=Black Granite
 gt.ore.stone.redgranite=Red Granite
 gt.ore.stone.marble=Marble
 gt.ore.stone.basalt=Basalt
-gt.ore.stone.moon=Moon
-gt.ore.stone.mars=Mars
+gt.ore.stone.moon=Lua
+gt.ore.stone.mars=Marte
 gt.ore.stone.asteroid=Asteroid
 gt.ore.stone.phobos=Phobos
 gt.ore.stone.deimos=Deimos
@@ -266,13 +266,13 @@ gt.blockmachines.transformer.desc=%s -> %s (Use Soft Mallet to invert)
 gt.blockmachines.transformer_advanced.desc=Accepts %sA and outputs %sA\nToggle %sA/%sA half-mode with Screwdriver
 gt.blockmachines.bronze_hull.desc=For your first Steam Machines
 gt.blockmachines.highpressure_hull.desc=For improved Steam Machines
-gt.blockmachines.basic_hull.desc=§rYou just need §5I§dm§4a§cg§ei§an§ba§3t§9i§1o§5n§r to use this.
+gt.blockmachines.basic_hull.desc=Você só precisa de §5I§dm§4a§cg§ei§an§ba§3r para usar isso.
 gt.blockmachines.long_distance_item_pipeline.desc=Sends items over long distances
 gt.blockmachines.long_distance_fluid_pipeline.desc=Sends fluids over long distances
 gt.blockmachines.long_distance_pipeline.desc=Only one Input and Output are allowed per pipeline\nOnly Input and Output have to be chunkloaded\nTransfer rate is solely limited by input rate\nMinimum distance: %s blocks
 gt.blockmachines.dynamo_hatch.desc=Generating electric Energy from Multiblocks\nPuts out up to 1 Amp
 gt.blockmachines.energy_hatch.desc=Energy Injector for Multiblocks\nAccepts up to 2 Amps
-gt.blockmachines.energy_hatch_wireless.desc=§7Stores energy globally in a network, up to 2^(2^31) EU.\n§7Does not connect to wires. This block withdraws EU from the network.
+gt.blockmachines.energy_hatch_wireless.desc=§7Armazena energia globalmente em uma rede, até 2^(2^31) EU.\n§7Não se conecta a fios. Este bloco retira EU da rede.
 gt.blockmachines.energy_hatch_debug.desc=§7Buffers EU internally\n§7Configure Amps and Voltage in the UI\n§o/gt global_energy_set Develo-... begone!
 gt.blockmachines.input_hatch.desc=Fluid Input for Multiblocks\nRight click with screwdriver to toggle input filter\nCapacity: %s L
 gt.blockmachines.input_hatch_multislot.desc=Fluid Input for Multiblocks\nCapacity: %s L\nCan hold %s types of fluid.
@@ -288,8 +288,8 @@ gt.blockmachines.output_hatch.desc=Fluid Output for Multiblocks\nCapacity: %s L\
 gt.blockmachines.output_hatch_antimatter.desc=Fluid Output for Multiblocks\nStores Antimatter\nAntimatter can be inserted from any side\nFront face input can be toggled with a screwdriver\nCapacity: 16,384,000L
 gt.blockmachines.output_hatch_me.desc=Fluid Output for Multiblocks\nStores directly into ME\nCan cache up to 128,000 L of fluids by default\nChange cache size by inserting a fluid storage cell\nChange ME connection behavior by right-clicking with wire cutter\nPartition the inserted Storage Cell to filter accepted outputs\nRight click with screwdriver to toggle Cache Mode\nShift right click with screwdriver to toggle Check Mode
 gt.blockmachines.output_hatch_void.desc=Voids fluids from Multiblocks\nMust be configured to work\nMimics behavior of restricted hatches
-gt.blockmachines.input_bus.desc=Item Input for Multiblocks\nShift + right click with screwdriver to turn Sort mode on/off\nCapacity: %s stacks
-gt.blockmachines.input_bus.singular.desc=Item Input for Multiblocks\nShift + right click with screwdriver to turn Sort mode on/off\nCapacity: %s stack
+gt.blockmachines.input_bus.desc=Entrada de itens para multiblocos\nShift + clique com o botão direito usando uma chave de fenda para ativar/desativar o modo de organização\nCapacidade: %s pilhas
+gt.blockmachines.input_bus.singular.desc=Entrada de itens para multiblocos\nShift + clique com o botão direito usando uma chave de fenda para ativar/desativar o modo de organização\nCapacidade: %s pack
 gt.blockmachines.input_bus_chisel.desc=Item Input Bus for §eIndustrial Chisel§r\n%s + %s Slots
 gt.blockmachines.input_bus_crafting_me.desc=Machine Type: §eCRIB§r\nAdvanced item input for Multiblocks\nHatch Tier: %s\nProcesses patterns directly from ME\n%sChange ME connection behavior by right-clicking with wire cutter\nIgnores the contents of other buses or hatches\nAlso ignores other patterns within the same bus
 gt.blockmachines.input_bus_crafting_me.support_fluid.desc=It supports patterns including fluids
@@ -314,7 +314,7 @@ gt.blockmachines.boiler.solar.desc=Steam Power by the Sun\nProduces %sL of Steam
 gt.blockmachines.fluidpipe.capacity.desc=§9Fluid Capacity: %s L/sec§7
 gt.blockmachines.fluidpipe.heat.desc=§cHeat Limit: %s K§7
 gt.blockmachines.fluidpipe.no_gas_proof.desc=§2Cannot handle gas§7
-gt.blockmachines.fluidpipe.pipe_amount.desc=§bPipe Amount: %s§7
+gt.blockmachines.fluidpipe.pipe_amount.desc=§bQuantidade de tubulação: %s§7
 gt.blockmachines.itempipe.capacity.second=Item Capacity: %s Stacks/%s sec
 gt.blockmachines.itempipe.capacity.persecond=Item Capacity: %s Stacks/sec
 gt.blockmachines.itempipe.capacity.tick=Item Capacity: %s Stacks/%s ticks
@@ -458,7 +458,7 @@ gt.blockmachines.hatch.input_bus.elementalorbholder.name=Data Orb Repository
 gt.blockmachines.hatch.input_bus.elementalorbholder.tooltip=Holds Data Orbs for the Elemental Duplicator\nCan insert/extract the circuit slot\nA circuit must be used to select a slot (1-16)
 gt.blockmachines.hatch.input_bus.me.name=Advanced Stocking Input Bus (ME)
 gt.blockmachines.hatch.input_bus.me.basic.name=Stocking Input Bus (ME)
-gt.blockmachines.hatch.input_bus.tier.steam.name=Input Bus (Steam)
+gt.blockmachines.hatch.input_bus.tier.steam.name=Barramento de Entrada (Vapor)
 gt.blockmachines.hatch.lenshousing.name=Lens Housing
 gt.blockmachines.hatch.lensindicator.name=Lens Indicator Hatch
 gt.blockmachines.hatch.lensindicator.tooltip=Can be installed in the UV Treatment Purification Unit.\nOutputs Redstone Signal when a lens swap is requested.
@@ -1216,15 +1216,15 @@ gt.laserplate.name=Laser Resistant Plate
 gt.laserplatingtooltip=Engineered to withstand extreme temperatures
 
 # Tooltip info of tile-entities
-gt.tileentity.eup_in=Voltage IN: %s
-gt.tileentity.eup_out=Voltage OUT: %s
-gt.tileentity.amperage=Amperage: %s
-gt.tileentity.throughput=Throughput: §e%s§r EU/t
+gt.tileentity.eup_in=Voltagem de entrada: %s
+gt.tileentity.eup_out=Voltagem de saída: %s
+gt.tileentity.amperage=Amperagem: %s
+gt.tileentity.throughput=Taxa de transferência: §e%s§r EU/t
 gt.tileentity.eup_store=Capacity: %s
 gt.tileentity.tank_info=Contains Fluid: §e%s§7
-gt.tileentity.tank_amount=Fluid Amount: §a%s L§7
+gt.tileentity.tank_amount=Quantidade de fluido: §a%s L§7
 gt.tileentity.chest_info=Contains Item: §e%s§7
-gt.tileentity.chest_amount=Item Amount: §a%s§7
+gt.tileentity.chest_amount=Quantidade de itens: §a%s§7
 gt.tileentity.has_muffler=is Muffled
 gt.tileentity.has_steam_upgrade=has Steam Upgrade
 gt.tileentity.colored=Colored (%s%s§7)
@@ -1641,7 +1641,7 @@ gtpp.material.Praseodymium=Praseodymium
 gtpp.material.Promethium=Promethium
 gtpp.material.Protactinium=Protactinium
 gtpp.material.Pyrope=Pyrope
-gtpp.material.Quantum=Quantum
+gtpp.material.Quantum=Quântico
 gtpp.material.RadioactiveMineralMix=Radioactive Mineral Mix
 gtpp.material.Radium=Radium
 gtpp.material.Radon=Radon
@@ -1818,7 +1818,7 @@ GT5U.infinite_spray_can.color.Construction Foam=Construction Foam
 GT5U.infinite_spray_can.color.Machine Metal=Machine Metal
 
 GT5U.generic.true=True
-GT5U.generic.false=False
+GT5U.generic.false=Falso
 
 # Algae
 GTPP.algae.euglenoids.name=Euglenoids
@@ -1844,7 +1844,7 @@ GT5U.power_goggles_config.notation_si=SI
 GT5U.power_goggles_config.reading_both=BOTH
 GT5U.power_goggles_config.reading_total=TOTAL
 GT5U.power_goggles_config.reading_eut=EUT
-GT5U.power_goggles_config.settings_general=General Settings
+GT5U.power_goggles_config.settings_general=Configurações gerais
 GT5U.power_goggles_config.settings_scale=Scale settings
 GT5U.power_goggles_config.settings_color=Color Scheme
 
@@ -2008,7 +2008,7 @@ GT5U.MBTT.CondensateDetectorHatch=Condensate Detector Hatch
 GT5U.MBTT.CondensateHatch=Condensate Hatch
 GT5U.MBTT.NaniteTierDetectorHatch=Nanite Tier Detector Hatch
 GT5U.MBTT.AnyModule=Any Module
-GT5U.MBTT.IgnoredHatch=Any Hatch (used by attached module)
+GT5U.MBTT.IgnoredHatch=Qualquer Válvula (utilizada pelo módulo acoplado)
 
 gt.unit.liter=L
 gt.unit.liter_per_second=L/s
@@ -2489,7 +2489,7 @@ GT5U.MBTT.Glass.12=Any UMV Glass
 GT5U.MBTT.Glass.13=Any UXV Glass
 GT5U.MBTT.BoroGlassAny=Borosilicate Glass (any, mixed)
 GT5U.MBTT.BoroGlassTiered=Borosilicate Glass (any)
-GT5U.MBTT.ConfigMenu=Configuration Menu
+GT5U.MBTT.ConfigMenu=Menu de Configuração
 GT5U.MBTT.PerfectOC=Machine does not lose efficiency when overclocked
 GT5U.MBTT.Deprecated=§4DEPRECATED - %s
 GT5U.MBTT.Deprecated.Removal=Controller will be removed in next major update!
@@ -2903,8 +2903,8 @@ gt.nei.ap.tier=Algae Pond Tier: %s
 GT5U.recipes.recipe_by.original=Original Recipe by: %s
 GT5U.recipes.recipe_by.modified=Modified by: %s
 GT5U.recipes.recipe_by=Original Recipe by: %s
-GT5U.recipes.not_consume=Does not get consumed in the process
-GT5U.recipes.not_consume_parallel=Considered in parallel calculation, but does not get consumed
+GT5U.recipes.not_consume=Não é consumido no processo
+GT5U.recipes.not_consume_parallel=Considerado no cálculo paralelo, mas não é consumido
 GT5U.recipes.chance.consume=Consume Chance: %s
 GT5U.recipes.chance.output=Output Chance: %s
 GT5U.recipes.chance.unorganized=Has a %d%% chance to output an unorganized version instead
@@ -3073,11 +3073,11 @@ GT5U.machines.industrialapiary.speed.tooltip=Acceleration: %1$dx
 GT5U.machines.industrialapiary.speed.tooltip.1=§7Uso de energia: +%2$s UE/t
 GT5U.machines.industrialapiary.speed.tooltip.2=§7§oShift-click to lock at maximum
 GT5U.machines.industrialapiary.info.tooltip=Energy required: %1$s EU/t
-GT5U.machines.industrialapiary.info.tooltip.1=Temperature: %2$s
+GT5U.machines.industrialapiary.info.tooltip.1=Temperatura: %2$s
 GT5U.machines.industrialapiary.info.tooltip.2=Humidity: %3$s
 GT5U.machines.industrialapiary.info.tooltip.3=§7§oInsert analyzed bee to see more info
 GT5U.machines.industrialapiary.infoextended.tooltip=Energy required: %1$s EU/t
-GT5U.machines.industrialapiary.infoextended.tooltip.1=Temperature: %2$s
+GT5U.machines.industrialapiary.infoextended.tooltip.1=Temperatura: %2$s
 GT5U.machines.industrialapiary.infoextended.tooltip.2=Humidity: %3$s
 GT5U.machines.industrialapiary.infoextended.tooltip.3=Bee genome speed: %4$.1f
 GT5U.machines.industrialapiary.infoextended.tooltip.4=Production Modifier: %5$.2f
@@ -3106,7 +3106,7 @@ GT5U.machines.nei_transfer.steam.tooltip=%s steam recipes
 GT5U.machines.nei_transfer.voltage.tooltip=Recipes available in %s
 GT5U.machines.emit_energy.tooltip=Emit energy to output side
 GT5U.machines.emit_energy.tooltip.1=§7Voltage: %1$s
-GT5U.machines.emit_energy.tooltip.2=§7Amperage: §e%2$d
+GT5U.machines.emit_energy.tooltip.2=§7Amperagem: §e%2$d
 GT5U.machines.emit_redstone_if_full.tooltip=Emit redstone if no slot is free
 GT5U.machines.emit_redstone_if_full.tooltip.1=§7Free slots: §9%1$s
 GT5U.machines.emit_redstone_if_full.tooltip.2=§7Emitting: §c%2$d
@@ -3271,7 +3271,7 @@ channels.gregtech.subchannel.pipe_casing=Pipe Casing Tier
 channels.gregtech.subchannel.item_pipe_casing=Item Pipe Casing Tier
 channels.gregtech.subchannel.pss_cell=Vanadium Redox Power Cell Tier
 channels.gregtech.subchannel.synchrotron_antenna=Antenna Casing Tier
-channels.gregtech.subchannel.se_motor=Space Elevator Motor Tier
+channels.gregtech.subchannel.se_motor=Nível do Motor do Elevador Espacial
 channels.gregtech.subchannel.eoh_compression=Spacetime Compression Field Generator Tier
 channels.gregtech.subchannel.eoh_stabilisation=Stabilisation Field Generator Tier
 channels.gregtech.subchannel.eoh_dilation=Time Dilation Field Generator Tier
@@ -3302,7 +3302,7 @@ GT5U.gui.button.lock_recipe=Lock Recipe
 GT5U.gui.button.structure_update=Update Structure
 GT5U.gui.button.highlight_block=Highlight block in world
 GT5U.gui.button.down_tier=Down Tier
-GT5U.gui.button.tier=Tier:
+GT5U.gui.button.tier=Nível:
 GT5U.gui.button.feature_enabled=Enabled
 GT5U.gui.button.feature_disabled=Desativado
 GT5U.gui.button.forbidden=§4Cannot change mode for this machine
@@ -3366,7 +3366,7 @@ GT5U.gui.text.rangedvalue=Range: %s-%s
 GT5U.gui.text.lockedvalue=Locked: %s
 GT5U.gui.text.recipe_result.success=§aProcessing recipe
 GT5U.gui.text.progress=§fProgress:
-GT5U.gui.text.amount=§fAmount:
+GT5U.gui.text.amount=§fQuantidade:
 GT5U.gui.text.per_tick=§fPer tick:
 GT5U.gui.text.per_second=§fPer second:
 GT5U.gui.text.per_minute=§fPer minute:
@@ -3669,7 +3669,7 @@ GT5U.gui.text.shutdown_reason.bec_clogged=More Than 3 Condensates Present
 GT5U.gui.text.shutdown_reason.nac_output_hatch_missing=§4Colored output hatch disappeared mid-recipe.
 GT5U.gui.text.stack_capacity=Stack Capacity
 GT5U.gui.text.bus_settings=Bus Settings
-GT5U.gui.text.amount_out_of=§9Amount: %,d / %,d
+GT5U.gui.text.amount_out_of=§9Quantidade: %,d / %,d
 GT5U.gui.text.compressed_bus_stored_items=Hold SHIFT to show all stored items
 GT5U.gui.text.button.pyrotheum.enabled=Pyrotheum Heating: §2Enabled
 GT5U.gui.text.button.pyrotheum.disabled=Pyrotheum Heating: §4Disabled
@@ -3688,7 +3688,7 @@ GT5U.gui.text.button.cryotheum.disabled=Cryotheum Cooling: §4Disabled
 # NAC Keys
 GT5U.gui.text.recipe_result.nac.missing_water=Insufficient Water Supplied
 GT5U.gui.text.recipe_result.nac.no_valid_hatch_color=No VCO with color %s found
-GT5U.gui.text.nac.amount=Amount: %s
+GT5U.gui.text.nac.amount=Quantidade: %s
 GT5U.gui.text.nac.splitter.redstone_level=Current Redstone Level
 GT5U.gui.text.nac.splitter.channel=Channel
 GT5U.gui.text.nac.splitter.strength=Strength
@@ -4008,7 +4008,7 @@ gt.circuitcomponent.processed.xsmd.capacitor=Prepared Optical SMD Capacitor
 gt.circuitcomponent.processed.xsmd.diode=Prepared Optical SMD Diode
 
 gt.circuitcomponent.processed.board.multifiberelite=Purified Elite Circuit Board
-gt.circuitcomponent.processed.board.wetwarelifesupport=Purified Extreme Wetware Lifesupport Circuit Board
+gt.circuitcomponent.processed.board.wetwarelifesupport=Placa de Circuito de Suporte à Vida para "Wetware" Extremo Purificado
 gt.circuitcomponent.processed.board.biomutated=Purified Ultra Bio Mutated Circuit Board
 gt.circuitcomponent.processed.board.optical=Purified Optical Circuit Board
 gt.circuitcomponent.processed.board.bioprocessingunit=Coordinated Bio Processing Unit
@@ -4285,7 +4285,7 @@ GT5U.gui.circuit.timer.data_description.time=Time
 GT5U.gui.text.tick=%s tick
 GT5U.gui.text.tick.plural=%s ticks
 GT5U.gui.text.second=%s second
-GT5U.gui.text.second.plural=%s seconds
+GT5U.gui.text.second.plural=%s segundos
 GT5U.gui.text.minute=%s minuto
 GT5U.gui.text.minute.plural=%s minutos
 GT5U.gui.text.hour=%s hour
@@ -4545,7 +4545,7 @@ GT5U.item.programmed_circuit.no_screwdriver.2=Chuck Norris stares at the circuit
 GT5U.item.programmed_circuit.select.header=Reprogram Circuit
 
 GT5U.item.programmed_circuit.tooltip.0=Configuration %s
-GT5U.item.programmed_circuit.tooltip.1=Right click to reconfigure
+GT5U.item.programmed_circuit.tooltip.1=Clique com o botão direito para reconfigurar
 GT5U.item.programmed_circuit.tooltip.2=Requer uma chave de fenda ou ferramenta de programação
 
 GT5U.item.cable.max_voltage=Máxima Voltagem
@@ -4676,7 +4676,7 @@ GT5U.armor.behavior.SpeedBoost=Speed Boost
 GT5U.armor.behavior.JumpBoost=Jump Boost
 GT5U.armor.behavior.FallProtection=Fall Protection
 GT5U.armor.behavior.SpaceSuit=Space Suit
-GT5U.armor.behavior.InfiniteEnergy=Infinite Energy
+GT5U.armor.behavior.InfiniteEnergy=Energia Infinita
 GT5U.armor.behavior.ForceField=Force Field
 GT5U.armor.behavior.WaterBreathing=Water Breathing
 GT5U.armor.behavior.Teleporter=Personal Teleporter
@@ -4844,7 +4844,7 @@ GT5U.multiblock.scanner.is_meta_tile_entity=§cMetaTileEntity == null!
 # NEI recipe handlers
 GT5U.nei.heat_capacity=Heat: %s K
 GT5U.nei.heat_capacity.material=Coil: %s
-GT5U.nei.tier=Tier: %s
+GT5U.nei.tier=Nível: %s
 GT5U.nei.voidminer.total_weight=Total Weight: %s
 GT5U.nei.voidminer.weight=Weight: %s
 GT5U.nei.start_eu=Start: %s EU (Mk-%s)
@@ -5141,7 +5141,7 @@ gt.item.credit.industrial.osmium.name=Industrial Osmium Credit
 gt.item.credit.industrial.osmium.tooltip=4096 Credits
 
 ## NAND Chip Array
-gt.item.nand_chip_array.name=NAND Chip Array
+gt.item.nand_chip_array.name=Matriz de chips NAND
 gt.item.nand_chip_array.tooltip=Chips on Board
 
 ## Minecart Wheels
@@ -5505,18 +5505,18 @@ gt.item.electric_motor.max.name=Electric Motor (MAX)
 ## Electric Pistons
 gt.item.electric_piston.lv.name=Electric Piston (LV)
 gt.item.electric_piston.mv.name=Electric Piston (MV)
-gt.item.electric_piston.hv.name=Electric Piston (HV)
-gt.item.electric_piston.ev.name=Electric Piston (EV)
+gt.item.electric_piston.hv.name=Pistão Elétrico (HV)
+gt.item.electric_piston.ev.name=Pistão Elétrico (EV)
 gt.item.electric_piston.iv.name=Electric Piston (IV)
 gt.item.electric_piston.luv.name=Electric Piston (LuV)
 gt.item.electric_piston.zpm.name=Electric Piston (ZPM)
 gt.item.electric_piston.uv.name=Electric Piston (UV)
 gt.item.electric_piston.uhv.name=Electric Piston (UHV)
 gt.item.electric_piston.uev.name=Electric Piston (UEV)
-gt.item.electric_piston.uiv.name=Electric Piston (UIV)
-gt.item.electric_piston.umv.name=Electric Piston (UMV)
-gt.item.electric_piston.uxv.name=Electric Piston (UXV)
-gt.item.electric_piston.max.name=Electric Piston (MAX)
+gt.item.electric_piston.uiv.name=Pistão elétrico (UIV)
+gt.item.electric_piston.umv.name=Pistão elétrico (UMV)
+gt.item.electric_piston.uxv.name=Pistão elétrico (UXV)
+gt.item.electric_piston.max.name=Pistão Elétrico (MÁX)
 
 ## Electric Pumps
 gt.item.electric_pump.lv.name=Electric Pump (LV)
@@ -5713,24 +5713,24 @@ gt.item.material.naquadria_supersolid.name=Black Body Naquadria Supersolid
 gt.item.material.naquadria_supersolid.tooltip=Flows like a fluid and reflects nothing, perfect absorption and transfer
 
 ## Circuits
-gt.item.circuit.primitive.name=Vacuum Tube
-gt.item.circuit.primitive.tooltip=A very simple Circuit
+gt.item.circuit.primitive.name=Válvula eletrônica
+gt.item.circuit.primitive.tooltip=Um circuito bem simples
 gt.item.circuit.basic.name=Integrated Logic Circuit
 gt.item.circuit.basic.tooltip=A Basic Circuit
-gt.item.circuit.good.name=Good Electronic Circuit
-gt.item.circuit.good.tooltip=A Good Circuit
+gt.item.circuit.good.name=Bom circuito eletrônico
+gt.item.circuit.good.tooltip=Um bom circuito
 gt.item.circuit.advanced.name=Processor Assembly
 gt.item.circuit.advanced.tooltip=An Advanced Circuit
-gt.item.circuit.data.name=Workstation
-gt.item.circuit.data.tooltip=An Extreme Circuit
+gt.item.circuit.data.name=Estação de trabalho
+gt.item.circuit.data.tooltip=Um circuito extremo
 gt.item.circuit.elite.name=Mainframe
 gt.item.circuit.elite.tooltip=An Elite Circuit
-gt.item.circuit.master.name=Nano Mainframe
-gt.item.circuit.master.tooltip=A Master Circuit
+gt.item.circuit.master.name=Nano-mainframe
+gt.item.circuit.master.tooltip=Um Circuito Mestre
 
 ## Circuit boards
-gt.item.circuit_board.basic.name=Coated Circuit Board
-gt.item.circuit_board.basic.tooltip=A Basic Board
+gt.item.circuit_board.basic.name=Placa de circuito revestida
+gt.item.circuit_board.basic.tooltip=Um Padrão Básico
 gt.item.circuit_board.advanced.name=Epoxy Circuit Board
 gt.item.circuit_board.advanced.tooltip=An Advanced Board
 gt.item.circuit_board.elite.name=Multilayer Fiber-Reinforced Circuit Board
@@ -5738,7 +5738,7 @@ gt.item.circuit_board.elite.tooltip=An Elite Board
 gt.item.circuit_board.phenolic.name=Phenolic Circuit Board
 gt.item.circuit_board.phenolic.tooltip=A Good Board
 gt.item.circuit_board.fiberglass.name=Fiber-Reinforced Circuit Board
-gt.item.circuit_board.fiberglass.tooltip=An Extreme Board
+gt.item.circuit_board.fiberglass.tooltip=Uma Placa Extrema
 
 ## Circuit parts
 gt.item.circuit_part.crystal_chip_elite.name=Engraved Crystal Chip
@@ -5768,7 +5768,7 @@ gt.item.tool.data_stick.last_update=Last update at: %s
 gt.item.tool.cover_copy_paste.name=Cover Copy/Paste tool
 gt.item.tool.cover_copy_paste.tooltip=Set Cover Massively.
 gt.item.tool.debug_scanner.name=Debug Scanner
-gt.item.tool.debug_scanner.tooltip=Also an Infinite Energy Source
+gt.item.tool.debug_scanner.tooltip=Também uma fonte de energia infinita
 gt.item.tool.portable_scanner.name=Portable Scanner
 gt.item.tool.portable_scanner.tooltip=Tricorder
 gt.item.tool.sensor_kit.name=GregTech Sensor Kit
@@ -5845,7 +5845,7 @@ gt.item.cover.needs_maintenance.tooltip=Attach to Multiblock Controller. Emits R
 
 ## Wireless Energy Cover
 gt.item.wireless_energy_cover.name=%s Wireless Energy Cover
-gt.item.wireless_energy_cover.tooltip=Stores energy globally in a network, up to 2^(2^31) EU.\nDoes not connect to wires. This cover withdraws EU from the network.\nIgnores voltage limitations (no explosions).\n%s\n%s
+gt.item.wireless_energy_cover.tooltip=Armazena energia globalmente em uma rede, até 2^(2^31) EU.\nNão se conecta a fios. Este componente retira EU da rede.\nIgnora limitações de voltagem (sem explosões).\n%s\n%s
 gt.item.wireless_energy_cover_debug.name=Debug Wireless Energy Cover
 gt.item.wireless_energy_cover_debug.tooltip=Infinite Power. Ignores Voltage Limitations.
 
@@ -6442,7 +6442,7 @@ gt.Power_Goggles.tooltip=For when you need to look at power storage 24/7
 
 ## Circuit Boards
 gt.item.circuit_board.wetware.name=Wetware Lifesupport Circuit Board
-gt.item.circuit_board.wetware.tooltip=The Board that keeps life
+gt.item.circuit_board.wetware.tooltip=O conselho que preserva a vida
 gt.item.circuit_board.plastic.name=Plastic Circuit Board
 gt.item.circuit_board.plastic.tooltip=A Good Board
 gt.item.circuit_board.bio.name=Bio Circuit Board
@@ -6562,8 +6562,8 @@ gt.item.circuit.chip.nanocpu.name=Nanocomponent Central Processing Unit
 gt.item.circuit.chip.nanocpu.tooltip=Power Circuit
 gt.item.circuit.chip.quantumcpu.name=QBit Processing Unit
 gt.item.circuit.chip.quantumcpu.tooltip=Quantum CPU
-gt.item.circuit.chip.uhpic.name=Ultra High Power IC
-gt.item.circuit.chip.uhpic.tooltip=Ultra High Power Circuit
+gt.item.circuit.chip.uhpic.name=CI de ultra-alta potência
+gt.item.circuit.chip.uhpic.tooltip=Circuito de Potência Ultraelevada
 gt.item.circuit.chip.simple_soc.name=Simple SoC
 gt.item.circuit.chip.simple_soc.tooltip=Simple System on a Chip
 gt.item.circuit.chip.ulpic.name=Ultra Low Power IC
@@ -6616,20 +6616,20 @@ gt.item.circuit.basic_electronic.name=Basic Electronic Circuit
 gt.item.circuit.basic_electronic.tooltip=A Basic Circuit
 
 ## NAND Chip
-gt.item.nand_chip.name=NAND Chip
-gt.item.nand_chip.tooltip=A very simple Circuit
+gt.item.nand_chip.name=Chip NAND
+gt.item.nand_chip.tooltip=Um circuito bem simples
 
 ## Microprocessor
 gt.item.circuit.microprocessor.name=Microprocessor
 gt.item.circuit.microprocessor.tooltip=A Basic Circuit
 
 ## Integrated Processor
-gt.item.circuit.integrated_processor.name=Integrated Processor
-gt.item.circuit.integrated_processor.tooltip=A Good Circuit
+gt.item.circuit.integrated_processor.name=Processador integrado
+gt.item.circuit.integrated_processor.tooltip=Um bom circuito
 
 ## Good Integrated Circuit
 gt.item.circuit.good_integrated.name=Good Integrated Circuit
-gt.item.circuit.good_integrated.tooltip=A Good Circuit
+gt.item.circuit.good_integrated.tooltip=Um bom circuito
 
 ## Advanced Integrated Circuit
 gt.item.circuit.advanced_integrated.name=Advanced Integrated Circuit
@@ -6638,18 +6638,18 @@ gt.item.circuit.advanced_integrated.tooltip=An Advanced Circuit
 ## Nano Circuits
 gt.item.circuit.nano_processor.name=Nano Processor
 gt.item.circuit.nano_processor.tooltip=An Advanced Circuit
-gt.item.circuit.nano_assembly.name=Nano Assembly
-gt.item.circuit.nano_assembly.tooltip=An Extreme Circuit
+gt.item.circuit.nano_assembly.name=Nano-montagem
+gt.item.circuit.nano_assembly.tooltip=Um circuito extremo
 gt.item.circuit.nano_supercomputer.name=Nano Supercomputer
 gt.item.circuit.nano_supercomputer.tooltip=An Elite Circuit
 
 ## Quantum Circuits
-gt.item.circuit.quantum_processor.name=Quantum Processor
-gt.item.circuit.quantum_processor.tooltip=An Extreme Circuit
+gt.item.circuit.quantum_processor.name=Processador Quântico
+gt.item.circuit.quantum_processor.tooltip=Um circuito extremo
 gt.item.circuit.quantum_assembly.name=Quantum Assembly
 gt.item.circuit.quantum_assembly.tooltip=An Elite Circuit
-gt.item.circuit.quantum_supercomputer.name=Quantum Supercomputer
-gt.item.circuit.quantum_supercomputer.tooltip=A Master Circuit
+gt.item.circuit.quantum_supercomputer.name=Supercomputador quântico
+gt.item.circuit.quantum_supercomputer.tooltip=Um Circuito Mestre
 gt.item.circuit.quantum_mainframe.name=Quantum Mainframe
 gt.item.circuit.quantum_mainframe.tooltip=An Ultimate Circuit
 
@@ -6657,7 +6657,7 @@ gt.item.circuit.quantum_mainframe.tooltip=An Ultimate Circuit
 gt.item.circuit.crystal_processor.name=Crystal Processor
 gt.item.circuit.crystal_processor.tooltip=An Elite Circuit
 gt.item.circuit.crystal_assembly.name=Crystal Assembly
-gt.item.circuit.crystal_assembly.tooltip=A Master Circuit
+gt.item.circuit.crystal_assembly.tooltip=Um Circuito Mestre
 gt.item.circuit.crystal_supercomputer.name=Crystal Supercomputer
 gt.item.circuit.crystal_supercomputer.tooltip=An Ultimate Circuit
 gt.item.circuit.crystal_mainframe.name=Crystal Mainframe
@@ -6665,7 +6665,7 @@ gt.item.circuit.crystal_mainframe.tooltip=A Super Circuit
 
 ## Wetware Circuits
 gt.item.circuit.wetware_processor.name=Wetware Processor
-gt.item.circuit.wetware_processor.tooltip=A Master Circuit
+gt.item.circuit.wetware_processor.tooltip=Um Circuito Mestre
 gt.item.circuit.wetware_assembly.name=Wetware Assembly
 gt.item.circuit.wetware_assembly.tooltip=An Ultimate Circuit
 gt.item.circuit.wetware_supercomputer.name=Wetware Supercomputer
@@ -6687,15 +6687,15 @@ gt.item.circuit.bioware_mainframe.tooltip=A Bio Circuit
 gt.item.circuit_board.coated_basic.name=Circuit Board
 gt.item.circuit_board.coated_basic.tooltip=A basic Circuit Board
 gt.item.circuit_board.phenolic_good.name=Good Circuit Board
-gt.item.circuit_board.phenolic_good.tooltip=A good Circuit Board
+gt.item.circuit_board.phenolic_good.tooltip=Uma boa placa de circuito
 gt.item.circuit_board.epoxy_advanced.name=Advanced Circuit Board
 gt.item.circuit_board.epoxy_advanced.tooltip=An advanced Circuit Board
-gt.item.circuit_board.fiberglass_advanced.name=More Advanced Circuit Board
-gt.item.circuit_board.fiberglass_advanced.tooltip=A more advanced Circuit Board
+gt.item.circuit_board.fiberglass_advanced.name=Placa de circuito mais avançada
+gt.item.circuit_board.fiberglass_advanced.tooltip=Uma placa de circuito mais avançada
 gt.item.circuit_board.multifiberglass_elite.name=Elite Circuit Board
 gt.item.circuit_board.multifiberglass_elite.tooltip=An elite Circuit Board
-gt.item.circuit_board.wetware_extreme.name=Extreme Wetware Lifesupport Circuit Board
-gt.item.circuit_board.wetware_extreme.tooltip=The Board that keeps life
+gt.item.circuit_board.wetware_extreme.name=Placa de circuito de suporte à vida do tipo "wetware" extremo
+gt.item.circuit_board.wetware_extreme.tooltip=O conselho que preserva a vida
 gt.item.circuit_board.plastic_advanced.name=Better Circuit Board
 gt.item.circuit_board.plastic_advanced.tooltip=A better Circuit Board
 gt.item.circuit_board.bio_ultra.name=Ultra Bio Mutated Circuit Board
@@ -6751,7 +6751,7 @@ gt.item.circuit.transcendent_mainframe.tooltip=A circuit operating outside of kn
 
 ## Tube Wires
 gt.item.tube_wires.name=Tube Wires
-gt.item.tube_wires.tooltip=For the Vacuum Tubes
+gt.item.tube_wires.tooltip=Para as válvulas eletrônicas
 
 ## Solar Panels (high tiers)
 gt.item.cover.solar_panel.uhv.name=Solar Panel (UHV)
@@ -6966,16 +6966,16 @@ gt.item.manafly.tooltip=If you sift this, you're a monster
 # NEI Display
 GT5U.nei.display.steam_variant.bronze=Bronze
 GT5U.nei.display.steam_variant.steel=Aço
-GT5U.nei.display.duration.seconds=Time: %s seconds
-GT5U.nei.display.duration.ticks=Time: %s ticks
+GT5U.nei.display.duration.seconds=Tempo: %s segundos
+GT5U.nei.display.duration.ticks=Tempo: %s ticks
 GT5U.nei.display.discount.energy=Energy discount: %s%%
 GT5U.nei.display.total=Total: %s EU
-GT5U.nei.display.total.steam=Total: %s L of Steam
+GT5U.nei.display.total.steam=Total: %s L de vapor
 GT5U.nei.display.usage=Usage: %s EU/t %s
 GT5U.nei.display.usage.original=Original usage: %s EU/t %s
 GT5U.nei.display.usage.steam=Usage: %s L/s of Steam
 GT5U.nei.display.voltage=Voltage: %s EU/t %s
-GT5U.nei.display.amperage=Amperage: %s A
+GT5U.nei.display.amperage=Amperagem: %s A
 GT5U.nei.display.overclock=(OC)
 GT5U.nei.display.average=Average: %s EU/t %s
 GT5U.nei.display.windmill=Windmill
@@ -7024,7 +7024,7 @@ GT5U.waila.energy.produce_with_amperage=Currently generates: §a%s§r EU/t (%sA 
 GT5U.waila.stocking_bus.auto_pull.enabled=Auto-Pull from ME: Enabled
 GT5U.waila.stocking_bus.auto_pull.disabled=Auto-Pull from ME: Disabled
 GT5U.waila.stocking_bus.min_stack_size=Minimum Stack Size: %s
-GT5U.waila.stocking_hatch.min_amount=Minimum Amount: %s
+GT5U.waila.stocking_hatch.min_amount=Quantidade mínima: %s
 GT5U.waila.drone_downlink.noConnection=Not connected
 GT5U.waila.drone_downlink.connection=Connected to centre: x:%s y:%s z:%s
 GT5U.waila.drone_downlink.nearestCentre=Nearest centre: x:%s y:%s z:%s
@@ -7129,7 +7129,7 @@ GT5U.waila.digital_chest.empty=Chest Empty
 GT5U.waila.digital_tank.empty=Tank Empty
 GT5U.waila.mebf.parallel=Current Parallel Modifier: §6%s
 GT5U.waila.mebf.pyrotheum=Current Pyrotheum Drain: §c%s§r/s
-GT5U.waila.boiler.temperature=§aTemperature: §6%s
+GT5U.waila.boiler.temperature=§aTemperatura: §6%s
 GT5U.waila.boiler.fuel_empty=§cFuel empty
 GT5U.waila.boiler.steam_producing=§aSteam Production: §6%s§rL/s
 GT5U.waila.monster_repellent.working_range=Range: §a%s§r blocks
@@ -7182,7 +7182,7 @@ achievement.macerator.desc=Craft a Steam Macerator
 achievement.extract=Extract
 achievement.extract.desc=Craft a Steam Extractor
 achievement.smallparts=Tubes
-achievement.smallparts.desc=Craft a Vacuum Tube
+achievement.smallparts.desc=Construa uma Válvula eletrônica
 achievement.gtbasiccircuit=Basic Circuit
 achievement.gtbasiccircuit.desc=Craft an Electronic Circuit
 achievement.bettercircuits=Better Circuits
@@ -7197,7 +7197,7 @@ achievement.gtlogiccircuit=Circuito de Lógica Integrado
 achievement.gtlogiccircuit.desc=Produza um Circuito de Lógica Integrado
 achievement.gtcleanroom=Cleanroom
 achievement.gtcleanroom.desc=Craft a Cleanroom Controller
-achievement.gtquantumprocessor=Quantum Processor
+achievement.gtquantumprocessor=Processador Quântico
 achievement.gtquantumprocessor.desc=Get Quantum Processors
 achievement.energyflow=Nanoprocessor
 achievement.energyflow.desc=Get Nanoprocessors
@@ -7488,7 +7488,7 @@ achievement.item.NanoCircuit=Nano Circuit
 achievement.item.NanoCircuit.desc=Pick up this item to see the recipe in NEI
 achievement.item.PikoCircuit=Pico Circuit
 achievement.item.PikoCircuit.desc=Pick up this item to see the recipe in NEI
-achievement.item.QuantumCircuit=Quantum Circuit
+achievement.item.QuantumCircuit=Circuito quântico
 achievement.item.QuantumCircuit.desc=Pick up this item to see the recipe in NEI
 achievement.item.relocator=Relocator
 achievement.item.relocator.desc=Pick up this item to see the recipe in NEI
@@ -7735,13 +7735,13 @@ achievement.gt.metaitem.01.32737.desc=Pick up this item to see the recipe in NEI
 achievement.gt.metaitem.01.32599=Lapotronic Energy Orb Cluster
 achievement.gt.metaitem.01.32599.desc=Pick up this item to see the recipe in NEI
 
-achievement.ic2.itemArmorQuantumHelmet=Quantum Helmet
+achievement.ic2.itemArmorQuantumHelmet=Capacete Quântico
 achievement.ic2.itemArmorQuantumHelmet.desc=Pick up this item to see the recipe in NEI
-achievement.ic2.itemArmorQuantumChestplate=Quantum Chestplate
+achievement.ic2.itemArmorQuantumChestplate=Peitoral Quântico
 achievement.ic2.itemArmorQuantumChestplate.desc=Pick up this item to see the recipe in NEI
-achievement.ic2.itemArmorQuantumLegs=Quantum Leggings
+achievement.ic2.itemArmorQuantumLegs= Calças Quântico
 achievement.ic2.itemArmorQuantumLegs.desc=Pick up this item to see the recipe in NEI
-achievement.ic2.itemArmorQuantumBoots=Quantum Boots
+achievement.ic2.itemArmorQuantumBoots=Botas Quânticas
 achievement.ic2.itemArmorQuantumBoots.desc=Pick up this item to see the recipe in NEI
 
 achievement.item.graviChestPlate=Gravi Chestplate
@@ -7840,7 +7840,7 @@ for.bees.species.naga=Naga
 for.bees.species.lich=Lich
 for.bees.species.hydra=Hydra
 for.bees.species.urghast=Ur Ghast
-for.bees.species.snowqueen=Snow Queen
+for.bees.species.snowqueen=Rainha da Neve
 for.bees.species.space=Space
 for.bees.species.meteoriciron=Meteoric Iron
 for.bees.species.desh=Desh
@@ -7855,8 +7855,8 @@ for.bees.species.blackplutonium=Black Plutonium
 for.bees.species.trinium=Trinium
 for.bees.species.mercury=Mercury
 for.bees.species.venus=Venus
-for.bees.species.moon=Moon
-for.bees.species.mars=Mars
+for.bees.species.moon=Lua
+for.bees.species.mars=Marte
 for.bees.species.phobos=Phobos
 for.bees.species.deimos=Deimos
 for.bees.species.ceres=Ceres
@@ -8197,8 +8197,8 @@ fluid.fuelgc=fuelgc
 # Space projects
 gt.solar.system.overworld=Overworld
 gt.solar.system.sol=Sol
-gt.solar.system.moon=Moon
-gt.solar.system.mars=Mars
+gt.solar.system.moon=Lua
+gt.solar.system.mars=Marte
 gt.solar.system.deimos=Deimos
 gt.solar.system.phoebe=Phoebe
 gt.solar.system.miranda=Miranda
@@ -8275,7 +8275,7 @@ gt.cover.wirelessdetector.redstone.1=§8Wireless signal & direct Redstone
 gt.time.tick.singular=tick
 gt.time.tick.plural=ticks
 gt.time.second.singular=second
-gt.time.second.plural=seconds
+gt.time.second.plural=segundos
 
 #Armor keybinds
 key.gt.toggle_night_vision=Toggle Night Vision
@@ -8389,7 +8389,7 @@ GTPP.multiblock.duration=Duration
 GTPP.multiblock.multimachine.metal=Metal Mode. Does compressor (circuit 20), lathe (circuit 21) and electromagnetic polarizer (circuit 22).
 GTPP.multiblock.multimachine.fluid=Fluid Mode. Does fermenter (circuit 20), fluid extractor (circuit 21) and extractor (circuit 22).
 GTPP.multiblock.multimachine.misc=Misc. Mode. Does precision laser engraver (circuit 20), autoclave (circuit 21) and fluid solidifier (circuit 22).
-GTPP.multiblock.ap.tier=Tier: %s
+GTPP.multiblock.ap.tier=Nível: %s
 
 GTPP.waila.steam.use=Currently uses: §e%s§r L/s Steam
 
@@ -8451,7 +8451,7 @@ GTPP.info.hidden=Oculto
 
 # Some Time Words
 GTPP.time.ticks=Ticks
-GTPP.time.seconds=Seconds
+GTPP.time.seconds=Segundos
 GTPP.time.minutes=Minutos
 GTPP.time.hours=Hours
 GTPP.time.days=Days
@@ -8512,8 +8512,8 @@ GT5U.tooltip.structure.lens_housing=Lens Housing
 GT5U.tooltip.structure.lens_indicator=Lens Indicator
 
 GT5U.tooltip.fluid.registry=Registry: %s
-GT5U.tooltip.fluid.amount=Amount: %s
-GT5U.tooltip.fluid.temperature=Temperature: %s K
+GT5U.tooltip.fluid.amount=Quantidade: %s
+GT5U.tooltip.fluid.temperature=Temperatura: %s K
 GT5U.tooltip.fluid.stat=State: %s
 GT5U.tooltip.fluid.stat.gas=Gas
 GT5U.tooltip.fluid.stat.liquid=Liquid
@@ -8522,7 +8522,7 @@ GT5U.tooltip.comb.ban_forestry=Forestry can't process it
 GT5U.tooltip.mega_apiary.only_producer=Will only be produced in mega Apiary
 
 GT5U.tooltip.electric.tier=Tier: %d
-GT5U.tooltip.electric.tier.s=Tier: %s
+GT5U.tooltip.electric.tier.s=Nível: %s
 
 GT5U.tooltip.typefilter.set_to=Filter set to %s
 GT5U.tooltip.typefilter.ore_prefix=Prefixo de minério: %s
@@ -8584,7 +8584,7 @@ GT5U.scanner.error_leaves_info=An exception was thrown while fetching this leave
 GT5U.scanner.base_info_1=Position X: %s Y: %s Z: %s
 GT5U.scanner.base_info_2=Name: %s Metadata: %s
 GT5U.scanner.base_info_meta_id=Meta ID: %s
-GT5U.scanner.base_info_3=Hardness: %s Blast Resistance: %s
+GT5U.scanner.base_info_3=Dureza: %s Resistência a explosões: %s
 GT5U.scanner.base_info_4=Is valid Beacon Pyramid Material
 GT5U.scanner.fluid_handler_info_1=Tank %s: %sL / %sL %s
 GT5U.scanner.reactor_info_1=Heat: %s / %s Heating Modifier: %s
@@ -8859,7 +8859,7 @@ GT5U.infodata.purification_unit_degasser.bit.ok=OK
 GT5U.infodata.purification_unit_degasser.bit.not_ok=NOT OK
 GT5U.infodata.purification_unit_flocculation.consumed=%s consumed this cycle: %sL
 GT5U.infodata.purification_unit_ph_adjustment.ph=Current pH Value: %s pH
-GT5U.infodata.purification_unit_plasma_heater.temperature=Current temperature: %sK
+GT5U.infodata.purification_unit_plasma_heater.temperature=Temperatura atual: %sK
 GT5U.infodata.purification_unit_plasma_heater.heating_cycles=Heating cycles completed this run: %s
 GT5U.infodata.purification_unit_uv_treatment.lens_swaps=Lens swaps performed this run:
 GT5U.infodata.purification_unit_uv_treatment.lens_requested=Current lens requested: %s
@@ -8955,7 +8955,7 @@ achievement.dust.eglin=Eglin Steel!
 achievement.dust.eglin.desc=Progress, albeit slow...
 achievement.dust.staballoy=Staballoy!
 achievement.dust.staballoy.desc=Now we're talking...
-achievement.dust.quantum=Quantum!
+achievement.dust.quantum=Quântico!
 achievement.dust.quantum.desc=Raw Matter.
 achievement.dust.hypogen=Hypogen!
 achievement.dust.hypogen.desc=What even is this material?
@@ -9021,7 +9021,7 @@ achievement.gt.blockmachines.industrialalloysmelter.controller.tier.mega=Fast Pi
 
 # 2023-4-8
 tooltip.flotationCell.lockedTo=Locked to:
-tooltip.large_macerator.tier=Tier: §6%s
+tooltip.large_macerator.tier=Nível: §6%s
 tooltip.large_distill_tower.upgraded=§6Upgraded
 
 # 2023-7-12
@@ -9561,7 +9561,7 @@ achievement.gt.metaitem.01.32031=Conveyor Module (UXV)
 achievement.gt.metaitem.01.32031.desc=Pick up this item to see the recipe in NEI
 achievement.gt.metaitem.01.32035=Robot Arm (UXV)
 achievement.gt.metaitem.01.32035.desc=Pick up this item to see the recipe in NEI
-achievement.gt.metaitem.01.32023=Electric Piston (UXV)
+achievement.gt.metaitem.01.32023=Pistão elétrico (UXV)
 achievement.gt.metaitem.01.32023.desc=Pick up this item to see the recipe in NEI
 achievement.gt.metaitem.01.32039=Emitter (UXV)
 achievement.gt.metaitem.01.32039.desc=Pick up this item to see the recipe in NEI
@@ -9848,7 +9848,7 @@ gt.blockcasingsNH.3.name=Advanced Air Filter Turbine Casing
 gt.blockcasingsNH.4.name=Advanced Air Filter Vent Casing
 gt.blockcasingsNH.5.name=Super Air Filter Turbine Casing
 gt.blockcasingsNH.6.name=Super Air Filter Vent Casing
-gt.blockcasingsNH.10.name=UEV Machine Casing
+gt.blockcasingsNH.10.name=Invólucro da máquina UEV
 gt.blockcasingsNH.11.name=UIV Machine Casing
 gt.blockcasingsNH.12.name=UMV Machine Casing
 gt.blockcasingsNH.13.name=UXV Machine Casing
@@ -10133,7 +10133,7 @@ gt.Volumetric_Flask_Infinite.name=Klein Bottle
 gt.fakecircuitcomponent.name=Fake Circuit Component Item
 
 # ItemIntegratedCircuit
-gt.integrated_circuit.name=Programmed Circuit
+gt.integrated_circuit.name=Circuito Programado
 gt.integrated_circuit.configured.name=%1$s %2$s
 gt.integrated_circuit.configuration=%1$s %2$s
 
@@ -10739,8 +10739,8 @@ GT5U.gui.transformer.step_up=Step Up, In: %1$sV %2$sA, Out: %3$sV %4$sA
 
 # Recipe requirements in NEI
 GT5U.nei.needs_low_gravity=Needs Low Gravity
-GT5U.nei.needs_cleanroom=Needs Cleanroom
-GT5U.nei.needs_cleanroom_low_gravity=Needs Cleanroom & LowGrav
+GT5U.nei.needs_cleanroom=Requer sala limpa
+GT5U.nei.needs_cleanroom_low_gravity=Necessita de sala limpa e sistema de baixa gravidade.
 GT5U.nei.scan_for_assembly_line=Scan for Assembly Line
 GT5U.nei.deprecated_recipe=Deprecated Recipe
 GT5U.nei.compression.hip_unit=Requires HIP Unit
@@ -10763,7 +10763,7 @@ Material.dimensionallyshiftedsuperfluid.flavorText=Hyperbolic elbow grease
 Material.dimensionallytranscendentresidue.flavorText=Sticky
 Material.eternity.flavorText=無極
 Material.hexanite.flavorText=Insanity and willpower, given form
-Material.ichorium.flavorText=Fabric of planar coalescence
+Material.ichorium.flavorText=Tecido de coalescência planar
 Material.infinity.flavorText=The fury of the universe in the palm of your hand
 Material.magmatter.flavorText=Magnetic monopole matter
 Material.magnetohydrodynamicallyconstrainedstarmatter.flavorText=Stabilised core of a dead star

@@ -1,45 +1,45 @@
-detrav.scanner.mode.0=지정된 모드 : 광석
-detrav.scanner.mode.1=지정된 모드 : 광석과 작은 광석
-detrav.scanner.mode.2=지정된 모드 : 지하유체
-detrav.scanner.mode.3=지정된 모드 : 오염
-detrav.scanner.mode.error=지정된 모드 : 에러
+detrav.scanner.mode.0=지정된 모드: 광석
+detrav.scanner.mode.1=지정된 모드: 광석과 작은 광석
+detrav.scanner.mode.2=지정된 모드: 지하 유체
+detrav.scanner.mode.3=지정된 모드: 오염
+detrav.scanner.mode.error=지정된 모드: 오류
 
-detrav.scanner.distance.texts.0= §nnext to you,§r
-detrav.scanner.distance.texts.1= §nclose to you,§r
-detrav.scanner.distance.texts.2= §nat medium range,§r
-detrav.scanner.distance.texts.3= §nat long range,§r
-detrav.scanner.distance.texts.4= §nfar away,§r
+detrav.scanner.distance.texts.0=§n바로 옆,§r
+detrav.scanner.distance.texts.1=§n바로 근처,§r
+detrav.scanner.distance.texts.2=§n중거리에서,§r
+detrav.scanner.distance.texts.3=§n장거리에서,§r
+detrav.scanner.distance.texts.4=§n멀리 떨어짐,§r
 
-detrav.scanner.small_ore.keyword=Small
+detrav.scanner.small_ore.keyword=소량의
 
-detrav.scanner.found.texts.0=Found nothing of interest
-detrav.scanner.found.texts.1= §8traces§r.
-detrav.scanner.found.texts.2= §7small sample§r.
-detrav.scanner.found.texts.3= §2medium sample§r.
-detrav.scanner.found.texts.4= §elarge sample§r.
-detrav.scanner.found.texts.5= §dvery large sample§r.
+detrav.scanner.found.texts.0=관심 가질 만한 것을 찾지 못했습니다.
+detrav.scanner.found.texts.1=§8흔적§r.
+detrav.scanner.found.texts.2=§7작은 샘플§r.
+detrav.scanner.found.texts.3=§2중간 샘플§r.
+detrav.scanner.found.texts.4=§e대형 샘플§r.
+detrav.scanner.found.texts.5=§d매우 큰 샘플§r.
 detrav.scanner.found.texts.6=Found 
 
 # Don't translate "%badluck"
-detrav.scanner.success=All chunks scanned successfully!
-detrav.scanner.fail=Failed on %badluck chunks. Better luck next time!
+detrav.scanner.success=모든 청크를 성공적으로 스캔했습니다!
+detrav.scanner.fail=%badluck개의 청크에서 실패했습니다. 다음에는 행운이 있기를 바랍니다!
 
-detrav.scanner.prospecting=Prospecting at
+detrav.scanner.prospecting=탐사 위치
 
 tooltip.detrav.scanner.durability=내구도:
-tooltip.detrav.scanner.range=Chunks:
-tooltip.detrav.scanner.usage.0=Right click on rock for prospecting current chunk!
-tooltip.detrav.scanner.usage.1=Right click on bedrock for prospecting fluids!
-tooltip.detrav.scanner.usage.2=Right click on air for scanning!
-tooltip.detrav.scanner.usage.3=Shift + Right click on air to switch modes!
-tooltip.detrav.scanner.usage.4=Double click any entry to invert the background color!
-tooltip.detrav.scanner.success.chance=Chance of a successful scan:
-tooltip.detrav.scanner.distance.0=next to you (0 chunks away), close to you (1-2)
-tooltip.detrav.scanner.distance.1=at medium range (3-5), at long range (6-8), far away (9+)
+tooltip.detrav.scanner.range=청크:
+tooltip.detrav.scanner.usage.0=현재 청크를 탐사하려면 암석을 우클릭하십시오!
+tooltip.detrav.scanner.usage.1=유체를 탐사하려면 기반암을 우클릭하십시오!
+tooltip.detrav.scanner.usage.2=스캔하려면 공중에 우클릭하십시오!
+tooltip.detrav.scanner.usage.3=공중에 Shift + 우클릭하여 모드를 전환하십시오!
+tooltip.detrav.scanner.usage.4=아무 항목이나 두 번 클릭하여 배경색을 반전시키십시오!
+tooltip.detrav.scanner.success.chance=스캔 성공 확률:
+tooltip.detrav.scanner.distance.0=바로 옆 (0청크 거리), 근처 (1-2)
+tooltip.detrav.scanner.distance.1=중거리 (3-5), 장거리 (6-8), 아주 먼 거리(9+)
 
-gui.detrav.scanner.pollution=Pollution
-gui.detrav.scanner.unknown_fluid=Unknown Fluid name!
+gui.detrav.scanner.pollution=오염
+gui.detrav.scanner.unknown_fluid=알 수 없는 유체 이름입니다!
 
-gui.detrav.scanner.tooltip.fluid_name=Fluid Name: 
-gui.detrav.scanner.tooltip.fluid_amount=Fluid Amount: 
-gui.detrav.scanner.tooltip.no_fluid=Empty
+gui.detrav.scanner.tooltip.fluid_name=유체 이름:
+gui.detrav.scanner.tooltip.fluid_amount=유체 양:
+gui.detrav.scanner.tooltip.no_fluid=비어 있음
