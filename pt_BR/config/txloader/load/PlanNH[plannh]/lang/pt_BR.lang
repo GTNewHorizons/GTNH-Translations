@@ -163,6 +163,8 @@ plannh.resources.unit.aura=aura
 plannh.properties.thaumcraft.essentia_units=Essentia Units
 plannh.properties.thaumcraft.stored_vis_units=Stored Vis Units
 plannh.gui.node.port.inactive=Not required with these settings
+plannh.gui.arrow.remove=Click to remove this arrow
+plannh.gui.arrow.shared=%s arrows share this line. Click a branch to remove one of them.
 plannh.gui.node.port.base_amount=Base Amount
 plannh.gui.node.port.per_operation=Per Operation
 ## Properties - General
@@ -321,7 +323,7 @@ plannh.gui.group.load=Combined load
 plannh.gui.group.load.unbalanced=No solved load yet
 
 ## GUI - Balancer
-plannh.gui.balancer_mode=Mode: %s
+plannh.gui.balancer_mode=Modo: %s
 plannh.gui.balancer_mode.none=Normal
 plannh.gui.balancer_mode.input=Fixed Machines (input)
 plannh.gui.balancer_mode.output=Fixed Machines (output)
@@ -383,13 +385,14 @@ plannh.solver.boundary_nothing=nothing crosses the boundary
 nei.options.plannh=PlanNH
 nei.options.plannh.appearance=Appearance
 nei.options.plannh.appearance.item_columns=Item Columns
-nei.options.plannh.appearance.item_columns.tip=NEI item-panel columns.\nMin: 6
+nei.options.plannh.appearance.item_columns.tip=NEI item-panel columns.\n§7Min: §e6
 nei.options.plannh.appearance.blur_strength=Blur Strength
-nei.options.plannh.appearance.blur_strength.tip=Background blur.\nRange: 0-255 (0 = off)
+nei.options.plannh.appearance.blur_strength.tip=Background blur.\n§7Range: §e0§7-§e255§7 (§e0§7 = off)
 nei.options.keys.plannh=PlanNH
 nei.options.keys.plannh.undo=Undo (Ctrl + key)
 nei.options.keys.plannh.redo=Redo (Ctrl + Shift + key)
 nei.options.keys.plannh.redo_alt=Redo alternate (Ctrl + key)
+nei.options.keys.plannh.covered_arrows=Show the arrows under the nodes
 nei.options.plannh.appearance.show_grid=Show Grid
 nei.options.plannh.appearance.show_grid.0=Off
 nei.options.plannh.appearance.show_grid.1=On
@@ -400,19 +403,42 @@ nei.options.plannh.solver=Solver
 nei.options.plannh.solver.free_ingredients=Free Ingredients
 nei.options.plannh.solver.free_ingredients.tip=Skip missing-wire warnings for these ingredients.\nNames ignore case. Separate with semicolons.
 nei.options.plannh.solver.effort_percent=Solver Effort (%%)
-nei.options.plannh.solver.effort_percent.tip=Solver time budget. Higher takes longer.\nRange: 25-200%% (100%% = default)
+nei.options.plannh.solver.effort_percent.tip=Solver time budget. Higher takes longer.\n§7Range: §e25§7-§e200%%§7 (§e100%%§7 = default)
 nei.options.plannh.layout=Auto-Layout
 nei.options.plannh.layout.node_spacing=Node Spacing
-nei.options.plannh.layout.node_spacing.tip=Gap between machines in a column.\nRange: 10-80
+nei.options.plannh.layout.node_spacing.tip=Gap between machines in a column.\n§7Range: §e10§7-§e80
 nei.options.plannh.layout.layer_spacing=Layer Spacing
-nei.options.plannh.layout.layer_spacing.tip=Column gap. Raised if arrows need more room.\nRange: 40-200
+nei.options.plannh.layout.layer_spacing.tip=Column gap. Raised if arrows need more room.\n§7Range: §e40§7-§e200
 nei.options.plannh.layout.thoroughness=Thoroughness
-nei.options.plannh.layout.thoroughness.tip=Untangling effort. Higher takes longer.\nRange: 1-30
-nei.options.plannh.debug=Debug
-nei.options.plannh.debug.route_dump=Log Arrow Routing
-nei.options.plannh.debug.route_dump.true=On
-nei.options.plannh.debug.route_dump.false=Desligado
-nei.options.plannh.debug.route_dump.tip=Log routing inputs for replay.
+nei.options.plannh.layout.thoroughness.tip=Untangling effort. Higher takes longer.\n§7Range: §e1§7-§e30
+nei.options.plannh.arrows=Arrows
+nei.options.plannh.arrows.width=Arrow Thickness
+nei.options.plannh.arrows.width.tip=How thick an arrow is, border included.\n§7Range: §e2§7-§e8
+nei.options.plannh.arrows.outline=Arrow Border
+nei.options.plannh.arrows.outline.tip=Thickness of the dark border on each side of an arrow.\n0 turns the border off.\n§7Range: §e0§7-§e2
+nei.options.plannh.arrows.corner_radius=Bend Roundness
+nei.options.plannh.arrows.corner_radius.tip=How round the bends of an arrow are.\n0 makes square bends.\n§7Range: §e0§7-§e12
+nei.options.plannh.arrows.head_length=Arrowhead Length
+nei.options.plannh.arrows.head_length.tip=How long the tip at the end of an arrow is.\n§7Range: §e3§7-§e16
+nei.options.plannh.arrows.head_width=Arrowhead Width
+nei.options.plannh.arrows.head_width.tip=How wide the tip at the end of an arrow is.\n§7Range: §e4§7-§e20
+nei.options.plannh.arrows.junction_radius=Split Dot Size
+nei.options.plannh.arrows.junction_radius.tip=Size of the dot where one arrow splits into several.\n§7Range: §e2§7-§e8
+nei.options.plannh.arrows.covered_opacity=Hidden Arrow Opacity (%%)
+nei.options.plannh.arrows.covered_opacity.tip=How visible the parts of an arrow under a machine are,\nwhen the hidden arrows are shown or an arrow is hovered.\n§7Range: §e10§7-§e100%%
+nei.options.plannh.arrows.clearance=Distance From Machines
+nei.options.plannh.arrows.clearance.tip=Space an arrow keeps from the machines it passes.\nBetween machines closer than this, arrows pass closer.\n§7Range: §e4§7-§e24
+nei.options.plannh.arrows.stub_length=Straight Start and End
+nei.options.plannh.arrows.stub_length.tip=How far an arrow runs straight out of an output,\nand straight into an input, before it turns.\n§7Range: §e4§7-§e40
+nei.options.plannh.arrows.lane_spacing=Distance Between Arrows
+nei.options.plannh.arrows.lane_spacing.tip=Space between arrows that run side by side.\n§7Range: §e2§7-§e16
+nei.options.plannh.arrows.route_budget=Rerouting Speed
+nei.options.plannh.arrows.route_budget.tip=Time each frame spends rerouting arrows after a change.\nThe other arrows are rerouted in the background,\nand show up a few frames later.\nHigher redraws arrows sooner, lower keeps the frame rate up.\n§7From §e1 ms§7 to §e8 ms§7 per frame (§eMedium§7 = default)
+nei.options.plannh.arrows.route_budget.0=Lowest
+nei.options.plannh.arrows.route_budget.1=Low
+nei.options.plannh.arrows.route_budget.2=Medium
+nei.options.plannh.arrows.route_budget.3=High
+nei.options.plannh.arrows.route_budget.4=Highest
 
 ## Summary panel
 plannh.summary.title.summary=Summary
@@ -510,6 +536,7 @@ plannh.gui.toolbar.alternate=Alternate: %s
 
 plannh.gui.toolbar.layout.title=Auto-layout
 plannh.gui.toolbar.snap.title=Snap to grid
+plannh.gui.toolbar.covered.title=Show the arrows under the nodes
 
 plannh.gui.toolbar.balance.title=Balance mode
 plannh.gui.toolbar.balance.cycle=Left-click: next / Right-click: previous

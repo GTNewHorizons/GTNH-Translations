@@ -6,8 +6,8 @@ tile.ae2stuff.Wireless.colorTip=Can be colored
 tile.ae2stuff.WirelessHub.name=Hub Sem Fio
 
 gui.ae2stuff.Encoder.title=Pattern Encoder
-gui.ae2stuff.Grower.title=Crystal Growth Chamber
-gui.ae2stuff.Inscriber.title=Advanced Inscriber
+gui.ae2stuff.Grower.title=Câmara de Crescimento de Cristais
+gui.ae2stuff.Inscriber.title=Inscritor Avançado
 
 item.ae2stuff.WirelessKit.name=Kit de Configuração Sem Fio
 item.ae2stuff.AdvWirelessKit.name=Kit de Configuração Sem Fio Avançado
@@ -50,10 +50,10 @@ ae2stuff.wireless.advtool.extra=§oShift-clique direita para mudar entre os modo
 ae2stuff.wireless.advtool.noconnectors=Nenhum conector achado na lista. Tente colocar a ferramenta no modo de lista e adicionar alguns
 ae2stuff.wireless.advtool.hub.queued=%s slots de hub adicionadas à fila
 ae2stuff.wireless.advtool.queueing.clear=Fila foi limpa
-ae2stuff.wireless.tooltips.advtool.queueing.clear=Agachar + %s + Botão direito para limpar a fila
+ae2stuff.wireless.tooltips.advtool.queueing.clear=§fShift + %s + clique com o botão direito do mouse§7 para limpar a fila
 ae2stuff.wireless.tooltips.advtool.location=§6%s %s %s
-ae2stuff.wireless.tooltips.advtool.hubqols.binding=%s + Botão direito para conectar a todos os slots de hub livres
-ae2stuff.wireless.tooltips.advtool.hubqols.queueing=%s + Botão direito para adicionar todos os slots de hub livres à fila
+ae2stuff.wireless.tooltips.advtool.hubqols.binding=§f%s + clique com o botão direito do mouse§7 para conectar a todos os slots livres do hub
+ae2stuff.wireless.tooltips.advtool.hubqols.queueing=§f%s + clique com o botão direito do mouse§7 para adicionar todos os espaços livres do hub à fila
 ae2stuff.wireless.tool.connected=Conectado a %s,%s,%s
 ae2stuff.wireless.tool.failed=Conexão falhou 
 ae2stuff.wireless.tool.failed.detail=§cConnection failed: §f%s
@@ -63,7 +63,7 @@ ae2stuff.wireless.tool.security.player=Violação de segurança - você não tem
 ae2stuff.wireless.tool.targethubfull=Hub de Destino Cheio
 
 ae2stuff.visualiser.bound=Visualizando rede em %s,%s,%s
-ae2stuff.visualiser.mode=Modo:
+ae2stuff.visualiser.mode=Modo: §6%s
 ae2stuff.visualiser.set=Modo mudado para %s
 ae2stuff.visualiser.mode.full=Mostrar Tudo
 ae2stuff.visualiser.mode.nodes=Mostrar Nodos
