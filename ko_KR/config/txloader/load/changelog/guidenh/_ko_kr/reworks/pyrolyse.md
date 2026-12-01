@@ -15,7 +15,7 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15546"/>
 </GameScene>
-<Color id="GREEN">열분해 오븐(PO)</Color>은 MV 티어 멀티블록으로, 원목을 목탄으로 태우며 하나의 액체 부산물(예: 석탄 가스, 목재 가스, 목초액, 목타르, 목탄 부산물)을 선택할 수 있습니다. <Color id="GREEN">열분해 오븐</Color>은 전기로 작동하고 충분한 전력이 있으면 오버클럭할 수 있기 때문에 기본 코크스 오븐 <ItemImage id="gregtech:gt.blockmachines:236"/>의 직접적인 업그레이드입니다. 또한 가열 코일의 티어에 따라 선형적으로 증가하는 속도 보너스를 얻습니다. 액체 부산물은 에틸렌, 벤젠, 톨루엔과 같은 유기 화합물을 생산하는 데 유용합니다. 초기에는 더 느리지만, 열분해 오븐은 더 잘 확장되고 액체 부산물이 진행에 중요하기 때문에 일반적으로 고급 코크스 오븐 <ItemImage id="Railcraft:machine.alpha:12"/>보다 권장됩니다. 둘 모두 EV에서 산업용 코크스 오븐 <ItemImage id="gregtech:gt.blockmachines:15543"/>로 대체됩니다. 
+<Color id="GREEN">열분해 오븐(PO)</Color>은 MV 티어 멀티블록으로, 원목을 숯으로 태우며 하나의 액체 부산물(예: 석탄 가스, 목재 가스, 목초산, 목재 타르, 숯 부산물)을 선택할 수 있습니다. <Color id="GREEN">열분해 오븐</Color>은 전기로 작동하고 충분한 전력이 있으면 오버클럭할 수 있기 때문에 기본 코크스 오븐 <ItemImage id="gregtech:gt.blockmachines:236"/>의 직접적인 업그레이드입니다. 또한 가열 코일의 티어에 따라 선형적으로 증가하는 속도 보너스를 얻습니다. 액체 부산물은 에틸렌, 벤젠, 톨루엔과 같은 유기 화합물을 생산하는 데 유용합니다. 초기에는 더 느리지만, 열분해 오븐은 더 잘 확장되고 액체 부산물이 진행에 중요하기 때문에 일반적으로 고급 코크스 오븐 <ItemImage id="Railcraft:machine.alpha:12"/>보다 권장됩니다. 둘 모두 EV에서 산업용 코크스 오븐 <ItemImage id="gregtech:gt.blockmachines:15543"/>로 대체됩니다. 
 <br clear="all"/>
 
 > [!NOTE]
@@ -33,7 +33,7 @@ date: 2026-05-27
 - 2 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
 - 1+ 에너지 해치 (하단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:40" />
 - 1 유지보수 해치 (하단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 소음기 해치 (상단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 1 머플러 해치 (상단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:91" />
 - 0+ 입력 버스 (상단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:70" />
 - 0+ 입력 해치 (상단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:50" />
 - 0+ 출력 버스 (하단 층의 아무 케이싱) <ItemImage id="gregtech:gt.blockmachines:80" />
@@ -62,4 +62,4 @@ date: 2026-05-27
 | 하이포젠 | 650% | 2.46s | 15.4% |
 | 이터널 | 700% | 2.29s | 14.3% |
 
-<Color id="GREEN">열분해 오븐</Color>은 주로 원목을 목탄으로 태우는 데 사용되며, 입력 버스나 컨트롤러의 프로그래밍된 회로로 결정되는 하나의 액체 부산물을 선택할 수 있습니다. 가장 흔한 선택은 목탄 부산물인데, 이는 증류탑 <ItemImage id="gregtech:gt.blockmachines:1126"/>에서 디메틸벤젠, 목재 가스, 목초액, 목타르로 분해되기 때문입니다. 또 다른 흔한 선택은 니트로벤젠을 더 직접적이고 효율적으로 만들기 위한 목타르입니다. 또한 16개의 원목당 1,000L의 질소 가스를 사용해 기계의 처리 속도를 두 배로 높이는 옵션이 있으며, 이 역시 입력 버스나 컨트롤러의 프로그래밍된 회로로 결정됩니다.
+<Color id="GREEN">열분해 오븐</Color>은 주로 원목을 숯으로 태우는 데 사용되며, 입력 버스나 컨트롤러의 프로그래밍된 회로로 결정되는 하나의 액체 부산물을 선택할 수 있습니다. 가장 흔한 선택은 숯 부산물인데, 이는 증류탑 <ItemImage id="gregtech:gt.blockmachines:1126"/>에서 디메틸벤젠, 목재 가스, 목초산, 목재 타르로 분해되기 때문입니다. 또 다른 흔한 선택은 니트로벤젠을 더 직접적이고 효율적으로 만들기 위한 목재 타르입니다. 또한 16개의 원목당 1,000L의 질소 가스를 사용해 기계의 처리 속도를 두 배로 높이는 옵션이 있으며, 이 역시 입력 버스나 컨트롤러의 프로그래밍된 회로로 결정됩니다.

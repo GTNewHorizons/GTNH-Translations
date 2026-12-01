@@ -1,12 +1,12 @@
-Contained condensate is exposed to all Observation Arrays on the current network
-Condensate routing can be controlled by using a {gold:{item:gregtech:gt.blockmachines:15760}}
+보관된 응축액은 현재 네트워크의 모든 관측 어레이에 표시됩니다.
+응축액의 경로는 {gold:{item:gregtech:gt.blockmachines:15760}}을 사용해 제어할 수 있습니다.
 {dark_gray:{hr}}
-Storage capacity is controlled by the field strength
-The field strength is configurable in the UI and can also be set by a computer
-{gold:1} unit of field strength can store {gold:1L} of condensate, and consumes {gold:1} {EU/t}
-When multiple Containment Fields are present on a network, injected condensate is split proportionally to their field strengths
+저장 용량은 필드 강도에 따라 결정됩니다.
+필드 강도는 UI에서 설정할 수 있으며, 컴퓨터로도 설정할 수 있습니다.
+필드 강도 {gold:1}단위당 응축액 {gold:1L}을 저장할 수 있으며, {gold:1} {EU/t}를 소모합니다.
+네트워크에 격납 필드가 여러 개 있으면 주입된 응축액은 각 필드의 강도에 비례해 분배됩니다.
 {dark_gray:{hr}}
-When a Containment Field is overfilled, {red:{underline:11%}} of every condensate is deleted each second
-If a Containment Field shuts down at any point, its contents are {red:{underline:immediately voided}}
+격납 필드가 과충전되면 매초 응축액의 {red:{underline:11%}}가 삭제됩니다.
+격납 필드가 언제든지 종료되면 내부의 내용물은 {red:{underline:즉시 소멸합니다}}.
 {dark_gray:{hr}}
-The {gold:{item:gregtech:gt.blockmachines:15761}} can be used to detect stored condensate levels
+저장된 응축액의 양은 {gold:{item:gregtech:gt.blockmachines:15761}}으로 감지할 수 있습니다.

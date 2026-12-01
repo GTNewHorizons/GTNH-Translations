@@ -1,5 +1,5 @@
 {gray:{hr}}
-{red:폐기됨}
+{red:사용 중단됨}
 {gold:IC2 작물:}
 최소 전압 티어: {var:minVoltageTier}
 최소 유리 티어: {var:minGlassTier}

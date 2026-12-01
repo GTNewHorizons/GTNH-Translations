@@ -1,7 +1,7 @@
-Has {color_parallel:{var:parallel}} parallels
-Collides two beams of particles into target materials to modify their subatomic structure
-Input beams can be supplied to either {color_name:Beam Input Hatch}
-Inputs are consumed immediately and will wait for particles
+{color_parallel:{var:parallel}}개의 병렬 처리를 지원합니다
+두 개의 입자 빔을 목표 물질에 충돌시켜 아원자 구조를 변경합니다
+입력 빔은 어느 {color_name:빔 입력 해치}에든 공급할 수 있습니다
+투입물은 즉시 소모되며 입자를 기다립니다
 {hr}
-Up to {color_amount:{var:max_buffer}} particles of each type can be buffered
-Recipe progress is determined purely by particles consumed from the buffer
+각 유형의 입자를 최대 {color_amount:{var:max_buffer}}개까지 버퍼에 저장할 수 있습니다
+조합법 진행도는 버퍼에서 소모된 입자만으로 결정됩니다

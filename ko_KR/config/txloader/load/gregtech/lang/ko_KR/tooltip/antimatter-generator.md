@@ -17,6 +17,6 @@
 2. {fluid:molten.superconductoruivbase}: {gold:1.02}
 3. {fluid:molten.superconductorumvbase}: {gold:1.03}
 {hr}
-스크루드라이버로 전력 출력 대상을 무선 네트워크로 전환합니다.
+드라이버로 전력 출력 대상을 무선 네트워크로 전환합니다.
 무선 모드를 사용하려면 {fluid:molten.superconductorumvbase}이 필요합니다.
 무선 모드에서도 해치 용량의 제한을 받습니다.

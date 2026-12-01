@@ -4,11 +4,11 @@
 {hr}
 블랙홀을 열려면 {color_key:{lang:gt.item.black_hole.seed.name}}을(를) 삽입하십시오
 블랙홀은 {color_amount:100}의 안정도로 수명을 시작하고 서서히 붕괴합니다
-안정도는 0에 도달할 때까지 {color_amount:1/s}씩 감소합니다
+안정도는 0에 도달할 때까지 {color_amount:1/초}씩 감소합니다
 안정도가 {color_amount:0}이 되면 블랙홀은 {color_danger:불안정} 상태가 됩니다
 블랙홀이 불안정해지면 조합법을 무효화하고 결국 스스로 닫힙니다!
 {hr}
-붕괴는 레이저 뒤쪽의 해치에 {color_amount:1 {L}/s}의 {color_amount:시공간}을 삽입하여 {bold:중단}할 수 있습니다
+붕괴는 레이저 뒤쪽의 해치에 {color_amount:1 {L}/초}의 {color_amount:시공간}을 삽입하여 {bold:중단}할 수 있습니다
 시공간 삽입으로 절약한 총 {color_time:30}초마다 초당 비용이 {color_danger:두 배}가 됩니다!
 블랙홀을 닫으려면 {color_key:{lang:gt.item.black_hole.collapser.name}}을(를) 삽입하십시오
 안정도를 복원하고 시공간 비용을 초기화하려면 블랙홀을 닫고 새 블랙홀을 여십시오

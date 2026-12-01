@@ -1,2 +1,2 @@
-Select which particles to blacklist in the output hatches
-Input particles are split evenly among all valid output hatches
+출력 해치에서 블랙리스트에 등록할 입자를 선택합니다.
+입력 입자는 유효한 모든 출력 해치에 균등하게 분배됩니다.
