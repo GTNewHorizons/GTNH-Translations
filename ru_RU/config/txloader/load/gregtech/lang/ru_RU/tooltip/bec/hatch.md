@@ -1,1 +1,1 @@
-Machine Type: {color_machine_type:BEC Hatch}
+Тип механизма: {color_machine_type:BEC Hatch}

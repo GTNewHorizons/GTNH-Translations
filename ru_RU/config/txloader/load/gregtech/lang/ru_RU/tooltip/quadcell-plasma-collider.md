@@ -1,16 +1,16 @@
-Burns certain Plasma to generate power
+Сжигает определённые виды плазмы для выработки энергии
 {hr}
-Set the {color_name:Plasma Drain Rate} in the Controller, up to each Plasma's maximum, drained at the start of each {color_amount:Cycle}
-Set the {color_name:Scale Factor} to proportionally increase {color_amount:Cycle Time} and {color_amount:Drain Amount}
-Each Plasma has a unique {color_voltage:Density ({EU}/{L})} and provides {color_name:Buffs} to all burned Plasma
+Задайте в контроллере {color_name:скорость расхода плазмы} в пределах максимума для каждого её вида. Плазма расходуется в начале каждого {color_amount:цикла}
+Задайте {color_name:коэффициент масштабирования}, чтобы пропорционально увеличить {color_amount:длительность цикла} и {color_amount:объём расхода за цикл}
+У каждого вида плазмы своя {color_voltage:плотность энергии ({EU}/{L})} и свои {color_name:бонусы}, которые действуют на всю сжигаемую плазму
 {hr}
-{gold:Force}, {blue:Runite}, and {dark_purple:Celestial Tungsten} Buffs scale with {color_amount:Drain Rate}: {color_mechanic:Effective Buff =} {white:Base Buff * (Current / Max)}
-{color_amount:{var:force_max_dr} {L}/s} of {gold:Force} : {color_voltage:{var:force_density}} : {color_mechanic:+{var:force_max_boost}%} {EU}/{L}
-{color_amount:{var:runite_max_dr} {L}/s} of {blue:Runite} : {color_voltage:{var:runite_density}} : {color_mechanic:{var:runite_max_boost}%} chance to not consume Plasma
-{color_amount:{var:celestial_max_dr} {L}/s} of {dark_purple:Celestial Tungsten} : {color_voltage:{var:celestial_density}} : {color_mechanic:+{var:celestial_max_boost}%} {EU}/{L}, {color_mechanic:+{var:celestial_max_boost}%} chance to not consume Plasma
-{color_amount:{var:orikalkum_max_dr} {L}/s} of {dark_red:Orikalkum} : {color_voltage:{var:orikalkum_density}} : {color_mechanic:Buff Multiplier =} {white:max(1, {var:orikalkum_max_multiplier} * Current / Max)}
+Бонусы {gold:форса}, {blue:рунита} и {dark_purple:небесного вольфрама} зависят от {color_amount:скорости расхода}: {color_mechanic:итоговый бонус =} {white:базовый бонус * (текущая скорость / максимальная скорость)}
+{color_amount:{var:force_max_dr} {L}/с} {gold:форса}: {color_voltage:{var:force_density}}, {color_mechanic:+{var:force_max_boost}%} {EU}/{L}
+{color_amount:{var:runite_max_dr} {L}/с} {blue:рунита}: {color_voltage:{var:runite_density}}, {color_mechanic:{var:runite_max_boost}%} шанс сохранить плазму
+{color_amount:{var:celestial_max_dr} {L}/с} {dark_purple:небесного вольфрама}: {color_voltage:{var:celestial_density}}, {color_mechanic:+{var:celestial_max_boost}%} {EU}/{L}, {color_mechanic:+{var:celestial_max_boost}%} к шансу сохранить плазму
+{color_amount:{var:orikalkum_max_dr} {L}/с} {dark_red:орикалка}: {color_voltage:{var:orikalkum_density}}, {color_mechanic:множитель бонусов =} {white:max(1, {var:orikalkum_max_multiplier} * текущая скорость / максимальная скорость)}
 {hr}
-If {gold:Force}, {blue:Runite}, and {dark_purple:Celestial Tungsten} Plasmas are supplied:
-Periodically outputs {dark_aqua:Collision Residue} at a rate of {var:residue_output_amount}{L} per {var:residue_divisor}{L} of Plasma burned
-{color_note:Consumed Plasmas are not returned in molten form}
+При подаче плазмы {gold:форса}, {blue:рунита} и {dark_purple:небесного вольфрама}:
+Периодически выдаёт {dark_aqua:остаток столкновения} из расчёта {var:residue_output_amount} {L} на каждые {var:residue_divisor} {L} сожжённой плазмы
+{color_note:Израсходованная плазма не возвращается в виде расплава}
 {hr}
