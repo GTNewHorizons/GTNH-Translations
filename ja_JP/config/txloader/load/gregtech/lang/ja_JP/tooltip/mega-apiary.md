@@ -1,32 +1,23 @@
-The ideal home for your bees
-Use screwdriver to change primary mode (INPUT/OUTPUT/OPERATING)
-Use screwdriver + shift to change operation mode (NORMAL/SWARMER)
-{gray:{hr}}
-{gold:Input Mode:}
-- Does not take power
-- Put your queens in the input bus to put them in the internal buffer
-{gray:{hr}}
-{gold:Output Mode:}
-- Does not take power
-- Will give your bees back to output bus
-{gray:{hr}}
-{gold:Operating Mode:}
-- NORMAL:
-  - Processing time: 5 seconds
-  - Uses 1 {var:voltageTier6} amp per queen
-  - All bees are accelerated 64 times
-  - 8 production upgrades are applied
-  - Genetic Stabilizer upgrade applied
-  - Simulates perfect environment for your bees
-  - Additionally you can provide royal jelly to increase the outputs:
-    - 1 royal jelly grants 5% bonus per bee
-    - They will be consumed on each start of operation
-    - and be applied to that operation only
-    - Max bonus: 200%
-- SWARMER:
-  - You can only insert 1 queen
-  - It will slowly produce ignoble princesses
-  - Consumes 100 royal jelly per operation
-  - Base processing time: 1 minute
-  - Uses 1 amp {var:voltageTier5}
-  - Can overclock
+蜂にとって理想の住処
+{color_mode:搬入モード}:
+- 電力は消費せず、女王蜂を{color_name:入力バス}に入れると内部バッファに送る
+{hr}
+{color_mode:搬出モード}:
+- 電力は消費せず、蜂を{color_name:出力バス}に返す
+- {color_note:蜂が消去されないよう注意してください}
+{hr}
+{color_mode:生産モード}:
+- {color_mechanic:通常}:
+  - 1回の稼働は{color_time:{var:normal_seconds}秒}で、{color_amount:{var:bee_acceleration}倍}の速度
+  - 女王蜂毎に{VNF:normalTier} {color_amperage:1}アンペア消費
+  - {color_amount:8個}の生産アップグレードと{color_name:遺伝子安定化アップグレード}が適用されている
+  - 完璧な環境を再現する
+  - {color_key:ローヤルゼリー}は生産量を{color_amount:{var:max_jelly_bonus}%}を上限に1個につき{color_amount:{var:jelly_bonus}%}増やす(稼働毎、1匹毎に消費)
+- {color_mechanic:群飛}:
+  - {color_amount:1匹}の女王のみで、ゆっくりと{color_name:遺伝子汚染王女蜂}を生産する
+  - 稼働毎に{color_amount:{var:swarmer_jelly_cost}個}の{color_key:ローヤルゼリー}を使用
+  - {VNF:swarmerTier} {color_amperage:1アンペア} {color_time:{var:swarmer_seconds}秒}が基となる
+  - {color_mechanic:オーバークロックが利用可能}
+{hr}
+本体に{color_name:ドライバー}を右クリックで{color_mode:モード}の変更が可能 (搬入/搬出/生産)
+本体に{color_name:ドライバー}をShift+右クリックで{color_mechanic:生産モード}の変更が可能(通常/群飛)

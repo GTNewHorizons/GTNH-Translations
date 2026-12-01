@@ -1,5 +1,5 @@
-Supply {blue:High Density Fuels} and {white:{var:lubricant} {L}/h} of {white:Lubricant} to run
-Optionally supply {dark_aqua:{var:oxygen} {L}/s} of {dark_aqua:Liquid Oxygen} to boost the output
-{color_mode:Default}: Produces {color_eu_usage:{var:default_output} {EU/t}} at {color_amount:{var:default_eff}%} fuel efficiency
-{color_mode:Boosted}: Produces {color_eu_usage:{var:boosted_output} {EU/t}} at {color_amount:{var:boosted_eff}%} fuel efficiency
-Outputs maximum power at {color_amount:{var:wait_power}%} machine efficiency
+{blue:超高密度燃料}と{white:{var:lubricant} {L}/h}の{white:Lubricant}で稼働
+追加で{dark_aqua:{var:oxygen} {L}/s}の{dark_aqua:Liquid Oxygen}を供給することで出力を増加
+{color_mode:通常}: {color_eu_usage:{var:default_output}} {EU/t} (燃料効率: {color_amount:{var:default_eff}%})
+{color_mode:ブースト}: {color_eu_usage:{var:boosted_output}} {color_tier:{EU/t}} (燃料効率: {color_amount:{var:boosted_eff}%})
+最大機械効率: {color_amount:{var:wait_power}%}

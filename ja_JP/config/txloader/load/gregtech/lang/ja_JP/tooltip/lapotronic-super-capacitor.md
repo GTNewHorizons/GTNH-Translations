@@ -1,17 +1,15 @@
-Loses energy equal to 1% of the total capacity every 24 hours
-Capped at {red:{var:maxPassiveDrain}} EU/t passive loss per {var:tierColorName}§7 capacitor
-The passive loss increases {dark_red:100}-fold for every capacitor tier above
-Passive loss is multiplied by the number of maintenance issues present
-{gray:{hr}}
-Glass shell has to be Tier - 3 of the highest capacitor tier
-Add more or better capacitors to increase capacity
-{gray:{hr}}
-Wireless mode can be enabled by right clicking with a screwdriver
-This mode can only be enabled if you have a {var:tierColorName}§7+ capacitor in the multiblock.
-When enabled every {blue:{var:rebalanceTicks}} ticks the LSC will attempt to re-balance against your
-wireless EU network.
-If there is less than {red:{var:wirelessEuCap}}({var:tierColorName}§7) EU in the LSC
-it will withdraw from the network and add to the LSC.
-If there is more it will add {dark_red:{bold:{underline:all excess}}} EU to the network, removing it from the LSC
-This can potentially brick your base, be careful
-The threshold increases {dark_red:100}-fold for every capacitor tier above
+24時間毎に合計容量の1%相当の電力を失う
+受動的な電力喪失の上限は{VNF:minWirelessCapacitorTier}キャパシター毎に{red:{var:maxPassiveDrain}} {EU/t}
+受動的な電力喪失はキャパシターTier毎に{color_danger:{var:wirelessCapPassiveDrainTierMultiplier}}倍に増加する
+受動的な電力喪失はメンテナンス要求毎に倍増する
+{hr}
+ガラスのTierはキャパシターの最高Tier - {var:glassTiersBelowCellAllowed}以上でなければならない
+キャパシターを追加または改良することで容量を増やせる
+{hr}
+無線モードはドライバーで右クリックすることで有効化できる
+このモードは{TC:minWirelessCapacitorTier:{VN:minWirelessCapacitorTier}+}のキャパシターを含んでいる必要がある
+無線モード時、{blue:{var:rebalanceTicks}} tick毎にLSCは無線EUネットワークに対して再調整を試みる
+蓄電量が{red:{var:wirelessEuCap}} ({VNF:minWirelessCapacitorTier}) {EU}より少ない場合、ネットワークから受電する
+多い場合、{dark_red:{bold:{underline:全ての余剰}}}{EU}をネットワークに送り、自身から消去する
+これは拠点を止めてしまう可能性があるので気を付けてください
+この閾値はキャパシティーTier毎に{color_danger:{var:wirelessCapTierMultiplier}}倍に増加する

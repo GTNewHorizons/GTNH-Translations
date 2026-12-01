@@ -1,9 +1,9 @@
-{color_parallel:{var:min_parallels}}-{color_parallel:{var:max_parallels}} Parallels per {color_name:Voltage} tier
-{color_speed:{var:min_speed}}-{color_speed:{var:max_speed}%} Speed
-{color_efficiency:{var:eu_eff}%} {EU} Usage
+並列処理数: {color_parallel:{var:base_parallels}}-{color_parallel:{var:max_parallels}} ({color_name:電圧}Tier毎)
+速度: {color_speed:{var:min_speed}}-{color_speed:{var:max_speed}%}
+電力消費量: {color_efficiency:{var:eu_eff}%}
 {hr}
-Both {color_parallel:Parallels} and {color_speed:Speed} scale with the machine's {color_mechanic:Momentum}
-Momentum increases by {color_mechanic:+2%} per second while active (max {color_mechanic:100%})
-and decreases by {color_mechanic:-8%} per second while inactive
+{color_parallel:Parallels}と{color_speed:Speed}は機械の{color_mechanic:勢い}によって増加する
+勢いは稼働中の場合、毎秒{color_mechanic:{var:momentum_gain}%}増加する(最大{color_mechanic:{var:momentum_max}%})
+また稼働中でない場合、毎秒{color_mechanic:{var:momentum_decay}%}減少する
 {hr}
-Use a {color_name:Screwdriver} on the controller to disable animations
+{color_name:ドライバー}でアニメーションを無効にできる

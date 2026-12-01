@@ -7,7 +7,7 @@
  {white:{item:bartworks:BWRotorBlock}}にローターを入れて使用する
 風がない、またはものすごく強いと動作しない
 速度: {green:12.5%}
-{gray:{hr}}
+{hr}
 {gold:2} 並列: {white:弱い}
 {gold:4} 並列: {white:普通}
 {gold:8} 並列: {white:強い}
