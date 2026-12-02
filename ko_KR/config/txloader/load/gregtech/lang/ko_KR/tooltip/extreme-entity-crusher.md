@@ -14,7 +14,7 @@ GUI 안에 무기를 추가로 넣을 수 있습니다.
 주 의식석은 {color_name:피의 제단}을 기준으로 수직으로 {color_range:10}블록, 수평으로 {color_range:5}블록 이내의 바로 위 중앙에 위치해야 합니다.
 연결되면 의식 지속 시간이 고정되고, 연결된 제단에 피가 공급됩니다.
 {hr}
-{color_name:스크루 드라이버}로 컨트롤러를 우클릭하여 {color_mode:의식 모드}를 전환합니다.
-{color_name:스크루 드라이버}로 컨트롤러를 Shift-우클릭하여 {color_mode:인페르널 스폰}을 전환합니다.
+{color_name:드라이버}로 컨트롤러를 우클릭하여 {color_mode:의식 모드}를 전환합니다.
+{color_name:드라이버}로 컨트롤러를 Shift-우클릭하여 {color_mode:인페르널 스폰}을 전환합니다.
 {color_name:납땜 인두}로 컨트롤러를 우클릭하여 {color_mode:몹 애니메이션}을 전환합니다.
 {color_mechanic:4/4 완벽한 오버클럭을 수행합니다}

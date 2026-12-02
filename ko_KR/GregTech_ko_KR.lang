@@ -164,7 +164,7 @@ languagefile {
     S:Material.bio=바이오
     S:Material.biocatalyzedpropulsionfluid=생체 촉매 추진 유체
     S:Material.biodiesel=바이오 디젤
-    S:Material.biogas=Biogas
+    S:Material.biogas=바이오가스
     S:Material.biohmediumsterilized=멸균된 바이오 촉매 배지
     S:Material.biomass=바이오매스
     S:Material.biomediumraw=바이오 촉매 배지 원액
@@ -325,7 +325,7 @@ languagefile {
     S:Material.cobblestone=조약돌
     S:Material.cocoa=코코아
     S:Material.coffee=커피
-    S:Material.collisionresidue=Collision Residue
+    S:Material.collisionresidue=충돌 잔여물
     S:Material.comancheite=코만차이트
     S:Material.complexitycatalyst=복잡한 촉매
     S:"Material.computation base"=연산 기반
@@ -747,7 +747,7 @@ languagefile {
     S:Material.hydrogencyanide=시안화수소
     S:Material.hypochlorousacid=하이포아염소산
     S:Material.hypogen=하이포젠
-    S:Material.ic2distilledwater=Distilled Water
+    S:Material.ic2distilledwater=증류수
     S:Material.ice=얼음
     S:Material.ichorium=이코륨
     S:Material.ilmenite=타이타늄철석
@@ -2194,7 +2194,7 @@ languagefile {
     S:gt.blockmachines.hatch.dataout.tier.07.tooltip=멀티블록용 양자 데이터 출력\n고속 광섬유 커넥터입니다.\n§b작동하려면 페인트칠해야 합니다.
     S:gt.blockmachines.hatch.dataoutass.tier.07.tooltip=다중블록용 아이템 스택 데이터 출력기\n고속 광섬유 커넥터입니다.\n§b작동하려면 페인트칠해야 합니다.
     S:gt.blockmachines.hatch.holder.tier.09.tooltip=연구 스테이션용\n§b고급 보관 메커니즘!
-    S:gt.blockmachines.hatch.io-node-controller.tooltip=§7기계 유형: §eBEC 해치\n§7해치가 레드스톤 신호를 받으면 §6보스-아인슈타인 응축물 순간이동 노드§6§7를 일시 중지합니다\n§7노드는 즉시 또는 다음 단계에 진입할 때 일시 중지할 수 있습니다\n§7일시 중지된 노드는 응축물을 소비하지 않고 오염 물질로 인해 실패하지 않지만, 전력은 계속 소비합니다\n§7또한 새 레시피를 시작할 수 있지만, 어떤 진행도 이루기 전에 즉시 유휴 상태가 됩니다
+    S:gt.blockmachines.hatch.io-node-controller.tooltip=§7기계 유형: §eBEC 해치\n§7§6일시 정지 제어\n§7해치가 레드스톤 신호를 받으면 §6보스-아인슈타인 응축체 순간이동 노드§6§7를 일시적으로 정지합니다\n§7노드를 즉시 정지하거나 다음 단계에 진입할 때 정지할 수 있습니다\n§7정지된 노드는 응축체를 소모하지 않으며 오염 물질로 인해 실패하지 않지만, 전력은 계속 소모합니다\n§7새 조합법을 시작할 수도 있지만, 진행하기 직전에 즉시 대기 상태가 됩니다\n§7§m-----------------------------------------\n§7§6병렬 제어\n§7조합법 처리 중 §6보스-아인슈타인 응축체 순간이동 노드§6§7의 최대 병렬 수를 제어합니다\n§7§d가수§7 값은 수신한 레드스톤 신호의 강도에 따라 결정됩니다\n§7§d지수§7 값은 공급된 고스트 회로 번호에 따라 결정됩니다\n§7§6병렬§7§f = 가수 × 16^지수\n§7여러 개의 §6순간이동 노드 컨트롤러 해치§6§7를 사용할 수 있으며, 각 해치의 §6병렬§7 값은 모두 합산됩니다.
     S:gt.blockmachines.hatch.line-of-sight-connector.tooltip=§7기계 유형: §eBEC 해치\n§7§6관측 배열§7을 §6순간이동 노드§7(IO 노드)에 연결합니다\n§7커넥터는 서로 마주 보아야 하며 §a128§7블록 이내로 떨어져 있어야 합니다\n§7불투명 블록은 연결을 막습니다
     S:gt.blockmachines.hatch.maintenance.magic.name=비전 조절 유지 보수 해치
     S:gt.blockmachines.hatch.mmuplink.me.name=양자 업링크 ME 커넥터 해치
@@ -2347,14 +2347,14 @@ languagefile {
     S:gt.blockmachines.multimachine.pcbcoolingtower.tooltip_secondary=§f크기: §65§7x§65§7x§610§7 (§6길이§7x§6너비§7x§6높이§7) \n§f구조: \n   §f컨트롤러: §7전면 하단 중앙\n   §e1 §f입력 해치: §7하단 중앙 케이싱\n   \n   §b티어 1\n   §668 §f방사형 나콰다 합금 케이싱\n   §640 §f다마스쿠스강 프레임 박스\n   §620 §f텅스텐강 파이프 케이싱\n   §619 §f강화 포토리소그래픽 프레임워크 케이싱\n   §612 §f극한 엔진 흡입구 케이싱\n   \n   §b티어 2\n   §648 §f인피니티 냉각 케이싱\n   §640 §f아메리슘 프레임 박스\n   §639 §f강화 포토리소그래픽 프레임워크 케이싱\n   §620 §f텅스텐강 파이프 케이싱\n   §68 §f초전도 코일 블록\n   \n유지보수나 전력이 필요하지 않습니다.\n§a데이터 스틱§7으로 §bPCB 공장§7에 연결합니다.\n프로젝터의 스택 크기가 §b구조물 티어§7를 결정합니다.\n§7§m------------------------------\n§f다중 블록 구조물 §9홀로그램 §1프로젝터§f를 사용하여 구조물을 확인하거나 건설하십시오!
     S:gt.blockmachines.multimachine.pcbfactory.tooltip=기계 유형: §e회로 기판 제조기§r\n기계의 티어에 따라 사용 가능한 레시피가 결정됩니다\n각 티어와 업그레이드에는 추가 구조물이 필요합니다\n전력 소비량에 Sqrt(structures)가 곱해집니다\n추가 나나이트를 사용하면 2티어와 3티어에서 병렬 처리가 가능합니다\n나나이트는 나나이트 격납 버스에 배치해야 합니다\n병렬 처리 수의 공식은 §6나나이트 수^0.75§7이며, 올림하여 계산합니다\n최대 병렬 처리 수는 §6256§7입니다\n레시피를 오버클록하려면 냉각 업그레이드가 필요합니다\n액체 냉각은 §910 L/s§7의 §9증류수§7를 사용하며 기본 오버클록을 활성화합니다\n열 싱크는 §b10 L/s§7의 §b초냉각수§7를 사용하며 §d완벽한 오버클록§7을 활성화합니다\n트레이스 크기를 변경하여 재료 사용량과 기계 속도를 조정할 수 있습니다\nUI에서 트레이스 크기를 설정하십시오\n§a다중 앰프와 레이저 해치를 지원합니다!\n§7§m-----------------------------------------\n구조물 안내를 표시하려면 §l[LSHIFT]§r§7를 누르고 있으십시오
     S:gt.blockmachines.multimachine.pcbfactory.tooltip_secondary=§f크기: §67§7x§67§7x§66§7 (§6길이§7x§6너비§7x§6높이§7) §c(속이 빔)\n§f구조: \n   §f컨트롤러: §7전면 하단 중앙\n   §e1-2 §f에너지 해치: §7하단 후면의 아무 케이싱\n   §e1 §f정비 해치: §7하단 후면의 아무 케이싱\n   §e1+ §f입력 버스: §7하단 후면의 아무 케이싱\n   §e1+ §f입력 해치: §7하단 후면의 아무 케이싱\n   §e1+ §f출력 버스: §7하단 후면의 아무 케이싱\n   \n   §b1단계\n   §o1단계 레시피 해금\n   §667-72 §f기본 광식각 프레임워크 케이싱\n   §640 §f다마스커스 강철 프레임 상자\n   §625 §f플라스크리트 블록\n   §625 §f모든 등급의 유리\n   §612 §f격자 기계 케이싱\n   §69 §f생동성 합금 프레임 상자\n   \n   §b2단계 §9(1단계에 추가)\n   §o2단계 레시피 및 은 나나이트와 병렬 처리 해금\n   §6158 §f강화 광식각 프레임워크 케이싱\n   §634 §f듀라늄 프레임 상자\n   §e0-1 §f나나이트 격리 버스: §7하단 후면의 아무 케이싱\n   \n   §b3단계 §9(새로운 구조)\n   §o3단계 레시피 및 금 나나이트와 병렬 처리 해금\n   §6256-292 §f방사선 방호 광식각 프레임워크 케이싱\n   §676 §f광휘 나콰다 합금 케이싱\n   §e0-1 §f나나이트 격리 버스: §7아무 광식각 케이싱\n   §e1-2 §f에너지 해치: §7아무 광식각 케이싱\n   §e1 §f정비 해치: §7아무 광식각 케이싱\n   §e1+ §f입력 버스: §7아무 광식각 케이싱\n   §e1+ §f입력 해치: §7아무 광식각 케이싱\n   §e1+ §f출력 버스: §7아무 광식각 케이싱\n   \n프로젝터의 스택 크기가 §b구조 단계§7를 결정합니다.\n하위 채널의 §b유리§7가 §b유리 단계§7를 결정합니다.\n§7§m------------------------------\n§f다중 블록 구조를 시각화하거나 건설하려면 다중 블록 구조 §9홀로그램 §1프로젝터§f를 사용하십시오!
-    S:gt.blockmachines.multimachine.quadcell_plasma_collider.name=Quad-Cell Plasma Collider
+    S:gt.blockmachines.multimachine.quadcell_plasma_collider.name=4중 셀 플라즈마 충돌기
     S:gt.blockmachines.multimachine.quadcell_plasma_collider.tooltip=Machine Type: §ePlasma Collider, Quadcell, QPC§r\n§7Burns certain Plasma to generate power\n§7§m-----------------------------------------\n§7Set the §fPlasma Drain Rate§7 in the Controller, up to each Plasma's maximum, drained at the start of each §aCycle\n§7Set the §fScale Factor§7 to proportionally increase §aCycle Time§7 and §aDrain Amount\n§7Each Plasma has a unique §eDensity (EU/L)§7 and provides §fBuffs§7 to all burned Plasma\n§7§m-----------------------------------------\n§7§6Force§7, §9Runite§7, and §5Celestial Tungsten§7 Buffs scale with §aDrain Rate§7: §dEffective Buff =§7 §fBase Buff * (Current / Max)\n§7§a10,000 L/s§7 of §6Force§7 : §e200,000§7 : §d+15%§7 EU/L\n§7§a20,000 L/s§7 of §9Runite§7 : §e800,000§7 : §d10%§7 chance to not consume Plasma\n§7§a80,000 L/s§7 of §5Celestial Tungsten§7 : §e3,200,000§7 : §d+5%§7 EU/L, §d+5%§7 chance to not consume Plasma\n§7§a320,000 L/s§7 of §4Orikalkum§7 : §e8,000,000§7 : §dBuff Multiplier =§7 §fmax(1, 1.5 * Current / Max)\n§7§m-----------------------------------------\n§7If §6Force§7, §9Runite§7, and §5Celestial Tungsten§7 Plasmas are supplied:\n§7Periodically outputs §3Collision Residue§7 at a rate of 1L per 300L of Plasma burned\n§7§eConsumed Plasmas are not returned in molten form\n§7§m-----------------------------------------\n§aSupports Multi-Amp and Laser Hatches!\n§7§m-----------------------------------------\nHold §l[LSHIFT]§r§7 to display structure guidelines
-    S:gt.blockmachines.multimachine.quadcell_plasma_collider.tooltip_secondary=§fDimensions: §69§7x§623§7x§613§7 (§6L§7x§6W§7x§6H§7) §c(Hollow)\n§fStructure: \n   §fController: §7Front center, 2nd layer\n   §6280 §fPlasma Collider Casing\n   §6126 §fPlasma Collider Glass\n   §656 §fSuperconducting Coil Block\n   §636 §fQuadcell Driving Casing\n   §e1 §fDynamo Hatch: §7Any Plasma Collider Casing\n   §e1 §fInput Hatch: §7Any Plasma Collider Casing\n   §e1 §fOutput Hatch: §7Any Plasma Collider Casing\n§7§m------------------------------\n§fUse the Multiblock Structure §9Hologram §1Projector§f to visualize/build the structure!
+    S:gt.blockmachines.multimachine.quadcell_plasma_collider.tooltip_secondary=§f크기: §69§7x§623§7x§613§7 (§6L§7x§6W§7x§6H§7) §c(속이 비어 있음)\n§f구조: \n   §f컨트롤러: §7전면 중앙, 두 번째 레이어\n   §6280 §f플라즈마 충돌기 케이싱\n   §6126 §f플라즈마 충돌기 유리\n   §656 §f초전도 코일 블록\n   §636 §f쿼드셀 구동 케이싱\n   §e1 §f다이너모 해치: §7아무 플라즈마 충돌기 케이싱\n   §e1 §f입력 해치: §7아무 플라즈마 충돌기 케이싱\n   §e1 §f출력 해치: §7아무 플라즈마 충돌기 케이싱\n§7§m------------------------------\n§f멀티블록 구조를 시각화하거나 건설하려면 §9홀로그램 §1프로젝터§f를 사용하십시오!
     S:gt.blockmachines.multimachine.vendingmachine.tooltip=기계 유형: §e자판기(Vending Machine)§r\n누가 이걸 보충하는 거지...\n§7§m-----------------------------------------\n§l[LSHIFT]§r§7를 누르고 있으면 구조 가이드라인이 표시됩니다
     S:gt.blockmachines.multimachine.vendingmachine.tooltip_secondary=§f크기: §61§7x§62§7x§63§7 (§6L§7x§6W§7x§6H§7) \n§f구조: \n   §f컨트롤러: §7중앙 오른쪽, 2번째 층\n   §64-5 §f판매기 케이싱\n   §e0-1 §fME 판매기 업링크 해치: §7모든 케이싱\n   \n옆으로 뒤집을 수 없습니다\n§7§m------------------------------\n§f다중 블록 구조 §9홀로그램 §1프로젝터§f를 사용하여 구조물을 확인하거나 건설하십시오!
     S:gt.blockmachines.pipe.bec.tooltip=§7BEC 멀티블록을 하나의 네트워크로 연결합니다\n§7BEC 멀티블록의 §6보스-아인슈타인 응축물 해치§6§7에 부착됩니다\n§7분기 및 회전이 가능하지만 색상이 일치하는 도관과 해치에만 연결됩니다\n§7응축물의 표시/흐름을 제어하려면 §6보스-아인슈타인 응축물 맥스웰 게이트§6§7를 사용하십시오
-    S:gt.blockmachines.quantum.chest.debug.name=Debug Chest
-    S:gt.blockmachines.quantum.chest.debug.tooltip=Stores 2,147,483,640 items\nUse a screwdriver to enable voiding items on overflow\nWill keep its contents when harvested
+    S:gt.blockmachines.quantum.chest.debug.name=디버그 상자
+    S:gt.blockmachines.quantum.chest.debug.tooltip=2,147,483,640개의 아이템을 보관합니다\n드라이버를 사용하면 오버플로 시 아이템을 삭제하도록 설정할 수 있습니다\n채굴해도 내용물이 유지됩니다
     S:gt.blockmachines.research_completer.name=연구 완료기
     S:gt.blockmachines.thaumcraft.gtpp.machine.01.name=아케인 연구가
     S:gt.blockmachines.thaumcraft.gtpp.machine.01.tooltip=여러분을 대신해 생각합니다.\n오염을 생성하는 유용한 디버그 기계입니다.\n§c[GT++]
@@ -2394,7 +2394,7 @@ languagefile {
     S:gt.research.page.1.GT_TRANSSKYSTONE=당신은 흑요석을 천령석으로 변환하는 방법을 발견했습니다.<BR><BR>천령석이 어떤 이유로 당신의 세계에서 구할 수 없다면 이런 변환을 원할 이유가 있을 것입니다.
     S:gt.research.page.1.GT_TRANSSOLDERINGALLOY=당신의 청동 변환에 대한 발견은 이것이 땜납과 같은 다른 합금에서도 동작한다는 결론에 이르게 하였습니다.
     S:gt.research.page.1.GT_TRANSZINC=다른 금속에서 수확한 메탈럼에 아연 조각을 담가 아연을 증가시키는 방법을 발견했습니다.
-    S:gt.research.page.1.GT_WOOD_TO_CHARCOAL=당신은 일반적인 오븐 대신 마법적으로 목탄을 만드는 방법을 발견했습니다.<BR><BR>나무에서 목탄을 만들기 위해서는 우선 공기가 없는 환경이 필요하며, 이를 위해 백피아의 본질이 필요합니다. 그 다음에는 이그니스의 본질을 사용해 나무를 태워야 하며, 나무 내부의 모든 물이 타버릴 때까지 기다려야 합니다.<BR><BR>그러나 이 방법은 부산물로 크레오조트 오일을 생성하지 않습니다.
+    S:gt.research.page.1.GT_WOOD_TO_CHARCOAL=당신은 일반적인 오븐 대신 마법적으로 숯을 만드는 방법을 발견했습니다.<BR><BR>나무에서 숯을 만들기 위해서는 우선 공기가 없는 환경이 필요하며, 이를 위해 백피아의 본질이 필요합니다. 그 다음에는 이그니스의 본질을 사용해 나무를 태워야 하며, 나무 내부의 모든 물이 타버릴 때까지 기다려야 합니다.<BR><BR>그러나 이 방법은 부산물로 크레오소트 오일을 생성하지 않습니다.
     S:gtplusplus.drop.dragonblood=용혈 드롭
     S:gtplusplus.drop.force=포스 드롭
     S:gtplusplus.pollen.dragonblood=용혈 꽃가루

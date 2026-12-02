@@ -5,4 +5,4 @@
 각 모듈 슬롯에는 {color_amount:{var:options}}개의 서로 다른 옵션이 있습니다
 {color_key:모듈}은 컨트롤러 내부에서 선택됩니다
 {color_key:모듈} 능력치는 NEI와 컨트롤러에 표시됩니다
-{color_name:스크루 드라이버}로 렌더링을 전환하십시오
+{color_name:드라이버}로 렌더링을 전환하십시오

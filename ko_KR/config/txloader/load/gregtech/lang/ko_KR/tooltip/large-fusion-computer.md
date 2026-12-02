@@ -1,4 +1,4 @@
-{color_parallel:{var:base_para} + (Machine Tier - Recipe Tier) * {var:per_tier_para}} 병렬 수
+{color_parallel:{var:base_para} + (기계 티어 - 레시피 티어) * {var:per_tier_para}} 병렬 수
 {color_voltage:{var:power}} {color_tier:{EU/t}} 및 {color_eu_capacity:{var:capacity}} {EU} 용량 / {color_name:에너지 해치}당
 점화하려면 총 EU 용량이 조합법 시작 비용보다 커야 합니다.
 {VNF:tier} 티어 이하의 조합법만 실행할 수 있습니다.

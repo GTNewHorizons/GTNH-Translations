@@ -1,4 +1,4 @@
-{color_parallel:{var:base_para_t1}} 병렬 처리, {color_name:내열성 케이싱} 사용 시 추가 슬라이스당 {color_parallel:+{var:slice_para_t1}}
+{color_parallel:{var:base_para_t1}} 병렬 처리, {color_name:내열 케이싱} 사용 시 추가 슬라이스당 {color_parallel:+{var:slice_para_t1}}
 {color_parallel:{var:base_para_t2}} 병렬 처리, {color_name:내열 케이싱} 사용 시 추가 슬라이스당 {color_parallel:+{var:slice_para_t2}}
 {color_efficiency:-{var:eu_reduction}%} {EU} 사용량, {color_name:가열 코일} 티어당 (곱연산)
 {hr}
