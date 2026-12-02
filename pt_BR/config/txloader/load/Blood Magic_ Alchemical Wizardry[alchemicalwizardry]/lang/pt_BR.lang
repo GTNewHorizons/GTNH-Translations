@@ -545,7 +545,7 @@ tooltip.routingFocus.desc=Um foco usado para rotear itens
 tooltip.alchemy.usedinincense=Incenso purificante usado em um crisol
 
 #Messages
-message.altar.capacity=Capacidade: %s PV
+message.altar.capacity=Capacidade: %,d LP
 message.altar.consumptionrate=Taxa de consumo:
 message.altar.currentessence=Essencia atual do altar: %s PV
 message.altar.currenttier=Nível atual do altar: %s
@@ -694,7 +694,7 @@ option.bm.teleposer=Teleportador
 option.bm.chemistrySet=Conjunto de Alquimia Química
 
 # StructureLib
-structurelib.bloodmagic.altar.1=Blood Altar
+structurelib.bloodmagic.altar.1=Altar de Sangue
 structurelib.bloodmagic.altar.2=Hold 1-6 Hologram Projectors to determine the tier
 structurelib.bloodmagic.altar.3=Tier %s pillars accept any block
 structurelib.bloodmagic.altar.4=Tier %s caps accept any block
@@ -720,7 +720,7 @@ nei.infopage.incense.3=Incense increases the LP gained compared to normal sacrif
 # Sacrifices
 nei.infopage.sacrifice.1=The Dagger of Sacrifice channels the life of others into the Blood Altar. Strike a creature with the dagger while it is near the altar, and it will be slain instantly, pouring its essence into the altar's pool.
 nei.infopage.sacrifice.2=Creatures yield Life Essence according to their vitality: animals give the least, monsters give more, and villagers offer the greatest. Bosses, babies, and other players resist this magic and cannot be sacrificed.
-nei.infopage.sacrifice.3=Mechanical hands are unable to wield the Dagger of Sacrifice with the finesse it requires. For automatic sacrifices, seek the Well of Suffering ritual.
+nei.infopage.sacrifice.3=Mãos mecânicas são incapazes de manejar a Adaga do Sacrifício com a destreza que ela exige. Para sacrifícios automáticos, recorra ao ritual do Poço do Sofrimento.
 # Altar Runes
 nei.infopage.rune.augmentedCapacity=The Rune of Augmented Capacity increases the altar's maximum storage by 3500 LP per rune. This bonus applies after Superior Capacity's.\n\nIncreasing the altar's capacity also increases the size of its input and output buffers by a proportional amount.
 nei.infopage.rune.dislocation=The Rune of Dislocation accelerates the flow of essence between the altar and its buffers, increasing transfer by 50% per rune, stacking multiplicatively. The altar's veins strain, pushing blood faster through every channel.
@@ -747,9 +747,9 @@ nei.infopage.bloodOrbs.4=Your Soul Network is invisible to the eye, but its pres
 # Rituals
 nei.infopage.rituals.weak.1=Rituals are the next step on your path to power. Right-clicking the Imperfect Ritual Stone will call down lightning and create the following effects when placed beneath the correct block, at the cost of 5,000 LP.
 nei.infopage.rituals.weak.2=Water Source: Summon a thunderstorm\nBlock of Coal: Summon an empowered zombie\nLapis Lazuli Block: Shift the time to night\nBedrock: Grant Resistance II for 1 minute
-nei.infopage.rituals.1=While it has its uses, the Imperfect Ritual Stone is a curiosity of limited power, since it can only draw strength from the block directly above it. The Master Ritual Stone, by contrast, is capable of channeling energy from many surrounding Ritual Stones.
-nei.infopage.rituals.2=To build a ritual, place a Master Ritual Stone surrounded by Ritual Stones, and inscribe them with Elemental Inscription Tools. A Ritual Diviner may instead be used to automatically place the stones and inscribe them correctly.
-nei.infopage.rituals.3=Once the ritual is assembled, right-click the Master Ritual Stone with a bound Activation Crystal. If everything is in place and your Soul Network contains sufficient LP, the ritual will commence! Each ritual has a unique effect. Experimentation is encouraged to discover the full potential of the Master Ritual Stone.
+nei.infopage.rituals.1=Embora tenha suas utilidades, a Pedra Ritual Imperfeita é uma curiosidade de poder limitado, já que só consegue extrair força do bloco situado diretamente acima dela. A Pedra Ritual Mestra, por outro lado, é capaz de canalizar energia a partir de várias Pedras Rituais ao seu redor.
+nei.infopage.rituals.2=Para construir um ritual, posicione uma Pedra de Ritual Mestra cercada por Pedras de Ritual e grave-as utilizando Ferramentas de Gravação Elemental. Alternativamente, é possível usar um Divinador de Rituais para posicionar as pedras automaticamente e gravá-las de forma correta.
+nei.infopage.rituals.3=Assim que o ritual estiver montado, clique com o botão direito na Pedra Ritual Mestra usando um Cristal de Ativação vinculado. Se tudo estiver no lugar e sua Rede de Almas contiver LP suficiente, o ritual terá início! Cada ritual possui um efeito único. A experimentação é incentivada para que você descubra todo o potencial da Pedra Ritual Mestra.
 nei.infopage.reagents.1=Some rituals can be modified by providing reagents to the Master Ritual Stone. However, raw reagents are too impure to be used directly. They must first be refined in an Alchemic Calcinator into AR (Alchemy Reagent), a pure essence usable by the ritual.
 nei.infopage.reagents.2=To use an Alchemic Calcinator, right-click it with a bound Blood Orb, and then right-click it with the reagent item. Reagents may also be inserted via hoppers or pipes. The reagent will be consumed and converted into AR, which the Calcinator will store internally.
 nei.infopage.reagents.3=An Alchemic Router transfers AR. Right-click a block that can hold AR to save it as the source. The first reagent in the source is copied automatically. Right-click the source again to cycle through its other reagents. Right-click a different block to link it as a destination.
