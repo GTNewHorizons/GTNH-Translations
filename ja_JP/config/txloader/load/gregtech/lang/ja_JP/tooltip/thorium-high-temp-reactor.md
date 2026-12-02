@@ -1,12 +1,12 @@
-Heats coolant with the radioactive decay of TRISO Pebbles
-Insert at least {gold:{var:min_pebbles} Pebbles} and {yellow:{var:helium} {var:unit} Helium} to start
-Having any less than the maximum {var:max_pebbles} Pebbles reduces efficiency
-{gray:{hr}}
-A lower efficiency means a higher power cost and less hot coolant
-{white:Power Cost (EU/t) =} {aqua:3,840 / Efficiency}
-{white:Hot Coolant ({var:unit}/t) =} {red:{var:coolant_rate} * Efficiency}
-{gray:{hr}}
-Each operation is {light_purple:{var:duration} hours} regardless of the Pebble amount
-Consumes up to {gold:{var:consumption}%} of the stored {gold:Pebbles} and all the {yellow:Helium} at the start
-Outputs burned out TRISO Pebbles at the end
-There is no consequence for running out of coolant while running
+TRISO型被覆燃料粒子の放射性崩壊で冷却材を加熱する
+{gold:{var:min_pebbles}個}以上の《{gold:被覆燃料粒子}／Pebble》と{yellow:{var:helium} {L}}以上の{yellow:ヘリウム}で稼働開始
+被覆燃料粒子が{var:max_pebbles}個未満になると効率が低下
+{hr}
+効率が低い場合、過熱冷却材の生産量が減り、電力消費量が増える
+{color_eu_usage:電力消費量({EU/t})}{color_formula: = {var:power_usage} / 効率}
+{color_hot:過熱冷却材({L}/t)}{color_formula: = {var:coolant_rate} * 効率}
+{hr}
+1回の稼働は被覆燃料粒子の量に関わらず{light_purple:{var:duration}時間}
+稼働開始時、貯蔵量の{gold:{var:consumption}%}の{gold:被覆燃料粒子}と全ての{yellow:ヘリウム}を消費
+稼働終了時、使用済みTRISO型被覆燃料粒子を排出
+稼働中に冷却材が切れた場合でも問題は無い
