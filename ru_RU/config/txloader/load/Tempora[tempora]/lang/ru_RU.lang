@@ -67,7 +67,7 @@ tempora.event.achievement=%s %s получил достижение %s на %s
 tempora.event.block_break=%s %s сломал %s на %s
 tempora.event.block_place=%s %s поставил %s на %s
 tempora.event.block_change=%s %s изменился на %s в %s рядом с %s %s
-tempora.event.block_change.no_player=%s %s became %s at %s %s
+tempora.event.block_change.no_player=%s %s стал %s на %s %s
 tempora.event.command=%s %s выполнил %s на %s
 tempora.event.command.hover=Нажмите, чтобы вставить эту команду в строку чата.
 tempora.event.entity_death.killed=%s %s убил %s на %s
@@ -92,308 +92,308 @@ tempora.event.player_death.unknown=%s %s погиб на %s (%s)
 tempora.event.player_death.level=уровень %s
 tempora.event.player_death.level_kept=уровень %s, инвентарь сохранён
 tempora.event.player_position=%s %s находился на %s
-tempora.event.player_connection.join=%s %s joined at %s
-tempora.event.player_connection.leave=%s %s left at %s (%s)
-tempora.event.player_connection.server_stopped=Server stopped
-tempora.event.player_connection.invalid=Unknown join or leave %s in the database. Please report this.
-tempora.event.tps=%s TPS %s, mean tick %sms, worst %sms
-tempora.event.weather=%s %s went from %s to %s
+tempora.event.player_connection.join=%s %s зашёл на %s
+tempora.event.player_connection.leave=%s %s вышел на %s (%s)
+tempora.event.player_connection.server_stopped=Сервер остановлен
+tempora.event.player_connection.invalid=Неизвестный вход или выход %s в базе данных. Пожалуйста, сообщите об этом.
+tempora.event.tps=%s TPS %s, средний тик %sмс, худший %sмс
+tempora.event.weather=%s %s сменилась с %s на %s
 
 # [Trace] on a block change, end of the stack trace on hover and all of it in chat on click
-tempora.trace.button=[Trace]
-tempora.trace.missing=[No trace]
-tempora.trace.full=Full stack trace
-tempora.trace.hover.title=What changed the block
-tempora.trace.hover.more=Click to see all %s lines.
+tempora.trace.button=[Трассировка]
+tempora.trace.missing=[Нет трассировки]
+tempora.trace.full=Полный стак трассировки
+tempora.trace.hover.title=Что изменило блок
+tempora.trace.hover.more=Нажмите, чтобы увидеть все %s строк.
 
 # Lookup results
 # Header above each logger's events, e.g. "Player block breaks (3) [Info]"
 tempora.command.lookup.header=%s %s %s
 tempora.command.lookup.header.count=(%s)
-tempora.command.lookup.header.latest=(latest %s)
-tempora.command.lookup.header.hover=Click to search only %s.
+tempora.command.lookup.header.latest=(последние %s)
+tempora.command.lookup.header.hover=Нажмите, чтобы искать только в %s.
 # With s:time, the one header above every logger's events, e.g. "Events by time (latest 10)", and the logger before each
-tempora.command.lookup.timeline=Events by time
+tempora.command.lookup.timeline=События по времени
 tempora.command.lookup.tag=[%s]
-tempora.chat.info=[Info]
-tempora.command.lookup.too_many_pending=%s events are still waiting to be saved, so the newest may be missing.
-tempora.command.lookup.query_failed=Database query failed on %s: %s
-tempora.command.lookup.event_failed=[This event couldn't be shown, see the server log]
-tempora.command.lookup.logger_failed=Couldn't show the %s results, see the server log.
+tempora.chat.info=[Инфо]
+tempora.command.lookup.too_many_pending=%s событий всё ещё ожидают сохранения, поэтому самые новые могут отсутствовать.
+tempora.command.lookup.query_failed=Ошибка запроса к базе данных в %s: %s
+tempora.command.lookup.event_failed=[Не удалось отобразить это событие, подробности в логе сервера]
+tempora.command.lookup.logger_failed=Не удалось отобразить результаты %s, подробности в логе сервера.
 # Line under a lookup's results listing every filter it used, e.g. "Searched r:10 t:3d l:all p:anyone n:5"
-tempora.command.search.searched=Searched %s
-tempora.command.search.nothing_found=Nothing found %s
+tempora.command.search.searched=Поиск по %s
+tempora.command.search.nothing_found=Ничего не найдено по %s
 # Last line of each filter's hover
-tempora.command.search.default=Using default (%s)
-tempora.command.search.overridden=Overridden default of %s with %s
+tempora.command.search.default=По умолчанию (%s)
+tempora.command.search.overridden=Значение по умолчанию (%s) заменено на %s
 
 # While a lookup runs on the query thread
-tempora.query.searching=Searching...
-tempora.query.already_running=Your last lookup is still running, try again once it has finished.
-tempora.query.server_busy=Too many lookups are waiting, try again in a moment.
-tempora.query.timed_out=The lookup hit its time limit (%ss) and was stopped. Try narrowing it down, e.g. with a shorter time.
-tempora.query.failed=The lookup failed: %s
+tempora.query.searching=Поиск...
+tempora.query.already_running=Ваш предыдущий запрос ещё выполняется, попробуйте снова после его завершения.
+tempora.query.server_busy=Слишком много запросов в очереди, попробуйте через мгновение.
+tempora.query.timed_out=Поиск превысил лимит времени (%sс) и был остановлен. Попробуйте сузить запрос, например, указав меньший промежуток времени.
+tempora.query.failed=Ошибка поиска: %s
 
 # Loggers
 # Each logger's name, and on hovering [Info] what it records and how the server has it set up. Loggers from other
 # mods add their own tempora.logger.<logger name>.name and .description to their lang file
-tempora.logger.no_description=No description given for this logger.
-tempora.logger.setting.everywhere=Logs everywhere, except in regions that turn it off.
-tempora.logger.setting.regions_only=Only logs inside regions that turn it on.
-tempora.logger.setting.nbt_blocks.on=Saves what is inside blocks and their settings (NBT).
-tempora.logger.setting.nbt_blocks.off=Doesn't save what is inside blocks (NBT is off).
-tempora.logger.setting.nbt_items.on=Saves item NBT, such as enchantments and contents.
-tempora.logger.setting.nbt_items.off=Doesn't save item NBT (NBT is off).
-tempora.logger.setting.interval=Records every %s.
-tempora.logger.setting.retention=Keeps events for %s.
+tempora.logger.no_description=Для этого логгера не указано описание.
+tempora.logger.setting.everywhere=Записывает везде, кроме регионов, где он отключён.
+tempora.logger.setting.regions_only=Записывает только внутри регионов, где он включён.
+tempora.logger.setting.nbt_blocks.on=Сохраняет содержимое блоков и их настройки (NBT).
+tempora.logger.setting.nbt_blocks.off=Не сохраняет содержимое блоков (NBT отключён).
+tempora.logger.setting.nbt_items.on=Сохраняет NBT предметов, например зачарования и содержимое.
+tempora.logger.setting.nbt_items.off=Не сохраняет NBT предметов (NBT отключён).
+tempora.logger.setting.interval=Записывает каждые %s.
+tempora.logger.setting.retention=Хранит события в течение %s.
 
-tempora.logger.AchievementLogger.name=Achievements
-tempora.logger.AchievementLogger.description=Achievements players earn, logged where they stood. Only the first time each player earns one.
-tempora.logger.BlockChangeLogger.name=All block changes
-tempora.logger.BlockChangeLogger.description=Every block that changes, whatever changed it: players, machines, other mods or the world itself.
-tempora.logger.CommandLogger.name=Commands
-tempora.logger.CommandLogger.description=Commands players run, with their arguments, logged where the player stood.
-tempora.logger.EntityDeathLogger.name=Mob deaths
-tempora.logger.EntityDeathLogger.description=Mobs dying, and what killed them. Player deaths have their own logger.
-tempora.logger.EntityPositionLogger.name=Mob positions
-tempora.logger.EntityPositionLogger.description=Where mobs are, recorded at regular intervals. Players are recorded by Player positions instead.
-tempora.logger.EntitySpawnLogger.name=Mob spawns
-tempora.logger.EntitySpawnLogger.description=Mobs and other entities appearing in the world, each one once. Players, dropped items and XP orbs are left out.
-tempora.logger.ExplosionLogger.name=Explosions
-tempora.logger.ExplosionLogger.description=Explosions, with what set them off, their power, the nearest player and the blocks they destroyed.
-tempora.logger.InventoryLogger.name=Inventory transfers
-tempora.logger.InventoryLogger.description=Items players move into or out of containers, such as chests, machines and AE2 terminals, logged at the container.
-tempora.logger.ItemPickupDropLogger.name=Item pickups and drops
-tempora.logger.ItemPickupDropLogger.description=Items players pick up off the ground, throw out, or drop when they die, logged where they stood.
-tempora.logger.ItemUseLogger.name=Item uses
-tempora.logger.ItemUseLogger.description=Players right clicking with an item, or an empty hand, logged where they stood.
-tempora.logger.PlayerBlockBreakLogger.name=Player block breaks
-tempora.logger.PlayerBlockBreakLogger.description=Blocks players break.
-tempora.logger.PlayerBlockPlaceLogger.name=Player block places
-tempora.logger.PlayerBlockPlaceLogger.description=Blocks players place.
-tempora.logger.PlayerDeathLogger.name=Player deaths
-tempora.logger.PlayerDeathLogger.description=Players dying, what killed them, and the XP level they had.
-tempora.logger.PlayerPositionLogger.name=Player positions
-tempora.logger.PlayerPositionLogger.description=Where each player is, recorded at regular intervals.
-tempora.logger.PlayerConnectionLogger.name=Player joins and leaves
-tempora.logger.PlayerConnectionLogger.description=Players joining and leaving the server, where they were, and why they left. Players turned away before joining, e.g. for missing mods, aren't logged leaving.
-tempora.logger.TPSLogger.name=Server TPS
-tempora.logger.TPSLogger.description=The server's ticks per second and how long its ticks took, recorded at regular intervals.
-tempora.logger.WeatherLogger.name=Weather
-tempora.logger.WeatherLogger.description=Each dimension's weather changing between clear, rain and thunder.
+tempora.logger.AchievementLogger.name=Достижения
+tempora.logger.AchievementLogger.description=Достижения, полученные игроками, с записью места получения. Только при первом получении каждым игроком.
+tempora.logger.BlockChangeLogger.name=Все изменения блоков
+tempora.logger.BlockChangeLogger.description=Любое изменение блока, независимо от причины: игроки, механизмы, другие моды или сам мир.
+tempora.logger.CommandLogger.name=Команды
+tempora.logger.CommandLogger.description=Команды, введённые игроками, вместе с аргументами, с записью места ввода.
+tempora.logger.EntityDeathLogger.name=Смерти мобов
+tempora.logger.EntityDeathLogger.description=Гибель мобов и причина их смерти. Для смертей игроков есть отдельный логгер.
+tempora.logger.EntityPositionLogger.name=Позиции мобов
+tempora.logger.EntityPositionLogger.description=Местоположение мобов, записываемое через равные промежутки времени. Игроки записываются в "Позиции игроков".
+tempora.logger.EntitySpawnLogger.name=Спавн мобов
+tempora.logger.EntitySpawnLogger.description=Появление мобов и других сущностей в мире (однократно для каждой). Игроки, выброшенные предметы и сферы опыта не учитываются.
+tempora.logger.ExplosionLogger.name=Взрывы
+tempora.logger.ExplosionLogger.description=Взрывы с указанием источника, силы, ближайшего игрока и разрушенных блоков.
+tempora.logger.InventoryLogger.name=Перемещения в инвентаре
+tempora.logger.InventoryLogger.description=Предметы, которые игроки кладут в контейнеры или забирают из них (сундуки, механизмы, терминалы AE2), с записью координат контейнера.
+tempora.logger.ItemPickupDropLogger.name=Подбор и выбрасывание предметов
+tempora.logger.ItemPickupDropLogger.description=Предметы, которые игроки подбирают с земли, выбрасывают или теряют при смерти, с записью места события.
+tempora.logger.ItemUseLogger.name=Использование предметов
+tempora.logger.ItemUseLogger.description=Нажатия ПКМ с предметом или пустой рукой, с записью места действия.
+tempora.logger.PlayerBlockBreakLogger.name=Ломание блоков игроками
+tempora.logger.PlayerBlockBreakLogger.description=Блоки, сломанные игроками.
+tempora.logger.PlayerBlockPlaceLogger.name=Установка блоков игроками
+tempora.logger.PlayerBlockPlaceLogger.description=Блоки, установленные игроками.
+tempora.logger.PlayerDeathLogger.name=Смерти игроков
+tempora.logger.PlayerDeathLogger.description=Гибель игроков, причина смерти и уровень опыта на момент гибели.
+tempora.logger.PlayerPositionLogger.name=Позиции игроков
+tempora.logger.PlayerPositionLogger.description=Местоположение каждого игрока, записываемое через равные промежутки времени.
+tempora.logger.PlayerConnectionLogger.name=Входы и выходы игроков
+tempora.logger.PlayerConnectionLogger.description=Входы игроков на сервер и выходы с него, их местоположение и причина выхода. Игроки, не пущенные на сервер (например, из-за отсутствия модов), не записываются при выходе.
+tempora.logger.TPSLogger.name=TPS сервера
+tempora.logger.TPSLogger.description=Количество тиков в секунду (TPS) и длительность тиков сервера, записываемые через равные промежутки времени.
+tempora.logger.WeatherLogger.name=Погода
+tempora.logger.WeatherLogger.description=Смена погоды в каждом измерении между ясной, дождём и грозой.
 
 # Weather, as the weather logger stores it
-tempora.weather.clear=clear
-tempora.weather.rain=rain
-tempora.weather.thunder=thunderstorm
+tempora.weather.clear=ясная
+tempora.weather.rain=дождь
+tempora.weather.thunder=гроза
 
 # Commands
 # Each command has .description, and .arg0, .arg1 etc for its args in order, shown by /tempora help
-tempora.command.usage=Usage: %s
-tempora.command.usage.hint=See %s for details.
-tempora.command.usage.hint.hover=Click to show it.
-tempora.command.unknown=There is no Tempora command called '%s'.
-tempora.command.disabled=Tempora is disabled. Set enabled=true in config/tempora/tempora.cfg and restart the server to use these features.
-tempora.command.not_server_thread=Tempora commands can't be run over RCon, or by mods from another thread. Use the server console, or run them in game.
-tempora.command.list.header=Tempora commands. Click one to fill it in, hover over it to see what it does:
-tempora.command.bad_filter='%s' isn't a valid filter. Use any of: %s
-tempora.command.unknown_player=No player called '%s' has joined this server.
-tempora.command.unknown_logger=There is no logger called '%s'. Choices are: %s.
-tempora.time.invalid=Invalid time '%s'. Expected e.g. 30m, 6h, 1d, 2w or 1mo.
-tempora.time.unsupported_unit=Invalid time: '%s' isn't a unit of time.
-tempora.time.too_long=Invalid time: the longest is %s years.
-tempora.command.count_capped=%s events per logger is over this server's limit, so it was capped to %s (maxResultsPerLogger in config/tempora/commands.cfg).
-tempora.command.count_capped.total=%s events is over this server's limit, so it was capped to %s (maxResultsPerLogger in config/tempora/commands.cfg).
-tempora.command.bad_sort='%s' isn't a way to sort. Choices are: %s.
+tempora.command.usage=Использование: %s
+tempora.command.usage.hint=Подробности: %s.
+tempora.command.usage.hint.hover=Нажмите, чтобы показать.
+tempora.command.unknown=Команда Tempora '%s' не найдена.
+tempora.command.disabled=Мод Tempora отключён. Установите enabled=true в config/tempora/tempora.cfg и перезапустите сервер, чтобы использовать эти функции.
+tempora.command.not_server_thread=Команды Tempora нельзя выполнять через RCon или из другого потока модов. Используйте консоль сервера или введите их в игре.
+tempora.command.list.header=Команды Tempora. Нажмите, чтобы подставить в чат, или наведите для описания:
+tempora.command.bad_filter='%s' - недопустимый фильтр. Используйте один из следующих: %s
+tempora.command.unknown_player=Игрок с ником '%s' никогда не заходил на этот сервер.
+tempora.command.unknown_logger=Логгер '%s' не найден. Доступные варианты: %s.
+tempora.time.invalid=Некорректное время '%s'. Ожидается формат вроде 30м, 6ч, 1д, 2м или 1г.
+tempora.time.unsupported_unit=Некорректное время: '%s' не является единицей времени.
+tempora.time.too_long=Некорректное время: максимальное значение - %s лет.
+tempora.command.count_capped=%s событий на логгер превышает лимит сервера, поэтому значение ограничено до %s (maxResultsPerLogger в config/tempora/commands.cfg).
+tempora.command.count_capped.total=%s событий превышает лимит сервера, поэтому значение ограничено до %s (maxResultsPerLogger в config/tempora/commands.cfg).
+tempora.command.bad_sort='%s' - недопустимый способ сортировки. Доступные варианты: %s.
 
 # /tempora help
-tempora.command.help.description=Lists every Tempora command, or shows how to use one, e.g. /tempora help region set. A ? after any command shows the same, e.g. /tempora lookup ?
-tempora.command.help.arg0=Optional. The command to explain, e.g. lookup or region set.
-tempora.command.help.label.description=Description: %s
-tempora.command.help.label.usage=Usage: %s
-tempora.command.help.label.example=Example: %s
+tempora.command.help.description=Выводит список всех команд Tempora или показывает справку по конкретной, например: /tempora help region set. Символ ? после любой команды делает то же самое, например: /tempora lookup ?
+tempora.command.help.arg0=Необязательно. Команда для пояснения, например: lookup или region set.
+tempora.command.help.label.description=Описание: %s
+tempora.command.help.label.usage=Использование: %s
+tempora.command.help.label.example=Пример: %s
 
 # /tempora lookup
 tempora.command.lookup.description=Shows the latest events within %s blocks of you over the last %s days, %s per logger by default, and draws them in the world.
-tempora.command.lookup.arg0=How many blocks around you to search, default %s.
+tempora.command.lookup.arg0=Радиус поиска в блоках вокруг вас, по умолчанию %s.
 tempora.command.lookup.arg1=How far back, e.g. 1d or 3d-1d. Default 3d.
-tempora.command.lookup.arg2=Which loggers to search, comma separated, e.g. break,place. Default is every logger.
+tempora.command.lookup.arg2=Логгеры для поиска через запятую, например: break,place. По умолчанию - все логгеры.
 tempora.command.lookup.arg3=Whose events to show, comma separated. Prefix ! to leave one out. Default is anyone.
-tempora.command.lookup.arg4=How many events to show from each logger, default %s, or in all with s:time, default %s. This server's limit is %s.
+tempora.command.lookup.arg4=Количество отображаемых событий от каждого логгера (по умолчанию %s) или всего при s:time (по умолчанию %s). Лимит сервера: %s.
 tempora.command.lookup.arg5=logger groups events by logger, time lists them all in order. Default is logger.
-tempora.command.lookup.arg6=Filters events key info by this value. Use _ instead of spaces. By default no filter is applied.
-tempora.command.lookup.global_logger=%s isn't tied to a place, so it can't be looked up around you. Use %s instead.
-tempora.command.lookup.name_no_answer=Your client didn't say what f:%s matches, so it can't be searched. See your client log.
-tempora.command.lookup.name_empty=f:%s has nothing to search for.
+tempora.command.lookup.arg6=Фильтрует ключевую информацию событий по этому значению. Используйте _ вместо пробелов. По умолчанию фильтр не применяется.
+tempora.command.lookup.global_logger=Логгер %s не привязан к конкретному месту, поэтому его нельзя искать вокруг себя. Используйте %s.
+tempora.command.lookup.name_no_answer=Ваш клиент не сообщил, чему соответствует f:%s, поэтому поиск невозможен. Проверьте лог клиента.
+tempora.command.lookup.name_empty=Фильтру f:%s нечего искать.
 tempora.command.lookup.name_no_client=f:%s needs a player in game, it's matched against names as your client shows them.
-tempora.command.lookup.name_too_many=f:%s is too broad and matches %s/%s things. Try a more specific search filter.
+tempora.command.lookup.name_too_many=Фильтр f:%s слишком широкий и подходит под %s/%s объектов. Попробуйте задать более точный фильтр.
 
 # /tempora global
 tempora.command.global.description=Shows the latest events not tied to a place, like joins, weather and TPS, %s per logger over the last %s days by default. Works from the console.
 tempora.command.global.arg0=How far back, e.g. 1d or 3d-1d. Default 3d.
-tempora.command.global.arg1=Which loggers to show, comma separated, e.g. weather,tps. Default is every one.
-tempora.command.global.arg2=How many events to show from each logger, default %s. This server's limit is %s.
-tempora.command.global.positional_logger=%s records events at a place, use %s to look them up around you.
+tempora.command.global.arg1=Логгеры для отображения через запятую, например: weather,tps. По умолчанию - все.
+tempora.command.global.arg2=Количество событий для показа от каждого логгера, по умолчанию %s. Лимит сервера: %s.
+tempora.command.global.positional_logger=Логгер %s записывает события с привязкой к месту; используйте %s для поиска вокруг вас.
 
 # /tempora player
 tempora.command.player.description=Shows a player's latest events from anywhere, %s per logger by default. Works from the console too, except f:.
-tempora.command.player.arg0=Whose events to show, comma separated, e.g. Player1,Player2. A ! leaves a player out instead, e.g. !Player1 for everyone but Player1.
+tempora.command.player.arg0=Игроки, чьи события нужно показать, через запятую, например: Player1,Player2. Символ ! исключает игрока, например: !Player1 (все, кроме Player1).
 tempora.command.player.arg1=How far back, e.g. 1d or 3d-1d. Default is everything still stored.
 tempora.command.player.arg2=Only events in the dimension ID provided. Leaves out loggers that aren't tied to a place, like joins and leaves. Default is every dimension.
 tempora.command.player.arg3=Which loggers to search, comma separated, e.g. break,place. Default is every logger that records players.
-tempora.command.player.arg4=How many events to show from each logger, default %s, or in all with s:time, default %s. This server's limit is %s.
+tempora.command.player.arg4=Количество отображаемых событий от каждого логгера (по умолчанию %s) или всего при s:time (по умолчанию %s). Лимит сервера: %s.
 tempora.command.player.arg5=logger groups events by logger, time lists them all in order. Default is logger.
 tempora.command.player.arg6=Only events naming this, the same as f: in /tempora lookup. Use _ instead of spaces. By default no filter is applied.
-tempora.command.player.header=Latest events by %s:
-tempora.command.player.no_player=%s doesn't record players. Choices are: %s.
-tempora.player_filter.everyone_but=everyone but %s
-tempora.player_filter.except=%s except %s
+tempora.command.player.header=Последние события игрока %s:
+tempora.command.player.no_player=Логгер %s не отслеживает игроков. Доступные варианты: %s.
+tempora.player_filter.everyone_but=всё, кроме %s
+tempora.player_filter.except=%s, кроме %s
 
 # /tempora status
 tempora.command.status.description=Shows each logger's state, event count, age and disk use, plus total size and free space. Works from the console.
 # E.g. "break [OK] 12,345 events, 1.2 MB, oldest 3.9d ago, newest 5s ago"
-tempora.command.status.logger=%s %s %s, %s, oldest %s, newest %s
-tempora.command.status.events.one=%s event
-tempora.command.status.events.many=%s events
-tempora.command.status.logger.empty=%s %s no events yet, %s
-tempora.command.status.logger.unreadable=%s %s %s, couldn't read it: %s
+tempora.command.status.logger=%s %s %s, %s, самое старое %s, самое новое %s
+tempora.command.status.events.one=%s событие
+tempora.command.status.events.many=%s событий
+tempora.command.status.logger.empty=%s %s событий пока нет, %s
+tempora.command.status.logger.unreadable=%s %s %s, не удалось прочитать: %s
 tempora.command.status.logger.stopped=%s %s
-tempora.command.status.state.ok=[OK]
-tempora.command.status.state.ok.hover=Storing events.
-tempora.command.status.state.failing=[Failing]
-tempora.command.status.state.failing.hover=Can't store events: %s
-tempora.command.status.state.off=[Off]
-tempora.command.status.state.off.hover=Disabled in config/tempora/%s.
-tempora.command.status.state.not_started=[Not started]
-tempora.command.status.state.not_started.hover=Failed to start, so it stores nothing until the server restarts. See the server log.
-tempora.command.status.queued=%s waiting to be saved
-tempora.command.status.total=Total %s on disk, %s free
+tempora.command.status.state.ok=[ОК]
+tempora.command.status.state.ok.hover=Записывает события.
+tempora.command.status.state.failing=[Сбой]
+tempora.command.status.state.failing.hover=Не удаётся сохранить события: %s
+tempora.command.status.state.off=[Выкл]
+tempora.command.status.state.off.hover=Отключено в config/tempora/%s.
+tempora.command.status.state.not_started=[Не запущен]
+tempora.command.status.state.not_started.hover=Не удалось запустить, поэтому ничего не записывается до перезапуска сервера. Проверьте лог сервера.
+tempora.command.status.queued=%s ожидает сохранения
+tempora.command.status.total=Всего %s на диске, свободно %s
 
 # /tempora home
 tempora.command.home.description=Lists where a player spends the most time, busiest first. Each place is the %sx%s chunks around its busiest chunk. Click one to teleport there.
-tempora.command.home.arg0=Name of the player to look up.
+tempora.command.home.arg0=Ник игрока для поиска.
 tempora.command.home.arg1=How far back, e.g. 1w or 3w-1w. Default is everything still stored.
-tempora.command.home.arg2=Only look in this dimension, by ID. Default is every dimension.
-tempora.command.home.arg3=How many places to list, up to %s, default %s.
-tempora.command.home.header=Places %s spent the most time:
-tempora.command.home.spot=%s. %s of their time, in %s at %s, last there %s
-tempora.command.home.no_more=No other places where they spent much time.
-tempora.command.home.no_db=Player position logging is disabled, so there is no position history to search.
+tempora.command.home.arg2=Искать только в этом измерении (по ID). По умолчанию - во всех измерениях.
+tempora.command.home.arg3=Сколько мест показать (до %s, по умолчанию %s).
+tempora.command.home.header=Места, где %s провёл больше всего времени:
+tempora.command.home.spot=%s. %s времени, в %s на %s, последний раз %s
+tempora.command.home.no_more=Других мест, где игрок провёл много времени, не найдено.
+tempora.command.home.no_db=Логирование позиций игроков отключено, поэтому история перемещений недоступна.
 
 # /tempora sql
-tempora.command.sql.description=Runs a read-only SELECT query against a logger's database and shows the results in chat, for investigations /tempora lookup can't express.
-tempora.command.sql.arg0=A read-only SELECT query. The table name is the full logger name, e.g. PlayerPositionLogger. Player columns hold a number for each player: match one with player('<name or UUID>'), e.g. playerUUID = player('Notch').
-tempora.command.sql.select_only=Only SELECT queries are allowed.
-tempora.command.sql.logger_off=%s is disabled by config, so it has no database to query.
-tempora.command.sql.invalid_table=The query must name a logger table: %s.
-tempora.command.sql.missing_columns=Query missing required columns: %s
-tempora.command.sql.missing_columns.advice=It is highly recommended to use SELECT * instead of specifying columns.
-tempora.command.sql.no_results_in=No results found in %s.
-tempora.command.sql.error=SQL error: %s
-tempora.command.sql.query_quantity=Found %s matching results.
-tempora.command.sql.query_quantity_if_max=Showing the first %s results (server limit: %s). Additional matches may be hidden.
+tempora.command.sql.description=Выполняет SELECT-запрос (только для чтения) к базе данных логгера и выводит результаты в чат - для расследований, с которыми не справляется /tempora lookup.
+tempora.command.sql.arg0=SELECT-запрос только для чтения. Имя таблицы совпадает с полным именем логгера, например: PlayerPositionLogger. Столбцы игроков содержат числовой ID: сопоставляйте их через player('<ник или UUID>'), например: playerUUID = player('Notch').
+tempora.command.sql.select_only=Разрешены только SELECT-запросы.
+tempora.command.sql.logger_off=Логгер %s отключён в конфигурации, поэтому у него нет базы данных для запросов.
+tempora.command.sql.invalid_table=В запросе должна быть указана таблица логгера: %s.
+tempora.command.sql.missing_columns=В запросе отсутствуют обязательные столбцы: %s
+tempora.command.sql.missing_columns.advice=Настоятельно рекомендуется использовать SELECT * вместо перечисления конкретных столбцов.
+tempora.command.sql.no_results_in=В %s ничего не найдено.
+tempora.command.sql.error=Ошибка SQL: %s
+tempora.command.sql.query_quantity=Найдено совпадений: %s.
+tempora.command.sql.query_quantity_if_max=Показаны первые %s результатов (лимит сервера: %s). Остальные совпадения могут быть скрыты.
 
 # /tempora wand
-tempora.command.wand.description=Gives you a Tempora wand. Left click a block to see its history, right click a face to see the history of the space in front of it.
-tempora.command.wand.given=You have been given a Tempora wand. Left click a block to see its history, right click a face to see the space in front of it.
+tempora.command.wand.description=Выдаёт вам жезл Tempora. ЛКМ по блоку - показать его историю, ПКМ по грани блока - показать историю пространства перед ней.
+tempora.command.wand.given=Вам выдан жезл Tempora. ЛКМ по блоку - показать его историю, ПКМ по грани - показать пространство перед ней.
 
 # /tempora explode, dev env only
-tempora.command.explode.description=Creates an explosion at the block you are looking at, for testing that explosions are logged. Only exists in a development environment.
-tempora.command.explode.arg0=Power of the explosion, TNT is %s.
-tempora.command.explode.no_block_in_sight=No block in sight.
-tempora.command.explode.not_a_number=Power must be a number.
+tempora.command.explode.description=Создаёт взрыв на блоке, на который вы смотрите, для проверки логирования взрывов. Существует только в среде разработки.
+tempora.command.explode.arg0=Сила взрыва (у динамита - %s).
+tempora.command.explode.no_block_in_sight=В поле зрения нет блока.
+tempora.command.explode.not_a_number=Сила должна быть числом.
 
 # /tempora region create
 tempora.command.region.create.description=Creates a named region between two corners. It does nothing until you add rules with /tempora region set.
-tempora.command.region.create.arg0=Unique name for the region, used by the other region commands.
-tempora.command.region.create.arg1=First corner block. ~ means your own position.
-tempora.command.region.create.arg2=Opposite corner block.
-tempora.command.region.create.arg3=Optional. Dimension ID, defaults to your current dimension.
-tempora.command.region.create.success=Created region %s | Bounds: %s -> %s | Midpoint: %s.
-tempora.command.region.create.name_taken=A region called '%s' already exists. Names must be unique.
-tempora.command.region.create.relative_needs_player=Relative coordinates (~) can only be used by a player.
-tempora.command.region.create.no_rules=It has no rules yet, so it won't change what gets logged. %s
-tempora.command.region.create.suggest_block_logging=[Log block changes here]
-tempora.command.region.create.suggest_block_logging.hover=Fills in the command to turn block change logging ON in this region.
+tempora.command.region.create.arg0=Уникальное имя региона, используемое в других командах управления регионами.
+tempora.command.region.create.arg1=Первый угловой блок. Символ ~ означает вашу текущую позицию.
+tempora.command.region.create.arg2=Противоположный угловой блок.
+tempora.command.region.create.arg3=Необязательно. ID измерения, по умолчанию - ваше текущее измерение.
+tempora.command.region.create.success=Создан регион %s | Границы: %s -> %s | Центр: %s.
+tempora.command.region.create.name_taken=Регион с именем '%s' уже существует. Имена должны быть уникальными.
+tempora.command.region.create.relative_needs_player=Относительные координаты (~) может использовать только игрок.
+tempora.command.region.create.no_rules=В нём пока нет правил, поэтому он не влияет на логирование. %s
+tempora.command.region.create.suggest_block_logging=[Логировать изменения блоков здесь]
+tempora.command.region.create.suggest_block_logging.hover=Подставляет команду для включения логирования изменений блоков в этом регионе.
 
 # /tempora region list
-tempora.command.region.list.description=Lists every region with its rules, and briefly draws them in the world around you.
-tempora.command.region.list.arg0=Optional. Only list regions in this dimension.
-tempora.command.region.list.none=No regions defined.
-tempora.command.region.list.entry=Region %s | Bounds: %s -> %s | Midpoint: %s | Created %s by %s.
-tempora.command.region.list.no_regions_in_dim=%s (ID %s) has no regions.
+tempora.command.region.list.description=Выводит список всех регионов с их правилами и ненадолго отрисовывает их границы в мире вокруг вас.
+tempora.command.region.list.arg0=Необязательно. Показать регионы только в этом измерении.
+tempora.command.region.list.none=Регионы не заданы.
+tempora.command.region.list.entry=Регион %s | Границы: %s -> %s | Центр: %s | Создан %s игроком %s.
+tempora.command.region.list.no_regions_in_dim=В %s (ID %s) нет регионов.
 
 # /tempora region remove
-tempora.command.region.remove.description=Deletes a region and its rules. Without a name, deletes the region you are standing in.
-tempora.command.region.remove.arg0=Optional. Name of the region to delete.
-tempora.command.region.remove.removed=Removed region %s | Bounds: %s -> %s | Midpoint: %s.
-tempora.command.region.remove.not_in_region=You are not inside a region.
-tempora.command.region.remove.ambiguous=You are inside %s regions, click one to remove it:
+tempora.command.region.remove.description=Удаляет регион и его правила. Если имя не указано, удаляет регион, в котором вы стоите.
+tempora.command.region.remove.arg0=Необязательно. Имя удаляемого региона.
+tempora.command.region.remove.removed=Удалён регион %s | Границы: %s -> %s | Центр: %s.
+tempora.command.region.remove.not_in_region=Вы не находитесь внутри региона.
+tempora.command.region.remove.ambiguous=Вы находитесь внутри %s регионов, нажмите на нужный, чтобы удалить его:
 
 # /tempora region set
 tempora.command.region.set.description=Turns a logger on or off in a region, or clears the rule. Where regions overlap the smallest one decides.
-tempora.command.region.set.arg0=Name of the region.
-tempora.command.region.set.arg1=Logger to set the rule for, or all for every logger.
-tempora.command.region.set.arg2=on to always log here, off to never log here, clear to remove the rule.
-tempora.command.region.set.set=Region %s: %s is now %s.
-tempora.command.region.set.set_all=Region %s: all loggers are now %s.
-tempora.command.region.set.cleared=Region %s: removed the rule for %s.
-tempora.command.region.set.cleared_all=Region %s: removed all rules.
-tempora.command.region.set.no_rule=Region %s has no rule for %s, nothing to clear.
-tempora.command.region.set.logger_disabled=Note: %s is disabled in the config (enabled=false under %s), so it won't log anywhere until that is turned back on.
+tempora.command.region.set.arg0=Имя региона.
+tempora.command.region.set.arg1=Логгер, для которого задаётся правило, или all для всех логгеров.
+tempora.command.region.set.arg2=on - всегда логировать здесь, off - никогда не логировать здесь, clear - удалить правило.
+tempora.command.region.set.set=Регион %s: %s теперь %s.
+tempora.command.region.set.set_all=Регион %s: все логгеры теперь %s.
+tempora.command.region.set.cleared=Регион %s: удалено правило для %s.
+tempora.command.region.set.cleared_all=Регион %s: удалены все правила.
+tempora.command.region.set.no_rule=В регионе %s нет правила для %s, очищать нечего.
+tempora.command.region.set.logger_disabled=Примечание: %s отключён в конфигурации (enabled=false в разделе %s), поэтому он нигде не будет вести запись, пока его снова не включат.
 
 # /tempora region check
-tempora.command.region.check.description=Shows whether each logger records events where you are standing, and which region or config option decided it.
-tempora.command.region.check.arg0=Optional. Only check this logger.
-tempora.command.region.check.header=Logging at %s in %s (ID %s):
+tempora.command.region.check.description=Показывает, записывает ли каждый логгер события там, где вы стоите, и какой регион или параметр конфигурации это определяет.
+tempora.command.region.check.arg0=Необязательно. Проверить только этот логгер.
+tempora.command.region.check.header=Логирование на %s в %s (ID %s):
 tempora.command.region.check.entry=%s: %s (%s)
-tempora.command.region.check.reason.disabled=disabled in config
-tempora.command.region.check.reason.default=no region rule here, using logByDefault from config
-tempora.command.region.check.reason.region=rule in region '%s'
-tempora.command.region.check.reason.tie=rule in region '%s', which is the same size as '%s' and ON wins ties
+tempora.command.region.check.reason.disabled=отключено в конфигурации
+tempora.command.region.check.reason.default=нет правила региона, используется logByDefault из конфигурации
+tempora.command.region.check.reason.region=правило в регионе '%s'
+tempora.command.region.check.reason.tie=правило в регионе '%s' (одинаковый размер с '%s', при равенстве побеждает ON)
 
 # Shared by the region commands
-tempora.command.region.global_logger=%s isn't tied to a place, so regions don't affect it.
+tempora.command.region.global_logger=Логгер %s не привязан к месту, поэтому регионы на него не влияют.
 
 # Regions
-tempora.region.not_found=No region is called '%s'. Use /tempora region list to see them all.
-tempora.region.rules=Rules: %s
-tempora.region.rules.none=No rules, so this region doesn't change what gets logged.
-tempora.region.dimension_banner=-- Regions in %s (ID %s) --
+tempora.region.not_found=Регион с именем '%s' не найден. Используйте /tempora region list, чтобы увидеть все регионы.
+tempora.region.rules=Правила: %s
+tempora.region.rules.none=Правил нет, поэтому этот регион не влияет на логирование.
+tempora.region.dimension_banner=-- Регионы в %s (ID %s) --
 
 # Drawn in the world
-tempora.render.regions.author=Created by %s
-tempora.render.regions.created_on=Created %s
+tempora.render.regions.author=Создал: %s
+tempora.render.regions.created_on=Создан: %s
 
 # Regions you're standing in, on the HUD
-tempora.hud.region.inside.one=Currently inside %s region:
-tempora.hud.region.inside.many=Currently inside %s regions:
-tempora.hud.region.entry='%s' - Volume %s blocks.
-tempora.hud.region.and_more=And %s more...
+tempora.hud.region.inside.one=Вы внутри %s региона:
+tempora.hud.region.inside.many=Вы внутри %s регионов:
+tempora.hud.region.entry='%s' - объём %s блоков.
+tempora.hud.region.and_more=И ещё %s...
 
 # Wand
-tempora.wand.checking_pos=Checking %s in %s
-tempora.wand.nothing_found=Nothing has been logged at this block.
-tempora.wand.alert=[ALERT]
-tempora.wand.unauthorised=%s %s tried to use a Tempora wand at %s without being an operator.
+tempora.wand.checking_pos=Проверка %s в %s
+tempora.wand.nothing_found=Для этого блока не найдено записей в логах.
+tempora.wand.alert=[ТРЕВОГА]
+tempora.wand.unauthorised=%s %s попытался использовать жезл Tempora на %s, не являясь оператором.
 
 # Labels drawn above events in the world
-tempora.render.event.died=%s died
-tempora.render.event.killed_by=Killed by %s
-tempora.render.event.spawned=%s spawned
-tempora.render.event.explosion=Explosion, power %s
-tempora.render.event.item_used=Used %s
-tempora.render.event.empty_hand=an empty hand
+tempora.render.event.died=%s погиб
+tempora.render.event.killed_by=Убит: %s
+tempora.render.event.spawned=%s заспавнился
+tempora.render.event.explosion=Взрыв, сила %s
+tempora.render.event.item_used=Использовано: %s
+tempora.render.event.empty_hand=пустая рука
 tempora.render.event.items_in=+%s %s
 tempora.render.event.items_out=-%s %s
-tempora.render.event.picked_up=Picked up %s %s
-tempora.render.event.dropped=Dropped %s %s
-tempora.render.event.death_dropped=Died and dropped %s %s
+tempora.render.event.picked_up=Подобрано: %s %s
+tempora.render.event.dropped=Выброшено: %s %s
+tempora.render.event.death_dropped=Погиб и выронил: %s %s
 
 # Warnings to ops
-tempora.warning.logger_failing=Tempora: %s can't store events (%s). Nothing it sees is being logged, check the server log urgently.
-tempora.warning.queue_too_large=Warning: %s has %s events pending, Tempora is struggling to keep up. You may be logging too much or a large event has occurred (explosion etc.).
-tempora.warning.events_dropped=%s Tempora: %s dropped %s events it could not store (%s). Each one is in the server log.
-tempora.warning.regions_unreadable=Tempora could not read its region file when the server started, so no regions are in use. The file was kept as %s in the world's Tempora folder, and the server log has the error.
+tempora.warning.logger_failing=Tempora: %s не может сохранять события (%s). Ничего из происходящего не записывается, срочно проверьте лог сервера.
+tempora.warning.queue_too_large=Предупреждение: в очереди %s ожидает %s событий, Tempora не успевает их обрабатывать. Возможно, логируется слишком много всего или произошло масштабное событие (взрыв и т.п.).
+tempora.warning.events_dropped=%s Tempora: %s отбросил %s событий, которые не удалось сохранить (%s). Каждое из них записано в лог сервера.
+tempora.warning.regions_unreadable=Tempora не удалось прочитать файл регионов при запуске сервера, поэтому регионы не используются. Файл сохранён как %s в папке Tempora мира, а текст ошибки записан в лог сервера.
 tempora.warning.version_mismatch=Your Tempora version (%s) doesn't match the server's (%s), so there may be unintended behaviour. Update your client to the server's version.
 tempora.warning.version_mismatch.reason=You're only getting this message because you have access to Tempora commands.
