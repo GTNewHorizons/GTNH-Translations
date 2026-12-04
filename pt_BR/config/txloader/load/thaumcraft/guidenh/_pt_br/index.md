@@ -1,6 +1,6 @@
 ---
 item_ids:
-  - Thaumcraft:ItemThaumonomicon
+- Thaumcraft:ItemThaumonomicon
 navigation:
   title: Thaumcraft
   icon: 'Thaumcraft:ItemThaumonomicon'
@@ -19,135 +19,135 @@ navigation:
   <ImportStructure src="/assets/structures/infusion_altar.snbt" />
 </GameScene>
 
-**Thaumcraft 4** (TC4) é um dos principais mods de magia do GTNH e o primeiro mod de magia com o qual você se depara.
+**Thaumcraft 4** (TC4) é um dos principais mods de magia do GTNH e o primeiro mod mágico que você encontra.
 
-Começando pela análise e pela pesquisa, você aprende gradualmente sobre os aspectos contidos em itens e criaturas. Por meio da alquimia e da infusão, é possível criar varinhas, ferramentas mágicas, equipamentos e sistemas de automação.
+Começando pela análise e pesquisa, você aprende gradualmente sobre os aspectos contidos em itens e criaturas. Por meio da alquimia e da infusão, é possível criar varinhas, ferramentas mágicas, equipamentos e sistemas de automação.
 
-No GTNH, o Thaumcraft está intimamente ligado a materiais tecnológicos, ao Twilight Forest e a outros mods de magia. À medida que suas pesquisas avançam, você pode explorar o Botania e o Blood Magic, conectar sistemas mágicos ao AE ou utilizar a magia para manter as máquinas do GT em funcionamento.
+No NH, o Thaumcraft está intimamente ligado a materiais tecnológicos, à Twilight Forest e a outros mods de magia. Conforme sua pesquisa avança, você pode explorar Botania e Blood Magic, conectar sistemas mágicos ao AE ou usar magia para manter máquinas do GT.
 
-Esta página oferece uma visão geral do mundo de Thaumcraft, conceitos básicos e alterações específicas de New Horizons, com foco no uso de instalações mágicas e nas diferenças entre elas <Color color="#B7A0D6">pontos de pesquisa, Vis e essencial</Color>.
+Esta página fornece uma visão geral do mundo de Thaumcraft, conceitos básicos e mudanças específicas do NH, focando nos usos das instalações mágicas e nas diferenças entre <Color color="#B7A0D6">pontos de pesquisa, Vis e essência</Color>.
 
 <br clear="all" />
 
 ## O Mundo de Thaumcraft
 
-- **Tudo tem aspectos.** Em Thaumcraft, os objetos têm mais do que uma aparência e uma função: eles também contêm <Color color="#B7A0D6">aspectos</Color> que você pode observar e estudar. Fogo, água, ordem, vida e metal podem, todos, ser descritos por meio de aspectos. A combinação de aspectos gera propriedades mais complexas; compreender essas relações é fundamental para a pesquisa e a alquimia.
+- **Tudo possui aspectos.** No Thaumcraft, os objetos têm mais do que aparência e propósito: eles também contêm <Color color="#B7A0D6">aspectos</Color> que você pode observar e estudar. Fogo, água, ordem, vida e metal podem todos ser descritos por meio de aspectos. Combinar aspectos produz propriedades mais complexas; compreender essas relações é fundamental para a pesquisa e a alquimia.
 
-- **O conhecimento torna-se infraestrutura.** O mundo também contém <Color color="#B7A0D6">aura nodes</Color> que coletam energia mágica. Varinhas podem extrair Vis de nodos para uso em criação arcana e como focos para varinhas. A Essentia extraída de itens é utilizada em alquimia, infusão e em alguns dispositivos mágicos. À medida que seu conhecimento e suas instalações evoluem, você passa da pesquisa e criação manuais para o armazenamento de Essentia, logística e produção automatizada.
+- **Conhecimento se torna infraestrutura.** O mundo também contém <Color color="#B7A0D6">nodos de aura</Color> que reúnem energia mágica. Varinhas podem extrair Vis dos nodos para fabricação arcana e focos de varinha. A essência extraída de itens é usada para alquimia, infusão e alguns dispositivos mágicos. Conforme seu conhecimento e suas instalações melhoram, você passa da pesquisa e fabricação manuais para o armazenamento, logística e produção automatizada de essência.
 
-- **A exploração tem consequências.** O processamento de materiais mágicos pode poluir o ambiente ao redor, enquanto o aprendizado de conhecimentos proibidos pode conferir ao jogador "Warp". Ao pesquisar uma nova habilidade, informe-se sobre seus usos, custos e efeitos.
+- **A exploração tem consequências.** Processar materiais mágicos pode poluir o ambiente ao redor, enquanto aprender conhecimento proibido pode dar Distorção ao jogador. Ao pesquisar uma nova habilidade, informe-se sobre seus usos, custos e efeitos em conjunto.
 
 ## O Thaumonomicon
 
-O <ItemLink id="Thaumcraft:ItemThaumonomicon" showIcon="left" /> É a sua principal fonte de conhecimento sobre o Thaumcraft, contendo explicações de pesquisas, anotações de pesquisa e receitas desbloqueadas. Seus registros de pesquisa fornecem instruções de operação para dispositivos específicos.
+O <ItemLink id="Thaumcraft:ItemThaumonomicon" showIcon="left" /> é sua principal fonte de conhecimento sobre Thaumcraft, contendo explicações de pesquisas, notas de pesquisa e receitas desbloqueadas. Suas entradas de pesquisa fornecem as instruções de operação para dispositivos individuais.
 
-O livro possui abas separadas para diferentes tópicos e complementos. As pesquisas possuem pré-requisitos, e algumas entradas só aparecem após análises específicas ou o cumprimento de outras condições. **A ausência de uma entrada não significa, necessariamente, que ela não exista.**
+O livro possui abas separadas para diferentes tópicos e addons. As pesquisas têm pré-requisitos, e algumas entradas só aparecem após análises específicas ou o cumprimento de outras condições. **Uma entrada estar ausente não significa necessariamente que ela não exista.**
 
-| Conteúdo do livro | Informações fornecidas |
+| Conteúdo no Livro | Informações Fornecidas |
 | --- | --- |
-| Pesquise ícones e conexões | Pré-requisitos entre entradas de pesquisa e dicas sobre como desbloqueá-las |
-| <Color color="#B7A0D6">Anotações de pesquisa</Color> | Pesquisa realizada em uma Mesa de Pesquisa, principalmente por meio de conexões de aspectos. |
-| Pesquisa que consome pontos de pesquisa | Os tipos de aspecto e os pontos de pesquisa necessários para desbloqueá-lo |
-| Pesquisa concluída | Usos do aparelho, instruções de operação e receitas |
-| <Color color="#D5B77A">Marcador de conhecimento proibidos</Color> | Os efeitos roxos e os avisos associados indicam que aprender sobre esta pesquisa pode causar distorção. |
+| Ícones de pesquisa e conexões | Pré-requisitos entre entradas de pesquisa e dicas sobre como desbloqueá-las |
+| <Color color="#B7A0D6">Notas de pesquisa</Color> | Pesquisas resolvidas em uma Mesa de Pesquisa, principalmente por meio de conexões de aspectos |
+| Pesquisas que custam pontos de pesquisa | Os tipos de aspectos e pontos de pesquisa necessários para desbloqueá-las |
+| Pesquisas concluídas | Usos dos dispositivos, instruções de operação e receitas |
+| <Color color="#D5B77A">Marcadores de conhecimento proibido</Color> | Efeitos roxos e os avisos associados indicam que aprender esta pesquisa pode causar Distorção |
 
-Pesquisas concluídas precisam ser lidas para que seu conteúdo seja desbloqueado. **O desbloqueio de pesquisas e os requisitos de materiais são independentes:** visualizar uma receita no livro não significa que sua tecnologia e suas instalações mágicas já sejam capazes de produzi-la.
+Pesquisas concluídas devem ser lidas para desbloquear seu conteúdo. **Desbloqueios de pesquisa e requisitos de materiais são independentes:** ver uma receita no livro não significa que sua tecnologia e suas instalações mágicas já consigam produzi-la.
 
-## Aspectos, Pontos de Pesquisa, Vis e Essentia
+## Aspectos, Pontos de Pesquisa, Vis e Essência
 
-Esses conceitos frequentemente utilizam os mesmos ícones de aspecto, mas servem a propósitos diferentes. Ao encontrar um ícone, verifique primeiro se ele aparece em uma Mesa de Pesquisa, em uma varinha ou em um recipiente de essência.
+Esses conceitos costumam usar os mesmos ícones de aspectos, mas servem a propósitos diferentes. Ao ver um ícone, primeiro verifique se ele aparece em uma Mesa de Pesquisa, em uma varinha ou em um recipiente de essência.
 
-| Conceito | Significado | Principais usos |
+| Conceito | Significado | Principais Usos |
 | --- | --- | --- |
-| <Color color="#B7A0D6">Aspectos</Color> | Propriedades que descrevem itens, criaturas e fenômenos mágicos | Compreender as combinações de pesquisa e identificar quais essências um item pode fornecer |
-| <Color color="#B7A0D6">Pontos de pesquisa</Color> | Recursos de pesquisa acumulados pelo jogador, rastreados separadamente para cada aspecto | Conectando anotações de pesquisa, combinando aspectos e desbloqueando pesquisas |
-| <Color color="#B7A0D6">Vis</Color> | Energia mágica armazenada em uma varinha, monitorada separadamente para cada aspecto primordial | Fabricação em uma Bancada de Trabalho Arcano, utilizando focos de varinha e operações semelhantes |
-| <Color color="#B7A0D6">Essência</Color> |Aspectos extraídos de itens que podem ser armazenados e transportados | Alquimia, infusão e alguns dispositivos mágicos |
+| <Color color="#B7A0D6">Aspectos</Color> | Propriedades que descrevem itens, criaturas e fenômenos mágicos | Compreender combinações de pesquisa e identificar qual essência um item pode fornecer |
+| <Color color="#B7A0D6">Pontos de pesquisa</Color> | Recursos de pesquisa acumulados pelo jogador, contabilizados separadamente para cada aspecto | Conectar notas de pesquisa, combinar aspectos e desbloquear algumas pesquisas |
+| <Color color="#B7A0D6">Vis</Color> | Energia mágica armazenada em uma varinha, contabilizada separadamente para cada aspecto primal | Fabricação em uma Bancada de Trabalho Arcana, uso de focos de varinha e operações semelhantes |
+| <Color color="#B7A0D6">Essência</Color> | Aspectos extraídos de itens que podem ser armazenados e transportados | Alquimia, infusão e alguns dispositivos mágicos |
 
 ## Aspectos e Pontos de Pesquisa
 
-Os seis <Color color="#B7A0D6">primal aspects</Color> são <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aer"}' scale="0.75" />Air (Aer), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"terra"}' scale="0.75" />Earth (Terra), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ignis"}' scale="0.75" />Fire (Ignis), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aqua"}' scale="0.75" />Water (Aqua), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ordo"}' scale="0.75" />Order (Ordo) e <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />Entropy (Perditio). Aspectos compostos são formados a partir de dois outros aspectos; os complementos do NH também expandem o sistema de aspectos.
+Os seis <Color color="#B7A0D6">aspectos primais</Color> são <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aer"}' scale="0.75" />Ar (Aer), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"terra"}' scale="0.75" />Terra (Terra), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ignis"}' scale="0.75" />Fogo (Ignis), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"aqua"}' scale="0.75" />Água (Aqua), <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"ordo"}' scale="0.75" />Ordem (Ordo) e <ItemImage id='aspectrecipeindex:aspect:1:{Aspect:"perditio"}' scale="0.75" />Entropia (Perditio). Aspectos compostos são formados a partir de dois outros aspectos; os addons do NH também expandem o sistema de aspectos.
 
-Escanear itens, criaturas e outros alvos pode revelar aspectos e conceder pontos de pesquisa. Alguns alvos exigem que você conheça seus aspectos constituintes antes de poderem ser escaneados. Combinar aspectos em uma Mesa de Pesquisa também pode ajudar você a descobrir novos aspectos compostos. Se lhe faltarem pontos de pesquisa, você precisará reabastecer seus recursos de pesquisa; recarregar uma varinha não resolverá esse problema.
+Analisar itens, criaturas e outros alvos pode revelar aspectos e conceder pontos de pesquisa. Alguns alvos exigem que você conheça seus aspectos componentes antes que possam ser analisados. Combinar aspectos em uma Mesa de Pesquisa também pode ajudar a descobrir novos aspectos compostos. Se faltarem pontos de pesquisa, você precisa reabastecer seus recursos de pesquisa; carregar uma varinha não resolverá esse problema.
 
-## Vis e Essencia
+## Vis e Essência
 
-O Vis em uma varinha é contabilizado separadamente para os seis aspectos primordiais. Verifique a quantidade armazenada de cada aspecto exigida por uma receita arcana; ter um aspecto totalmente carregado não compensa a falta de outro.
+O Vis em uma varinha é contabilizado separadamente para os seis aspectos primais. Verifique a quantidade armazenada de cada aspecto exigido por uma receita arcana; ter um aspecto totalmente carregado não compensa a falta de outro.
 
-A essência é, geralmente, extraída de itens por meio de um Forno Alquímico ou instalações similares, sendo então coletada em frascos ou outros recipientes. Uma receita que exija aspectos compostos, como "metal" ou "vida", frequentemente solicita a essência correspondente, em vez de Vis contido em uma varinha..
+A essência geralmente é extraída de itens usando uma Fornalha Alquímica ou instalações semelhantes e, em seguida, coletada em potes ou outros recipientes. Uma receita que exige aspectos compostos, como metal ou vida, geralmente pede a essência correspondente em vez de Vis em uma varinha.
 
-O Aer Vis, exigido por uma Bancada de Trabalho Arcano, e a essentia Metallum, necessária para a infusão, provêm, respectivamente, de uma varinha e de um sistema de suprimento de essentia. **Pontos de pesquisa, Vis de varinha e essência em frascos não são intercambiáveis..**
+O Vis de Aer exigido por uma Bancada de Trabalho Arcana e a essência de Metallum exigida pela infusão vêm de uma varinha e de um sistema de fornecimento de essência, respectivamente. **Pontos de pesquisa, Vis de varinha e essência em potes não podem substituir uns aos outros.**
 
 ## Nodos e Fontes de Energia Mágica
 
-**Aura nodes** são concentrações de energia mágica no mundo. Ferramentas de observação revelam suas características, e varinhas podem extrair Vis delas. A maioria dos nodos regenera sua energia gradualmente; portanto, encontrar e gerenciar nodos é uma parte importante do suprimento de energia mágica nos estágios iniciais..
+**Nodos de aura** são concentrações de energia mágica no mundo. Ferramentas de observação revelam seus aspectos, e varinhas podem extrair Vis deles. A maioria dos nodos regenera sua energia gradualmente, portanto encontrar e gerenciar nodos é uma parte importante do fornecimento inicial de energia mágica.
 
-Os nodos possuem diferentes tipos, qualidades e composições de aspectos. Uma vez que você os compreenda, poderá pesquisar formas de movê-los, preservá-los e modificá-los, utilizando o que encontrar durante a exploração para abastecer as instalações mágicas da sua base.
+Os nodos possuem diferentes tipos, qualidades e composições de aspectos. Depois de compreendê-los, você pode pesquisar formas de movê-los, preservá-los e modificá-los, usando o que encontrar enquanto explora para abastecer as instalações mágicas da sua base.
 
 > [!WARNING]
-> Ao extrair energia de um nó usando uma varinha rudimentar, evite esgotar um aspecto até zero de forma descuidada. <Color color="#D5B77A">Esvaziar um nó completamente</Color> pode danificá-la e afetar sua capacidade de fornecer energia mais tarde. Primeiro, informe-se sobre quais proteções sua varinha e as pesquisas concluídas oferecem.
+> Ao extrair energia de um nodo com uma varinha inicial, evite drenar um aspecto até zero sem cuidado. <Color color="#D5B77A">Drenar um nodo completamente</Color> pode danificá-lo e afetar sua capacidade de fornecer energia posteriormente. Aprenda primeiro quais proteções sua varinha e suas pesquisas concluídas oferecem.
 
-Mais tarde, você também encontrará <Color color="#B7A0D6">Centi-Vis</Color>: Nodos modificados podem fornecer esse tipo de energia a dispositivos compatíveis. Armazenar Vis em uma varinha e construir uma rede de suprimento de Centi-Vis são duas formas de fornecimento de energia que você precisa compreender separadamente.
+Mais tarde, você também encontrará o <Color color="#B7A0D6">Centi-Vis</Color>: nodos modificados podem abastecer dispositivos compatíveis com essa forma de energia. Armazenar Vis em uma varinha e construir uma rede de fornecimento de Centi-Vis são duas formas de abastecimento energético que você precisa compreender separadamente.
 
-## Custos e descontos de Vis
+## Custos e Descontos de Vis
 
-<Color color="#B7A0D6">Capacidade da Varinha</Color> determina a quantidade de Vis de cada aspecto primordial que a varinha pode armazenar, enquanto <Color color="#B7A0D6">Descontos Vis</Color> Reduza a energia efetivamente consumida por uma operação. As tampas de varinha (wand caps) e alguns equipamentos oferecem descontos. Para receitas mais exigentes, leve em consideração tanto a capacidade da varinha quanto os descontos disponíveis para você.
+A <Color color="#B7A0D6">capacidade da varinha</Color> determina quanto Vis de cada aspecto primal a varinha pode armazenar, enquanto os <Color color="#B7A0D6">descontos de Vis</Color> reduzem a energia efetivamente consumida por uma operação. Ponteiras de varinha e alguns equipamentos fornecem descontos. Para receitas mais exigentes, considere tanto a capacidade da varinha quanto os descontos disponíveis para você.
 
-Por exemplo, suponha que uma receita arcana tenha um requisito base de 100 Vis de um determinado aspecto, com um desconto total aplicável de 20%. O requisito efetivo passa a ser 80 Vis desse aspecto. Isso permite que uma varinha com capacidade 80 atenda a uma receita que originalmente exigia 100, mas a capacidade da varinha permanece 80.
+Por exemplo, suponha que uma receita arcana tenha um requisito base de 100 de Vis de um aspecto, com um desconto total aplicável de 20%. O requisito real passa a ser 80 de Vis desse aspecto. Isso permite que uma varinha com capacidade de 80 atenda a uma receita que originalmente exigia 100, mas a capacidade da varinha permanece 80.
 
-| Problema | O que verificar |
+| Problema | O que Verificar |
 | --- | --- |
-| A varinha tem capacidade suficiente, mas carece de energia armazenada. | Reponha todos os tipos de Vis exigidos pela receita |
-| Uma varinha totalmente carregada ainda não atende aos requisitos da receita. | Aprimore a varinha ou aumente os descontos aplicáveis ​​a esse ofício. |
-| Você tem equipamentos com descontos, mas ainda assim não consegue fabricar. | Verifique os requisitos reais, se o equipamento apresenta desgaste e a quantidade armazenada de cada item. |
-| A infusão carece de essentia | Prepare um suprimento de essentia; descontos em Vis não podem substituir os ingredientes de essentia. |
+| A varinha tem capacidade suficiente, mas falta energia armazenada | Reabasteça todos os tipos de Vis exigidos pela receita |
+| Uma varinha totalmente carregada ainda não atende aos requisitos da receita | Melhore a varinha ou aumente os descontos aplicáveis a essa fabricação |
+| Você tem equipamentos com descontos, mas ainda não consegue fabricar | Verifique os requisitos reais, se o equipamento está equipado e a quantidade armazenada de cada aspecto |
+| Falta essência na infusão | Prepare um fornecimento de essência; descontos de Vis não podem substituir ingredientes de essência |
 
-## Fluxo, Corrupção e Distorção
+## Fluxo, Mácula e Distorção
 
-Problemas ambientais e seus efeitos sobre o jogador precisam ser compreendidos separadamente.
+Problemas ambientais e efeitos sobre o jogador precisam ser compreendidos separadamente.
 
-| Conceito | Alvo principal | O que você precisa saber |
+| Conceito | Alvo Principal | O que Saber |
 | --- | --- | --- |
-| <Color color="#D5B77A">Fluxo</Color> | The surrounding environment | Improper magical processing can release pollution; watch your alchemy facilities and their surroundings |
-| <Color color="#D5B77A">Mancha</Color> | Terrain, blocks and creatures | An environmental hazard that needs dedicated treatment; investigate its source and control methods when you find it |
-| <Color color="#D5B77A">Urdidura</Color> | The player | Forbidden research and some actions cause Warp, which can trigger related events |
+| <Color color="#D5B77A">Fluxo</Color> | O ambiente ao redor | O processamento mágico inadequado pode liberar poluição; vigie suas instalações de alquimia e os arredores |
+| <Color color="#D5B77A">Mácula</Color> | Terreno, blocos e criaturas | Um perigo ambiental que exige tratamento dedicado; investigue sua origem e métodos de controle ao encontrá-la |
+| <Color color="#D5B77A">Distorção</Color> | O jogador | Pesquisas proibidas e algumas ações causam Distorção, o que pode desencadear eventos relacionados |
 
-Cleaning up environmental pollution does not remove the player's Warp, and dealing with Warp does not replace treating a tainted area. Look for forbidden knowledge warnings when reading new research, and consider pollution control when preparing new alchemy facilities.
+Limpar a poluição ambiental não remove a Distorção do jogador, e lidar com a Distorção não substitui o tratamento de uma área maculada. Procure avisos de conhecimento proibido ao ler novas pesquisas e considere o controle de poluição ao preparar novas instalações de alquimia.
 
 > [!WARNING]
-> Warp Theory adds more Warp events in NH. <Color color="#D5B77A">High Warp</Color> can trigger dangerous events that damage your base. Before pursuing forbidden research, learn about these events and how to respond, and make suitable arrangements for valuable facilities and items.
+> O Warp Theory adiciona mais eventos de Distorção no NH. <Color color="#D5B77A">Distorção alta</Color> pode desencadear eventos perigosos que danificam sua base. Antes de buscar pesquisas proibidas, informe-se sobre esses eventos e como responder a eles, e tome as devidas precauções para instalações e itens valiosos.
 
-## NH-Specific Changes and Mod Integration
+## Mudanças Específicas do NH e Integração de Mods
 
-NH makes many changes to Thaumcraft's material progression, research and user experience, mainly in the following areas.
+O NH faz muitas alterações na progressão de materiais, na pesquisa e na experiência do usuário do Thaumcraft, principalmente nas seguintes áreas.
 
-| Topic | What to Watch For in NH |
+| Tópico | O que Observar no NH |
 | --- | --- |
-| Wand materials | The usual wand progression involves Twilight Forest boss materials; check current recipes and material sources before crafting |
-| Wand upgrades | Capacity and Vis discounts need to develop together; after completing the relevant research, you can also replace wand rods and caps |
-| Recipe lookup | Use the Thaumonomicon for research and operating instructions, and NEI to check current recipes; the quest book explicitly directs you to NEI for some wand recipes |
-| Scanning conveniences | You can scan items in your inventory; scanning an entire chest still requires the corresponding research |
-| Research and aspect assistance | Aspect Recipe Index and similar features help you find aspect sources, combinations and related recipes |
-| Magical automation | Golems, Automagy and related content provide logistics and automation facilities; Thaumic Energistics connects essentia storage and supply to AE |
-| Technology and magic integration | Addons such as EMT provide tools and devices; GT also has facilities such as the Research Completer and Vis Maintenance Hatch |
-| Other magic paths | Botania and Blood Magic also have connections to Thaumcraft research and materials |
+| Materiais de varinha | A progressão usual de varinhas envolve materiais de chefes da Twilight Forest; verifique as receitas atuais e as fontes de materiais antes de fabricar |
+| Melhorias de varinha | Capacidade e descontos de Vis precisam evoluir juntos; após concluir a pesquisa relevante, você também pode substituir hastes e ponteiras de varinha |
+| Consulta de receitas | Use o Thaumonomicon para pesquisas e instruções de operação, e o NEI para verificar as receitas atuais; o livro de missões direciona explicitamente ao NEI para algumas receitas de varinha |
+| Conveniências de análise | Você pode analisar itens no seu inventário; analisar um baú inteiro ainda exige a pesquisa correspondente |
+| Assistência de pesquisa e aspectos | O Aspect Recipe Index e recursos semelhantes ajudam a encontrar fontes de aspectos, combinações e receitas relacionadas |
+| Automação mágica | Golens, Automagy e conteúdos relacionados fornecem instalações de logística e automação; o Thaumic Energistics conecta o armazenamento e fornecimento de essência ao AE |
+| Integração entre tecnologia e magia | Addons como EMT fornecem ferramentas e dispositivos; o GT também possui instalações como o Concluidor de Pesquisa e a Escotilha de Manutenção de Vis |
+| Outros caminhos mágicos | Botania e Blood Magic também possuem conexões com pesquisas e materiais do Thaumcraft |
 
-Magic offers movement and building tools, equipment and enchantments, durability repair, material processing, and item and essentia automation. Choose a research direction based on your current needs, then follow its prerequisites to develop the facilities you need.
+A magia oferece ferramentas de movimentação e construção, equipamentos e encantamentos, reparo de durabilidade, processamento de materiais e automação de itens e essência. Escolha uma direção de pesquisa com base nas suas necessidades atuais e siga seus pré-requisitos para desenvolver as instalações necessárias.
 
-## Topics
+## Tópicos
 
-This category organizes guides by topic, with each topic page directly under Thaumcraft. The guides focus on an overview of mechanics, facility uses, resource relationships and NH-specific changes. The Thaumonomicon and NEI provide detailed operating instructions and recipes.
+Esta categoria organiza os guias por tópico, com cada página de tópico diretamente sob Thaumcraft. Os guias focam em uma visão geral das mecânicas, usos das instalações, relações entre recursos e mudanças específicas do NH. O Thaumonomicon e o NEI fornecem instruções detalhadas de operação e receitas.
 
-| Chapter | Main Content |
+| Capítulo | Conteúdo Principal |
 | --- | --- |
-| [Thaumcraft Basics](./thaumcraft_basics.md) | The Thaumonomicon, aspects, nodes, Warp, Vis, Vis discounts and an overview of the world |
-| [Aspects, Scanning and Research](./aspects_scanning_research.md) | The aspect system, scanning conditions, research points, research notes and prerequisites |
-| [Wands, Vis and Nodes](./wands_vis_nodes.md) | Wand crafting and discounts, Vis sources, node types and cultivation, and Centi-Vis supply |
-| [Alchemy and Essentia](./alchemy_essentia.md) | Crucibles and alchemy devices, essentia production and distribution, pollution control |
-| [Infusion Crafting](./infusion_crafting.md) | Altar components, recipe resources, stability and integration with other devices |
-| [Magic Automation](./magic_automation.md) | Item logistics, inventory control, fluid devices, production support and golem uses |
-| [Warp and Eldritch Knowledge](./warp_eldritch.md) | Warp management, Eldritch research, Opening the Eye, and exploration of the Outer Lands |
-| [Thaumic Tinkerer](./thaumic_tinkerer.md) | Custom enchanting, durability repair, infused crops, elemental fire, and KAMI devices |
-| Addons and GT Integration | Thaumic Energistics, other addon facilities, and GT's magical devices and material connections |
+| [Básico de Thaumcraft](./thaumcraft_basics.md) | O Thaumonomicon, aspectos, nodos, Distorção, Vis, descontos de Vis e uma visão geral do mundo |
+| [Aspectos, Análise e Pesquisa](./aspects_scanning_research.md) | O sistema de aspectos, condições de análise, pontos de pesquisa, notas de pesquisa e pré-requisitos |
+| [Varinhas, Vis e Nodos](./wands_vis_nodes.md) | Fabricação e descontos de varinhas, fontes de Vis, tipos e cultivo de nodos, e fornecimento de Centi-Vis |
+| [Alquimia e Essência](./alchemy_essentia.md) | Cadinhos e dispositivos de alquimia, produção e distribuição de essência, controle de poluição |
+| [Fabricação por Infusão](./infusion_crafting.md) | Componentes do altar, recursos de receitas, estabilidade e integração com outros dispositivos |
+| [Automação Mágica](./magic_automation.md) | Logística de itens, controle de inventário, dispositivos de fluidos, suporte à produção e usos de golens |
+| [Distorção e Conhecimento Arcano](./warp_eldritch.md) | Gerenciamento de Distorção, pesquisa Eldritch, Abrindo o Olho e exploração das Terras Exteriores |
+| [Thaumic Tinkerer](./thaumic_tinkerer.md) | Encantamento personalizado, reparo de durabilidade, plantações infundidas, fogo elemental e dispositivos KAMI |
+| Addons e Integração com GT | Thaumic Energistics, outras instalações de addons e dispositivos mágicos e conexões de materiais do GT |
 
 </Column>

@@ -1,16 +1,16 @@
 ---
 item_ids:
-  - Automagy:blockTally
-  - Automagy:blockThirstyTank
-  - Thaumcraft:blockMirror:0
+- Automagy:blockTally
+- Automagy:blockThirstyTank
+- Thaumcraft:blockMirror:0
 navigation:
-  title: Magic Automation
+  title: Automação Mágica
   parent: ./index.md
   icon: 'Automagy:blockTally'
   position: 40
 ---
 
-# Magic Automation
+# Automação Mágica
 
 <Column width="600" align="center" gap="8">
 
@@ -18,164 +18,164 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-Thaumcraft and **Automagy** provide facilities for item collection, inventory monitoring, transport over long distances, and fluid supply.<br>
-They can connect to existing pipes, ME networks, and redstone controls to handle particular parts of a production system.
+O Thaumcraft e o **Automagy** fornecem instalações para coleta de itens, monitoramento de inventário, transporte por longas distâncias e fornecimento de fluidos.<br>
+Eles podem se conectar a tubos existentes, redes ME e controles de redstone para lidar com partes específicas de um sistema de produção.
 
-Their main uses involve <Color color="#B7A0D6">collection and distribution, inventory conditions, spatial transport, and production support</Color>.
+Seus principais usos envolvem <Color color="#B7A0D6">coleta e distribuição, condições de inventário, transporte espacial e suporte à produção</Color>.
 
-## Item Collection and Distribution
+## Coleta e Distribuição de Itens
 
-**Collecting dropped items**
+**Coletando itens largados**
 
-A <ItemLink id="Thaumcraft:blockChestHungry" showIcon="left" /> absorbs dropped items that touch it. Placed where a device ejects items, it collects products into an inventory for existing logistics to extract.
+Um <ItemLink id="Thaumcraft:blockChestHungry" showIcon="left" /> absorve itens largados que tocam nele. Posicionado onde um dispositivo ejeta itens, ele coleta os produtos em um inventário para que a logística existente os extraia.
 
-**Taking items from adjacent inventories**
+**Retirando itens de inventários adjacentes**
 
-A <ItemLink id="Automagy:blockGreedyChest" showIcon="left" /> watches for items added to neighboring inventories and transfers a portion into itself according to its settings.<br>
-Its default share is 50%. Open its settings with a wand to select extraction directions and operating modes.
+Um <ItemLink id="Automagy:blockGreedyChest" showIcon="left" /> monitora itens adicionados a inventários vizinhos e transfere uma parte para si mesmo de acordo com suas configurações.<br>
+Sua parcela padrão é de 50%. Abra suas configurações com uma varinha para selecionar as direções de extração e os modos de operação.
 
-- **Proportional distribution:** Take a chosen share of inputs to an adjacent inventory, dividing one source between different uses.
-- **Maintaining stock:** Take items according to a target quantity, keeping a fixed supply for a branch of the production line.
-- **Taking surplus:** Leave the required stock in an adjacent inventory and take the amount above the threshold.
-- **Item filtering:** Use a <ItemLink id="Automagy:enchantedPaper:1" showIcon="left" /> or <ItemLink id="Automagy:enchantedPaper:2" showIcon="left" /> to select which items participate in distribution.
+- **Distribuição proporcional:** Retira uma parcela escolhida das entradas para um inventário adjacente, dividindo uma fonte entre diferentes usos.
+- **Manutenção de estoque:** Retira itens de acordo com uma quantidade alvo, mantendo um suprimento fixo para uma ramificação da linha de produção.
+- **Retirada de excedente:** Deixa o estoque exigido em um inventário adjacente e retira a quantidade acima do limite.
+- **Filtragem de itens:** Use um <ItemLink id="Automagy:enchantedPaper:1" showIcon="left" /> ou <ItemLink id="Automagy:enchantedPaper:2" showIcon="left" /> para selecionar quais itens participam da distribuição.
 
-A Greedy Chest will not take items from a hopper directly beneath it. Transfers between two Greedy Chests also depend on their direction settings.<br>
-When using one beside a machine's recipe buffer, configure directions and filters first to avoid diverting required ingredients.
+Um Baú Ganancioso não retirará itens de um funil diretamente abaixo dele. Transferências entre dois Baús Gananciosos também dependem de suas configurações de direção.<br>
+Ao usar um ao lado do buffer de receitas de uma máquina, configure primeiro as direções e os filtros para evitar desviar ingredientes necessários.
 
-**Preserving item samples**
+**Preservando amostras de itens**
 
-A <ItemLink id="Automagy:blockTenaciousChest" showIcon="left" /> preserves samples of each item type, preventing automation that follows its extraction rules from removing them all.<br>
-It attempts to split one item into a separate stack so the remaining stock can continue to be extracted. Players can still remove the reserved items manually.
+Um <ItemLink id="Automagy:blockTenaciousChest" showIcon="left" /> preserva amostras de cada tipo de item, impedindo que a automação que segue suas regras de extração remova todos eles.<br>
+Ele tenta separar um item em uma pilha própria para que o estoque restante possa continuar sendo extraído. Jogadores ainda podem remover os itens reservados manualmente.
 
-This container suits seeds, saplings, and sorting samples. Once configured, logistics can continuously extract surplus stock while preserving samples needed to restart production or identify items.
+Este recipiente é ideal para sementes, mudas e amostras de triagem. Uma vez configurado, a logística pode extrair continuamente o estoque excedente enquanto preserva as amostras necessárias para reiniciar a produção ou identificar itens.
 
-## Mirrors and Transport over Long Distances
+## Espelhos e Transporte por Longas Distâncias
 
-Linked pairs of <ItemLink id="Thaumcraft:blockMirror:0" showIcon="left" /> blocks transfer items over long distances and even between dimensions. Items can be thrown into a mirror or inserted through logistics. The receiving end needs an inventory or item collection device to handle the output.
+Pares vinculados de blocos de <ItemLink id="Thaumcraft:blockMirror:0" showIcon="left" /> transferem itens por longas distâncias e até entre dimensões. Itens podem ser jogados em um espelho ou inseridos por meio da logística. A extremidade receptora precisa de um inventário ou dispositivo de coleta de itens para lidar com a saída.
 
-Standard Magic Mirrors link in pairs. When removed, they retain their previous pairing information and can also be linked to a new target. After moving a mirror, check its receiving location and collection facilities.
+Espelhos Mágicos padrão vinculam-se em pares. Quando removidos, retêm suas informações de emparelhamento anteriores e também podem ser vinculados a um novo alvo. Após mover um espelho, verifique seu local de recebimento e suas instalações de coleta.
 
-Large amounts of continuous traffic build up strain on the mirrors, reducing output speed. This strain fades over time, and Ordo essentia can also help remove it.<br>
-When multiple production lines share a collection point, account for both mirror throughput and the receiving end's processing capacity.
+Grandes quantidades de tráfego contínuo acumulam tensão nos espelhos, reduzindo a velocidade de saída. Essa tensão desaparece com o tempo, e essência de Ordo também pode ajudar a removê-la.<br>
+Quando várias linhas de produção compartilham um ponto de coleta, leve em conta tanto a vazão do espelho quanto a capacidade de processamento da extremidade receptora.
 
-**Sending items home while traveling**
+**Enviando itens para casa enquanto viaja**
 
-A <ItemLink id="Thaumcraft:HandMirror" showIcon="left" /> can be carried with you. Once bound to a fixed Magic Mirror, its interface sends items back to that location.<br>
-It is useful for sending items to the base while exploring, gathering resources, or moving supplies. Existing collection and sorting systems can receive them at the base.
+Um <ItemLink id="Thaumcraft:HandMirror" showIcon="left" /> pode ser carregado com você. Uma vez vinculado a um Espelho Mágico fixo, sua interface envia itens de volta para aquele local.<br>
+É útil para enviar itens para a base enquanto explora, coleta recursos ou transporta suprimentos. Sistemas existentes de coleta e triagem podem recebê-los na base.
 
-**Combining multiple sources**
+**Combinando múltiplas fontes**
 
-A <ItemLink id="Automagy:blockMirrorAlt:0" showIcon="left" /> only accepts inputs. Use a <ItemLink id="Automagy:crystalEye" showIcon="left" /> to select a Magic Mirror that is already paired, connecting the device to that mirror transport channel.
+Um <ItemLink id="Automagy:blockMirrorAlt:0" showIcon="left" /> aceita apenas entradas. Use um <ItemLink id="Automagy:crystalEye" showIcon="left" /> para selecionar um Espelho Mágico que já esteja emparelhado, conectando o dispositivo àquele canal de transporte de espelho.
 
-Multiple Melding Mirrors can send items from different locations to a shared collection point, serving scattered farms, processing devices, and distant gathering sites. The target Magic Mirror must retain a valid pairing, and the output end needs continuous item collection.
-
-> [!WARNING]
-> Mirror outputs may produce dropped items. The receiving end's collection facilities, storage capacity, and output speed should handle the actual throughput to prevent items from remaining on the ground and despawning. Confirm the receiving location before sending valuable materials through mirrors.
-
-## Inventory Monitoring and Automatic Control
-
-**Signals based on item quantities**
-
-A <ItemLink id="Automagy:blockTally" showIcon="left" /> reads items in a target inventory and outputs a redstone signal according to conditions set by a Runic Whitelist or Blacklist. It faces the inventory being checked and outputs the signal in the opposite direction.
-
-Connect the result to a production device's redstone control to replenish low stocks, stop at a target quantity, or trigger another device once a set of materials is ready.
-
-Tally Boxes can also use lenses to change what they detect:
-
-- <ItemLink id="Automagy:tallyLens:1" showIcon="left" />: Detects loose items at the target location, allowing checks for a backlog at a collection point.
-- <ItemLink id="Automagy:tallyLens:2" showIcon="left" />: Checks the target block's possible drops, including ordinary and Silk Touch results, allowing the presence of a particular block to become a trigger condition.
-
-**Reading inventories remotely**
-
-A <ItemLink id="Automagy:blockRemoteComparator" showIcon="left" /> uses a Crystalline Eye to bind to a target and reads the comparator state of an inventory or compatible block within 20 blocks. This lets detection devices sit near the control wiring, leaving the inventory's sides available for logistics connections.
-
-Placed above a Tally Box, a Remote Comparator passes information about items in a distant inventory to the box for evaluation. Tally Boxes and Remote Comparators can also relay target information through a chain, carrying inventory conditions to more distant control points.
-
-**Detecting entity counts**
-
-A <ItemLink id="Automagy:blockEntitySignal" showIcon="left" /> detects entities of a selected type within range, with their number affecting signal strength.<br>
-Use an <ItemLink id="Automagy:crystalEntityEye" showIcon="left" /> to select the target type. Adult or baby animals can be selected separately, making the device useful for breeding, slaughter, and other facilities controlled by entity counts.
-
-The maximum detection area is 11×11×11. Solid blocks around the device change the detection directions and area: blocking one face limits detection in that direction and extends it toward the opposite side. Glass, water, and similar blocks do not obstruct detection in the same way.<br>
-When placing it near animal pens, check its coverage against the walls.
-
-**Timed activation**
-
-A <ItemLink id="Automagy:blockHourglassMagic" showIcon="left" /> provides repeatable timing and redstone output.<br>
-It can produce pulses when timing ends, continuous signals while timing, alternating output, and brief interruptions. Input signals can also start, reset, or stop the timer.
-
-A Magic Hourglass provides timing for intermittent supply, periodic collection, or device activation. After adjusting its timing and modes with a wand, combine it with inventory conditions to decide when a device may operate.
-
-**Redcrystal wiring**
-
-<ItemLink id="Automagy:blockRedcrystal" showIcon="left" /> can be attached to different block faces and connect around corners. A wand adjusts connections to neighboring redcrystal, helping route controls around compact installations.
-
-- <ItemLink id="Automagy:blockRedcrystalAmp" showIcon="left" />: Amplifies an incoming signal and outputs it in a selected direction.
-- <ItemLink id="Automagy:blockRedcrystalDim" showIcon="left" />: Limits the maximum output signal strength.
-- <ItemLink id="Automagy:blockRedcrystalDense" showIcon="left" />: Passes only signals that meet the chosen minimum strength.
-- <ItemLink id="Automagy:blockRedcrystalRes" showIcon="left" />: When two crystals face each other, they transmit signals through space along a straight line, up to 15 blocks apart.
-- <ItemLink id="Automagy:blockRedcrystalMerc" showIcon="left" />: Transmits redstone signals through paired Magic Mirrors. Bind each end to its corresponding mirror and place it within 8 blocks of that mirror.
-
-Mercurial Redcrystal can send inventory conditions from the receiving end back to distant production lines, coordinating supply and collection through mirror logistics.
-
-## Fluid Collection and Supply
-
-A <ItemLink id="Automagy:blockThirstyTank" showIcon="left" /> has a default capacity of 16,000 mB. It collects and stores one fluid type and can connect to fluid pipes. It absorbs connected liquids that can be collected with a bucket, finding sources through connected regions of the same liquid.
-
-GTNH's default configuration preserves adjacent water sources, allowing a tank beside a source to draw water continuously. The current configuration also lets exposed tanks collect rainwater. For other fluids, position the tank according to the pool's connectivity.
-
-**Adding functions with glyphs**
-
-Each of a Thirsty Tank's six faces can hold one glyph. The chosen face matters for directional functions. Capacity, speed, and disposal effects can be configured as needed.
-
-- <ItemLink id="Automagy:glyph:3" showIcon="left" />: Outputs fluid to the container in that face's direction.
-- <ItemLink id="Automagy:glyph:4" showIcon="left" />: Takes fluid from the container in that face's direction.
-- <ItemLink id="Automagy:glyph:5" showIcon="left" />: Performs active collection only while receiving a redstone signal.
-- <ItemLink id="Automagy:glyph:6" showIcon="left" />: Retains some fluid to prevent the tank from being completely emptied.
-- <ItemLink id="Automagy:glyph:7" showIcon="left" />: Increases collection frequency. Multiple glyphs of this type increase it further.
-- <ItemLink id="Automagy:glyph:8" showIcon="left" />: Adds 16,000 mB of capacity per glyph.
-
-Glyphs of Siphoning and Envy supply fluid between adjacent containers. A Glyph of Temperance can connect to inventory monitoring or production controls. To maintain a fixed fluid type, a Glyph of Preservation leaves a reserve that keeps the tank bound to that type.
+Múltiplos Espelhos de Fusão podem enviar itens de diferentes locais para um ponto de coleta compartilhado, atendendo fazendas espalhadas, dispositivos de processamento e pontos distantes de coleta. O Espelho Mágico alvo deve manter um emparelhamento válido, e a extremidade de saída precisa de coleta contínua de itens.
 
 > [!WARNING]
-> A <ItemLink id="Automagy:glyph:1" showIcon="left" /> accepts and destroys fluid beyond the tank's capacity, while a <ItemLink id="Automagy:glyph:2" showIcon="left" /> continuously destroys fluid inside it. When arranging fluid recovery or byproduct handling, ensure fluids you need to preserve do not enter tanks configured for disposal.
+> As saídas de espelhos podem gerar itens largados no chão. As instalações de coleta, a capacidade de armazenamento e a velocidade de saída da extremidade receptora devem dar conta da vazão real para evitar que itens fiquem no chão e desapareçam. Confirme o local de recebimento antes de enviar materiais valiosos pelos espelhos.
 
-**Automatic milking**
+## Monitoramento de Inventário e Controle Automático
 
-With a <ItemLink id="Automagy:glyph:9" showIcon="left" /> installed, the tank searches for cows in the glyph's direction and collects milk, stopping its usual collection of surrounding liquids. Cows must be inside the relevant detection area, and the tank needs space for the output and a way to extract it.
+**Sinais baseados em quantidades de itens**
 
-In NH, each cow has a milking cooldown of 2000 game ticks, or about 100 seconds at normal speed. The cooldown is stored on the cow, so multiple tanks sharing one cow are subject to the same limit. Glyphs of the Guzzler increase search frequency; sustained output also depends on the number of cows available to milk in rotation.
+Uma <ItemLink id="Automagy:blockTally" showIcon="left" /> lê os itens em um inventário alvo e emite um sinal de redstone de acordo com as condições definidas por uma Lista Branca ou Lista Negra Rúnica. Ela fica voltada para o inventário verificado e emite o sinal na direção oposta.
 
-## Production Support
+Conecte o resultado ao controle de redstone de um dispositivo de produção para reabastecer estoques baixos, parar em uma quantidade alvo ou acionar outro dispositivo assim que um conjunto de materiais estiver pronto.
 
-**Accelerating crop growth**
+Caixas de Contagem também podem usar lentes para alterar o que detectam:
 
-A <ItemLink id="Thaumcraft:blockMetalDevice:8" showIcon="left" /> uses Plant (Herba) essentia to accelerate plants within its effective light coverage. It supports farms of ordinary crops such as wheat, carrots, and potatoes, with harvesting and collection handled by existing devices.
+- <ItemLink id="Automagy:tallyLens:1" showIcon="left" />: Detecta itens soltos no local alvo, permitindo verificar acúmulos em um ponto de coleta.
+- <ItemLink id="Automagy:tallyLens:2" showIcon="left" />: Verifica os possíveis drops do bloco alvo, incluindo resultados comuns e de Toque Suave, permitindo que a presença de um bloco específico se torne uma condição de ativação.
 
-Position it so the light covers the planted area and maintain a supply of Herba.
+**Lendo inventários remotamente**
 
-**Animal breeding**
+Um <ItemLink id="Automagy:blockRemoteComparator" showIcon="left" /> usa um Olho Cristalino para se vincular a um alvo e lê o estado de comparador de um inventário ou bloco compatível em até 20 blocos. Isso permite que dispositivos de detecção fiquem perto da fiação de controle, deixando as faces do inventário livres para conexões de logística.
 
-A <ItemLink id="Thaumcraft:blockMetalDevice:13" showIcon="left" /> consumes Life (Victus) essentia to put eligible animals within range into breeding mode. Once eight or more animals of a species are present, the lamp stops encouraging that species to breed.
+Posicionado acima de uma Caixa de Contagem, um Comparador Remoto repassa informações sobre os itens em um inventário distante para a caixa avaliar. Caixas de Contagem e Comparadores Remotos também podem retransmitir informações de alvos em cadeia, levando condições de inventário para pontos de controle mais distantes.
 
-Combine it with a Signum Entia and existing animal harvesting devices so breeding, population control, and product processing each handle one part of the system. Baby animals within range also count toward the limit, so pen layout and downstream processing speed affect continuous production.
+**Detectando contagem de entidades**
 
-**Directional mining**
+Um <ItemLink id="Automagy:blockEntitySignal" showIcon="left" /> detecta entidades de um tipo selecionado dentro do alcance, com a quantidade delas afetando a intensidade do sinal.<br>
+Use um <ItemLink id="Automagy:crystalEntityEye" showIcon="left" /> para selecionar o tipo alvo. Animais adultos ou filhotes podem ser selecionados separadamente, tornando o dispositivo útil para reprodução, abate e outras instalações controladas por contagem de entidades.
 
-An <ItemLink id="Thaumcraft:blockWoodenDevice:5" showIcon="left" /> is installed above or below an <ItemLink id="Thaumcraft:blockWoodenDevice:4" showIcon="left" />. With a <ItemLink id="Thaumcraft:FocusExcavation" showIcon="left" /> and pickaxe inserted, redstone controls mining in the selected direction.
+A área máxima de detecção é de 11×11×11. Blocos sólidos ao redor do dispositivo alteram as direções e a área de detecção: bloquear uma face limita a detecção naquela direção e a estende para o lado oposto. Vidro, água e blocos semelhantes não obstruem a detecção da mesma forma.<br>
+Ao posicioná-lo perto de cercados de animais, verifique sua cobertura em relação às paredes.
 
-Enchantments on the focus and pickaxe affect performance, while pickaxe durability affects how long operation can continue. Products leave through the base's output port or enter an inventory placed there. After changing direction, check the mining path and output position.
+**Ativação temporizada**
 
-Entropy (Perditio) essentia or the corresponding Centi-Vis increases drilling speed. Arrange the direction, tools, and collection facilities around the area to be mined, with Centi-Vis supplied by an existing node network.
+Uma <ItemLink id="Automagy:blockHourglassMagic" showIcon="left" /> fornece temporização repetível e saída de redstone.<br>
+Ela pode produzir pulsos quando a contagem termina, sinais contínuos durante a contagem, saída alternada e breves interrupções. Sinais de entrada também podem iniciar, reiniciar ou parar o temporizador.
 
-### Additional Golem Uses
+Uma Ampulheta Mágica fornece temporização para abastecimento intermitente, coleta periódica ou ativação de dispositivos. Após ajustar seu tempo e modos com uma varinha, combine-a com condições de inventário para decidir quando um dispositivo pode operar.
 
-Golems can supplement transport, harvesting, and item interactions between devices. Their installed core determines their work. Use a <ItemLink id="Thaumcraft:GolemBell" showIcon="left" /> to bind inventories, locations, and work targets.
+**Fiação de Redcrystal**
 
-- **Alchemy cores** transport essentia between alembics, jars, and compatible devices.
-- **Harvest cores** handle compatible mature crops, using suitable upgrades to replant. Collection devices can gather the drops.
-- **Use cores** simulate clicks with an item or an empty hand, serving targets that support these interactions.
+O <ItemLink id="Automagy:blockRedcrystal" showIcon="left" /> pode ser fixado em diferentes faces de blocos e contornar quinas. Uma varinha ajusta as conexões com o redcrystal vizinho, ajudando a rotear controles ao redor de instalações compactas.
 
-When using a golem, choose its core, material, and upgrades for the task and leave a path to its targets. Once devices handle collection, distribution, and inventory control, golems can handle the remaining interactions.
+- <ItemLink id="Automagy:blockRedcrystalAmp" showIcon="left" />: Amplifica um sinal recebido e o emite em uma direção selecionada.
+- <ItemLink id="Automagy:blockRedcrystalDim" showIcon="left" />: Limita a intensidade máxima do sinal de saída.
+- <ItemLink id="Automagy:blockRedcrystalDense" showIcon="left" />: Deixa passar apenas sinais que atinjam a intensidade mínima escolhida.
+- <ItemLink id="Automagy:blockRedcrystalRes" showIcon="left" />: Quando dois cristais ficam voltados um para o outro, transmitem sinais pelo espaço em linha reta, a até 15 blocos de distância.
+- <ItemLink id="Automagy:blockRedcrystalMerc" showIcon="left" />: Transmite sinais de redstone através de Espelhos Mágicos emparelhados. Vincule cada extremidade ao seu espelho correspondente e posicione-a dentro de 8 blocos desse espelho.
+
+O Redcrystal Mercurial pode enviar condições de inventário da extremidade receptora de volta para linhas de produção distantes, coordenando fornecimento e coleta por meio da logística de espelhos.
+
+## Coleta e Fornecimento de Fluidos
+
+Um <ItemLink id="Automagy:blockThirstyTank" showIcon="left" /> tem capacidade padrão de 16.000 mB. Ele coleta e armazena um tipo de fluido e pode se conectar a tubos de fluidos. Absorve líquidos conectados que possam ser coletados com um balde, encontrando fontes por meio de regiões conectadas do mesmo líquido.
+
+A configuração padrão do GTNH preserva fontes de água adjacentes, permitindo que um tanque ao lado de uma fonte puxe água continuamente. A configuração atual também permite que tanques expostos coletem água da chuva. Para outros fluidos, posicione o tanque de acordo com a conectividade da poça.
+
+**Adicionando funções com glifos**
+
+Cada uma das seis faces de um Tanque Sedento pode conter um glifo. A face escolhida importa para funções direcionais. Capacidade, velocidade e efeitos de descarte podem ser configurados conforme necessário.
+
+- <ItemLink id="Automagy:glyph:3" showIcon="left" />: Libera fluido para o recipiente na direção daquela face.
+- <ItemLink id="Automagy:glyph:4" showIcon="left" />: Retira fluido do recipiente na direção daquela face.
+- <ItemLink id="Automagy:glyph:5" showIcon="left" />: Realiza coleta ativa apenas enquanto recebe um sinal de redstone.
+- <ItemLink id="Automagy:glyph:6" showIcon="left" />: Retém um pouco de fluido para evitar que o tanque seja completamente esvaziado.
+- <ItemLink id="Automagy:glyph:7" showIcon="left" />: Aumenta a frequência de coleta. Múltiplos glifos desse tipo a aumentam ainda mais.
+- <ItemLink id="Automagy:glyph:8" showIcon="left" />: Adiciona 16.000 mB de capacidade por glifo.
+
+Glifos de Sifonagem e Inveja fornecem fluido entre recipientes adjacentes. Um Glifo de Temperança pode se conectar ao monitoramento de inventário ou a controles de produção. Para manter um tipo fixo de fluido, um Glifo de Preservação deixa uma reserva que mantém o tanque vinculado àquele tipo.
+
+> [!WARNING]
+> Um <ItemLink id="Automagy:glyph:1" showIcon="left" /> aceita e destrói fluido além da capacidade do tanque, enquanto um <ItemLink id="Automagy:glyph:2" showIcon="left" /> destrói continuamente o fluido dentro dele. Ao organizar a recuperação de fluidos ou o manuseio de subprodutos, certifique-se de que fluidos que você precisa preservar não entrem em tanques configurados para descarte.
+
+**Ordenha automática**
+
+Com um <ItemLink id="Automagy:glyph:9" showIcon="left" /> instalado, o tanque procura vacas na direção do glifo e coleta leite, interrompendo sua coleta habitual de líquidos ao redor. As vacas devem estar dentro da área de detecção relevante, e o tanque precisa de espaço para a saída e de uma forma de extraí-la.
+
+No NH, cada vaca tem um tempo de recarga de ordenha de 2000 ticks de jogo, ou cerca de 100 segundos em velocidade normal. O tempo de recarga é armazenado na vaca, portanto vários tanques compartilhando uma mesma vaca ficam sujeitos ao mesmo limite. Glifos do Glutão aumentam a frequência de busca; uma produção sustentada também depende do número de vacas disponíveis para ordenha em rodízio.
+
+## Suporte à Produção
+
+**Acelerando o crescimento de plantações**
+
+Uma <ItemLink id="Thaumcraft:blockMetalDevice:8" showIcon="left" /> usa essência de Planta (Herba) para acelerar plantas dentro de sua cobertura de luz efetiva. Ela dá suporte a fazendas de plantações comuns, como trigo, cenoura e batata, com a colheita e a coleta sendo feitas por dispositivos existentes.
+
+Posicione-a de modo que a luz cubra a área plantada e mantenha um fornecimento de Herba.
+
+**Reprodução de animais**
+
+Uma <ItemLink id="Thaumcraft:blockMetalDevice:13" showIcon="left" /> consome essência de Vida (Victus) para colocar animais elegíveis dentro do alcance em modo de reprodução. Assim que oito ou mais animais de uma espécie estiverem presentes, a lâmpada para de incentivar a reprodução dessa espécie.
+
+Combine-a com um Signum Entia e dispositivos existentes de coleta animal para que a reprodução, o controle populacional e o processamento de produtos cuidem, cada um, de uma parte do sistema. Filhotes dentro do alcance também contam para o limite, portanto o layout do cercado e a velocidade do processamento seguinte afetam a produção contínua.
+
+**Mineração direcional**
+
+Um <ItemLink id="Thaumcraft:blockWoodenDevice:5" showIcon="left" /> é instalado acima ou abaixo de um <ItemLink id="Thaumcraft:blockWoodenDevice:4" showIcon="left" />. Com um <ItemLink id="Thaumcraft:FocusExcavation" showIcon="left" /> e uma picareta inseridos, o redstone controla a mineração na direção selecionada.
+
+Encantamentos no foco e na picareta afetam o desempenho, enquanto a durabilidade da picareta afeta por quanto tempo a operação pode continuar. Os produtos saem pela porta de saída da base ou entram em um inventário colocado ali. Após alterar a direção, verifique o caminho de mineração e a posição de saída.
+
+Essência de Entropia (Perditio) ou o Centi-Vis correspondente aumenta a velocidade de perfuração. Organize a direção, as ferramentas e as instalações de coleta ao redor da área a ser minerada, com Centi-Vis fornecido por uma rede de nodos existente.
+
+### Usos Adicionais de Golens
+
+Golens podem complementar o transporte, a colheita e as interações de itens entre dispositivos. O núcleo instalado neles determina seu trabalho. Use um <ItemLink id="Thaumcraft:GolemBell" showIcon="left" /> para vincular inventários, locais e alvos de trabalho.
+
+- **Núcleos de alquimia** transportam essência entre alambiques, potes e dispositivos compatíveis.
+- **Núcleos de colheita** cuidam de plantações maduras compatíveis, usando melhorias adequadas para replantar. Dispositivos de coleta podem recolher os drops.
+- **Núcleos de uso** simulam cliques com um item ou com a mão vazia, atendendo alvos que suportam essas interações.
+
+Ao usar um golem, escolha seu núcleo, material e melhorias para a tarefa e deixe um caminho até seus alvos. Assim que os dispositivos cuidarem da coleta, distribuição e controle de inventário, os golens podem lidar com as interações restantes.
 
 </Column>

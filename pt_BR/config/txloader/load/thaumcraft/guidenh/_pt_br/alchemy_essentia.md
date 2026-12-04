@@ -1,16 +1,16 @@
 ---
 item_ids:
-  - Thaumcraft:blockMetalDevice:0
-  - Thaumcraft:blockStoneDevice:0
-  - Thaumcraft:blockMetalDevice:1
+- Thaumcraft:blockMetalDevice:0
+- Thaumcraft:blockStoneDevice:0
+- Thaumcraft:blockMetalDevice:1
 navigation:
-  title: Alchemy and Essentia
+  title: Alquimia e Essência
   parent: ./index.md
   icon: 'Thaumcraft:blockMetalDevice:0'
   position: 60
 ---
 
-# Alchemy and Essentia
+# Alquimia e Essência
 
 <Column width="600" align="center" gap="8">
 
@@ -18,176 +18,176 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-**Alchemy** uses the aspects in materials to transform them into magical materials, fuels, and items needed for research.<br>
-As infusion and magical devices become available, these aspects can also be extracted as <Color color="#B7A0D6">essentia</Color>, forming a production system that stores, distributes, and supplies them on demand.
+A **Alquimia** usa os aspectos presentes nos materiais para transformá-los em materiais mágicos, combustíveis e itens necessários para pesquisas.<br>
+Conforme a infusão e os dispositivos mágicos ficam disponíveis, esses aspectos também podem ser extraídos como <Color color="#B7A0D6">essência</Color>, formando um sistema de produção que os armazena, distribui e fornece sob demanda.
 
-In GTNH, alchemy also contributes to the processing of technological materials. Transmutation, alchemical duplication, and related research provide material conversion recipes, while magical devices and addons expand the uses of essentia.<br>
-Check NEI and the Thaumonomicon for individual recipes.
+No GTNH, a alquimia também contribui para o processamento de materiais tecnológicos. Transmutação, duplicação alquímica e pesquisas relacionadas fornecem receitas de conversão de materiais, enquanto dispositivos mágicos e addons expandem os usos da essência.<br>
+Consulte o NEI e o Thaumonomicon para ver receitas individuais.
 
-## Crucibles and Alchemy Recipes
+## Cadinhos e Receitas de Alquimia
 
-The <ItemLink id="Thaumcraft:blockMetalDevice:0" showIcon="left" /> is the basic alchemy facility, created by using a wand on a placed Cauldron.<br>
-It holds 1000 mB of water and requires a continuous heat source below it. Once the water boils and bubbles appear, it can dissolve ingredients and perform recipes.<br>
-Water can be supplied through fluid pipes. Fire, lava, or <ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" /> can provide heat.
+O <ItemLink id="Thaumcraft:blockMetalDevice:0" showIcon="left" /> é a instalação básica de alquimia, criado ao usar uma varinha em um Caldeirão posicionado.<br>
+Ele comporta 1000 mB de água e exige uma fonte contínua de calor abaixo dele. Assim que a água ferve e bolhas aparecem, ele pode dissolver ingredientes e realizar receitas.<br>
+A água pode ser fornecida por meio de tubos de fluidos. Fogo, lava ou <ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" /> podem fornecer calor.
 
-Ingredients added to the Crucible contribute their aspects. Once the required aspects are present, adding the appropriate **catalyst** consumes those aspects and produces the result.<br>
-Catalyst handling depends on research and recipe conditions. When a recipe cannot be performed, a catalyst containing aspects may also be dissolved.
+Os ingredientes adicionados ao Cadinho contribuem com seus aspectos. Assim que os aspectos necessários estiverem presentes, adicionar o **catalisador** apropriado consome esses aspectos e produz o resultado.<br>
+O manuseio do catalisador depende das pesquisas e das condições da receita. Quando uma receita não pode ser executada, um catalisador que contenha aspectos também pode acabar sendo dissolvido.
 
-- <ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" /> provides light and can heat Crucibles and Thaumatoriums.
-- <ItemLink id="Thaumcraft:ItemResource:0" showIcon="left" /> is an alchemical fuel that also speeds up essentia distillation in an Alchemical Furnace.
-- <ItemLink id="Thaumcraft:ItemResource:2" showIcon="left" />, Balanced Shards, and other alchemical materials are widely used in later devices and magical items.
+- <ItemLink id="Thaumcraft:ItemResource:1" showIcon="left" /> fornece luz e pode aquecer Cadinhos e Thaumatoriums.
+- <ItemLink id="Thaumcraft:ItemResource:0" showIcon="left" /> é um combustível alquímico que também acelera a destilação de essência em uma Fornalha Alquímica.
+- <ItemLink id="Thaumcraft:ItemResource:2" showIcon="left" />, Fragmentos Equilibrados e outros materiais alquímicos são amplamente usados em dispositivos posteriores e itens mágicos.
 
-Each successful Crucible recipe consumes 50 mB of water. Any aspects left after crafting remain available for other recipes.<br>
-Wearing <ItemLink id="Thaumcraft:ItemGoggles" showIcon="left" /> reveals their types and amounts.
+Cada receita bem-sucedida no Cadinho consome 50 mB de água. Quaisquer aspectos que sobrarem após a fabricação permanecem disponíveis para outras receitas.<br>
+Usar os <ItemLink id="Thaumcraft:ItemGoggles" showIcon="left" /> revela seus tipos e quantidades.
 
-GTNH enables a fix for processing a whole stack of catalysts when water runs out, stopping further crafting once the water is depleted. When processing batches, keep track of the remaining aspects and research requirements to avoid dissolving catalysts.
+O GTNH ativa uma correção para o processamento de um pack inteiro de catalisadores quando a água acaba, interrompendo fabricações adicionais assim que a água se esgota. Ao processar lotes, acompanhe os aspectos restantes e os requisitos de pesquisa para evitar dissolver catalisadores.
 
-## Leftover Aspects and Flux
+## Aspectos Restantes e Fluxo
 
-Aspects in a Crucible degrade over time. Each degradation converts a compound aspect into one of its components, while primal aspects disappear.<br>
+Os aspectos em um Cadinho degradam-se com o tempo. Cada degradação converte um aspecto composto em um de seus componentes, enquanto aspectos primais desaparecem.<br>
 
-This process may generate <Color color="#B7A0D6">Flux</Color>.
+Esse processo pode gerar <Color color="#B7A0D6">Fluxo</Color>.
 
-When the Crucible contains more than 100 aspect points in total, losses and Flux spills become more frequent.
-GTNH also enables additional degradation above 200 points, with the amount increasing as the excess grows.<br>
-For large batches of the same item, a Thaumatorium makes consumption easier to control.
+Quando o Cadinho contém mais de 100 pontos de aspecto no total, perdas e vazamentos de Fluxo tornam-se mais frequentes.
+O GTNH também ativa degradação adicional acima de 200 pontos, com a quantidade aumentando conforme o excesso cresce.<br>
+Para grandes lotes do mesmo item, um Thaumatorium torna o consumo mais fácil de controlar.
 
-Choose ingredients with the requirements of related recipes in mind, using leftover aspects for another product. Calculate input quantities from the number of planned crafts to reduce residues left in the Crucible for long periods.
-
-> [!WARNING]
-> Sneak-right-clicking a Crucible with a wand empties its water and aspects, releasing Flux. Both the degradation of large surpluses and emptying the Crucible can pollute the surroundings. Leave space for Flux treatment in your alchemy area.
-
-A <ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" /> removes nearby Flux Gas and Flux Goo, requires Aer energy, and can recover some essentia.<br>
-Taint that has already spread requires suitable purification facilities.
-
-## The Thaumatorium
-
-After completing **Automated Alchemy** research, a structure made from one Crucible and two <ItemLink id="Thaumcraft:blockMetalDevice:9" showIcon="left" /> blocks can be activated with a wand to form a Thaumatorium.<br>
-It suits repeated production of alchemical materials, drawing the quantities of essentia required by each recipe from external supplies.
-
-- **Operating requirements:** It still needs a heat source below it, but requires no water.
-- **Recipe selection:** Adding a catalyst lists the related recipes in the interface, where you can select an unlocked result.
-- **Essentia supply:** Connect tubes or an Essentia Provider to a compatible port to supply the aspects requested by the current recipe.
-- **Product output:** Products leave through the small opening on the upper front. An inventory placed in front of this opening can receive them directly.
-- **Recipe memory:** It normally retains one active recipe. Each <ItemLink id="Thaumcraft:blockMetalDevice:12" showIcon="left" /> adds two more.
-
-The Thaumatorium allows catalyst input, essentia supply, and product collection to connect separately to logistics systems. When several products share a catalyst, check which recipes are active, especially when using autocrafting.
-
-## Essentia Distillation
-
-An <ItemLink id="Thaumcraft:blockStoneDevice:0" showIcon="left" /> breaks items down into essentia, which the <ItemLink id="Thaumcraft:blockMetalDevice:1" showIcon="left" /> above it separates by aspect. Up to five alembics can be stacked on a single furnace.
-
-- **Furnace buffer:** 50 points in total, shared by multiple aspects.
-- **Alembic buffer:** 32 points each, holding one type of essentia at a time.
-- **Ingredient input:** Feed items to be broken down through the sides of the furnace.
-- **Fuel input:** Supply solid fuel from below. Alumentum speeds up distillation.
-
-Items containing more aspects take longer to break down. If an item's total aspect content exceeds the furnace's remaining buffer space, the furnace cannot continue processing.<br>
-Essentia left in the alembics can also block output, so continuous production requires a collection system.
-
-Right-click an alembic with an essentia jar to collect essentia compatible with the jar's contents.<br>
-A <ItemLink id="Thaumcraft:ItemEssence:0" showIcon="left" /> collects 8 points at a time and cannot be filled when the alembic contains fewer than 8 points.<br>
-Automatic collection can use tubes, alchemy golems, or Thaumic Energistics' Essentia Import Buses.
-
-## Choosing Essentia Ingredients
-
-NEI's aspect source pages help you find ingredients. Consider aspect yield, byproducts, acquisition cost, and the ability to maintain a steady supply.
-
-- **Main demand:** Compare the amount of the desired aspect per item and the time the furnace takes to process it.
-- **Other aspects:** Provide storage or an outlet for the other essentia produced by the same ingredient. A full byproduct store can stop the entire production line.
-- **Reliable sources:** Farms, tree farms, mob drops, and byproducts from existing processing lines suit continuous distillation.
-- **Processed forms:** Different item forms of the same material may contain different aspects. Choose ingredients according to the processing facilities available.
-
-For essentia such as <Color color="#B7A0D6">Magic (Praecantatio)</Color>, Metal (Metallum), or Life (Victus), find candidate ingredients by aspect, then compare their overall output. Once the essentia system is established, separate inputs for frequently used ingredients make it easier to replenish particular stocks.
-
-## Jars, Labels, and Phials
-
-A <ItemLink id="Thaumcraft:blockJar:0" showIcon="left" /> holds 64 points of one type of essentia and retains its contents when broken. Jars are useful for transport, preparing supplies for devices, and building smaller storage areas sorted by aspect.
-
-A <ItemLink id="Thaumcraft:ItemResource:13" showIcon="left" /> locks a jar to a particular aspect. A label already assigned to an aspect can also be applied to an empty jar. Labels affect suction priority in tube systems:
-
-- An unlabeled ordinary jar has 32 suction.
-- A labeled ordinary jar has 64 suction until full, then stops drawing essentia.
-- A <ItemLink id="Thaumcraft:blockJar:3" showIcon="left" /> continues accepting and destroying excess essentia after filling. When labeled, it has 48 suction until full, then drops to 32.
-
-Void Jars provide an outlet for byproducts that remain in surplus over time. In tube networks, labeled ordinary jars will usually fill first. In AE storage systems, configure the Storage Bus priority and its option for using Void Jars.
-
-Glass Phials and Phials of Essentia hold 8 points per filled phial, making them convenient for carrying and transferring small amounts. They are also used in some recipes and for assigning aspects to labels.
+Escolha ingredientes tendo em mente os requisitos de receitas relacionadas, aproveitando os aspectos restantes para outro produto. Calcule as quantidades de entrada a partir do número de fabricações planejadas para reduzir resíduos deixados no Cadinho por longos períodos.
 
 > [!WARNING]
-> Sneak-right-clicking a jar or alembic with an empty hand clears its essentia. Clicking the labeled face of a jar removes the label; clicking another face may empty the jar. Excess essentia accepted by a Void Jar is also permanently lost.
+> Clicar com Shift + botão direito em um Cadinho com uma varinha esvazia sua água e seus aspectos, liberando Fluxo. Tanto a degradação de grandes excedentes quanto o esvaziamento do Cadinho podem poluir os arredores. Deixe espaço para o tratamento de Fluxo na sua área de alquimia.
 
-## Essentia Tubes and Suction
+Um <ItemLink id="Thaumcraft:blockStoneDevice:14" showIcon="left" /> remove Gás de Fluxo e Gosma de Fluxo próximos, requer energia de Aer e pode recuperar um pouco de essência.<br>
+A Mácula que já se espalhou exige instalações de purificação adequadas.
 
-An <ItemLink id="Thaumcraft:blockTube:0" showIcon="left" /> uses <Color color="#B7A0D6">suction</Color> to determine essentia flow. A receiving device's suction propagates through tubes toward the source, losing 1 point per ordinary tube segment. Essentia moves toward a compatible receiver with higher suction.
+## O Thaumatorium
 
-Each ordinary tube segment holds only one type of essentia at a time and responds to one suction type.<br>
-When labeled jars for different aspects share a line, their requests can interfere with each other, causing stalled flow or venting. Filters and valves can limit the propagation of requests so that individual branches work as intended.
+Após concluir a pesquisa **Alquimia Automatizada**, uma estrutura feita de um Cadinho e dois blocos de <ItemLink id="Thaumcraft:blockMetalDevice:9" showIcon="left" /> pode ser ativada com uma varinha para formar um Thaumatorium.<br>
+Ele é ideal para a produção repetida de materiais alquímicos, extraindo as quantidades de essência exigidas por cada receita a partir de suprimentos externos.
 
-Common components for routing and control include:
+- **Requisitos de operação:** Ainda precisa de uma fonte de calor abaixo dele, mas não requer água.
+- **Seleção de receitas:** Adicionar um catalisador lista as receitas relacionadas na interface, onde você pode selecionar um resultado desbloqueado.
+- **Fornecimento de essência:** Conecte tubos ou um Provedor de Essência a uma entrada compatível para fornecer os aspectos solicitados pela receita atual.
+- **Saída de produtos:** Os produtos saem pela pequena abertura na parte frontal superior. Um inventário colocado em frente a essa abertura pode recebê-los diretamente.
+- **Memória de receitas:** Normalmente retém uma receita ativa. Cada <ItemLink id="Thaumcraft:blockMetalDevice:12" showIcon="left" /> adiciona mais duas.
 
-- <ItemLink id="Thaumcraft:blockTube:3" showIcon="left" />: Once labeled, it only allows the selected essentia through.
-- <ItemLink id="Thaumcraft:blockTube:1" showIcon="left" />: Opens and closes manually or through redstone, isolating branches that are temporarily unused.
-- <ItemLink id="Thaumcraft:blockTube:6" showIcon="left" />: Restricts the direction of transfer, helping prevent backflow through branches.
-- <ItemLink id="Thaumcraft:blockTube:5" showIcon="left" />: Halves propagated suction to adjust competition between branches.
-- <ItemLink id="Thaumcraft:blockTube:4" showIcon="left" />: Temporarily stores 8 points in total across multiple essentia types. Its default suction is low; attaching Arcane Bellows increases it.
+O Thaumatorium permite que a entrada de catalisadores, o fornecimento de essência e a coleta de produtos se conectem separadamente aos sistemas de logística. Quando vários produtos compartilham um catalisador, verifique quais receitas estão ativas, especialmente ao usar fabricação automática.
 
-An <ItemLink id="Thaumcraft:ItemResonator" showIcon="left" /> reads the essentia type, amount, and suction in devices or tubes.<br>
-When flow stops, inspect the source, tubes, and receiver to find where suction is interrupted or aspect requests conflict.
+## Destilação de Essência
 
-Dedicated lines for individual aspects are easier to keep stable. For systems handling multiple aspects, use buffers and controlled branches, or let Thaumic Energistics handle the main storage and distribution.
+Uma <ItemLink id="Thaumcraft:blockStoneDevice:0" showIcon="left" /> decompõe itens em essência, que o <ItemLink id="Thaumcraft:blockMetalDevice:1" showIcon="left" /> acima dela separa por aspecto. Até cinco alambiques podem ser empilhados em uma única fornalha.
 
-## Centrifuging and Other Transport Options
+- **Buffer da fornalha:** 50 pontos no total, compartilhados por vários aspectos.
+- **Buffer do alambique:** 32 pontos cada, comportando um tipo de essência por vez.
+- **Entrada de ingredientes:** Insira os itens a serem decompostos pelas laterais da fornalha.
+- **Entrada de combustível:** Forneça combustível sólido por baixo. Alumentum acelera a destilação.
 
-An <ItemLink id="Thaumcraft:blockTube:2" showIcon="left" /> receives compound essentia from below and outputs one of its component aspects from above.<br>
-Each point of compound essentia consumed produces 1 point of a randomly chosen component, which may itself still be a compound aspect.
+Itens que contêm mais aspectos levam mais tempo para se decompor. Se o conteúdo total de aspectos de um item exceder o espaço restante no buffer da fornalha, ela não poderá continuar processando.<br>
+A essência deixada nos alambiques também pode bloquear a saída, portanto a produção contínua exige um sistema de coleta.
 
-This lets existing compound essentia replenish more basic aspects. Connect an Essentia Buffer above the centrifuge, then route the two possible outputs into separate branches. Further decomposition requires multiple stages and suitable output handling.
+Clique com o botão direito em um alambique com um pote de essência para coletar a essência compatível com o conteúdo do pote.<br>
+Um <ItemLink id="Thaumcraft:ItemEssence:0" showIcon="left" /> coleta 8 pontos por vez e não pode ser enchido quando o alambique contém menos de 8 pontos.<br>
+A coleta automática pode usar tubos, golens de alquimia ou Barramentos de Importação de Essência do Thaumic Energistics.
 
-- **Alchemy golems:** Transport essentia between sources and jars, serving storage areas spread across several locations. Check the golem research for range, assignments, and upgrades.
-- <ItemLink id="Thaumcraft:blockMirror:6" showIcon="left" />: Linked pairs supply distant essentia to Runic Matrices and other devices that draw from nearby sources.
-- <ItemLink id="Thaumcraft:blockTube:7" showIcon="left" />: Condenses essentia into Ethereal Essences for storage and transport as items.
+## Escolhendo Ingredientes para Essência
 
-## Thaumic Energistics and Essentia Autocrafting
+As páginas de fontes de aspectos do NEI ajudam você a encontrar ingredientes. Considere o rendimento de aspectos, os subprodutos, o custo de aquisição e a capacidade de manter um fornecimento estável.
 
-Thaumic Energistics stores essentia in an ME network, using **Essentia Storage Cells** and an **Essentia Terminal** to manage stocks. Its common interfaces include:
+- **Demanda principal:** Compare a quantidade do aspecto desejado por item e o tempo que a fornalha leva para processá-lo.
+- **Outros aspectos:** Providencie armazenamento ou uma saída para as outras essências produzidas pelo mesmo ingrediente. Um armazenamento de subprodutos cheio pode parar toda a linha de produção.
+- **Fontes confiáveis:** Fazendas, plantações de árvores, drops de criaturas e subprodutos de linhas de processamento existentes são ideais para destilação contínua.
+- **Formas processadas:** Diferentes formas de itens do mesmo material podem conter aspectos diferentes. Escolha ingredientes de acordo com as instalações de processamento disponíveis.
 
-- **Essentia Import Bus:** Imports essentia from alembics, jars, and other devices into the network.
-- **Essentia Export Bus:** Supplies configured essentia types to external devices or containers.
-- **Essentia Storage Bus:** Makes external essentia containers part of the network's inventory, bringing existing jar storage under unified management.
-- <ItemLink id="thaumicenergistics:thaumicenergistics.block.essentia.provider" showIcon="left" />: Works with essentia tube connections, allowing Thaumatoriums and similar devices to obtain essentia from the network. It can also collect essentia from adjacent sources and has 8 suction.
-- <ItemLink id="thaumicenergistics:thaumicenergistics.block.infusion.provider" showIcon="left" />: Supplies network essentia to Runic Matrices and other devices that draw from nearby sources.
+Para essências como <Color color="#B7A0D6">Magia (Praecantatio)</Color>, Metal (Metallum) ou Vida (Victus), encontre ingredientes candidatos por aspecto e depois compare sua produção geral. Assim que o sistema de essência estiver estabelecido, entradas separadas para ingredientes usados com frequência facilitam o reabastecimento de estoques específicos.
 
-The <ItemLink id="thaumicenergistics:thaumicenergistics.block.distillation.encoder" showIcon="left" /> encodes item distillation into essentia autocrafting patterns.<br>
-Use an actual item and its aspect information when encoding, select the desired essentia outputs, and provide the pattern to the ME autocrafting system.<br>
-The distillation line receives the ingredients and returns the extracted essentia to the network.
+## Potes, Rótulos e Frascos
 
-This enables on-demand production of missing essentia. Other aspects from the same ingredient still need to be collected. When regularly replenishing a commonly used aspect, provide storage or an outlet for byproducts that accumulate over time.
+Um <ItemLink id="Thaumcraft:blockJar:0" showIcon="left" /> comporta 64 pontos de um tipo de essência e retém seu conteúdo quando quebrado. Potes são úteis para transporte, preparação de suprimentos para dispositivos e construção de áreas menores de armazenamento organizadas por aspecto.
 
-When connecting a Void Jar through an Essentia Storage Bus, enable the corresponding option in the bus interface and set a lower priority so normal storage receives essentia first.
+Um <ItemLink id="Thaumcraft:ItemResource:13" showIcon="left" /> trava um pote em um aspecto específico. Um rótulo já atribuído a um aspecto também pode ser aplicado a um pote vazio. Os rótulos afetam a prioridade de sucção nos sistemas de tubos:
 
-## Increasing Essentia Production
+- Um pote comum sem rótulo tem 32 de sucção.
+- Um pote comum rotulado tem 64 de sucção até encher e depois para de puxar essência.
+- Um <ItemLink id="Thaumcraft:blockJar:3" showIcon="left" /> continua aceitando e destruindo o excesso de essência após encher. Quando rotulado, tem 48 de sucção até encher, caindo depois para 32.
 
-As demand grows, you can upgrade extraction devices while keeping the existing storage and distribution system:
+Potes do Vazio fornecem uma saída para subprodutos que permanecem em excesso ao longo do tempo. Em redes de tubos, potes comuns rotulados geralmente enchem primeiro. Em sistemas de armazenamento AE, configure a prioridade do Barramento de Armazenamento e sua opção para usar Potes do Vazio.
 
-- <ItemLink id="thaumicbases:advAlchFurnace" showIcon="left" />: An upgrade to the ordinary Alchemical Furnace with faster processing. It still outputs through Arcane Alembics above it and can use bellows.
-- <ItemLink id="Thaumcraft:blockAlchemyFurnace" showIcon="left" />: Requires research involving a Primordial Pearl, has a 500-point essentia buffer, and uses Ignis, Perditio, and Aqua Centi-Vis.<br>
-Items enter through the opening at the top, and the lower ports output essentia. An Item Grate makes it easier to feed ingredients using item logistics.
-- **Large Essentia Smeltery:** GT's large-scale extraction machine, requiring electricity and Centi-Vis. Essentia Output Hatches or ME Essentia Output Hatches connect it to downstream systems. Its structure and Diffusion Cells affect processing performance.
+Frascos de Vidro e Frascos de Essência comportam 8 pontos por frasco cheio, tornando-os práticos para carregar e transferir pequenas quantidades. Eles também são usados em algumas receitas e para atribuir aspectos a rótulos.
 
-When increasing extraction speed, also check the throughput of alembics and essentia interfaces. If essentia remains in an extraction device's buffer for long periods, address output and storage first.
+> [!WARNING]
+> Clicar com Shift + botão direito em um pote ou alambique com a mão vazia limpa sua essência. Clicar na face rotulada de um pote remove o rótulo; clicar em outra face pode esvaziar o pote. O excesso de essência aceito por um Pote do Vazio também é perdido permanentemente.
 
-The Advanced Alchemical Furnace uses Ignis to maintain its temperature, consuming it even while idle. Perditio and Aqua are used during processing.<br>
-For Centi-Vis sources, connections, and output, see [Wands, Vis and Nodes](./wands_vis_nodes.md).
+## Tubos de Essência e Sucção
 
-## Common Problems
+Um <ItemLink id="Thaumcraft:blockTube:0" showIcon="left" /> usa <Color color="#B7A0D6">sucção</Color> para determinar o fluxo de essência. A sucção de um dispositivo receptor propaga-se pelos tubos em direção à fonte, perdendo 1 ponto por segmento de tubo comum. A essência move-se em direção a um receptor compatível com maior sucção.
 
-- **No output after adding ingredients to a Crucible:** Check whether the water is boiling, the research is complete, the catalyst matches, and the required aspects have degraded.
-- **Catalysts dissolve:** Check the remaining aspects and research requirements. For batches, keep track of water and the number of successful crafts.
-- **An Alchemical Furnace stops processing:** Check fuel, remaining buffer space, and whether the alembics have been emptied. An ingredient's total aspect content may also exceed the remaining buffer space.
-- **One essentia type never flows:** Use an Essentia Resonator to inspect suction and aspect types, then check labels, filters, valves, and competing branches.
-- **A Thaumatorium has catalysts but does not work:** Check the heat source, active recipes, and the supply path for each required aspect.
-- **An essentia line stops periodically:** Check for full byproduct storage, available network storage space, and interface throughput.
-- **AE contains essentia, but a device still lacks it:** Check whether the interface suits the target device, along with network power, channels, and configuration.
+Cada segmento de tubo comum comporta apenas um tipo de essência por vez e responde a um único tipo de sucção.<br>
+Quando potes rotulados para diferentes aspectos compartilham uma linha, suas solicitações podem interferir umas nas outras, causando interrupção no fluxo ou vazamentos. Filtros e válvulas podem limitar a propagação das solicitações para que ramificações individuais funcionem conforme o esperado.
+
+Componentes comuns para roteamento e controle incluem:
+
+- <ItemLink id="Thaumcraft:blockTube:3" showIcon="left" />: Uma vez rotulado, permite apenas a passagem da essência selecionada.
+- <ItemLink id="Thaumcraft:blockTube:1" showIcon="left" />: Abre e fecha manualmente ou por meio de redstone, isolando ramificações temporariamente sem uso.
+- <ItemLink id="Thaumcraft:blockTube:6" showIcon="left" />: Restringe a direção da transferência, ajudando a evitar refluxo pelas ramificações.
+- <ItemLink id="Thaumcraft:blockTube:5" showIcon="left" />: Reduz pela metade a sucção propagada para ajustar a competição entre ramificações.
+- <ItemLink id="Thaumcraft:blockTube:4" showIcon="left" />: Armazena temporariamente 8 pontos no total entre vários tipos de essência. Sua sucção padrão é baixa; acoplar Foles Arcanos a aumenta.
+
+Um <ItemLink id="Thaumcraft:ItemResonator" showIcon="left" /> lê o tipo, a quantidade e a sucção de essência em dispositivos ou tubos.<br>
+Quando o fluxo parar, inspecione a fonte, os tubos e o receptor para descobrir onde a sucção está interrompida ou onde solicitações de aspectos estão em conflito.
+
+Linhas dedicadas para aspectos individuais são mais fáceis de manter estáveis. Para sistemas que lidam com vários aspectos, use buffers e ramificações controladas, ou deixe o Thaumic Energistics gerenciar o armazenamento e a distribuição principais.
+
+## Centrifugação e Outras Opções de Transporte
+
+Uma <ItemLink id="Thaumcraft:blockTube:2" showIcon="left" /> recebe essência composta por baixo e libera um de seus aspectos componentes por cima.<br>
+Cada ponto de essência composta consumido produz 1 ponto de um componente escolhido aleatoriamente, que por si só ainda pode ser um aspecto composto.
+
+Isso permite que a essência composta existente reabasteça aspectos mais básicos. Conecte um Buffer de Essência acima da centrífuga e, em seguida, direcione as duas saídas possíveis para ramificações separadas. Decomposições adicionais exigem múltiplos estágios e o manuseio adequado das saídas.
+
+- **Golens de alquimia:** Transportam essência entre fontes e potes, atendendo áreas de armazenamento espalhadas por vários locais. Confira a pesquisa de golens para alcance, atribuições e melhorias.
+- <ItemLink id="Thaumcraft:blockMirror:6" showIcon="left" />: Pares vinculados fornecem essência à distância para Matrizes Rúnicas e outros dispositivos que puxam de fontes próximas.
+- <ItemLink id="Thaumcraft:blockTube:7" showIcon="left" />: Condensa essência em Essências Etéreas para armazenamento e transporte como itens.
+
+## Thaumic Energistics e Fabricação Automática de Essência
+
+O Thaumic Energistics armazena essência em uma rede ME, usando **Células de Armazenamento de Essência** e um **Terminal de Essência** para gerenciar estoques. Suas interfaces comuns incluem:
+
+- **Barramento de Importação de Essência:** Importa essência de alambiques, potes e outros dispositivos para a rede.
+- **Barramento de Exportação de Essência:** Fornece tipos de essência configurados para dispositivos ou recipientes externos.
+- **Barramento de Armazenamento de Essência:** Torna recipientes externos de essência parte do inventário da rede, colocando o armazenamento de potes existente sob gerenciamento unificado.
+- <ItemLink id="thaumicenergistics:thaumicenergistics.block.essentia.provider" showIcon="left" />: Funciona com conexões de tubos de essência, permitindo que Thaumatoriums e dispositivos semelhantes obtenham essência da rede. Também pode coletar essência de fontes adjacentes e possui 8 de sucção.
+- <ItemLink id="thaumicenergistics:thaumicenergistics.block.infusion.provider" showIcon="left" />: Fornece essência da rede para Matrizes Rúnicas e outros dispositivos que puxam de fontes próximas.
+
+O <ItemLink id="thaumicenergistics:thaumicenergistics.block.distillation.encoder" showIcon="left" /> codifica a destilação de itens em padrões de fabricação automática de essência.<br>
+Use um item real e suas informações de aspectos ao codificar, selecione as saídas de essência desejadas e forneça o padrão ao sistema de fabricação automática ME.<br>
+A linha de destilação recebe os ingredientes e devolve a essência extraída para a rede.
+
+Isso permite a produção sob demanda de essência faltante. Outros aspectos do mesmo ingrediente ainda precisam ser coletados. Ao reabastecer regularmente um aspecto muito usado, providencie armazenamento ou uma saída para os subprodutos que se acumulam ao longo do tempo.
+
+Ao conectar um Pote do Vazio por meio de um Barramento de Armazenamento de Essência, ative a opção correspondente na interface do barramento e defina uma prioridade menor para que o armazenamento normal receba a essência primeiro.
+
+## Aumentando a Produção de Essência
+
+Conforme a demanda cresce, você pode melhorar os dispositivos de extração mantendo o sistema de armazenamento e distribuição existente:
+
+- <ItemLink id="thaumicbases:advAlchFurnace" showIcon="left" />: Uma melhoria da Fornalha Alquímica comum com processamento mais rápido. Ainda libera essência através de Alambiques Arcanos acima dela e pode usar foles.
+- <ItemLink id="Thaumcraft:blockAlchemyFurnace" showIcon="left" />: Requer pesquisa envolvendo uma Pérola Primordial, possui um buffer de essência de 500 pontos e usa Centi-Vis de Ignis, Perditio e Aqua.<br>
+Os itens entram pela abertura no topo, e as portas inferiores liberam essência. Uma Grade de Itens facilita a alimentação de ingredientes usando logística de itens.
+- **Grande Fundição de Essência:** A máquina de extração em larga escala do GT, que requer eletricidade e Centi-Vis. Escotilhas de Saída de Essência ou Escotilhas de Saída de Essência ME a conectam aos sistemas seguintes. Sua estrutura e suas Células de Difusão afetam o desempenho do processamento.
+
+Ao aumentar a velocidade de extração, verifique também a vazão dos alambiques e das interfaces de essência. Se a essência permanecer no buffer de um dispositivo de extração por longos períodos, resolva primeiro a saída e o armazenamento.
+
+A Fornalha Alquímica Avançada usa Ignis para manter sua temperatura, consumindo-o mesmo enquanto ociosa. Perditio e Aqua são usados durante o processamento.<br>
+Para fontes, conexões e saída de Centi-Vis, veja [Varinhas, Vis e Nodos](./wands_vis_nodes.md).
+
+## Problemas Comuns
+
+- **Nenhuma saída após adicionar ingredientes a um Cadinho:** Verifique se a água está fervendo, se a pesquisa está concluída, se o catalisador corresponde e se os aspectos necessários não se degradaram.
+- **Catalisadores se dissolvem:** Verifique os aspectos restantes e os requisitos de pesquisa. Para lotes, acompanhe a água e o número de fabricações bem-sucedidas.
+- **Uma Fornalha Alquímica para de processar:** Verifique o combustível, o espaço restante no buffer e se os alambiques foram esvaziados. O conteúdo total de aspectos de um ingrediente também pode exceder o espaço restante no buffer.
+- **Um tipo de essência nunca flui:** Use um Ressonador de Essência para inspecionar a sucção e os tipos de aspectos e, em seguida, verifique rótulos, filtros, válvulas e ramificações concorrentes.
+- **Um Thaumatorium tem catalisadores, mas não funciona:** Verifique a fonte de calor, as receitas ativas e o caminho de fornecimento para cada aspecto necessário.
+- **Uma linha de essência para periodicamente:** Verifique se há armazenamento de subprodutos cheio, espaço de armazenamento disponível na rede e vazão das interfaces.
+- **O AE contém essência, mas um dispositivo ainda não a recebe:** Verifique se a interface é adequada para o dispositivo alvo, além da energia da rede, canais e configuração.
 
 </Column>

@@ -1,21 +1,21 @@
 ---
 item_ids:
-  - Thaumcraft:ItemEldritchObject:0
-  - Thaumcraft:ItemEldritchObject:2
-  - Thaumcraft:ItemEldritchObject:3
-  - Thaumcraft:ItemSanityChecker
-  - Thaumcraft:ItemSanitySoap
-  - Thaumcraft:ItemBathSalts
-  - WarpTheory:item.warptheory.paper
-  - WarpTheory:item.warptheory.cleanser
+- Thaumcraft:ItemEldritchObject:0
+- Thaumcraft:ItemEldritchObject:2
+- Thaumcraft:ItemEldritchObject:3
+- Thaumcraft:ItemSanityChecker
+- Thaumcraft:ItemSanitySoap
+- Thaumcraft:ItemBathSalts
+- WarpTheory:item.warptheory.paper
+- WarpTheory:item.warptheory.cleanser
 navigation:
-  title: Warp and Eldritch Knowledge
+  title: Distorção e Conhecimento Arcano
   parent: ./index.md
   icon: 'Thaumcraft:ItemEldritchObject:0'
   position: 30
 ---
 
-# Warp and Eldritch Knowledge
+# Distorção e Conhecimento Arcano
 
 <Column width="600" align="center" gap="8">
 
@@ -23,138 +23,138 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-Eldritch knowledge explores the world's deepest secrets, but often leads its students astray.<br>
-Delving into forbidden research gradually builds up <Color color="#B7A0D6">Warp</Color>.<br>
-The whispers, hallucinations, and physical changes it brings can also lead to discoveries in <Color color="#B7A0D6">Eldritch Studies</Color>.
+O conhecimento Eldritch explora os segredos mais profundos do mundo, mas muitas vezes desvia seus estudantes do caminho.<br>
+Aprofundar-se em pesquisas proibidas acumula gradualmente <Color color="#B7A0D6">Distorção</Color>.<br>
+Os sussurros, alucinações e mudanças físicas que ela traz também podem levar a descobertas em <Color color="#B7A0D6">Estudos Eldritch</Color>.
 
-Eldritch Studies covers void metal, primal energy, and exploration of the Outer Lands, connecting to the Advanced Alchemical Furnace, the Staff Core of the Primal, and later KAMI research.
-GTNH's **Warp Theory** expands Warp events and provides ways to deal with permanent Warp.
+Estudos Eldritch abrange metal do vazio, energia primal e a exploração das Terras Exteriores, conectando-se à Fornalha Alquímica Avançada, ao Núcleo de Cajado do Primal e às pesquisas posteriores do KAMI.
+O **Warp Theory** do GTNH expande os eventos de Distorção e fornece formas de lidar com a Distorção permanente.
 
-## Sources and Types of Warp
+## Origens e Tipos de Distorção
 
-Research marked with purple forbidden knowledge warnings in the Thaumonomicon is a major source of Warp.<br>
-Crafting certain items, eating some foods, and using magical tools can also add Warp; look for the relevant markings in research entries and item tooltips.
+Pesquisas marcadas com avisos roxos de conhecimento proibido no Thaumonomicon são uma grande fonte de Distorção.<br>
+Fabricar certos itens, comer alguns alimentos e usar ferramentas mágicas também podem adicionar Distorção; procure as marcações relevantes nas entradas de pesquisa e nas dicas dos itens.
 
-| Type | Properties | Treatment |
+| Tipo | Propriedades | Tratamento |
 | --- | --- | --- |
-| **Temporary Warp** | Gradually fades during Warp checks | Wait, or remove it with items such as Sanitizing Soap |
-| **Sticky Warp** | Does not fade naturally; also called normal Warp | Sanitizing Soap has a chance to reduce it; cleansing items from addons can also remove it |
-| **Permanent Warp** | Ordinary Sanitizing Soap cannot remove it | In NH, items such as Pure Tears and Purification Talismans can remove it |
+| **Distorção Temporária** | Desaparece gradualmente durante as verificações de Distorção | Espere, ou remova com itens como Sabão Higienizador |
+| **Distorção Pegajosa** | Não desaparece naturalmente; também chamada de Distorção normal | O Sabão Higienizador tem chance de reduzi-la; itens de limpeza de addons também podem removê-la |
+| **Distorção Permanente** | O Sabão Higienizador comum não consegue removê-la | No NH, itens como Lágrimas Puras e Talismãs de Purificação podem removê-la |
 
-Equipment with the **Warping** property also adds Warp to event calculations.<br>
-This contribution comes from items currently worn or held and disappears when they are unequipped; cleansing items do not remove the property from the equipment itself.
+Equipamentos com a propriedade **Distorcendo (Warping)** também adicionam Distorção aos cálculos de eventos.<br>
+Essa contribuição vem de itens atualmente vestidos ou empunhados e desaparece quando são desequipados; itens de limpeza não removem a propriedade do equipamento em si.
 
-**Checking your Warp**
+**Verificando sua Distorção**
 
-GTNH's IGI overlay can display Warp directly. You can also check it with the following items:
+A sobreposição IGI do GTNH pode exibir a Distorção diretamente. Você também pode verificá-la com os seguintes itens:
 
-- <ItemLink id="WarpTheory:item.warptheory.paper" showIcon="left" />: Shows the exact amounts of permanent, sticky, and temporary Warp in chat when used. Color changes, burning, and other reactions also indicate the danger level.
-- <ItemLink id="Thaumcraft:ItemSanityChecker" showIcon="left" />: Displays a Warp bar while held. Dark purple represents permanent Warp, light purple represents sticky Warp, and pink represents temporary Warp. The bar is full at a combined total of 100; use litmus paper to check higher values.
+- <ItemLink id="WarpTheory:item.warptheory.paper" showIcon="left" />: Mostra as quantidades exatas de Distorção permanente, pegajosa e temporária no chat quando usado. Mudanças de cor, queimaduras e outras reações também indicam o nível de perigo.
+- <ItemLink id="Thaumcraft:ItemSanityChecker" showIcon="left" />: Exibe uma barra de Distorção enquanto empunhado. Roxo escuro representa Distorção permanente, roxo claro representa Distorção pegajosa e rosa representa Distorção temporária. A barra fica cheia em um total combinado de 100; use papel de tornassol para verificar valores maiores.
 
-## Warp Events and the Timer
+## Eventos de Distorção e o Temporizador
 
-Thaumcraft's own Warp events include Unnatural Hunger, Sun Scorned, blurred vision, increased Vis costs, and Eldritch Guardians appearing in dense fog. Some whispers also grant research points or new discoveries.
+Os próprios eventos de Distorção do Thaumcraft incluem Fome Antinatural, Repulsa ao Sol, visão embaçada, custos aumentados de Vis e Guardiões Eldritch surgindo em névoa densa. Alguns sussurros também concedem pontos de pesquisa ou novas descobertas.
 
-- **Vis drained from your wand**, affecting subsequent crafting and combat.
-- **Inventory items swapped or shuffled**, along with random teleportation and unusual movement.
-- **Poison, Wither, Blindness**, and other effects, or the appearance of Firebats and hostile creatures.
-- Events that cause lasting damage, such as **countdown explosions, nearby block decay, and spawning a Wither**.
+- **Vis drenado da sua varinha**, afetando fabricações e combates subsequentes.
+- **Itens do inventário trocados ou embaralhados**, junto com teleporte aleatório e movimentação incomum.
+- **Veneno, Wither, Cegueira** e outros efeitos, ou o surgimento de Morcegos de Fogo e criaturas hostis.
+- Eventos que causam danos duradouros, como **explosões com contagem regressiva, decomposição de blocos próximos e invocar um Wither**.
 
-Events are triggered by random checks. The available events also depend on Warp strength, the timer, and configuration.<br>
-The table below lists some event thresholds in NH's default configuration. The **effective strength** used to select an event depends on current Warp and the timer, and equipment such as faceplates can reduce it.
+Os eventos são acionados por verificações aleatórias. Os eventos disponíveis também dependem da força da Distorção, do temporizador e da configuração.<br>
+A tabela abaixo lista alguns limiares de eventos na configuração padrão do NH. A **força efetiva** usada para selecionar um evento depende da Distorção atual e do temporizador, e equipamentos como placas faciais podem reduzi-la.
 
-| Effective Strength Threshold | Additional Risk |
+| Limiar de Força Efetiva | Risco Adicional |
 | --- | --- |
-| 50 | Draining Vis from your wand |
-| 125 | Swapping inventory items |
-| 130 | Random teleportation |
-| 150 | Shuffling inventory items |
-| 160 | Countdown explosion |
-| 180 | Nearby block decay |
-| 200 | Spawning a Wither |
+| 50 | Drenar Vis da sua varinha |
+| 125 | Trocar itens do inventário |
+| 130 | Teleporte aleatório |
+| 150 | Embaralhar itens do inventário |
+| 160 | Explosão com contagem regressiva |
+| 180 | Decomposição de blocos próximos |
+| 200 | Invocar um Wither |
 
-Block decay affects blocks, plants, and leaves that the event can transform; countdown explosions and Withers can cause further damage to nearby facilities.<br>
-Where you stay while accumulating Warp also determines how much these events can damage.
+A decomposição de blocos afeta blocos, plantas e folhas que o evento pode transformar; explosões com contagem regressiva e Withers podem causar danos adicionais às instalações próximas.<br>
+Onde você permanece enquanto acumula Distorção também determina o quanto esses eventos podem causar dano.
 
-**Event decay in 2.9**
+**Decaimento de eventos no 2.9**
 
-After you stop gaining new Warp, events gradually weaken; ordinary random events stop once the timer runs out.<br>
-**Gaining Warp again reactivates the timer.** Forbidden research, related crafting, and other sources can all end this quiet period.<br>
-Equipment with the Warping property affects event strength but **does not reset the timer**. Existing sticky and permanent Warp remains after events stop.
-
-> [!WARNING]
-> High Warp events can cause explosions, damage terrain, or spawn a Wither near the player. Stay away from important machines, storage, and other players' facilities when gaining large amounts of Warp, waiting for Eldritch discoveries, or using cleansing items with backlash.
-
-## Warp Ward and Symptom Relief
-
-<Color color="#B7A0D6">Warp Ward</Color> prevents ordinary Warp events for its duration. Your existing Warp remains, making it useful for suppressing events while crafting, exploring, or going about daily activities.
-
-**Purifying Bath Salts and the Arcane Spa**
-
-Throwing <ItemLink id="Thaumcraft:ItemBathSalts" showIcon="left" /> into water creates Purifying Fluid. Bathing in it grants Warp Ward; higher permanent Warp shortens the protection.
-
-An <ItemLink id="Thaumcraft:blockStoneDevice:12" showIcon="left" /> uses water and Purifying Bath Salts to replenish Purifying Fluid in the area above it, providing a convenient way to renew protection at your base.
-
-Botania's <ItemLink id='Botania:brewFlask:0:{brewKey:"warpWard"}' showIcon="left" /> also provides Warp Ward. Each dose from a regular flask grants 10 minutes of protection.
-
-An equipped <ItemLink id="WarpTheory:item.warptheory.portableshower" showIcon="left" /> reapplies Warp Ward when it expires, making it useful when regularly wearing equipment with the Warping property.
-
-<ItemLink id="thaumicbases:rosehipSyrup" showIcon="left" /> reduces the level of effects such as blurred vision, Unnatural Hunger, and Vis Exhaustion, removing them when they are already at the lowest level. It also treats some ordinary negative potion effects.
-
-## Reducing and Removing Warp
-
-**Sanitizing Soap**
-
-Finishing the use animation of <ItemLink id="Thaumcraft:ItemSanitySoap" showIcon="left" /> removes all temporary Warp and has a chance to reduce sticky Warp by 1.
-
-- The base chance is **33%**.
-- Warp Ward adds **25 percentage points**.
-- Standing in Purifying Fluid adds another **25 percentage points**, for **83%** when both conditions are met.
-
-Keep using the soap until the animation finishes. Using it in Purifying Fluid saves materials when removing large amounts of sticky Warp.
-
-**Thaumic Insurgence soaps**
-
-Thaumic Insurgence provides additional cleansing options:
-
-- <ItemLink id="thaumicinsurgence:item.ItemSanitySoapAlpha" showIcon="left" /> (α soap): Also removes temporary Warp and has a chance to reduce sticky Warp by 1, with a higher base chance of 50%. Warp Ward and Purifying Fluid raise this to 100%.
-
-- <ItemLink id="thaumicinsurgence:item.ItemSanitySoapBeta" showIcon="left" />: On success, converts **1 permanent Warp into 2 sticky Warp**, which can then be removed with ordinary or α soap. The base chance is 10%, with Warp Ward and Purifying Fluid each adding 15 percentage points. Failure adds 2 temporary Warp.
-
-**Impure Tear**
-
-<ItemLink id="WarpTheory:item.warptheory.cleanserminor" showIcon="left" /> removes 5 Warp when your combined permanent, sticky, and temporary Warp is **at least 50**.<br>
-It removes temporary Warp first, then sticky Warp, then permanent Warp. It can lower high Warp, but cannot continue cleansing once the total falls below the threshold. Its research requires Eldritch Epiphany, Arcane Litmus Paper, and other prerequisites.
-
-**Pure Tear**
-
-<ItemLink id="WarpTheory:item.warptheory.cleanser" showIcon="left" /> removes all accumulated temporary, sticky, and permanent Warp at once.<br>
-Its powerful effect places its research behind Eldritch Revelation, Ichor, and other prerequisites, with demanding material requirements.
-
-The **Purge Your Warp** quest offers another way to obtain a Pure Tear. Check its required submissions and rewards even if you have not completed the corresponding research.
+Depois que você para de ganhar nova Distorção, os eventos enfraquecem gradualmente; eventos aleatórios comuns param assim que o temporizador acaba.<br>
+**Ganhar Distorção novamente reativa o temporizador.** Pesquisas proibidas, fabricações relacionadas e outras fontes podem encerrar esse período calmo.<br>
+Equipamentos com a propriedade Distorcendo afetam a força do evento, mas **não reiniciam o temporizador**. Distorção pegajosa e permanente existentes permanecem após os eventos pararem.
 
 > [!WARNING]
-> A Pure Tear queues a series of backlash events based on your Warp before cleansing. **Warp Ward cannot prevent this backlash.** After using it, stay away from your base until the concentrated events have finished.
+> Eventos de Distorção alta podem causar explosões, danificar o terreno ou invocar um Wither perto do jogador. Fique longe de máquinas importantes, armazenamento e instalações de outros jogadores ao ganhar grandes quantidades de Distorção, esperar por descobertas Eldritch ou usar itens de limpeza com retaliação.
 
-**Purification Talisman**
+## Proteção contra Distorção e Alívio de Sintomas
 
-An equipped <ItemLink id="WarpTheory:item.warptheory.amulet" showIcon="left" /> periodically attempts to reduce Warp, gradually removing permanent Warp as well. It is suitable for ongoing cleansing.
+O efeito <Color color="#B7A0D6">Proteção contra Distorção</Color> impede eventos comuns de Distorção enquanto durar. Sua Distorção existente permanece, tornando-o útil para suprimir eventos enquanto você fabrica, explora ou realiza atividades diárias.
 
-The cleansing process still queues ordinary Warp events. Warp Ward delays these events, which may resume after the protection ends; choose a suitable place to stay while cleansing.
+**Sais de Banho Purificadores e o Spa Arcano**
 
-## Discovering Eldritch Research
+Jogar <ItemLink id="Thaumcraft:ItemBathSalts" showIcon="left" /> na água cria Fluido Purificador. Tomar banho nele concede Proteção contra Distorção; maior Distorção permanente encurta a proteção.
 
-The two Eldritch discoveries come from random checks during Thaumcraft Warp events. They use the **sum of the player's permanent and sticky Warp**:
+Um <ItemLink id="Thaumcraft:blockStoneDevice:12" showIcon="left" /> usa água e Sais de Banho Purificadores para reabastecer o Fluido Purificador na área acima dele, oferecendo uma forma prática de renovar a proteção na sua base.
 
-- **Eldritch Epiphany**: Can unlock when the total is **greater than 25**, revealing the Eldritch tab in the Thaumonomicon and opening research paths such as void metal and the Sanity Checker.
-- **Eldritch Revelation**: Can unlock when the total is **greater than 50**. It is a prerequisite for Opening the Eye and some advanced Eldritch research.
+O <ItemLink id='Botania:brewFlask:0:{brewKey:"warpWard"}' showIcon="left" /> do Botania também fornece Proteção contra Distorção. Cada dose de um frasco comum concede 10 minutos de proteção.
 
-Temporary Warp and equipment Warp do not count toward these thresholds. Reaching the required amount still leaves you waiting for a random check, so the time required varies.
+Um <ItemLink id="WarpTheory:item.warptheory.portableshower" showIcon="left" /> equipado reaplica Proteção contra Distorção quando ela expira, tornando-o útil ao usar regularmente equipamentos com a propriedade Distorcendo.
 
-**Warp Ward prevents this check.** If you regularly wear a Portable Shower or maintain another source of protection, remove it and wait in an area prepared for Warp events.<br>
-You can reduce your Warp after receiving the discoveries; unlocked research remains available.
+O <ItemLink id="thaumicbases:rosehipSyrup" showIcon="left" /> reduz o nível de efeitos como visão embaçada, Fome Antinatural e Exaustão de Vis, removendo-os quando já estão no nível mais baixo. Ele também trata alguns efeitos negativos comuns de poções.
 
-## Crimson Cult and Opening the Eye
+## Reduzindo e Removendo Distorção
+
+**Sabão Higienizador**
+
+Concluir a animação de uso do <ItemLink id="Thaumcraft:ItemSanitySoap" showIcon="left" /> remove toda a Distorção temporária e tem chance de reduzir a Distorção pegajosa em 1.
+
+- A chance base é de **33%**.
+- Proteção contra Distorção adiciona **25 pontos percentuais**.
+- Ficar dentro de Fluido Purificador adiciona mais **25 pontos percentuais**, chegando a **83%** quando ambas as condições são atendidas.
+
+Continue usando o sabão até a animação terminar. Usá-lo em Fluido Purificador economiza materiais ao remover grandes quantidades de Distorção pegajosa.
+
+**Sabões do Thaumic Insurgence**
+
+O Thaumic Insurgence fornece opções adicionais de limpeza:
+
+- <ItemLink id="thaumicinsurgence:item.ItemSanitySoapAlpha" showIcon="left" /> (sabão α): Também remove Distorção temporária e tem chance de reduzir a Distorção pegajosa em 1, com uma chance base maior de 50%. Proteção contra Distorção e Fluido Purificador elevam isso para 100%.
+
+- <ItemLink id="thaumicinsurgence:item.ItemSanitySoapBeta" showIcon="left" />: Quando bem-sucedido, converte **1 de Distorção permanente em 2 de Distorção pegajosa**, que pode então ser removida com sabão comum ou α. A chance base é de 10%, com Proteção contra Distorção e Fluido Purificador adicionando 15 pontos percentuais cada. Falhar adiciona 2 de Distorção temporária.
+
+**Lágrima Impura**
+
+A <ItemLink id="WarpTheory:item.warptheory.cleanserminor" showIcon="left" /> remove 5 de Distorção quando a soma da sua Distorção permanente, pegajosa e temporária for de **pelo menos 50**.<br>
+Ela remove a Distorção temporária primeiro, depois a pegajosa e então a permanente. Pode reduzir Distorção alta, mas não consegue continuar limpando assim que o total cai abaixo do limiar. Sua pesquisa exige Epifania Eldritch, Papel de Tornassol Arcano e outros pré-requisitos.
+
+**Lágrima Pura**
+
+A <ItemLink id="WarpTheory:item.warptheory.cleanser" showIcon="left" /> remove de uma só vez toda a Distorção temporária, pegajosa e permanente acumulada.<br>
+Seu efeito poderoso coloca sua pesquisa atrás de Revelação Eldritch, Ichor e outros pré-requisitos, com requisitos exigentes de materiais.
+
+A missão **Purge Your Warp** oferece outra forma de obter uma Lágrima Pura. Confira as entregas exigidas e as recompensas mesmo que ainda não tenha concluído a pesquisa correspondente.
+
+> [!WARNING]
+> Uma Lágrima Pura enfileira uma série de eventos de retaliação com base na sua Distorção antes da limpeza. **Proteção contra Distorção não pode impedir essa retaliação.** Após usá-la, fique longe da sua base até que os eventos concentrados terminem.
+
+**Talismã de Purificação**
+
+Um <ItemLink id="WarpTheory:item.warptheory.amulet" showIcon="left" /> equipado tenta periodicamente reduzir a Distorção, removendo gradualmente a Distorção permanente também. Ele é indicado para limpeza contínua.
+
+O processo de limpeza ainda enfileira eventos comuns de Distorção. Proteção contra Distorção atrasa esses eventos, que podem retomar após o término da proteção; escolha um local adequado para ficar enquanto limpa.
+
+## Descobrindo Pesquisas Eldritch
+
+As duas descobertas Eldritch vêm de verificações aleatórias durante eventos de Distorção do Thaumcraft. Elas usam a **soma da Distorção permanente e pegajosa do jogador**:
+
+- **Epifania Eldritch**: Pode desbloquear quando o total for **maior que 25**, revelando a aba Eldritch no Thaumonomicon e abrindo caminhos de pesquisa como metal do vazio e o Verificador de Sanidade.
+- **Revelação Eldritch**: Pode desbloquear quando o total for **maior que 50**. É um pré-requisito para Abrir o Olho e algumas pesquisas avançadas de Eldritch.
+
+Distorção temporária e Distorção de equipamentos não contam para esses limiares. Atingir a quantidade necessária ainda deixa você aguardando uma verificação aleatória, então o tempo necessário varia.
+
+**Proteção contra Distorção impede essa verificação.** Se você usa regularmente um Chuveiro Portátil ou mantém outra fonte de proteção, remova-o e espere em uma área preparada para eventos de Distorção.<br>
+Você pode reduzir sua Distorção após receber as descobertas; as pesquisas desbloqueadas permanecem disponíveis.
+
+## Culto Carmesim e Abrindo o Olho
 
 <Column width="240" align="right" wrap="square" alignItems="center" gap="4">
 
@@ -165,7 +165,7 @@ You can reduce your Warp after receiving the discoveries; unlocked research rema
 
 <Column width="120" align="center" gap="0">
 
-Ordinary Eldritch Obelisk
+Obelisco Eldritch Comum
 
 </Column>
 
@@ -176,43 +176,43 @@ Ordinary Eldritch Obelisk
 
 <Column width="120" align="center" gap="0">
 
-Crimson Cult Obelisk
+Obelisco do Culto Carmesim
 
 </Column>
 
 </Column>
 
-While exploring, you may discover two kinds of Eldritch Obelisks. Crimson Clerics and Crimson Knights can be found near Crimson Cult obelisks, and defeating them can yield <ItemLink id="Thaumcraft:ItemEldritchObject:1" showIcon="left" />.<br>
+Enquanto explora, você pode descobrir dois tipos de Obeliscos Eldritch. Clérigos Carmesins e Cavaleiros Carmesins podem ser encontrados perto de obeliscos do Culto Carmesim, e derrotá-los pode render <ItemLink id="Thaumcraft:ItemEldritchObject:1" showIcon="left" />.<br>
 
-Scanning the relevant enemies helps reveal research clues. Hold the book and right-click to read it, unlocking **Crimson Cult**.<br>
-Crimson Knights fight in melee, while Crimson Clerics use ranged magic.
+Analisar os inimigos relevantes ajuda a revelar pistas de pesquisa. Segure o livro e clique com o botão direito para lê-lo, desbloqueando **Culto Carmesim**.<br>
+Cavaleiros Carmesins lutam corpo a corpo, enquanto Clérigos Carmesins usam magia à distância.
 
-(Crimson Clerics do not attack unprovoked. Leaving some clerics alive allows Crimson Knights to keep spawning, greatly increasing your opportunities to obtain <ItemLink id="Thaumcraft:ItemEldritchObject:1" showIcon="left" />.)
+(Clérigos Carmesins não atacam se não forem provocados. Deixar alguns clérigos vivos permite que Cavaleiros Carmesins continuem surgindo, aumentando muito suas chances de obter <ItemLink id="Thaumcraft:ItemEldritchObject:1" showIcon="left" />.)
 
-Eldritch Guardians may also appear around the ritual area. These sites are useful sources of Crimson Rites, Eldritch Eyes, and related scans.
+Guardiões Eldritch também podem aparecer ao redor da área do ritual. Esses locais são boas fontes de Ritos Carmesins, Olhos Eldritch e análises relacionadas.
 
-After completing **Crimson Cult** and **Eldritch Revelation**, you can research **Opening the Eye** to gain access to the Outer Lands.
+Após concluir **Culto Carmesim** e **Revelação Eldritch**, você pode pesquisar **Abrindo o Olho** para obter acesso às Terras Exteriores.
 
-The ritual requires an intact naturally generated Eldritch Obelisk of either kind, with its Eldritch Altar at the base and Sinister Node above preserved.<br>
-Insert **4 <ItemLink id="Thaumcraft:ItemEldritchObject:0" showIcon="left" />** into the altar, then right-click it with a wand to open an Eldritch Portal.<br>
-The ritual has a base requirement of **100 Vis of each of the six primal aspects**. **Arcane crafting Vis discounts apply.**
+O ritual exige um Obelisco Eldritch de qualquer um dos tipos gerado naturalmente e intacto, com seu Altar Eldritch na base e o Nodo Sinistro acima preservados.<br>
+Insira **4 <ItemLink id="Thaumcraft:ItemEldritchObject:0" showIcon="left" />** no altar e clique com o botão direito nele com uma varinha para abrir um Portal Eldritch.<br>
+O ritual tem um requisito base de **100 de Vis de cada um dos seis aspectos primais**. **Descontos de Vis de fabricação arcana se aplicam.**
 
-Eldritch Eyes can drop from Eldritch Guardians or be made through infusion after completing Opening the Eye research.<br>
-The node above the altar participates in opening the portal; bottling or converting it affects the ritual.
+Olhos Eldritch podem cair de Guardiões Eldritch ou ser feitos por infusão após concluir a pesquisa Abrindo o Olho.<br>
+O nodo acima do altar participa da abertura do portal; engarrafá-lo ou convertê-lo afeta o ritual.
 
-Gadomancy provides the **Gate of the Voidwalkers**, an artificial entrance built using a Node Manipulator and a Redirection Focus.<br>
-It also requires Eldritch Eyes and wand Vis. The corresponding research shows its structure.
+O Gadomancy fornece o **Portão dos Andarilhos do Vazio**, uma entrada artificial construída usando um Manipulador de Nodos e um Foco de Redirecionamento.<br>
+Ele também exige Olhos Eldritch e Vis de varinha. A pesquisa correspondente mostra sua estrutura.
 
 > [!WARNING]
-> The Gate of the Voidwalkers allows only one entity to pass through, after which the entrance disappears. Prepare another means of returning, or be ready to complete the Outer Lands challenge before leaving.
+> O Portão dos Andarilhos do Vazio permite que apenas uma entidade passe por ele, após o que a entrada desaparece. Prepare outro meio de retornar ou esteja pronto para concluir o desafio das Terras Exteriores antes de sair.
 
-## Exploring the Outer Lands
+## Explorando as Terras Exteriores
 
-<Color color="#B7A0D6">The Outer Lands</Color> is a separate maze built from Ancient Stone. Corridors connect rooms containing enemies, Ancient Urns, research clues, and boss areas. An expedition usually involves finding a key room, obtaining a Runed Tablet, opening a boss room, and returning with a Primordial Pearl.
+<Color color="#B7A0D6">As Terras Exteriores</Color> são um labirinto separado construído de Pedra Antiga. Corredores conectam salas contendo inimigos, Urnas Antigas, pistas de pesquisa e áreas de chefe. Uma expedição geralmente envolve encontrar uma sala de chave, obter um Tablete Rúnico, abrir uma sala de chefe e retornar com uma Pérola Primordial.
 
-Entering through an Eldritch Portal grants **The Outer Lands** research. Special blocks and glyphs reveal further research clues; obtaining a pearl opens additional Eldritch and addon research paths in the Thaumonomicon.
+Entrar por um Portal Eldritch concede a pesquisa **As Terras Exteriores**. Blocos especiais e glifos revelam pistas adicionais de pesquisa; obter uma pérola abre caminhos extras de pesquisa Eldritch e de addons no Thaumonomicon.
 
-**The maze and research clues**
+**O labirinto e pistas de pesquisa**
 
 <Column width="240" align="right" wrap="square" alignItems="center" gap="4">
 
@@ -223,34 +223,34 @@ Entering through an Eldritch Portal grants **The Outer Lands** research. Special
 
 <Column width="120" align="center" gap="0">
 
-Key Room
+Sala de Chave
 
 </Column>
 
 </Column>
 
-- <ItemLink id="Thaumcraft:blockEldritch:5" showIcon="left" /> and <ItemLink id="Thaumcraft:blockCosmeticSolid:11" showIcon="left" />: Scan these after entering the Outer Lands to discover **Revelations in the Outer Lands** and learn more about the maze.
-- **Libraries and other special rooms**: Their layouts differ from ordinary corridors and contain special blocks and loot related to research.
-- **Ancient Urns**: Found in corridors and rooms, they release loot when broken. Higher-quality urns may also appear around boss rooms.
-- **Key rooms**: A Runed Tablet floats above the central stone pedestal, guarded by Eldritch Guardians. These rooms are the source of naturally generated tablets.
-- **Boss room entrances**: An Ancient Locking Mechanism requires a Runed Tablet to activate.
+- <ItemLink id="Thaumcraft:blockEldritch:5" showIcon="left" /> e <ItemLink id="Thaumcraft:blockCosmeticSolid:11" showIcon="left" />: Analise-os após entrar nas Terras Exteriores para descobrir **Revelações nas Terras Exteriores** e saber mais sobre o labirinto.
+- **Bibliotecas e outras salas especiais**: Seus layouts diferem dos corredores comuns e contêm blocos especiais e saques ligados a pesquisas.
+- **Urnas Antigas**: Encontradas em corredores e salas, liberam saques quando quebradas. Urnas de maior qualidade também podem aparecer ao redor de salas de chefe.
+- **Salas de chave**: Um Tablete Rúnico flutua acima do pedestal de pedra central, guardado por Guardiões Eldritch. Essas salas são a fonte de tabletes gerados naturalmente.
+- **Entradas de salas de chefe**: Um Mecanismo de Trancamento Antigo exige um Tablete Rúnico para ser ativado.
 
-Enemies in the maze include Eldritch Guardians, Shambling Husks, and Eldritch Crabs. Narrow corridors affect ranged attacks and movement; dense fog, negative effects, and branching paths can also slow exploration.
+Os inimigos no labirinto incluem Guardiões Eldritch, Cascas Cambaleantes e Caranguejos Eldritch. Corredores estreitos afetam ataques à distância e movimentação; névoa densa, efeitos negativos e ramificações também podem atrasar a exploração.
 
-The Outer Lands restricts common forms of creative flight and Thaumcraft levitation, so changes in elevation along the corridors matter.<br>
-Marking the entrance, explored branches, and boss rooms helps you find your way back.
+As Terras Exteriores restringem formas comuns de voo criativo e levitação do Thaumcraft, então mudanças de elevação ao longo dos corredores importam.<br>
+Marcar a entrada, as ramificações exploradas e as salas de chefe ajuda você a encontrar o caminho de volta.
 
-## Runed Tablets and Ancient Locking Mechanisms
+## Tabletes Rúnicos e Mecanismos de Trancamento Antigos
 
-A <ItemLink id="Thaumcraft:ItemEldritchObject:2" showIcon="left" /> is the key to opening an Outer Lands boss room.<br>
-Naturally generated tablets appear at the center of dedicated key rooms. Search the maze to find one, then bring it to a boss room entrance.
+Um <ItemLink id="Thaumcraft:ItemEldritchObject:2" showIcon="left" /> é a chave para abrir uma sala de chefe das Terras Exteriores.<br>
+Tabletes gerados naturalmente aparecem no centro de salas de chave dedicadas. Procure no labirinto para encontrar um e então leve-o até a entrada de uma sala de chefe.
 
-After completing Opening the Eye, you can research **Runed Tablet** and craft tablets through infusion. The research itself adds 5 Warp, and the recipe has an instability of **10**.
+Após concluir Abrindo o Olho, você pode pesquisar **Tablete Rúnico** e fabricar tabletes por infusão. A pesquisa em si adiciona 5 de Distorção, e a receita tem uma instabilidade de **10**.
 
-The main ingredients include:
+Os ingredientes principais incluem:
 
-- <ItemLink id="DraconicEvolution:infoTablet" showIcon="left" /> as the central ingredient.
-- **2 Eldritch Eyes** and **4 Void Seeds**.
+- <ItemLink id="DraconicEvolution:infoTablet" showIcon="left" /> como ingrediente central.
+- **2 Olhos Eldritch** e **4 Sementes do Vazio**.
 - <ItemLink id="ThaumicExploration:pureZombieBrain" showIcon="left" />.
 - <ItemLink id="Automagy:crystalBrain:3" showIcon="left" />.
 
@@ -263,161 +263,161 @@ The main ingredients include:
 
 <Column width="120" align="center" gap="0">
 
-Boss Room Door
+Porta da Sala de Chefe
 
 </Column>
 
 </Column>
 
-The essentia requirements are **128 Praecantatio, 64 Alienis, 64 Cognitio, 32 Iter, 32 Tenebrae, and 32 Vacuos**.<br>
-Crafted tablets are useful once you have the materials and essentia supply, reducing the time spent searching for a key room on each expedition.
+Os requisitos de essência são **128 Praecantatio, 64 Alienis, 64 Cognitio, 32 Iter, 32 Tenebrae e 32 Vacuos**.<br>
+Tabletes fabricados são úteis assim que você tiver os materiais e o fornecimento de essência, reduzindo o tempo gasto procurando uma sala de chave a cada expedição.
 
-**Use and consumption**
+**Uso e consumo**
 
-Right-clicking the locking mechanism with a tablet consumes **1 tablet**. After a brief charging period, the mechanism transforms the room and creates its challenge.
+Clicar com o botão direito no mecanismo de trancamento com um tablete consome **1 tablete**. Após um curto período de carregamento, o mecanismo transforma a sala e cria seu desafio.
 
-Each mechanism can only be activated once. After obtaining more tablets, look for unopened boss rooms in new mazes.<br>
-Outer Lands challenges include an Eldritch Construct, an Eldritch Warden, the Crimson Cult, and Taint. The room type is determined by world generation.
+Cada mecanismo só pode ser ativado uma vez. Após obter mais tabletes, procure salas de chefe ainda não abertas em novos labirintos.<br>
+Os desafios das Terras Exteriores incluem um Construto Eldritch, um Guardião Eldritch (Eldritch Warden), o Culto Carmesim e Mácula. O tipo de sala é determinado pela geração do mundo.
 
-## Boss Challenges in the Outer Lands
+## Desafios de Chefe nas Terras Exteriores
 
-**Eldritch Construct**
+**Construto Eldritch**
 
-The construct has two combat forms. An attack that would defeat its initial body causes it to shed its head and enter a headless form, continuing the fight.<br>
-Losing its head also causes an explosion. Defeat the transformed body to obtain a Primordial Pearl.
+O construto possui duas formas de combate. Um ataque que derrotaria seu corpo inicial faz com que ele descarte a cabeça e entre em uma forma sem cabeça, continuando a luta.<br>
+Perder a cabeça também causa uma explosão. Derrote o corpo transformado para obter uma Pérola Primordial.
 
-This transformation interrupts the pace of combat; watch for the explosion and subsequent attacks when fighting at close range.
+Essa transformação interrompe o ritmo do combate; fique atento à explosão e aos ataques seguintes ao lutar a curta distância.
 
-**Eldritch Warden**
+**Guardião Eldritch (Eldritch Warden)**
 
-The warden primarily attacks with ranged Eldritch projectiles and can apply Wither, Weakness, and other effects.<br>
-It appears with additional absorption health. Depleting this shield triggers a frenzy, briefly making it invulnerable and creating a force field.
+O guardião ataca principalmente com projéteis Eldritch à distância e pode aplicar Wither, Fraqueza e outros efeitos.<br>
+Ele surge com vida de absorção adicional. Esgotar esse escudo ativa uma fúria, tornando-o brevemente invulnerável e criando um campo de força.
 
-Leave enough room to dodge its projectiles and force field. Defeating the warden yields a Primordial Pearl and a Rare Treasure Bag.
+Deixe espaço suficiente para desviar de seus projéteis e campo de força. Derrotar o guardião rende uma Pérola Primordial e uma Bolsa de Tesouro Rara.
 
-**Crimson Cult**
+**Culto Carmesim**
 
-The Crimson Portal at the center of the room continually spawns Crimson Knights and Clerics, followed by a Crimson Praetor. The praetor restores the health of nearby cultists; dealing with it first makes the remaining enemies easier to clear.
+O Portal Carmesim no centro da sala invoca continuamente Cavaleiros e Clérigos Carmesins, seguido por um Pretor Carmesim. O pretor restaura a vida dos cultistas próximos; lidar com ele primeiro torna os inimigos restantes mais fáceis de limpar.
 
-The portal has strong health regeneration before the praetor appears. **The Primordial Pearl in this room drops from the Crimson Portal**, which must be defeated. The praetor also drops a Rare Treasure Bag.
+O portal tem forte regeneração de vida antes de o pretor aparecer. **A Pérola Primordial nesta sala cai do Portal Carmesim**, que deve ser derrotado. O pretor também derruba uma Bolsa de Tesouro Rara.
 
-**Taint**
+**Mácula**
 
-These rooms contain tainted terrain and several tentacles, including Giant Taintacles. Their attacks and the tainted environment interfere with movement, so consider your footing and attacks from other tentacles while clearing them.
+Essas salas contêm terreno maculado e vários tentáculos, incluindo Tentáculos de Mácula Gigantes. Seus ataques e o ambiente maculado interferem na movimentação, portanto leve em conta seu posicionamento e os ataques de outros tentáculos ao limpá-los.
 
-The last Giant Taintacle defeated drops a Primordial Pearl. Defeating just one may leave other Giant Taintacles in the room.
+O último Tentáculo de Mácula Gigante derrotado derruba uma Pérola Primordial. Derrotar apenas um pode deixar outros Tentáculos de Mácula Gigantes na sala.
 
-Maintain Warp Ward during an Outer Lands expedition to reduce additional Warp events during combat. After completing the challenge, use the return portal to leave.
+Mantenha Proteção contra Distorção durante uma expedição nas Terras Exteriores para reduzir eventos adicionais de Distorção durante o combate. Após concluir o desafio, use o portal de retorno para sair.
 
-### Void Metal and Primal Energy
+### Metal do Vazio e Energia Primal
 
-**Void metal**
+**Metal do vazio**
 
-After Eldritch Epiphany and Thaumium research, you can research void metal. <ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" /> is used to make <ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />, and is also required for Eldritch Eyes, Runed Tablets, and various addon devices.
+Após as pesquisas Epifania Eldritch e Taumio, você pode pesquisar metal do vazio. <ItemLink id="Thaumcraft:ItemResource:17" showIcon="left" /> é usado para fazer <ItemLink id="Thaumcraft:ItemResource:16" showIcon="left" />, e também é exigido para Olhos Eldritch, Tabletes Rúnicos e vários dispositivos de addons.
 
-Void metal opens several paths:
+O metal do vazio abre vários caminhos:
 
-- **Void metal tools and armor**: Some tools and equipment repair their own durability and have the Warping property.
-- **Void metal wand caps**: Reduce wand Vis costs and support further wand upgrades.
-- **Advanced essentia storage**: Expands storage capacity for individual aspects, supporting larger alchemy and infusion recipes.
-- **Void Thaumaturge Robes**: Combine protection, Vis discounts, and abilities such as those of the Goggles of Revealing.
-- **Addon material paths**: Research into Shadowmetal, Shadow Fortress equipment, and Primordial equipment continues to build on void metal discoveries.
+- **Ferramentas e armaduras de metal do vazio**: Algumas ferramentas e equipamentos reparam sua própria durabilidade e têm a propriedade Distorcendo.
+- **Ponteiras de varinha de metal do vazio**: Reduzem os custos de Vis da varinha e suportam melhorias posteriores de varinha.
+- **Armazenamento avançado de essência**: Expande a capacidade de armazenamento para aspectos individuais, suportando receitas maiores de alquimia e infusão.
+- **Vestes de Taumaturgo do Vazio**: Combinam proteção, descontos de Vis e habilidades como as dos Óculos Reveladores.
+- **Caminhos de materiais de addons**: Pesquisas sobre metal das sombras, equipamentos da Fortaleza das Sombras e equipamentos Primordiais continuam construindo sobre as descobertas de metal do vazio.
 
-**Primal energy and the Staff Core of the Primal**
+**Energia primal e o Núcleo de Cajado do Primal**
 
-<ItemLink id="Thaumcraft:ItemResource:15" showIcon="left" /> is an important ingredient in Eldritch crafting, used for Eldritch Eyes, the Primal Crusher, and several advanced magical recipes.
+<ItemLink id="Thaumcraft:ItemResource:15" showIcon="left" /> é um ingrediente importante na fabricação Eldritch, usado para Olhos Eldritch, o Britador Primal e várias receitas mágicas avançadas.
 
-**Wand Focus: Primal** fires powerful orbs of primal energy that can damage the surrounding environment. Both the focus and its orbs are part of the scanning prerequisites for the Staff Core of the Primal.<br>
-The staff core builds on research into several elemental staff cores. See [Wands, Vis and Nodes](./wands_vis_nodes.md) for its capacity, charging, and prerequisites.
+**Foco de Varinha: Primal** dispara esferas poderosas de energia primal que podem danificar o ambiente ao redor. Tanto o foco quanto suas esferas fazem parte dos pré-requisitos de análise para o Núcleo de Cajado do Primal.<br>
+O núcleo de cajado baseia-se em pesquisas sobre vários núcleos de cajado elementais. Veja [Varinhas, Vis e Nodos](./wands_vis_nodes.md) para sua capacidade, carregamento e pré-requisitos.
 
-## Primordial Pearls and Their Research Uses
+## Pérolas Primordiais e Seus Usos em Pesquisas
 
-A <ItemLink id="Thaumcraft:ItemEldritchObject:3" showIcon="left" /> is an important reward from the Outer Lands and a key material for developing more advanced Eldritch devices.<br>
-Scanning it reveals **Primordial Pearl** research, connecting to the Advanced Alchemical Furnace, Primal Crusher, Primordial Node Manipulation, and several addon research paths.
+Uma <ItemLink id="Thaumcraft:ItemEldritchObject:3" showIcon="left" /> é uma recompensa importante das Terras Exteriores e um material fundamental para desenvolver dispositivos Eldritch mais avançados.<br>
+Analisá-la revela a pesquisa **Pérola Primordial**, conectando-se à Fornalha Alquímica Avançada, ao Britador Primal, à Manipulação Primordial de Nodos e a vários caminhos de pesquisa de addons.
 
-**Advanced Alchemical Furnace**
+**Fornalha Alquímica Avançada**
 
-The Advanced Alchemical Furnace increases the buffer and processing capacity of essentia extraction, using Ignis, Perditio, and Aqua Centi-Vis.<br>
-Its research also requires knowledge of Essentia Distillation and Centi-Vis power. Once the constructs and furnace are ready, it can connect to existing essentia storage and logistics to meet the demands of large infusion recipes.
+A Fornalha Alquímica Avançada aumenta o buffer e a capacidade de processamento da extração de essência, usando Centi-Vis de Ignis, Perditio e Aqua.<br>
+Sua pesquisa também exige conhecimento de Destilação de Essência e energia de Centi-Vis. Assim que as construções e a fornalha estiverem prontas, ela pode se conectar ao armazenamento e à logística de essência existentes para atender às demandas de grandes receitas de infusão.
 
-See [Alchemy and Essentia](./alchemy_essentia.md) for its components, inputs, outputs, and power supply.
+Veja [Alquimia e Essência](./alchemy_essentia.md) para seus componentes, entradas, saídas e fornecimento de energia.
 
-**Primal Crusher**
+**Britador Primal**
 
-The <ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" /> combines abilities from the Shovel of the Earthmover, Pickaxe of the Core, and void metal tools. It mines earth and stone in a **3×3** area and has a chance to turn eligible ores into Native Clusters.<br>
-It repairs its own durability, making it useful for large excavations as well as combat.
+O <ItemLink id="Thaumcraft:ItemPrimalCrusher" showIcon="left" /> combina habilidades da Pá do Escavador de Terra, da Picareta do Núcleo e de ferramentas de metal do vazio. Ele minera terra e pedra em uma área **3×3** e tem chance de transformar minérios elegíveis em Aglomerados Nativos.<br>
+Ele repara sua própria durabilidade, tornando-o útil tanto para grandes escavações quanto para combate.
 
-**Primordial Gauntlet and addon devices**
+**Manopla Primordial e dispositivos de addons**
 
-Witching Gadgets' <ItemLink id="WitchingGadgets:item.WG_PrimordialGlove" showIcon="left" /> holds an aura node and uses it to recharge socketed Infused Gems. Its sockets stabilize the gems, allowing their abilities to be reused after recharging.
+A <ItemLink id="WitchingGadgets:item.WG_PrimordialGlove" showIcon="left" /> do Witching Gadgets comporta um nodo de aura e o usa para recarregar Gemas Infundidas encaixadas. Seus encaixes estabilizam as gemas, permitindo que suas habilidades sejam reutilizadas após a recarga.
 
-Pearls are also used for advanced rings, Primordial equipment, and content from addons such as Thaumic Horizons and Tainted Magic.<br>
-These paths consume substantial amounts of essentia and advanced materials. A steady pearl supply allows you to develop production devices, tools, and protection separately.
+Pérolas também são usadas para anéis avançados, equipamentos Primordiais e conteúdos de addons como Thaumic Horizons e Tainted Magic.<br>
+Esses caminhos consomem quantidades substanciais de essência e materiais avançados. Um suprimento constante de pérolas permite desenvolver dispositivos de produção, ferramentas e proteção separadamente.
 
-### Primordial Node Manipulation
+### Manipulação Primordial de Nodos
 
-**Primordial Node Manipulation** research provides a way to modify ordinary aura nodes with pearls. Using a Primordial Pearl on a node consumes the pearl and changes the node's base aspect amounts, with a chance to improve its quality.
+A pesquisa **Manipulação Primordial de Nodos** fornece uma forma de modificar nodos de aura comuns com pérolas. Usar uma Pérola Primordial em um nodo consome a pérola e altera as quantidades base de aspectos do nodo, com chance de melhorar sua qualidade.
 
-- The base amounts of **existing primal aspects** may increase or decrease.
-- **Missing primal aspects** have a chance to be added.
-- The base amounts of **compound aspects** may decrease.
-- Nodes of **Fading, Pale, or Normal quality** have a chance to improve.
+- As quantidades base de **aspectos primais existentes** podem aumentar ou diminuir.
+- **Aspectos primais ausentes** têm chance de serem adicionados.
+- As quantidades base de **aspectos compostos** podem diminuir.
+- Nodos de qualidade **Desvanecendo, Pálido ou Normal** têm chance de melhorar.
 
-A pearl can react with a node even before this research is completed; completing it improves the chances of some favorable changes. With an established pearl supply, it offers another way to modify nodes, taking both random outcomes and pearl costs into account.
+Uma pérola pode reagir com um nodo mesmo antes de essa pesquisa ser concluída; concluí-la melhora as chances de algumas mudanças favoráveis. Com um suprimento estabelecido de pérolas, ela oferece outra forma de modificar nodos, levando em conta tanto os resultados aleatórios quanto os custos em pérolas.
 
-See [Wands, Vis and Nodes](./wands_vis_nodes.md) for custom nodes, Node Manipulators, and Energized Nodes.
+Veja [Varinhas, Vis e Nodos](./wands_vis_nodes.md) para nodos personalizados, Manipuladores de Nodos e Nodos Energizados.
 
-## Obtaining a Steady Supply of Primordial Pearls
+## Obtendo um Suprimento Constante de Pérolas Primordiais
 
-**Primordial Berry**
+**Baga Primordial**
 
-CropsNH's **Primordial Berry** produces pearls when harvested at maturity. Plant a Primordial Pearl in Crop Sticks as the seed to establish the first crop.
+A **Baga Primordial** do CropsNH produz pérolas quando colhida na maturação. Plante uma Pérola Primordial em Estacas de Cultivo como semente para estabelecer a primeira plantação.
 
-- Primordial Berry cannot be obtained through crossbreeding, spread naturally, or be bred with other plants.
-- Improving its stats requires devices such as the **Crop Gene Extractor and Crop Synthesizer**.
-- Its preferred biome tags include **End and Magical**. At least one suitable biome tag or sufficient biome humidity is needed to prevent crop sickness.
-- It has a long growth cycle and needs a stable growing environment with suitable acceleration.
+- A Baga Primordial não pode ser obtida por cruzamento, espalhar-se naturalmente nem ser cruzada com outras plantas.
+- Melhorar seus atributos exige dispositivos como o **Extrator de Genes de Cultivo e o Sintetizador de Cultivo**.
+- Suas tags de bioma preferidas incluem **End e Mágico**. Ao menos uma tag de bioma adequada ou umidade suficiente do bioma é necessária para evitar doença na plantação.
+- Ela tem um ciclo de crescimento longo e precisa de um ambiente de cultivo estável com aceleração adequada.
 
-**Reassembling pearl fragments**
+**Remontando fragmentos de pérola**
 
-GTNH also provides a <ItemLink id="dreamcraft:PrimordialPearlFragment" showIcon="left" /> route: processing a Primordial Pearl in a Forge Hammer produces **3 fragments**. The corresponding Witching Gadgets research and infusion recipe then turn each fragment back into a pearl.
+O GTNH também fornece uma rota de <ItemLink id="dreamcraft:PrimordialPearlFragment" showIcon="left" />: processar uma Pérola Primordial em um Martelo de Forja produz **3 fragmentos**. A pesquisa correspondente do Witching Gadgets e a receita de infusão então transformam cada fragmento de volta em uma pérola.
 
-The reassembly research requires Primordial Pearl and Ichor-related prerequisites. Its recipe consumes Eldritch Eyes, Ichor materials, Aurora Blocks, and large amounts of essentia, with an instability of **20**.<br>
-This route turns one pearl into several, making it suitable once you have a complete Ichor material supply and infusion infrastructure.
+A pesquisa de remontagem exige Pérola Primordial e pré-requisitos ligados a Ichor. Sua receita consome Olhos Eldritch, materiais de Ichor, Blocos de Aurora e grandes quantidades de essência, com uma instabilidade de **20**.<br>
+Essa rota transforma uma pérola em várias, tornando-se adequada assim que você tiver um fornecimento completo de materiais de Ichor e infraestrutura de infusão.
 
-## Pearl Revitalization and the Extremely Primordial Pearl
+## Revitalização de Pérolas e a Pérola Extremamente Primordial
 
-**Pearl Revitalization in Witching Gadgets**
+**Revitalização de Pérolas no Witching Gadgets**
 
-Some Witching Gadgets recipes for Primordial equipment draw the energy from a pearl, leaving a <ItemLink id="WitchingGadgets:item.WG_Material:12" showIcon="left" />.<br>
-After completing **Pearl Revitalization** research, infusion can restore it to a Primordial Pearl.
+Algumas receitas do Witching Gadgets para equipamentos Primordiais drenam a energia de uma pérola, deixando uma <ItemLink id="WitchingGadgets:item.WG_Material:12" showIcon="left" />.<br>
+Após concluir a pesquisa **Revitalização de Pérolas**, a infusão pode restaurá-la para uma Pérola Primordial.
 
-The recipe uses one shard of each of the six primal aspects and a <ItemLink id="Thaumcraft:blockCrystal:6" showIcon="left" />. It requires **64 essentia of each primal aspect** and **384 Praecantatio**, with an instability of **10**.<br>
-When making Primordial Gauntlets, weapons, and armor, these leftover pearls can be returned to your material supply.
+A receita usa um fragmento de cada um dos seis aspectos primais e um <ItemLink id="Thaumcraft:blockCrystal:6" showIcon="left" />. Ela exige **64 de essência de cada aspecto primal** e **384 de Praecantatio**, com instabilidade de **10**.<br>
+Ao fabricar Manoplas Primordiais, armas e armaduras, essas pérolas restantes podem ser devolvidas ao seu suprimento de materiais.
 
-**Extremely Primordial Pearl**
+**Pérola Extremamente Primordial**
 
-The <ItemLink id="Avaritia:big_pearl" showIcon="left" /> comes from Avaritia's integration with Thaumcraft, unlocked after Primordial Pearl research.<br>
-Its infusion uses one ordinary Primordial Pearl as the central ingredient and **7 more** around it, consuming **8 pearls** in total.
+A <ItemLink id="Avaritia:big_pearl" showIcon="left" /> vem da integração do Avaritia com o Thaumcraft, desbloqueada após a pesquisa Pérola Primordial.<br>
+Sua infusão usa uma Pérola Primordial comum como ingrediente central e **mais 7** ao redor, consumindo **8 pérolas** no total.
 
-This infusion has an instability of **12** and requires 64 essentia each of the six primal aspects, Alienis, and Praecantatio, plus 32 Terminus. Producing it in quantity requires the corresponding essentia reserves and altar stability.
+Essa infusão tem instabilidade de **12** e exige 64 de essência de cada um dos seis aspectos primais, Alienis e Praecantatio, além de 32 de Terminus. Produzi-la em quantidade exige as reservas de essência correspondentes e estabilidade do altar.
 
-When used as a catalyst in later recipes, the Extremely Primordial Pearl can be retained. It is used for the Akashic Record and several Infinity equipment recipes. It does not stack; recipes requiring several pearls at once need that many separate pearls.
+Quando usada como catalisador em receitas posteriores, a Pérola Extremamente Primordial pode ser retida. Ela é usada no Registro Akáshico e em várias receitas de equipamentos Infinity. Ela não empilha; receitas que exigem várias pérolas de uma vez precisam dessa mesma quantidade de pérolas separadas.
 
-## Further Protection: Primordial Armor
+## Proteção Adicional: Armadura Primordial
 
-**Primordial Armor** consists of <ItemLink id="WitchingGadgets:item.WG_PrimordialHelm" showIcon="left" />, <ItemLink id="WitchingGadgets:item.WG_PrimordialChest" showIcon="left" />, <ItemLink id="WitchingGadgets:item.WG_PrimordialLegs" showIcon="left" />, and <ItemLink id="WitchingGadgets:item.WG_PrimordialBoots" showIcon="left" />.<br>
-Its material path uses Shadow Fortress equipment, void metal, and pearls, making it worth considering when developing advanced magical protection.
+A **Armadura Primordial** consiste em <ItemLink id="WitchingGadgets:item.WG_PrimordialHelm" showIcon="left" />, <ItemLink id="WitchingGadgets:item.WG_PrimordialChest" showIcon="left" />, <ItemLink id="WitchingGadgets:item.WG_PrimordialLegs" showIcon="left" /> e <ItemLink id="WitchingGadgets:item.WG_PrimordialBoots" showIcon="left" />.<br>
+Seu caminho de materiais usa equipamentos da Fortaleza das Sombras, metal do vazio e pérolas, valendo a pena considerá-la ao desenvolver proteção mágica avançada.
 
-Each piece can be independently tuned to a **primal affinity** by sneak-right-clicking while holding it. Several pieces tuned to the same aspect also meet the item counts required by some abilities.
+Cada peça pode ser sintonizada de forma independente a uma **afinidade primal** clicando com Shift + botão direito enquanto a segura. Várias peças sintonizadas ao mesmo aspecto também atendem às contagens de itens exigidas por algumas habilidades.
 
-- **Aer affinity**: Reflects projectiles; at least two Aer-tuned pieces provide creative flight.
-- **Terra affinity**: Grants regeneration when injured, while the boots also provide knockback resistance.
-- **Ignis affinity**: Extinguishes you automatically and reduces fire and explosion damage; the helm can provide Night Vision.
-- **Aqua affinity**: Removes several negative effects; the helm can provide Water Breathing and underwater Night Vision.
-- **Ordo affinity**: Provides regeneration and reduces the level and duration of Thaumcraft's Warp-related negative status effects.
-- **Perditio affinity**: Applies Blindness and Slowness to attackers when you are hit.
+- **Afinidade com Aer**: Reflete projéteis; pelo menos duas peças sintonizadas com Aer fornecem voo criativo.
+- **Afinidade com Terra**: Concede regeneração quando ferido, enquanto as botas também fornecem resistência a recuo.
+- **Afinidade com Ignis**: Apaga você automaticamente e reduz dano de fogo e explosão; o capacete pode fornecer Visão Noturna.
+- **Afinidade com Aqua**: Remove vários efeitos negativos; o capacete pode fornecer Respiração Aquática e Visão Noturna subaquática.
+- **Afinidade com Ordo**: Fornece regeneração e reduz o nível e a duração dos efeitos de status negativos ligados à Distorção do Thaumcraft.
+- **Afinidade com Perditio**: Aplica Cegueira e Lentidão aos atacantes quando você é atingido.
 
-The Primordial Helm also reduces the effective strength of Warp Theory events. When wearing it regularly, combine it with protection such as a Portable Shower to manage the Warp contributed by your equipment.
+O Capacete Primordial também reduz a força efetiva dos eventos do Warp Theory. Ao usá-lo regularmente, combine-o com proteções como um Chuveiro Portátil para gerenciar a Distorção contribuída pelo seu equipamento.
 
 </Column>

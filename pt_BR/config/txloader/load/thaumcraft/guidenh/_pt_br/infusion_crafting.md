@@ -1,15 +1,15 @@
 ---
 item_ids:
-  - Thaumcraft:blockStoneDevice:2
-  - Thaumcraft:blockStoneDevice:1
+- Thaumcraft:blockStoneDevice:2
+- Thaumcraft:blockStoneDevice:1
 navigation:
-  title: Infusion Crafting
+  title: Fabricação por Infusão
   parent: ./index.md
   icon: 'Thaumcraft:blockStoneDevice:2'
   position: 50
 ---
 
-# Infusion Crafting
+# Fabricação por Infusão
 
 <Column width="600" align="center" gap="8">
 
@@ -17,151 +17,151 @@ navigation:
   <FloatingImage src="/assets/images/thaumcraft_logo.png" x="50" y="132" width="2078" height="445" displayWidth="300" wrap="inline" title="Thaumcraft" />
 </Column>
 
-**Infusion Crafting** infuses essentia and surrounding ingredients into a central item to create wand components, magical devices, equipment, and materials for mod integration.<br>
-As research progresses, the same altar can also handle equipment upgrades and infusion enchanting.
+A **Fabricação por Infusão** infunde essência e ingredientes ao redor em um item central para criar componentes de varinha, dispositivos mágicos, equipamentos e materiais para integração entre mods.<br>
+Conforme a pesquisa avança, o mesmo altar também pode realizar melhorias de equipamentos e encantamento por infusão.
 
-Using an Infusion Altar requires attention to <Color color="#B7A0D6">recipes, stability, and essentia supply</Color>.<br>
-In GTNH, Thaumic Energistics, Infusion Claws, Infusion Intercepters, and other devices can handle supply and activation, allowing the altar to support continuous production.
+Usar um Altar de Infusão exige atenção às <Color color="#B7A0D6">receitas, estabilidade e fornecimento de essência</Color>.<br>
+No GTNH, Thaumic Energistics, Garras de Infusão, Interceptadores de Infusão e outros dispositivos podem cuidar do fornecimento e da ativação, permitindo que o altar suporte produção contínua.
 
-## The Infusion Altar
+## O Altar de Infusão
 
 <GameScene interactive={true} wrap="square" align="right" width="240" height="220" showBackground={false} allowLayerSlider={false} gridButtonEnabled={false}>
   <ImportStructure src="/assets/structures/infusion_altar.snbt" />
 </GameScene>
 
-The altar's main structure consists of one <ItemLink id="Thaumcraft:blockStoneDevice:2" showIcon="left" />, a central <ItemLink id="Thaumcraft:blockStoneDevice:1" showIcon="left" />, and four pillars. The pillars are built from <ItemLink id="Thaumcraft:blockCosmeticSolid:6" showIcon="left" /> and <ItemLink id="Thaumcraft:blockCosmeticSolid:7" showIcon="left" />, becoming Infusion Pillars when activated with a wand.
+A estrutura principal do altar consiste em uma <ItemLink id="Thaumcraft:blockStoneDevice:2" showIcon="left" />, um <ItemLink id="Thaumcraft:blockStoneDevice:1" showIcon="left" /> central e quatro pilares. Os pilares são construídos com <ItemLink id="Thaumcraft:blockCosmeticSolid:6" showIcon="left" /> e <ItemLink id="Thaumcraft:blockCosmeticSolid:7" showIcon="left" />, tornando-se Pilares de Infusão quando ativados com uma varinha.
 
-The central pedestal sits two blocks directly below the matrix and holds the item being infused. Additional pedestals around it hold the recipe ingredients. The scene shows an activated altar and a set of outer pedestals, which can be expanded to suit recipes.
+O pedestal central fica dois blocos diretamente abaixo da matriz e segura o item que está sendo infundido. Pedestais adicionais ao redor dele seguram os ingredientes da receita. A cena mostra um altar ativado e um conjunto de pedestais externos, que podem ser expandidos para se adequar às receitas.
 
-- **Structure activation:** Complete Infusion research, build the structure shown in the Thaumonomicon, and right-click the matrix with a wand. Leave the empty spaces within the main structure clear; logistics devices can be connected after activation.
-- **Outer pedestal range:** Pedestals must be below the matrix, within 8 blocks along each horizontal axis, X and Z, and no more than 10 blocks below it.
-- **Pedestal layers:** Only one outer pedestal is recognized per vertical column. Offset their horizontal positions when using multiple layers.
-- **Space allocation:** Leave room below the central pedestal for an essentia connection and below the surrounding pedestals for item logistics. An Infusion Claw can be installed above the matrix.
+- **Ativação da estrutura:** Conclua a pesquisa de Infusão, construa a estrutura mostrada no Thaumonomicon e clique com o botão direito na matriz com uma varinha. Deixe os espaços vazios dentro da estrutura principal desobstruídos; dispositivos de logística podem ser conectados após a ativação.
+- **Alcance dos pedestais externos:** Os pedestais devem ficar abaixo da matriz, dentro de 8 blocos ao longo de cada eixo horizontal, X e Z, e a no máximo 10 blocos abaixo dela.
+- **Camadas de pedestais:** Apenas um pedestal externo é reconhecido por coluna vertical. Desloque suas posições horizontais ao usar múltiplas camadas.
+- **Alocação de espaço:** Deixe espaço abaixo do pedestal central para uma conexão de essência e abaixo dos pedestais ao redor para logística de itens. Uma Garra de Infusão pode ser instalada acima da matriz.
 
-## Recipes and the Crafting Process
+## Receitas e o Processo de Fabricação
 
-An infusion recipe requires a central item, outer ingredients, the specified essentia, and the relevant research completed by the player activating it. The Thaumonomicon and NEI show the current recipe's items, essentia quantities, and instability.
+Uma receita de infusão requer um item central, ingredientes externos, a essência especificada e a pesquisa relevante concluída pelo jogador que a ativa. O Thaumonomicon e o NEI mostram os itens da receita atual, as quantidades de essência e a instabilidade.
 
-A standard altar first draws essentia, then absorbs the outer ingredients one by one. The finished item remains on the central pedestal. Outer ingredient positions can be rearranged, provided their types and quantities match the recipe.
-
-> [!WARNING]
-> A standard altar does not check that all required essentia is available before starting. Missing essentia or ingredients knocked off pedestals stall the ritual while risk checks continue, increasing instability or essentia requirements. Prepare the essentia and ingredients and check altar stability before crafting.
-
-Each outer ingredient entry occupies a separate pedestal. When a recipe requires the same ingredient several times, multiple pedestals are needed for matching. Returned containers or reusable ingredients may remain on their pedestals; arrange their collection for batch production.
-
-## Pedestal Layout and Stability
-
-The altar checks <Color color="#B7A0D6">central symmetry</Color>: two positions at the same height correspond when rotated 180° around the matrix's vertical axis. For example, a pedestal three blocks east and one block north of the matrix pairs with one three blocks west and one block south.
-
-- **Pair pedestals:** Each outer pedestal should have a corresponding pedestal on the opposite side. Empty pedestals also count toward symmetry.
-- **Pair occupied positions:** Two opposite pedestals remain balanced when both hold ingredients, which can be different items. Additional stabilizers can compensate for the occupancy imbalance caused by an odd number of ingredients.
-- **Remove unused ingredients:** Items on other pedestals within range participate in recipe matching. Leaving ingredients from another craft may prevent the recipe from being recognized.
-- **Check after adjustments:** Use an Arcane Abacus after adding or removing pedestals, moving stabilizers, or connecting addon devices.
-
-The recipe's instability and the altar's environmental modifier together determine the initial risk of the ritual. Stabilizers should offset the target recipe's risk and leave a margin for shortages and automatic activation devices.
-
-An <ItemLink id="WitchingGadgets:item.WG_Material:7" showIcon="left" /> reads the matrix's stability, identifies unpaired stabilizers, and shows risk and essentia cost information for the current or available recipe.<br>
-Arrange the pedestals and stabilizers first, then place the target recipe's ingredients to check the result.
-
-## Placing Stabilizers
-
-Stabilizers include candles, skulls, crystals, and suitable blocks from addons. Blocks with a tooltip indicating that they can stabilize an Infusion Altar can be found in NEI and used around the altar.
-
-A <ItemLink id="thaumicbases:quicksilverBlock" showIcon="left" /> is a common choice in GTNH and suits a foundation with multiple layers of stabilizers. Candles, skulls, and other valid stabilizers can also be used according to the materials available.
-
-- **Effective range:** Up to 12 blocks along each of the X and Z axes, 5 blocks above, and 10 blocks below the matrix.
-- **Pairing:** Place valid stabilizers at the same height in positions centrally symmetric about the matrix. Unpaired stabilizers increase instability.
-- **Multiple layers:** Each layer needs its own symmetry. Stabilizers can be placed beneath the altar to leave space at ground level for access and logistics.
-- **Central column:** The vertical column directly above and below the matrix is excluded from ordinary stabilizer symmetry checks.
-
-Every 10 ordinary stabilizers placed in pairs provide 1 point of stability in total. For larger foundations, keep each layer's boundary complete and use an Arcane Abacus to locate missing blocks.
-
-Other valid blocks within the stabilizer range also count. Nearby decorations, another altar's stabilizers, and blocks added later can affect the existing altar's stability.
-
-## Essentia Supply
-
-A standard altar draws the required aspects from essentia sources near the matrix. Each <ItemLink id="Thaumcraft:blockJar:0" showIcon="left" /> holds 64 points; prepare several jars of the same type when an aspect's requirement exceeds one jar.
-
-- **Jar supply:** Suitable for a small set of recipes or occasional infusions. Prepare each required aspect separately.
-- <ItemLink id="Thaumcraft:blockMirror:6" showIcon="left" />: Linked pairs supply the altar with essentia from a distant storage area.
-- <ItemLink id="thaumicenergistics:thaumicenergistics.block.infusion.provider" showIcon="left" />: Once connected to an ME network, it lets the altar draw essentia from network stocks. Place it within the altar's draw range to reduce jar transport.
-
-When a required aspect is out of stock, an Infusion Provider can request essentia autocrafting in batches of 32 points.<br>
-This requires an available pattern and crafting CPU. Keeping common aspects in stock reduces waiting during continuous infusion.
-
-A standard matrix still draws essentia in successive steps. More aspect types and larger quantities make this stage take longer. Recipes with high essentia demand can use an Infusion Intercepter or Advanced Infusion Provider.
-
-Refer to the "Alchemy and Essentia" chapter for production, storage, and transport. When several altars share stocks, account for their combined demand during simultaneous operation.
-
-## Infusion Accidents and Losses
-
-Unstable infusions can knock ingredients off pedestals, destroy ingredients, release Flux, or harm nearby entities.<br>
-Missing ingredients delay crafting, increasing the chance of further accidents.
-
-- **Destroyed ingredients:** Replace the missing items. For valuable recipes, prepare spare outer ingredients where possible.
-- **Essentia stops flowing:** Check which aspects the matrix still needs, jar contents, provider stocks, and supply paths.
-- **Essentia demand increases:** Replenish the quantities currently required by the ritual and address the shortage. Further waiting may cause additional losses.
-- **Flux spills:** Place Flux cleanup devices near the altar and leave access for replenishing ingredients and collecting items.
+Um altar padrão primeiro puxa a essência e, em seguida, absorve os ingredientes externos um por um. O item finalizado permanece no pedestal central. As posições dos ingredientes externos podem ser reorganizadas, desde que seus tipos e quantidades correspondam à receita.
 
 > [!WARNING]
-> Essentia and ingredients already absorbed are not automatically returned when an infusion is interrupted. Removing or replacing the central item may terminate the ritual. Automatic product collection should also wait until crafting is complete to avoid extracting the input early.
+> Um altar padrão não verifica se toda a essência necessária está disponível antes de começar. Essência faltando ou ingredientes derrubados dos pedestais paralisam o ritual enquanto as verificações de risco continuam, aumentando a instabilidade ou os requisitos de essência. Prepare a essência e os ingredientes e verifique a estabilidade do altar antes de fabricar.
 
-If accidents recur, improve altar stability and resolve supply problems before consuming more materials. For high-risk recipes, reduce the time spent waiting for essentia or missing ingredients.
+Cada entrada de ingrediente externo ocupa um pedestal separado. Quando uma receita exige o mesmo ingrediente várias vezes, são necessários múltiplos pedestais para o reconhecimento. Recipientes devolvidos ou ingredientes reutilizáveis podem permanecer em seus pedestais; organize a coleta deles para produção em lote.
 
-## Infusion Enchanting
+## Disposição dos Pedestais e Estabilidade
 
-After completing **Infusion Enchantment** research, the altar can apply supported enchantments to tools, weapons, and armor. These recipes require experience as well as items and essentia, drawing it from players near the altar.
+O altar verifica a <Color color="#B7A0D6">simetria central</Color>: duas posições na mesma altura correspondem quando rotacionadas em 180° ao redor do eixo vertical da matriz. Por exemplo, um pedestal três blocos a leste e um bloco ao norte da matriz faz par com um três blocos a oeste e um bloco ao sul.
 
-- **Higher enchantment levels:** Repeat the same enchantment until its permitted maximum level. Higher levels require more essentia and experience.
-- **Existing enchantments:** Other enchantments on the item increase resource costs and instability. Check the base requirements in the book against the target item's current state.
-- **Applicability and compatibility:** Enchantment rules still determine whether an enchantment applies to an item and can coexist with its existing enchantments.
+- **Emparelhe os pedestais:** Cada pedestal externo deve ter um pedestal correspondente no lado oposto. Pedestais vazios também contam para a simetria.
+- **Emparelhe posições ocupadas:** Dois pedestais opostos permanecem equilibrados quando ambos contêm ingredientes, que podem ser itens diferentes. Estabilizadores adicionais podem compensar o desequilíbrio de ocupação causado por um número ímpar de ingredientes.
+- **Remova ingredientes não utilizados:** Itens em outros pedestais dentro do alcance participam da verificação da receita. Deixar ingredientes de outra fabricação pode impedir que a receita seja reconhecida.
+- **Verifique após ajustes:** Use um Ábaco Arcano após adicionar ou remover pedestais, mover estabilizadores ou conectar dispositivos de addons.
 
-When preparing a set of equipment, plan the processing order around the desired final enchantments and use an Arcane Abacus to check the costs for the current item. Equipment with several enchantments benefits from an altar with a larger stability margin.
+A instabilidade da receita e o modificador ambiental do altar determinam juntos o risco inicial do ritual. Os estabilizadores devem compensar o risco da receita desejada e deixar uma margem para faltas e dispositivos de ativação automática.
 
-NH's addons also provide devices such as the Osmotic Enchanter and Overchanting Table. Their recipes, resource costs, and level rules are described in their own research entries.
+Um <ItemLink id="WitchingGadgets:item.WG_Material:7" showIcon="left" /> lê a estabilidade da matriz, identifica estabilizadores sem par e mostra informações de risco e custo de essência para a receita atual ou disponível.<br>
+Organize os pedestais e estabilizadores primeiro e, em seguida, coloque os ingredientes da receita desejada para verificar o resultado.
 
-## Automatic Activation and Item Logistics
+## Posicionando Estabilizadores
 
-An <ItemLink id="gadomancy:BlockInfusionClaw" showIcon="left" /> is installed above the Runic Matrix. With a wand or staff inside, it can trigger infusion through a redstone signal from a side. The device is bound to its owner and uses that player's research for recipe recognition.
+Os estabilizadores incluem velas, crânios, cristais e blocos adequados de addons. Blocos com uma dica indicando que podem estabilizar um Altar de Infusão podem ser encontrados no NEI e usados ao redor do altar.
 
-The Infusion Claw needs Vis replenishment for its wand and can receive power from a Centi-Vis network.<br>
-It adds instability to the rituals it activates. A wand with greater capacity or a suitable staff reduces this effect.
+Um <ItemLink id="thaumicbases:quicksilverBlock" showIcon="left" /> é uma escolha comum no GTNH e combina bem com uma fundação com múltiplas camadas de estabilizadores. Velas, crânios e outros estabilizadores válidos também podem ser usados de acordo com os materiais disponíveis.
 
-Item automation mainly handles the following tasks:
+- **Alcance efetivo:** Até 12 blocos ao longo de cada um dos eixos X e Z, 5 blocos acima e 10 blocos abaixo da matriz.
+- **Emparelhamento:** Posicione estabilizadores válidos na mesma altura em posições centralmente simétricas em relação à matriz. Estabilizadores sem par aumentam a instabilidade.
+- **Múltiplas camadas:** Cada camada precisa de sua própria simetria. Estabilizadores podem ser colocados abaixo do altar para deixar espaço no nível do chão para acesso e logística.
+- **Coluna central:** A coluna vertical diretamente acima e abaixo da matriz é excluída das verificações comuns de simetria de estabilizadores.
 
-- **Central item allocation:** Send the central item and outer ingredients to their assigned pedestals. Maintain correct allocation rules when several recipes share an altar.
-- **Individual outer inputs:** Each ingredient entry needs a pedestal, including repeated occurrences of the same ingredient.
-- **Activation control:** Trigger the Infusion Claw after the ingredients are in place. For continuous production, wait for the previous craft to finish.
-- **Product collection:** Identify and extract the finished item from the central pedestal. Also handle containers or reusable ingredients left on outer pedestals.
+Cada 10 estabilizadores comuns colocados em pares fornecem 1 ponto de estabilidade no total. Para fundações maiores, mantenha o contorno de cada camada completo e use um Ábaco Arcano para localizar blocos faltantes.
 
-An ME network can manage inputs and products, while redstone, OC, or other control devices coordinate activation and collection.<br>
-Handle returned containers or leftover ingredients before the next craft begins to prevent continuous production from stalling.
+Outros blocos válidos dentro do alcance dos estabilizadores também contam. Decorações próximas, estabilizadores de outro altar e blocos adicionados posteriormente podem afetar a estabilidade do altar existente.
 
-For Centi-Vis sources and connections, see [Wands, Vis and Nodes](./wands_vis_nodes.md).
+## Fornecimento de Essência
 
-## Increasing Infusion Speed
+Um altar padrão puxa os aspectos necessários de fontes de essência próximas à matriz. Cada <ItemLink id="Thaumcraft:blockJar:0" showIcon="left" /> comporta 64 pontos; prepare vários potes do mesmo tipo quando o requisito de um aspecto exceder um pote.
 
-An <ItemLink id="thaumicinsurgence:infusionIntercepter" showIcon="left" /> is installed directly below the central pedestal and receives essentia through its bottom face.<br>
-Connect essentia tubes or a Thaumic Energistics Essentia Provider below it to send the required essentia directly into the corresponding Runic Matrix.
+- **Fornecimento por potes:** Adequado para um pequeno conjunto de receitas ou infusões ocasionais. Prepare cada aspecto necessário separadamente.
+- <ItemLink id="Thaumcraft:blockMirror:6" showIcon="left" />: Pares vinculados fornecem essência ao altar a partir de uma área de armazenamento distante.
+- <ItemLink id="thaumicenergistics:thaumicenergistics.block.infusion.provider" showIcon="left" />: Uma vez conectado a uma rede ME, permite que o altar puxe essência dos estoques da rede. Coloque-o dentro do alcance de extração do altar para reduzir o transporte de potes.
 
-With an ME Essentia Provider and sufficient stocks at the input, it can supply large amounts of essentia very quickly. With tubes, actual supply speed limits its performance. It serves only the altar directly above it; activate the main altar structure before installing it.
+Quando um aspecto necessário está fora de estoque, um Provedor de Infusão pode solicitar a fabricação automática de essência em lotes de 32 pontos.<br>
+Isso requer um padrão disponível e uma CPU de fabricação. Manter aspectos comuns em estoque reduz a espera durante infusões contínuas.
 
-An <ItemLink id="thaumicenergistics:thaumicenergistics.block.advanced.infusion.provider" showIcon="left" /> supplies all required essentia to an active infusion at once and requests autocrafting for the quantities missing.<br>
-It can bind to multiple matrices within 12 blocks along each of the X and Z axes and 5 blocks vertically.
+Uma matriz padrão ainda puxa essência em etapas sucessivas. Mais tipos de aspectos e quantidades maiores fazem essa etapa demorar mais. Receitas com alta demanda de essência podem usar um Interceptador de Infusão ou Provedor de Infusão Avançado.
 
-- **Infusion Intercepters** provide fast essentia supply for individual altars.
-- **Advanced Infusion Providers** let multiple altars share network stocks and essentia autocrafting.
-- **World Accelerators** can speed up matrix operation further, but first ensure adequate stability and supply. Acceleration during shortages also speeds up risk checks while the ritual is stalled.
+Consulte o capítulo "Alquimia e Essência" para produção, armazenamento e transporte. Quando vários altares compartilham estoques, leve em conta a demanda combinada deles durante a operação simultânea.
 
-Once essentia supply takes less time, absorbing outer ingredients individually still contributes to crafting time. To expand production, arrange multiple altars according to the number of recipes and ingredients, with complete input and collection control for each.
+## Acidentes e Perdas na Infusão
 
-## Troubleshooting
+Infusões instáveis podem derrubar ingredientes dos pedestais, destruir ingredientes, liberar Fluxo ou ferir entidades próximas.<br>
+Ingredientes faltando atrasam a fabricação, aumentando a chance de mais acidentes.
 
-- **Right-clicking with a wand does not start infusion:** Check structure activation, research completion, the central item and outer ingredients, and any unrelated ingredients left within range.
-- **Some outer ingredients are not recognized:** Check whether their pedestals are below the matrix, within range, and share a vertical column with another pedestal.
-- **Risk remains high after placing stabilizers:** Use an Arcane Abacus to check asymmetric positions, stabilizer range, and occupied outer pedestals. Include the extra instability from an Infusion Claw when using one.
-- **An Infusion Claw does not start the recipe:** Check the owner's research, the inserted wand, power supply, and redstone trigger, then verify the recipe ingredients on the altar.
-- **An Intercepter supplies no essentia:** Check that it is directly below the central pedestal, its bottom face connects to a valid essentia source, and the source contains the required aspects.
-- **Automation completes only the first craft:** Check collection of the central product and outer leftovers, allocation of the next set of ingredients, and whether the activation signal triggers again.
+- **Ingredientes destruídos:** Substitua os itens perdidos. Para receitas valiosas, prepare ingredientes externos sobressalentes sempre que possível.
+- **A essência para de fluir:** Verifique quais aspectos a matriz ainda precisa, o conteúdo dos potes, os estoques do provedor e os caminhos de fornecimento.
+- **A demanda de essência aumenta:** Reabasteça as quantidades atualmente exigidas pelo ritual e resolva a escassez. Esperar mais pode causar perdas adicionais.
+- **Vazamentos de Fluxo:** Coloque dispositivos de limpeza de Fluxo perto do altar e deixe acesso para reabastecer ingredientes e coletar itens.
+
+> [!WARNING]
+> A essência e os ingredientes já absorvidos não são devolvidos automaticamente quando uma infusão é interrompida. Remover ou substituir o item central pode encerrar o ritual. A coleta automática de produtos também deve aguardar até que a fabricação seja concluída para evitar extrair o insumo antes da hora.
+
+Se os acidentes persistirem, melhore a estabilidade do altar e resolva os problemas de fornecimento antes de consumir mais materiais. Para receitas de alto risco, reduza o tempo gasto esperando por essência ou ingredientes faltantes.
+
+## Encantamento por Infusão
+
+Após concluir a pesquisa **Encantamento por Infusão**, o altar pode aplicar encantamentos compatíveis a ferramentas, armas e armaduras. Essas receitas exigem experiência além de itens e essência, extraindo-a de jogadores próximos ao altar.
+
+- **Níveis maiores de encantamento:** Repita o mesmo encantamento até seu nível máximo permitido. Níveis maiores exigem mais essência e experiência.
+- **Encantamentos existentes:** Outros encantamentos no item aumentam os custos de recursos e a instabilidade. Verifique os requisitos básicos no livro em comparação com o estado atual do item alvo.
+- **Aplicabilidade e compatibilidade:** As regras de encantamento ainda determinam se um encantamento se aplica a um item e se pode coexistir com seus encantamentos existentes.
+
+Ao preparar um conjunto de equipamentos, planeje a ordem de processamento em torno dos encantamentos finais desejados e use um Ábaco Arcano para verificar os custos do item atual. Equipamentos com vários encantamentos se beneficiam de um altar com uma margem de estabilidade maior.
+
+Os addons do NH também fornecem dispositivos como o Encantador Osmótico e a Mesa de Sobre-encantamento. Suas receitas, custos de recursos e regras de nível são descritos em suas próprias entradas de pesquisa.
+
+## Ativação Automática e Logística de Itens
+
+Uma <ItemLink id="gadomancy:BlockInfusionClaw" showIcon="left" /> é instalada acima da Matriz Rúnica. Com uma varinha ou cajado dentro, ela pode acionar a infusão por meio de um sinal de redstone vindo de um lado. O dispositivo é vinculado ao seu dono e usa a pesquisa desse jogador para o reconhecimento de receitas.
+
+A Garra de Infusão precisa de reabastecimento de Vis para sua varinha e pode receber energia de uma rede de Centi-Vis.<br>
+Ela adiciona instabilidade aos rituais que ativa. Uma varinha com maior capacidade ou um cajado adequado reduz esse efeito.
+
+A automação de itens lida principalmente com as seguintes tarefas:
+
+- **Alocação do item central:** Envie o item central e os ingredientes externos para seus pedestais designados. Mantenha regras de alocação corretas quando várias receitas compartilham um altar.
+- **Entradas externas individuais:** Cada entrada de ingrediente precisa de um pedestal, incluindo ocorrências repetidas do mesmo ingrediente.
+- **Controle de ativação:** Acione a Garra de Infusão após os ingredientes estarem no lugar. Para produção contínua, aguarde a conclusão da fabricação anterior.
+- **Coleta de produtos:** Identifique e extraia o item finalizado do pedestal central. Lide também com recipientes ou ingredientes reutilizáveis deixados nos pedestais externos.
+
+Uma rede ME pode gerenciar entradas e produtos, enquanto dispositivos de redstone, OC ou outros controles coordenam a ativação e a coleta.<br>
+Lide com recipientes devolvidos ou ingredientes restantes antes do início da próxima fabricação para evitar que a produção contínua trave.
+
+Para fontes e conexões de Centi-Vis, veja [Varinhas, Vis e Nodos](./wands_vis_nodes.md).
+
+## Aumentando a Velocidade de Infusão
+
+Um <ItemLink id="thaumicinsurgence:infusionIntercepter" showIcon="left" /> é instalado diretamente abaixo do pedestal central e recebe essência pela sua face inferior.<br>
+Conecte tubos de essência ou um Provedor de Essência do Thaumic Energistics abaixo dele para enviar a essência necessária diretamente para a Matriz Rúnica correspondente.
+
+Com um Provedor de Essência ME e estoques suficientes na entrada, ele pode fornecer grandes quantidades de essência muito rapidamente. Com tubos, a velocidade real de fornecimento limita seu desempenho. Ele atende apenas o altar diretamente acima dele; ative a estrutura principal do altar antes de instalá-lo.
+
+Um <ItemLink id="thaumicenergistics:thaumicenergistics.block.advanced.infusion.provider" showIcon="left" /> fornece toda a essência necessária para uma infusão ativa de uma só vez e solicita a fabricação automática das quantidades faltantes.<br>
+Ele pode se vincular a múltiplas matrizes dentro de 12 blocos ao longo de cada um dos eixos X e Z e 5 blocos verticalmente.
+
+- **Interceptadores de Infusão** fornecem abastecimento rápido de essência para altares individuais.
+- **Provedores de Infusão Avançados** permitem que múltiplos altares compartilhem estoques da rede e fabricação automática de essência.
+- **Aceleradores de Mundo** podem acelerar ainda mais a operação da matriz, mas primeiro garanta estabilidade e fornecimento adequados. A aceleração durante escassez também acelera as verificações de risco enquanto o ritual está paralisado.
+
+Assim que o fornecimento de essência levar menos tempo, a absorção individual dos ingredientes externos ainda contribui para o tempo de fabricação. Para expandir a produção, organize múltiplos altares de acordo com o número de receitas e ingredientes, com controle completo de entrada e coleta para cada um.
+
+## Solução de Problemas
+
+- **Clicar com o botão direito com uma varinha não inicia a infusão:** Verifique a ativação da estrutura, a conclusão da pesquisa, o item central e os ingredientes externos, além de quaisquer ingredientes não relacionados deixados dentro do alcance.
+- **Alguns ingredientes externos não são reconhecidos:** Verifique se seus pedestais estão abaixo da matriz, dentro do alcance e se compartilham uma coluna vertical com outro pedestal.
+- **O risco permanece alto após colocar estabilizadores:** Use um Ábaco Arcano para verificar posições assimétricas, alcance dos estabilizadores e pedestais externos ocupados. Inclua a instabilidade extra de uma Garra de Infusão ao usar uma.
+- **Uma Garra de Infusão não inicia a receita:** Verifique a pesquisa do dono, a varinha inserida, o fornecimento de energia e o gatilho de redstone e, em seguida, confira os ingredientes da receita no altar.
+- **Um Interceptador não fornece essência:** Verifique se ele está diretamente abaixo do pedestal central, se sua face inferior conecta-se a uma fonte de essência válida e se a fonte contém os aspectos necessários.
+- **A automação conclui apenas a primeira fabricação:** Verifique a coleta do produto central e das sobras externas, a alocação do próximo conjunto de ingredientes e se o sinal de ativação dispara novamente.
 
 </Column>
