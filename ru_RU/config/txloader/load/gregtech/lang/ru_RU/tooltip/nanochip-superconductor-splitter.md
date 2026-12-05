@@ -1,6 +1,6 @@
 #include:gregtech:nanochip-module
-Splits your Superconductor {yellow:CCs}
+Разделяет ваши сверхпроводник для {yellow:КЭ}
 {hr}
-Requires {var:coolant} {L}/s of Super Coolant to run
+Для работы требуется {var:coolant} {L}/с промышленного хладагента
 {hr}
-{light_purple:{italic:Where there are superconductors, there is coolant!}}
+{light_purple:{italic:Там, где есть сверхпроводники, есть и хладагент!}}

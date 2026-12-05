@@ -1,4 +1,4 @@
-The Cooling Tower enables overclocking of the PCB Factory
-Tier 1 unlocks {gold:imperfect} overclocks at the cost of {color_cold:{var:coolant} {L}/s Distilled Water} while running
-Tier 2 unlocks {gold:perfect} overclocks at the cost of {color_cold:{var:coolant} {L}/s Super Coolant} while running
+Градирня позволяет разгонять завод печатных плат
+Тир 1 открывает {gold:неидеальный} разгон ценой {color_cold:{var:coolant} {L}/с дистиллированной воды} во время работы
+Тир 2 открывает {gold:идеальный} разгон ценой {color_cold:{var:coolant} {L}/с промышленного хладагента} во время работы
 #include:gregtech:pcb-factory-upgrade

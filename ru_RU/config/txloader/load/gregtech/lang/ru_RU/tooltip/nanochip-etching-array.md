@@ -1,9 +1,9 @@
 #include:gregtech:nanochip-module
-Etches your Chip {yellow:CCs}
+Травит ваши чипы для {yellow:КЭ}
 {hr}
-The installed laser source hatch provides bonuses based on its attributes:
-Divides {aqua:{EU} Cost} by each {white:Amperage Interval} over 256A
-Divides {green:Recipe Duration} by {white:(Hatch Tier - 9)}
-In a fully calibrated Crystal NAC, increases these bonuses by 1 step each
+Установленный источник лазера даёт бонусы по своим характеристикам:
+Делит {aqua:стоимость {EU}} на каждый {white:интервал ампеража} свыше 256A
+Делит {green:длительность рецепта} на {white:(тир лазера - 9)}
+В полностью откалиброванном NAC под кристаллические электросхемы, эти бонусы увеличиваются на 1 шаг каждый
 {hr}
-{light_purple:{italic:Perfect for etching even the finest details}}
+{light_purple:{italic:Идеален для травления даже самых мелких деталей}}

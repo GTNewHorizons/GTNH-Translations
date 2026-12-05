@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Assembles Sheet and Framebox {yellow:CCs} into Spool and Encasement {yellow:CCs}
+Собирает пластины и каркасы для {yellow:КЭ} в катушечные и корпусные {yellow:КЭ}
 {hr}
-{light_purple:{italic:Constructing strong casings for your circuits since 1984.}}
+{light_purple:{italic:Делаем прочные корпуса для ваших электросхем с 1984 года.}}

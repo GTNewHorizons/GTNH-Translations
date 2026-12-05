@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Cuts your Wafer {yellow:CCs}
+Разрезает ваши вафли для {yellow:КЭ}
 {hr}
-{light_purple:{italic:Measure once, cut twice.}}
+{light_purple:{italic:Один раз отмерь, дважды отрежь.}}

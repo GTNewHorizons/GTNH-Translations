@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Processes your {yellow:CCs}
+Обрабатывает ваши {yellow:КЭ}
 {hr}
-{light_purple:{italic:Processing the core logical components of circuits requires a lot of thought...}}
+{light_purple:{italic:Обработка основных логических компонентов электросхем требует немало размышлений...}}

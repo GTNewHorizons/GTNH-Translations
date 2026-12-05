@@ -1,12 +1,12 @@
-Tier of the machine determines the available recipes
-Each tier and upgrade requires additional structures
-Power consumption is multiplied by {color_formula:Sqrt(structures)}
-Tier 2 and 3 allow parallel by using extra nanites
-Nanites have to be placed in a Nanite Containment Bus
-The formula for parallels is the {color_formula:amount of nanites^{var:exponent}}, rounded up
-Maximum parallel is {color_parallel:{var:max_parallel}}
-Recipes require a cooling upgrade to be overclocked
-Liquid Cooling uses {color_cold:{var:coolant} {L}/s} of {color_cold:distilled water} and enables default overclocks
-Thermosink uses {aqua:{var:coolant} {L}/s} of {aqua:Super Coolant} and enables {light_purple:perfect overclocks}
-Trace size can be changed to modify the material usage and machine speed
-Configure Trace Size in UI
+Тир механизма определяет доступные рецепты
+Каждый тир и улучшение требуют дополнительных структур
+Потребление энергии умножается на {color_formula:Sqrt(структуры)}
+2 и 3 тир позволяют работать в параллели за счёт дополнительных нанитов
+Наниты необходимо поместить в хранилище нанитов
+Формула для параллелей: {color_formula:количество нанитов^{var:exponent}}, округлённое в большую сторону
+Максимальная параллель: {color_parallel:{var:max_parallel}}
+Для разгона рецептов требуется улучшение системы охлаждения
+Жидкостное охлаждение использует {color_cold:{var:coolant} {L}/с} {color_cold:дистиллированной воды} и обеспечивает разгон по умолчанию
+Термоотвод использует {aqua:{var:coolant} {L}/с} {aqua:промышленного хладагента} и обеспечивает {light_purple:идеальный разгон}
+Ширину дорожки можно изменить для регулирования расхода материала и скорости работы механизма
+Ширина дорожки настраивается в интерфейсе контроллера

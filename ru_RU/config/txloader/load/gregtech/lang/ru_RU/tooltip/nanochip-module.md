@@ -1,1 +1,1 @@
-Module of the {green:Nanochip Assembly Complex}
+Модуль для {green:Комплекса сборки наночипов}

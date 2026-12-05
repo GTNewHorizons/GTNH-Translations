@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Traces your Wire {yellow:CCs}
+Прокладывает ваши провода для {yellow:КЭ}
 {hr}
-{light_purple:{italic:Maybe tracing out this mess of wires creates a pretty picture in the mind of the computer}}
+{light_purple:{italic:Возможно, трассировка этого хаоса из проводов рождает красивую картину в разуме компьютера}}

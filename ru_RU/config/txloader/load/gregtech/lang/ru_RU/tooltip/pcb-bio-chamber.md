@@ -1,3 +1,3 @@
-Enables nanites to construct organic circuitry
-Unlocks the recipes for Wetware and Bioware circuit boards
+Позволяет нанитам создавать органические платы.
+Требуется для плат био и жизнеобеспечения.
 #include:gregtech:pcb-factory-upgrade

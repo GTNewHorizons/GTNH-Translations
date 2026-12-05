@@ -1,11 +1,11 @@
 #include:gregtech:nanochip-module
-Organizes all your {yellow:CCs}
+Упорядочивает все ваши {yellow:КЭ}
 {hr}
-By default, splits same {color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:colored} inputs evenly into their respective outputs
-Behavior can be overwritten by creating {dark_green:'Rules'} to follow in the GUI
-{dark_green:Rules} can be set by input {color-pattern:red,yellow,green,aqua,light_purple:color}({dark_purple:s}), output {color-pattern:red,yellow,green,aqua,light_purple:color}({dark_purple:s}), supplied redstone signal, and item filters
-{yellow:CCs} will be transferred after all conditions of a {dark_green:Rule} are met
-If multiple same-{color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:colored} {yellow:VCOs} are present, will try and evenly split input {yellow:CCs} among them
-Can copy/paste {dark_green:Rules} with a {white:Data Stick}
+По умолчанию делит одинаковые {color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:colored} входы поровну по соответствующим выходам
+Поведение можно переопределить, задав {dark_green:'правила'} в GUI
+{dark_green:Правила} можно настроить по входному {color-pattern:red,yellow,green,aqua,light_purple:color}({dark_purple:у}), выходному color-pattern:red,yellow,green,aqua,light_purple:color}({dark_purple:у}), подаваемому редстоун сигналу и фильтрам предметов
+{yellow:КЭ} будут перемещены после выполнения всех условий {dark_green:правила}
+Если присутствует несколько одинаково {color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:colored} {yellow:VCO}, механизм попытается поровну разделить входные {yellow:КЭ} между ними
+Можно копировать/вставлять {dark_green:Правила} с помощью {white:флешки}
 {hr}
-{light_purple:{italic:The crux of the whole operation!}}
+{light_purple:{italicКлючевое звено всей системы!}}

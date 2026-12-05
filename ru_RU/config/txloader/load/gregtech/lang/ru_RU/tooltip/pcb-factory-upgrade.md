@@ -1,4 +1,4 @@
-Place the controller block within {red:{var:range}} blocks of the PCB Factory
-Left click the PCB Factory controller with a data stick,
-then right click this controller to link.
-Can connect to many PCB Factories!
+Разместите контроллер не дальше {red:{var:range}} блоков от завода печатных плат
+Кликните ЛКМ по контроллеру завода печатных плат флешкой,
+затем ПКМ по этому контроллеру, чтобы связать их.
+Можно подключить к нескольким заводам печатных плат!

@@ -1,8 +1,8 @@
 #include:gregtech:nanochip-module
-Coordinates your Living {yellow:CCs}
+Координирует ваши живые {yellow:КЭ}
 {hr}
-In a fully calibrated Wetware NAC, consumes {var:wetware_reduction}% less Catalyst Medium
-In a fully calibrated Bioware NAC, does not consume any Catalyst Medium
+В NAC, полностью откалиброванном под нейронные электросхемы потребляет на 50% меньше питательной среды
+В NAC, полностью откалиброванном под био электросхемы, не расходует никакую питательную среду
 {hr}
-{light_purple:{italic:Biological Circuit Components require strict reprogramming for optimal assembly}}
-{light_purple:{italic:It is said that Artificial Organisms could be integrated to further increase production}}
+{light_purple:{italic:Биологические компоненты электросхем требуют строгого перепрограммирования для оптимальной сборки}}
+{light_purple:{italic:Говорят, искусственные организмы можно встроить сюда, чтобы поднять производство ещё выше}}
