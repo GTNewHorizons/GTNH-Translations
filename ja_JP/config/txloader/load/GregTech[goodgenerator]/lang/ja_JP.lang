@@ -384,12 +384,11 @@ gg.recipe.componentassemblyline=コンポーネント組立ライン
 #NEI Info
 value.naquadah_reactor=基本出力電圧: %s EU/t
 value.naquadah_fuel_refine_factory=Tier %sのコイルが必要
-value.neutron_activator.0=最小中性子運動エネルギー:
-value.neutron_activator.1=最大中性子運動エネルギー:
-value.neutron_activator.2= MeV
-value.extreme_heat_exchanger.0=熱液体の最大入力量:
-value.extreme_heat_exchanger.1=蒸留水の最大入力量:
-value.extreme_heat_exchanger.4=しきい値:
+value.neutron_activator.minimum_energy=Minimum Neutron Kinetic Energy:\n%s MeV
+value.neutron_activator.maximum_energy=Maximum Neutron Kinetic Energy:\n%s MeV
+value.extreme_heat_exchanger.hot_fluid_input=Max Hot Fluid Input: %s/s
+value.extreme_heat_exchanger.water_input=Max Distilled Water Input:\n%s/s
+value.extreme_heat_exchanger.threshold=Threshold: %s/s
 value.precise_assembler=Mk-%sの外装が必要
 value.component_assembly_line=筐体のTier: %s
 
