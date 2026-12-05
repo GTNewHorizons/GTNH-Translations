@@ -132,17 +132,18 @@ beamline.in_pre=Multiblok Işın Hattı Girişi
 beamline.in_pre.hdr=§lMultiblok Işın Hattı Girişi: §r
 beamline.particle=Parçacık
 beamline.particle.fmt=Parçacık: §6%s (%s)§r
-beamline.energy=Enerji
+beamline.nei.energy_range=Energy: %s-%s eV
 beamline.energy.eV.fmt=Enerji: §4%s§r eV
 beamline.energy.keV.fmt=Enerji: §4%s§r keV
-beamline.focus=Odak
+beamline.nei.focus=Focus: %s
+beamline.nei.minimum_focus=Focus: >=%s
 beamline.focus.fmt=Odak: §9%s§r
-beamline.amount=Miktar
+beamline.nei.amount=Amount: %s
 beamline.amount.fmt=Miktar: §d%s§r
-beamline.rate=Oran
-beamline.materialenergy=Maksimum Malzeme Enerjisi
-beamline.particleenergy=Maksimum Parçacık Enerjisi
-beamline.energyratio=Enerji Oranı
+beamline.nei.rate=Rate: %s
+beamline.nei.material_energy=Max Material Energy: %s keV
+beamline.nei.particle_energy=Max Particle Energy: %s keV
+beamline.nei.energy_ratio=Energy Ratio: %s
 beamline.temperature=Sıcaklık
 beamline.temperature.fmt=Sıcaklık: §4%s§r K
 beamline.coolusage=Soğutucu Kullanımı
@@ -186,8 +187,8 @@ particle.alpha=Alfa
 
 beamcrafting.energy_A=En Az Enerji 1
 beamcrafting.energy_B=En Az Enerji 2
-beamcrafting.amount_A=Miktar 1
-beamcrafting.amount_B=Miktar 2
+beamcrafting.nei.amount_A=Amount 1: %s
+beamcrafting.nei.amount_B=Amount 2: %s
 
 tooltip.gtnhlanth.particle.rest_mass=Durgun Kütle: %f MeV
 tooltip.gtnhlanth.particle.charge=Yük: %s e

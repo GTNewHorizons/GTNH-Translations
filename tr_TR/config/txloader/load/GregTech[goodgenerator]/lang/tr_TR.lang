@@ -384,12 +384,11 @@ gg.recipe.componentassemblyline=Bileşen Montaj Hattı
 #NEI Info
 value.naquadah_reactor=Temel Çıkış Gerilimi: %s EU/t
 value.naquadah_fuel_refine_factory=Kademe %s Bobin Gerekli
-value.neutron_activator.0=Minimum Nötron Kinetik Enerjisi:
-value.neutron_activator.1=Maksimum Nötron Kinetik Enerjisi:
-value.neutron_activator.2= MeV
-value.extreme_heat_exchanger.0=Maks. Sıcak Sıvı Girdisi:
-value.extreme_heat_exchanger.1=Maks. Damıtılmış Su Girdisi:
-value.extreme_heat_exchanger.4=Eşik:
+value.neutron_activator.minimum_energy=Minimum Neutron Kinetic Energy:\n%s MeV
+value.neutron_activator.maximum_energy=Maximum Neutron Kinetic Energy:\n%s MeV
+value.extreme_heat_exchanger.hot_fluid_input=Max Hot Fluid Input: %s/s
+value.extreme_heat_exchanger.water_input=Max Distilled Water Input:\n%s/s
+value.extreme_heat_exchanger.threshold=Threshold: %s/s
 value.precise_assembler=Mk-%s Kasa gerekli
 value.component_assembly_line=Kasa Kademesi: %s
 
