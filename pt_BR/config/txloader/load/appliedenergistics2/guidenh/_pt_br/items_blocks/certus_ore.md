@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Certus Quartz Ore
+  title: Minério de Quartzo Certus
   icon: gregtech:gt.blockores2:516
 categories:
 - misc ingredients blocks
@@ -14,11 +14,11 @@ item_ids:
 - appliedenergistics2:tile.OreQuartzCharged
 ---
 
-# Certus Quartz Ore
+# Minério de Quartzo Certus
 
 <Row>
   <BlockImage id="appliedenergistics2:tile.OreQuartz" scale="4" />
   <BlockImage id="appliedenergistics2:tile.OreQuartzCharged" scale="4" />
 </Row>
 
-Like other ores, it generates throughout the world or in ore veins. Breaking them drops <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:10" /> and <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:1" />.
+Assim como outros minérios, ele é gerado pelo mundo ou em veios de minério. Quebrá-los dropa <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:10" /> e <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:1" />.

@@ -1,72 +1,72 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Furnace Automation
+  title: Automação de Fornalha
   icon: minecraft:furnace
 ---
 
-# Furnace Automation
+# Automação de Fornalha
 
-Note that since this uses a <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
-setup. If you just want to automate a furnace standalone, use hoppers and chests and stuff.
+Observe que, como isso usa uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />, o objetivo é integrar na sua configuração de [autocriação](../ae2_mechanics/autocrafting.md).
+Se você quiser apenas automatizar uma fornalha de forma independente, use funis, baús e afins.
 
-Automation of a <ItemLink id="minecraft:furnace" /> is a bit more complex than automation of simpler machines like a [charger](charger_automation.md).
-A furnace requires input from two separate sides, and extraction from a third. The item to be smelted must be pushed in the top face,
-the fuel must be pushed in a side face, and the result must be pulled out the bottom. 
+A automação de uma <ItemLink id="minecraft:furnace" /> é um pouco mais complexa do que a automação de máquinas mais simples, como um [carregador](charger_automation.md).
+Uma fornalha exige entrada por dois lados separados e extração por um terceiro. O item a ser fundido deve ser empurrado pela face superior,
+o combustível deve ser empurrado por uma face lateral e o resultado deve ser puxado pela parte inferior. 
 
-This could be done via a <ItemLink id="appliedenergistics2:tile.BlockInterface" />
-on the top, an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> on the side to constantly push in fuel, and an <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> on
-the bottom to import the results into the network. However, this uses 3 [channels](../ae2_mechanics/channels.md).
+Isso poderia ser feito por meio de uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />
+no topo, um <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> na lateral para empurrar combustível constantemente e um <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> na
+parte inferior para importar os resultados para a rede. No entanto, isso usa 3 [canais](../ae2_mechanics/channels.md).
 
-Here's how you can do it with just 1 channel:
+Veja como você pode fazer isso com apenas 1 canal:
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/furnace_automation.snbt" />
 
   <BoxAnnotation color="#dddddd" min="1 0 0" max="2 1 1">
-  (1) ME Interface: The directional variant, via use of a certus quartz wrench, with the relevant processing patterns.
+  (1) Interface ME: A variante direcional, usando uma chave inglesa de quartzo certus, com os padrões de processamento relevantes.
 
-  <FloatingImage src="../assets/images/furnace_pattern.png" displayWidth="150" title="Iron Pattern" />
+  <FloatingImage src="../assets/images/furnace_pattern.png" displayWidth="150" title="Padrão de Ferro" />
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1 1 0" max="2 1.3 1">
-  (2) Interface: In its default configuration.
+  (2) Interface: Em sua configuração padrão.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1 1 0" max="1.3 2 1">
-  (3) Storage Bus #1: Filtered to coal.
+  (3) Barramento de Armazenamento #1: Filtrado para carvão.
   <ItemImage id="minecraft:coal" scale="2" />
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="0 2 0" max="1 2.3 1">
-  (4) Storage Bus #2: Filtered to blacklist coal, using an inverter card.
+  (4) Barramento de Armazenamento #2: Filtrado para bloquear carvão na lista negra, usando um cartão inversor.
   <Row><ItemImage id="minecraft:coal" scale="2" /><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:31" scale="2" /></Row>
   </BoxAnnotation>
 
   <DiamondAnnotation pos="4 0.5 0.5" color="#00ff00">
-  To Main Network
+  Para a Rede Principal
   </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Configurations
+## Configurações
 
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) is in its default configuration, with the relevant <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s.
-    It is made directional by using a quartz wrench on it.
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) está em sua configuração padrão, com os <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s relevantes.
+    Ela se torna direcional ao usar uma chave inglesa de quartzo nela.
 
-  ![Iron Pattern](../assets/images/furnace_pattern.png)
+  ![Padrão de Ferro](../assets/images/furnace_pattern.png)
 
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (2) is in its default configuration.
-* The first <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (3) is filtered to coal, or whatever fuel you want to use.
-* The second <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (4) is filtered to blacklist the fuel you're using, using an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:31" />.
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (2) está em sua configuração padrão.
+- O primeiro <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (3) é filtrado para carvão, ou qualquer combustível que você queira usar.
+- O segundo <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (4) é filtrado para bloquear o combustível que você está usando, utilizando um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:31" />.
 
-## How It Works
+## Como Funciona
 
-1. The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> pushes the ingredients into the interface.
-   (Actually, as an optimization, it pushes directly through the storage busses as if they were extensions of the provider's faces. The items never actually enter the interface.)
-2. The interface is set to store nothing, so it tries to push the ingredients into [network storage](../ae2_mechanics/import_export_storage.md).
-3. The only storage on the green subnet is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />s. The bus filtered to coal places the coal in the furnace's fuel slot through the side face.
-    The bus filtered to NOT coal places the items to be smelted in the top slot, through the top face.
-4. The furnace does its furnacey thing
-5. The hopper pulls the results out the furnace's bottom, and places them in the provider's return slots, returning them to the main network.
+1. A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> empurra os ingredientes para a interface.
+   (Na verdade, como uma otimização, ela empurra diretamente através dos barramentos de armazenamento como se fossem extensões das faces do provedor. Os itens nunca chegam a entrar na interface.)
+2. A interface está configurada para não armazenar nada, então ela tenta empurrar os ingredientes para o [armazenamento da rede](../ae2_mechanics/import_export_storage.md).
+3. O único armazenamento na sub-rede verde são os <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />s. O barramento filtrado para carvão coloca o carvão no slot de combustível da fornalha pela face lateral.
+    O barramento filtrado para NÃO carvão coloca os itens a serem fundidos no slot superior, pela face superior.
+4. A fornalha faz o trabalho dela de fornalha
+5. O funil puxa os resultados da parte inferior da fornalha e os coloca nos slots de retorno do provedor, devolvendo-os para a rede principal.

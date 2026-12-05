@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Presses
+  title: Matrizes
   icon: appliedenergistics2:item.ItemMultiMaterial:13
 categories:
 - misc ingredients blocks
@@ -12,4 +12,3 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:19
 - appliedenergistics2:item.ItemMultiMaterial:21
 ---
-

@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Pattern Optimization Matrix
+  title: Matriz de Otimização de Padrões
   icon: appliedenergistics2:tile.BlockPatternOptimizationMatrix
 categories:
 - devices
@@ -9,14 +9,14 @@ item_ids:
 - appliedenergistics2:tile.BlockPatternOptimizationMatrix
 ---
 
-# Pattern Optimization Matrix
+# Matriz de Otimização de Padrões
 
 <BlockImage id="appliedenergistics2:tile.BlockPatternOptimizationMatrix" scale="4" />
 
-The Pattern Optimization Matrix is the network device used by this fork to optimize patterns. Once it is connected to the network, the crafting confirmation screen can offer pattern optimization; the interface must also have **Allow pattern optimization** enabled.
+A Matriz de Otimização de Padrões é o dispositivo de rede usado por este fork para otimizar padrões. Uma vez conectada à rede, a tela de confirmação de fabricação pode oferecer a otimização de padrões; a interface também deve ter **Permitir otimização de padrões** ativado.
 
-It requires one channel and can be placed on an ME network like other network devices.
+Ela requer um canal e pode ser colocada em uma rede ME como outros dispositivos de rede.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockPatternOptimizationMatrix" />

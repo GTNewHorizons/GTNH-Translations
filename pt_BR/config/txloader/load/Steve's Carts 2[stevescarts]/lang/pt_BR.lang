@@ -1,6 +1,6 @@
-itemGroup.SC2Modules=Steve's Carts 2 Modules
-itemGroup.SC2Items=Steve's Carts 2 Components
-itemGroup.SC2Blocks=Steve's Carts 2 Blocks
+itemGroup.SC2Modules=Módulos do Steve's Carts 2
+itemGroup.SC2Items=Componentes do Steve's Carts 2
+itemGroup.SC2Blocks=Blocos do Steve's Carts 2
 
 # ======================================
 				BLOCK GUI
@@ -75,7 +75,7 @@ gui.SC2:cartAreaSaplings=Mudas
 gui.SC2:cartAreaFirework=Fogos de Artifício
 gui.SC2:cartAreaBuckets=Baldes (para ordenhadeira)
 gui.SC2:cartAreaCakes=Bolos
-gui.SC2:cartAreaCropsticks=Cropsticks
+gui.SC2:cartAreaCropsticks=Estacas de Cultivo
 
 
 
@@ -159,7 +159,7 @@ gui.SC2:stateBridge=Tem estoque para ponte
 gui.SC2:stateProjectiles=Tem estoque de projéteis
 gui.SC2:stateFertilizing=Tem estoque de fertilizante
 # The cake one is a new one (you can remove this comment)
-gui.SC2:stateCake=Have cake supplies
+gui.SC2:stateCake=Possui suprimentos de bolo
 #
 gui.SC2:stateShield=O escudo está ativo
 gui.SC2:stateChunk=O carregador de chunks está ativo
@@ -309,13 +309,13 @@ item.SC2:trick_or_treat_cake_server.name=Servidor de Bolo Gostosuras ou Travessu
 item.SC2:cake_server.name=Servidor de Bolo
 item.SC2:creative_incinerator.name=Incinerador Criativo
 item.SC2:creative_supplies.name=Suprimentos Criativo
-item.SC2:color_randomizer.name=Color Randomizer
-item.SC2:crop_exotic.name=Crop: Exotic
-item.SC2:train_connector.name=Train Connector
-item.SC2:electric_engine_lv.name=Electric Engine LV
-item.SC2:electric_engine_mv.name=Electric Engine MV
-item.SC2:electric_engine_hv.name=Electric Engine HV
-item.SC2:crop_ic2.name=Crop: IC2
+item.SC2:color_randomizer.name=Aleatorizador de Cores
+item.SC2:crop_exotic.name=Cultivo: Exótico
+item.SC2:train_connector.name=Conector de Trem
+item.SC2:electric_engine_lv.name=Motor Elétrico LV
+item.SC2:electric_engine_mv.name=Motor Elétrico MV
+item.SC2:electric_engine_hv.name=Motor Elétrico HV
+item.SC2:crop_ic2.name=Cultivo: IC2
 
 
 # Components
@@ -419,13 +419,13 @@ tile.SC2:BlockDistributor.name=Distribuidor Externo
 tile.SC2:BlockLiquidManager.name=Gerenciador de Líquido
 
 # Storage
-tile.SC2:BlockMetalStorage.name=Resource Block
+tile.SC2:BlockMetalStorage.name=Bloco de Recursos
 item.SC2:BlockStorage0.name=Bloco de Metal Reforçado
 item.SC2:BlockStorage1.name=Bloco Galgadoriano
 item.SC2:BlockStorage2.name=Bloco Galgadoriano Aprimorado
 
 # Upgrades
-tile.SC2:upgrade.name=Upgrade
+tile.SC2:upgrade.name=Melhoria
 item.SC2:batteries.name=Upgrade: Baterias
 item.SC2:power_crystal.name=Upgrade: Cristais de Energia
 item.SC2:module_knowledge.name=Upgrade: Conhecimento dos módulos
@@ -449,10 +449,10 @@ item.SC2:thermal_engine_upgrade.name=Upgrade: Motor Térmico
 
 # Detector Units
 tile.SC2:BlockDetector.name=Detector
-item.SC2:BlockDetector0.name=Detector Manager
+item.SC2:BlockDetector0.name=Gerenciador de Detectores
 item.SC2:BlockDetector1.name=Unidade Detectora
-item.SC2:BlockDetector2.name=Detector Station
-item.SC2:BlockDetector3.name=Detector Junction
+item.SC2:BlockDetector2.name=Estação de Detector
+item.SC2:BlockDetector3.name=Junção de Detector
 item.SC2:BlockDetector4.name=Unidade Detectora com Redstone
 
 
@@ -604,9 +604,9 @@ modules.addons.SC2:recipeChangeLimit=[%1->Aumentar|Diminuir] itens para manter e
 modules.addons.SC2:recipeChangeLimit10=Shift clique para mudar em 10.
 modules.addons.SC2:recipeChangeLimit64=Ctrl clique para mudar em 64.
 modules.addons.SC2:shieldToggle=[%1->Ativar|Desativar] escudo
-modules.addons.SC2:buttonRandomize=Randomize Color
-modules.addons.SC2:toggleHarvestmode=Toggle Harvestmode
-modules.addons.SC2:harvestmode=Harvestmode: [%1->ASAP|Optimal]
+modules.addons.SC2:buttonRandomize=Aleatorizar Cor
+modules.addons.SC2:toggleHarvestmode=Alternar Modo de Colheita
+modules.addons.SC2:harvestmode=Modo de Colheita: [%1->Assim que possível|Ótimo]
 
 # Engines
 modules.engines.SC2:creativePowerLevel=Nível de Energia: [%1]
@@ -620,12 +620,12 @@ modules.engines.SC2:thermalEngineTitle=Motor Térmico
 modules.engines.SC2:thermalPowered=Com Energia
 modules.engines.SC2:outOfWater=Sem Água
 modules.engines.SC2:outOfLava=Sem Lava
-modules.engines.SC2:electricEngineTitle=Electric Engine
-modules.engines.SC2:chargeLevel=Charge: [%1]
-modules.engines.SC2:outOfCharge=Out of Charge
+modules.engines.SC2:electricEngineTitle=Motor Elétrico
+modules.engines.SC2:chargeLevel=Carga: [%1]
+modules.engines.SC2:outOfCharge=Sem Carga
 # need beta 3 for these ones to show up (remove this note)
 modules.engines.SC2:engineDisabledMessage=Desativado
-modules.engines.SC2:enginePriorityMessage=[%1->High|Medium|Low] priority
+modules.engines.SC2:enginePriorityMessage=Prioridade [%1->Alta|Média|Baixa]
 # end of beta 3 requirement (remove this note)
 
 # Tanks
@@ -659,7 +659,7 @@ modules.attachments.SC2:railerTitle=Colocador de Trilhos
 modules.attachments.SC2:controlSystemTitle=Sist Avcd de Controle
 modules.attachments.SC2:controlSystemDistanceUnits=[%1->|k|M|G|T|P]m
 modules.attachments.SC2:controlSystemOdoMeter=ODO
-modules.attachments.SC2:controlSystemTripMeter=TRIP
+modules.attachments.SC2:controlSystemTripMeter=VIAGEM
 modules.attachments.SC2:cageAutoPickUp=[%1->Ativar|Desativar] captura automática
 modules.attachments.SC2:cagePickUp=[%1->Capturar criatura próxima|Soltar criatura capturada]
 modules.attachments.SC2:cakeServerTitle=Servidor de Bolo
@@ -688,8 +688,8 @@ modules.attachments.SC2:noteAdd=Adicionar nota a faixa #[%1]
 modules.attachments.SC2:noteRemove=Remover nota da ponta direita da faixa #[%1]
 modules.attachments.SC2:noteVolume=Volume da faixa: [%1->Mudo|Baixo|Médio|Alto]
 # need beta 3 for these ones to show up (remove this note)
-modules.attachments.SC2:seatStateMessage=[%1->This cart is occupied|Mount cart|Dismount cart]
-modules.attachments.SC2:controlSystemReset=Reset trip-meter
+modules.attachments.SC2:seatStateMessage=[%1->Este carrinho está ocupado|Montar no carrinho|Desmontar do carrinho]
+modules.attachments.SC2:controlSystemReset=Redefinir hodômetro parcial
 # end of beta 3 requirement (remove this note)
 
 # ======================================
@@ -697,9 +697,9 @@ modules.attachments.SC2:controlSystemReset=Reset trip-meter
 # ======================================
 # need beta 3 for these ones to show up (remove this note)
 # Ghast Invaders
-arcade.SC2:ghastInvaders=Ghast Invaders
+arcade.SC2:ghastInvaders=Invasores Ghast
 arcade.SC2:ghastLives=Vidas
-arcade.SC2:highScore=High Score: [%1]
+arcade.SC2:highScore=Pontuação Máxima: [%1]
 arcade.SC2:score=Pontuação: [%1]
 arcade.SC2:instructionShoot=Atirar
 arcade.SC2:instructionLeft=Mover para a esquerda
@@ -713,7 +713,7 @@ arcade.SC2:creepersLeft=Creepers restantes: [%1]
 arcade.SC2:creeperTime=Tempo: [%1]s
 arcade.SC2:instructionChangeMap=Mudar tamanho do mapa
 arcade.SC2:creeperCurrentMap=Tamanho atual [%1]
-arcade.SC2:creeperHighScores=High Scores
+arcade.SC2:creeperHighScores=Recordes
 arcade.SC2:creeperHighScore=[%1]: [%2]s
 arcade.SC2:mobStacker=Empilha Mobs
 arcade.SC2:stackerRemovedLines=Linhas removidas: [%1]

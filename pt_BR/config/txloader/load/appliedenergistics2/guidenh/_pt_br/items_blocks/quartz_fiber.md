@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Quartz Fiber
+  title: Fibra de Quartzo
   icon: appliedenergistics2:item.ItemMultiPart:140
 categories:
 - network infrastructure
@@ -9,4 +9,4 @@ item_ids:
 - appliedenergistics2:item.ItemMultiPart:140
 ---
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:140" scale="4"/>
-Quartz Fiber can be attached to any side of a cable. It separates the attached [cable](./cables.md) from the cable adjacent to the face it is attached to, preventing the two cables from transmitting channels to each other while still allowing power to pass through. It is commonly used to separate different networks or to plan [channel routing](../ae2_mechanics/channels.md#channel-routing), and it can also be used to provide power from one network to an [ad-hoc network](../ae2_mechanics/channels.md#ad-hoc-networks).
+A Fibra de Quartzo pode ser anexada a qualquer lado de um cabo. Ela separa o [cabo](./cables.md) anexado do cabo adjacente à face à qual está conectada, impedindo que os dois cabos transmitam canais entre si, enquanto ainda permite a passagem de energia. Ela é comumente usada para separar diferentes redes ou planejar o [roteamento de canais](../ae2_mechanics/channels.md#channel-routing), e também pode ser usada para fornecer energia de uma rede para uma [rede ad-hoc](../ae2_mechanics/channels.md#ad-hoc-networks).

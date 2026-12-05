@@ -1,45 +1,45 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Cables
+  title: Cabos
   icon: appliedenergistics2:item.ItemMultiPart:36
 categories:
 - network infrastructure
 item_id: "appliedenergistics2:item.ItemMultiPart 0-16,20-36,40-56,60-76,520-536"
 ---
 
-# Cables
+# Cabos
 
 <GameScene zoom="3" showBackground={false}>
   <ImportStructure src="../assets/structures/cables.snbt" />
   <IsometricCamera yaw="135" pitch="30" />
 </GameScene>
 
-While adjacent ME machines can also create an ME network, cables are still the primary way to extend an ME network over large areas.
+Embora máquinas ME adjacentes também possam criar uma rede ME, os cabos ainda são a principal forma de estender uma rede ME por grandes áreas.
 
-Differently colored cables can prevent adjacent cables from connecting to each other, making the distribution of [channels](../ae2_mechanics/channels.md) more efficient. They also affect the color of terminals connected to them, so terminals will not always appear purple. Fluix cables can connect to cables of all colors.
+Cabos de cores diferentes podem impedir que cabos adjacentes se conectem uns aos outros, tornando a distribuição de [canais](../ae2_mechanics/channels.md) mais eficiente. Eles também afetam a cor dos terminais conectados a eles, de modo que os terminais nem sempre parecerão roxos. Cabos de Fluix podem se conectar a cabos de todas as cores.
 
-**Note that channels and cable colors are unrelated.**
+**Observe que canais e cores de cabos não têm relação entre si.**
 
-## An Important Note
+## Uma Observação Importante
 
-**If you are new to AE2 and are not yet familiar with channels, use smart cables and dense cables wherever possible. They display the path of channels through the network, making it easier to understand how channels behave.**
+**Se você é novo no AE2 e ainda não está familiarizado com canais, use cabos inteligentes e cabos densos sempre que possível. Eles exibem o caminho dos canais pela rede, facilitando entender como os canais se comportam.**
 
-## Another Note
+## Outra Observação
 
-**Channels are not item/fluid/energy/other types of pipes.** Channels have no internal storage, and ME interfaces and machines do not "input" items into channels. The only thing channels do is connect AE2 [devices](../ae2_mechanics/devices.md) into a network.
+**Canais não são dutos de itens, fluidos, energia ou outros tipos.** Canais não têm armazenamento interno, e interfaces e máquinas ME não "inserem" itens nos canais. A única coisa que os canais fazem é conectar [dispositivos](../ae2_mechanics/devices.md) do AE2 a uma rede.
 
-## Glass Cable
+## Cabo de Vidro
 
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:16" scale="4" />
 
-<ItemLink id="appliedenergistics2:item.ItemMultiPart:16" /> is the simplest cable, capable of transmitting energy and up to 8 [channels](../ae2_mechanics/channels.md). It comes in 17 colors, with Fluix as the default, and can be dyed into the corresponding color using any of the 16 dyes.
+<ItemLink id="appliedenergistics2:item.ItemMultiPart:16" /> é o cabo mais simples, capaz de transmitir energia e até 8 [canais](../ae2_mechanics/channels.md). Ele vem em 17 cores, tendo Fluix como padrão, e pode ser tingido na cor correspondente usando qualquer um dos 16 corantes.
 
-To craft a dyed cable, surround a dye with 8 cables in the crafting grid. The colors of the cables used for crafting do not need to match, but they must be the same type of cable, such as glass or smart cable. Cables in the world can also be dyed using any Forge-compatible paintbrush.
+Para criar um cabo tingido, cerque um corante com 8 cabos na grade de criação. As cores dos cabos usados na criação não precisam coincidir, mas devem ser do mesmo tipo de cabo, como cabo de vidro ou cabo inteligente. Cabos no mundo também podem ser tingidos usando qualquer pincel compatível com Forge.
 
-Any dyed cable can be placed in a crafting table to remove its dye.
+Qualquer cabo tingido pode ser colocado em uma bancada de trabalho para remover seu corante.
 
-Cables can be wrapped with Fluix Crystals to create <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" />, and can also be crafted into <ItemLink id="appliedenergistics2:item.ItemMultiPart:56" /> to better observe the behavior of [channels](../ae2_mechanics/channels.md).
+Cabos podem ser envolvidos com Cristais de Fluix para criar <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" />, e também podem ser transformados em <ItemLink id="appliedenergistics2:item.ItemMultiPart:56" /> para observar melhor o comportamento dos [canais](../ae2_mechanics/channels.md).
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiPart:16" />
 
@@ -47,13 +47,13 @@ Cables can be wrapped with Fluix Crystals to create <ItemLink id="appliedenergis
 
 ---
 
-## Covered Cable
+## Cabo Coberto
 
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:36" scale="4" />
 
-Compared to <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />, covered cables do not provide any additional gameplay functionality. However, they can be used as practical decoration if you prefer their appearance.
+Em comparação ao <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />, os cabos cobertos não oferecem nenhuma funcionalidade adicional de jogabilidade. Porém, podem ser usados como decoração prática se você preferir a aparência deles.
 
-Covered cables can be dyed in the same way as <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />. Four <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" /> can be crafted into <ItemLink id="appliedenergistics2:item.ItemMultiPart:536" />.
+Cabos cobertos podem ser tingidos da mesma forma que <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />. Quatro <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" /> podem ser transformados em <ItemLink id="appliedenergistics2:item.ItemMultiPart:536" />.
 
 <Recipe id="appliedenergistics2:item.ItemMultiPart:36" />
 
@@ -61,13 +61,13 @@ Covered cables can be dyed in the same way as <ItemLink id="appliedenergistics2:
 
 ---
 
-## Dense Cable
+## Cabo Denso
 
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:536" scale="4" />
 
-High-capacity cables can transmit 32 channels instead of the 8 channels of regular cables. However, dense cables do not support buses. You must first step down from a dense cable to a smaller cable, such as <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" /> or <ItemLink id="appliedenergistics2:item.ItemMultiPart:56" />, before placing buses or panels on it.
+Cabos de alta capacidade podem transmitir 32 canais em vez dos 8 canais dos cabos comuns. No entanto, cabos densos não suportam barramentos. Você deve primeiro reduzir de um cabo denso para um cabo menor, como <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" /> ou <ItemLink id="appliedenergistics2:item.ItemMultiPart:56" />, antes de colocar barramentos ou painéis nele.
 
-Dense cables slightly modify the "shortest path" behavior of channels: channels will first take the shortest path to a dense cable, and then take the shortest path through that dense cable to the controller.
+Cabos densos modificam ligeiramente o comportamento de "caminho mais curto" dos canais: os canais primeiro seguirão o caminho mais curto até um cabo denso e, em seguida, seguirão o caminho mais curto por esse cabo denso até o controlador.
 
 <Recipe id="appliedenergistics2:item.ItemMultiPart:536" />
 
@@ -75,7 +75,7 @@ Dense cables slightly modify the "shortest path" behavior of channels: channels 
 
 ---
 
-## Smart Cable
+## Cabo Inteligente
 
 <Row>
 
@@ -86,16 +86,4 @@ Dense cables slightly modify the "shortest path" behavior of channels: channels 
 
 </Row>
 
-Although they look similar to <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" />, smart cables can display channel usage and provide diagnostic functionality. Channels are displayed as colored lines on the black stripes of the cable, making it easier to understand channel usage in the network. On regular smart cables, the first four channels are displayed as lines matching the cable color, while the last four are white. On dense cables, each line represents 4 channels.
-
-On a network with an <ItemLink id="appliedenergistics2:tile.BlockController" />, the lines on the cable exactly match the actual paths of the channels.
-
-Smart cables on ad-hoc networks instead display the total number of channels used by the entire network, rather than the number of channels passing through the cable itself.
-
-Smart cables can be dyed in the same way as <ItemLink id="appliedenergistics2:item.ItemMultiPart:16" />.
-
-<Recipe id="appliedenergistics2:item.ItemMultiPart:56" />
-
-<Recipe id="appliedenergistics2:item.ItemMultiPart:76" />
-
-<RecipeFor id="appliedenergistics2:item.ItemMultiPart:71" />
+Embora pareçam semelhantes ao <ItemLink id="appliedenergistics2:item.ItemMultiPart:36" />, os cab

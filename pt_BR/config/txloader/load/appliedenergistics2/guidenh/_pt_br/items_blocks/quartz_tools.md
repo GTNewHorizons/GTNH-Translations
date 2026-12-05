@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Certus Quartz Pickaxe
+  title: Picareta de Quartzo Certus
   icon: appliedenergistics2:item.ToolCertusQuartzPickaxe
 categories:
 - tools
@@ -9,7 +9,7 @@ item_ids:
 - appliedenergistics2:item.ToolCertusQuartzPickaxe
 ---
 
-# Quartz Tools
+# Ferramentas de Quartzo
 
 <Row>
   <ItemImage id="appliedenergistics2:item.ToolCertusQuartzAxe" scale="4" />
@@ -26,9 +26,9 @@ item_ids:
   <ItemImage id="appliedenergistics2:item.ToolNetherQuartzSword" scale="4" />
 </Row>
 
-Quartz tools are functionally identical to iron tools, with the same attack damage, durability, and mining speed. They have Nether Quartz and [Certus Quartz](fluix_crystal.md) variants.
+As ferramentas de quartzo são funcionalmente idênticas às ferramentas de ferro, com o mesmo dano de ataque, durabilidade e velocidade de mineração. Elas possuem variantes de Quartzo do Nether e [Quartzo Certus](fluix_crystal.md).
 
-## Recipes
+## Receitas
 
 <Column>
 <Row>

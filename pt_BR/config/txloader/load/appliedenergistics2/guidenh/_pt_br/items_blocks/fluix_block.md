@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Fluix Block
+  title: Bloco de Fluix
   icon: appliedenergistics2:tile.BlockFluix
 categories:
 - misc ingredients blocks
@@ -9,13 +9,12 @@ item_ids:
 - appliedenergistics2:tile.BlockFluix
 ---
 
-# The Fluix Block
+# O Bloco de Fluix
 
 <BlockImage id="appliedenergistics2:tile.BlockFluix" scale="8" />
 
-The storage block for <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:7" />. It is also used in the recipes for several machines.
+O bloco de armazenamento para <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:7" />. Ele também é usado nas receitas de várias máquinas.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockFluix" />
-

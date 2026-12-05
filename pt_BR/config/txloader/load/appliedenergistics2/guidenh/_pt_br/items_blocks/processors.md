@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Processors
+  title: Processadores
   icon: appliedenergistics2:item.ItemMultiMaterial:23
 categories:
 - misc ingredients blocks
@@ -12,7 +12,7 @@ item_ids:
 
 ---
 
-# Processors
+# Processadores
 
 <Row>
   <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:22" scale="4" />
@@ -20,16 +20,16 @@ item_ids:
   <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:24" scale="4" />
 </Row>
 
-Processors are primary ingredients for AE2 [devices](../ae2_mechanics/devices.md) and machines. There are three types, made with gold, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:10" />, and diamond. They are produced in an <ItemLink id="appliedenergistics2:tile.BlockInscriber" /> using [presses](presses.md) in several steps.
+Os processadores são ingredientes principais para [dispositivos](../ae2_mechanics/devices.md) e máquinas do AE2. Existem três tipos, feitos com ouro, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:10" /> e diamante. Eles são produzidos em um <ItemLink id="appliedenergistics2:tile.BlockInscriber" /> usando [matrizes](presses.md) em várias etapas.
 
-## Production Steps
+## Etapas de Produção
 
 <Column gap="5">
-1. Gather silicon, redstone, gold, <ItemLink id="gregtech:gt.metaitem.01:8516" />, and diamond.
+1. Reúna silício, redstone, ouro, <ItemLink id="gregtech:gt.metaitem.01:8516" /> e diamante.
 
 <RecipeFor id="gregtech:gt.metaitem.01:17856" />
 
-2. Press the intermediate printed circuits.
+2. Prense os circuitos impressos intermediários.
 
 <Row>
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:20" />
@@ -40,7 +40,7 @@ Processors are primary ingredients for AE2 [devices](../ae2_mechanics/devices.md
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:18" />
 </Row>
 
-3. Assemble the final processors.
+3. Monte os processadores finais.
 
 <Row>
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:22" />
@@ -48,4 +48,3 @@ Processors are primary ingredients for AE2 [devices](../ae2_mechanics/devices.md
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:24" />
 </Row>
 </Column>
-

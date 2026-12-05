@@ -1,48 +1,48 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Network Interactions
+  title: Interações de Rede
   icon: appliedenergistics2:item.ItemMultiPart:16
 ---
 
-# Network Interactions
+# Interações de Rede
 
-# Independent ME Networks
-In vanilla AE2, an ME Network is a group of devices connected by [cables](./channels.md) and other channel-carrying parts. In theory, even a single cable can be a network.
+# Redes ME Independentes
+No AE2 padrão, uma Rede ME é um grupo de dispositivos conectados por [cabos](./channels.md) e outras peças que transportam canais. Na teoria, até mesmo um único cabo pode ser uma rede.
 
-The defining trait of one ME Network is that all of its cables and devices draw [channels](./channels.md) from the same set of controllers.
+A característica que define uma Rede ME é que todos os seus cabos e dispositivos obtêm [canais](./channels.md) do mesmo conjunto de controladores.
 
-From this, you can infer that networks which are not connected to each other through cables or channel-carrying devices do not transmit channels to each other, and can therefore be treated as independent ME Networks.
+A partir disso, você pode deduzir que redes que não estão conectadas umas às outras por meio de cabos ou dispositivos que transportam canais não transmitem canais entre si e, portanto, podem ser tratadas como Redes ME independentes.
 
-* Naturally, two networks that are physically far apart and not connected via [Wireless Connectors](../items_blocks/wireless_connectors.md) or a [Quantum Ring](./quantum_bridge.md) are independent.
-* Two ME Networks connected only by <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" showIcon="left"/> or <ItemLink id="appliedenergistics2:item.ItemMultiPart:120" showIcon="left"/> are also treated as independent networks. Quartz Fiber transmits power but not channels, while Cable Anchors transmit neither power nor channels and are only used to separate adjacent cables. Cables of different colors also do not connect to each other; see [Channels](./channels.md) for details.
+- Naturalmente, duas redes fisicamente distantes e não conectadas via [Conectores Sem Fio](../items_blocks/wireless_connectors.md) ou um [Anel Quântico](./quantum_bridge.md) são independentes.
+- Duas Redes ME conectadas apenas por <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" showIcon="left"/> ou <ItemLink id="appliedenergistics2:item.ItemMultiPart:120" showIcon="left"/> também são tratadas como redes independentes. A Fibra de Quartzo transmite energia, mas não canais, enquanto as Âncoras de Cabo não transmitem nem energia nem canais e são usadas apenas para separar cabos adjacentes. Cabos de cores diferentes também não se conectam entre si; veja [Canais](./channels.md) para mais detalhes.
 
-# Interaction Between Networks
-Networks are not only independent. They can also interact with each other, and these interactions can be very flexible. They are the basis of most AE2 automation systems. Broadly speaking, as long as two independent ME Networks affect each other, that can be considered network interaction. Using an ME P2P tunnel to transmit channels in [P2P](./p2p_tunnels.md) is one example.
+# Interação Entre Redes
+As redes não são apenas independentes. Elas também podem interagir umas com as outras, e essas interações podem ser bem flexíveis. Elas são a base da maioria dos sistemas de automação do AE2. De modo geral, contanto que duas Redes ME independentes afetem uma à outra, isso pode ser considerado uma interação de rede. Usar um túnel P2P ME para transmitir canais em [P2P](./p2p_tunnels.md) é um exemplo.
 
-> See also: [Subnetworks](./subnetworks.md)
+> Veja também: [Sub-redes](./subnetworks.md)
 
-Interaction between ME Networks mainly depends on [Interfaces](../items_blocks/interface.md) and [Storage Buses](../items_blocks/storage_bus.md), whose behavior gives different networks different roles.
+A interação entre Redes ME depende principalmente de [Interfaces](../items_blocks/interface.md) e [Barramentos de Armazenamento](../items_blocks/storage_bus.md), cujo comportamento dá às diferentes redes papéis distintos.
 
-## Typical Read Interaction
+## Interação de Leitura Típica
 
-Two ME Networks usually have a structure like this:
+Duas Redes ME geralmente têm uma estrutura como esta:
 
 <GameScene zoom="4" width="400" rotateY={0} rotateX={0}>
   <ImportStructure src="../assets/structures/network_interaction_basic_interacton.snbt" />
 </GameScene>
 
-Because of how Interfaces and Storage Buses work, the blue network is usually the side being accessed, while the white network is usually the side doing the accessing. In this setup, the blue network is treated by the white network as a large "container", and the white network can [read from or write to](./import_export_storage.md) it.
+Por causa de como Interfaces e Barramentos de Armazenamento funcionam, a rede azul geralmente é o lado que está sendo acessado, enquanto a rede branca geralmente é o lado que está acessando. Nessa configuração, a rede azul é tratada pela rede branca como um grande "contêiner", e a rede branca pode [ler ou escrever](./import_export_storage.md) nela.
 
-## Nested Interaction
-The structure above can be nested into multiple layers. However, this arrangement has a narrow range of practical use cases, and careless use can consume a very large amount of hardware resources.
+## Interação Aninhada
+A estrutura acima pode ser aninhada em várias camadas. Porém, esse arranjo tem um conjunto restrito de casos de uso práticos, e o uso descuidado pode consumir uma quantidade muito grande de recursos de hardware.
 
 <GameScene zoom="3" width="400" rotateY={0} rotateX={0}>
   <ImportStructure src="../assets/structures/network_interaction_nesting_interacton.snbt" />
 </GameScene>
 
-## Mutual Reading
-If two networks can read each other's contents through Storage Buses, then those two ME Networks are mutually reading from one another. In some cases this is a technical workaround for a special need, but in most cases it only causes storage confusion and can severely hurt game performance.
+## Leitura Mútua
+Se duas redes puderem ler o conteúdo uma da outra por meio de Barramentos de Armazenamento, então essas duas Redes ME estão lendo mutuamente uma à outra. Em alguns casos, isso é uma solução alternativa técnica para uma necessidade especial, mas na maioria das vezes apenas causa confusão no armazenamento e pode prejudicar gravemente o desempenho do jogo.
 
 <GameScene zoom="3" width="400" rotateY={0} rotateX={0}>
   <ImportStructure src="../assets/structures/network_interaction_network_read.snbt" />

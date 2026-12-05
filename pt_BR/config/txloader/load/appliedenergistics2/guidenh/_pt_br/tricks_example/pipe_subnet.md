@@ -1,130 +1,130 @@
 ---
 navigation:
   parent: /tricks_example_index.md
-  title: Item/Fluid "Pipe" Subnet
+  title: Sub-rede de "Tubulação" de Itens/Fluidos
   icon: appliedenergistics2:item.ItemMultiPart:220
 ---
 
-# Item/Fluid "Pipe" Subnet
+# Sub-rede de "Tubulação" de Itens/Fluidos
 
-A simple method of emulating an item and/or fluid pipe with AE2 [devices](../ae2_mechanics/devices.md), useful for, well, anything you'd use an item or fluid pipe for.
-This includes returning the result of a craft to a <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
+Um método simples de emular um cano de itens e/ou fluidos com [dispositivos](../ae2_mechanics/devices.md) do AE2, útil para qualquer coisa em que você usaria um cano de itens ou fluidos.
+Isso inclui devolver o resultado de uma criação para uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
 
-There are generally two different methods of achieving this:
+Existem geralmente dois métodos diferentes para alcançar isso:
 
-## Import Bus -> Storage Bus
+## Barramento de Importação -> Barramento de Armazenamento
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/import_storage_pipe.snbt" />
   <BoxAnnotation min="3.7 0 0" max="4 1 1" color="#dddddd" thickness="1">
-    (1) Import Bus: Can be filtered.
+    (1) Barramento de Importação: Pode ser filtrado.
   </BoxAnnotation>
   <BoxAnnotation min="1 0 0" max="1.3 1 1" color="#dddddd" thickness="1">
-    (2) Storage Bus: Can be filtered. This (and other storage busses you want to be a destination)
-    must be the only storage on the network.
+    (2) Barramento de Armazenamento: Pode ser filtrado. Este (e outros barramentos de armazenamento que você queira como destino)
+    deve ser o único armazenamento na rede.
   </BoxAnnotation>
   <DiamondAnnotation pos="4.5 0.5 0.5" color="#00ff00">
-    Source
+    Origem
   </DiamondAnnotation>
   <DiamondAnnotation pos="0.5 0.5 0.5" color="#00ff00">
-    Destination
+    Destino
   </DiamondAnnotation>
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-The <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (1) on the source inventory imports the items or fluid, and attempts to store them in [network storage](../ae2_mechanics/import_export_storage.md).
-Since the only storage on the network is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (2) (which is why this is a subnet and not on your main network), the items or fluid
-are placed in the destination inventory, thus being transferred. Energy is provided through a <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" />.
-Both the import bus and storage bus can be filtered, but the setup will transfer everything it can access if no filters are applied.
-This setup also works with multiple import busses and multiple storage busses.
+O <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (1) no inventário de origem importa os itens ou fluidos e tenta armazená-los no [armazenamento da rede](../ae2_mechanics/import_export_storage.md).
+Como o único armazenamento na rede é o <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (2) (por isso esta é uma sub-rede e não está na sua rede principal), os itens ou fluidos
+são colocados no inventário de destino, sendo assim transferidos. A energia é fornecida por meio de uma <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" />.
+Tanto o barramento de importação quanto o barramento de armazenamento podem ser filtrados, mas a configuração transferirá tudo o que puder acessar se nenhum filtro for aplicado.
+Esta configuração também funciona com múltiplos barramentos de importação e múltiplos barramentos de armazenamento.
 
-## Storage Bus -> Export Bus
+## Barramento de Armazenamento -> Barramento de Exportação
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/storage_export_pipe.snbt" />
   <BoxAnnotation min="3.7 0 0" max="4 1 1" color="#dddddd" thickness="1">
-    (1) Storage Bus: Can be filtered. This (and other storage busses you want to be a source)
-    must be the only storage on the network.
+    (1) Barramento de Armazenamento: Pode ser filtrado. Este (e outros barramentos de armazenamento que você queira como origem)
+    deve ser o único armazenamento na rede.
   </BoxAnnotation>
   <BoxAnnotation min="1 0 0" max="1.3 1 1" color="#dddddd" thickness="1">
-    (2) Export Bus: Must be filtered.
+    (2) Barramento de Exportação: Deve ser filtrado.
   </BoxAnnotation>
   <DiamondAnnotation pos="4.5 0.5 0.5" color="#00ff00">
-    Source
+    Origem
   </DiamondAnnotation>
   <DiamondAnnotation pos="0.5 0.5 0.5" color="#00ff00">
-    Destination
+    Destino
   </DiamondAnnotation>
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-The <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> on the destination inventory attempts to pull items in its filter from [network storage](../ae2_mechanics/import_export_storage.md).
-Since the only storage on the network is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (which is why this is a subnet and not on your main network), the items or fluid
-are pulled from the source inventory, thus being transferred. Energy is provided through a <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" />.
-Because export busses must be filtered to function, this setup only operates if you filter the export bus.
-This setup also works with multiple storage busses and multiple export busses.
+O <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> no inventário de destino tenta puxar os itens do seu filtro do [armazenamento da rede](../ae2_mechanics/import_export_storage.md).
+Como o único armazenamento na rede é o <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (por isso esta é uma sub-rede e não está na sua rede principal), os itens ou fluidos
+são puxados do inventário de origem, sendo assim transferidos. A energia é fornecida por meio de uma <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" />.
+Como os barramentos de exportação precisam ser filtrados para funcionar, esta configuração só opera se você filtrar o barramento de exportação.
+Esta configuração também funciona com múltiplos barramentos de armazenamento e múltiplos barramentos de exportação.
 
-## A Setup That Does Not Work (Import Bus -> Export Bus)
+## Uma Configuração Que Não Funciona (Barramento de Importação -> Barramento de Exportação)
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/import_export_pipe.snbt" />
   <BoxAnnotation min="3.7 0 0" max="4 1 1" color="#dd3333" thickness="1">
-    Import Bus: Since the network has no storage, there is nowhere for it to import to.
+    Barramento de Importação: Como a rede não possui armazenamento, não há para onde importar.
   </BoxAnnotation>
   <BoxAnnotation min="1 0 0" max="1.3 1 1" color="#dd3333" thickness="1">
-    (2) Export Bus: Since the network has no storage, there is nothing for it to export.
+    (2) Barramento de Exportação: Como a rede não possui armazenamento, não há nada para exportar.
   </BoxAnnotation>
   <DiamondAnnotation pos="4.5 0.5 0.5" color="#ff0000">
-    Source
+    Origem
   </DiamondAnnotation>
   <DiamondAnnotation pos="0.5 0.5 0.5" color="#ff0000">
-    Destination
+    Destino
   </DiamondAnnotation>
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-A setup with just an import and export bus will not work. The import bus will attempt to pull from the source inventory
-and store the items or fluid in network storage. The export bus will attempt to pull from network storage and put the
-items or fluid in the destination inventory. However since this network **has no storage**, the import bus can't import
-and the export bus can't export, so nothing happens.
+Uma configuração com apenas um barramento de importação e um barramento de exportação não funcionará. O barramento de importação tentará puxar do inventário de origem
+e armazenar os itens ou fluidos no armazenamento da rede. O barramento de exportação tentará puxar do armazenamento da rede e colocar os
+itens ou fluidos no inventário de destino. Porém, como esta rede **não possui armazenamento**, o barramento de importação não consegue importar
+e o barramento de exportação não consegue exportar, então nada acontece.
 
-## Inputting And Outputting Through 1 Face
+## Entrada e Saída Pela Mesma Face
 
-Say you have some machine that can receive input and have its output pulled through 1 face. (Like a <ItemLink id="appliedenergistics2:tile.BlockCharger" />)
-You can both push in the ingredients and pull out the result, by combining the 2 pipe subnet methods:
+Digamos que você tenha alguma máquina que possa receber entrada e ter sua saída puxada pela mesma face (como um <ItemLink id="appliedenergistics2:tile.BlockCharger" />).
+Você pode tanto empurrar os ingredientes quanto puxar o resultado combinando os 2 métodos de sub-rede de tubulação:
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/import_storage_export_pipe.snbt" />
   <BoxAnnotation min="4 1 1" max="5 1.3 2" color="#dddddd" thickness="1">
-    (1) Import Bus: Can be filtered.
+    (1) Barramento de Importação: Pode ser filtrado.
   </BoxAnnotation>
   <BoxAnnotation min="2 1 1" max="3 1.3 2" color="#dddddd" thickness="1">
-    (2) Storage Bus: Can be filtered. This (and other storage busses you want to push and pull items)
-    must be the only storage on the network.
+    (2) Barramento de Armazenamento: Pode ser filtrado. Este (e outros barramentos de armazenamento que você queira usar para empurrar e puxar itens)
+    deve ser o único armazenamento na rede.
   </BoxAnnotation>
   <BoxAnnotation min="2 0 1" max="3 1 2" color="#dddddd" thickness="1">
-    (3) Thing You Want To Push To And Pull From: In this case a Charger.
+    (3) O Que Você Quer Empurrar e Puxar: Neste caso, um Carregador.
   </BoxAnnotation>
   <BoxAnnotation min="0 1 1" max="1 1.3 2" color="#dddddd" thickness="1">
-    (4) Export Bus: Must be filtered.
+    (4) Barramento de Exportação: Deve ser filtrado.
   </BoxAnnotation>
   <DiamondAnnotation pos="4.5 0.5 1.5" color="#00ff00">
-    Source
+    Origem
   </DiamondAnnotation>
   <DiamondAnnotation pos="0.5 0.5 1.5" color="#00ff00">
-    Destination
+    Destino
   </DiamondAnnotation>
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
 ## Interfaces
 
-It turns out there are [devices](../ae2_mechanics/devices.md) besides import busses and export busses that push items into
-and pull items out of [network storage](../ae2_mechanics/import_export_storage.md)!
-Of relevance here is the <ItemLink id="appliedenergistics2:tile.BlockInterface" />. If an item is inserted that the interface is not set to stock, the interface will
-push it to network storage, which we can exploit similarly to the import bus -> storage bus pipe. Setting an interface to
-stock some item will pull it from network storage, similar to the storage bus -> export bus pipe. Interfaces can be set to
-stock some things and not stock others, allowing you to remotely push and pull through storage busses, if you for some reason want to do that.
+Acontece que existem [dispositivos](../ae2_mechanics/devices.md) além dos barramentos de importação e exportação que empurram itens para dentro
+e puxam itens para fora do [armazenamento da rede](../ae2_mechanics/import_export_storage.md)!
+O relevante aqui é a <ItemLink id="appliedenergistics2:tile.BlockInterface" />. Se um item for inserido e a interface não estiver configurada para estocá-lo, a interface o
+empurrará para o armazenamento da rede, o que podemos explorar de forma semelhante à tubulação de barramento de importação -> barramento de armazenamento. Configurar uma interface para
+estocar algum item fará com que ela o puxe do armazenamento da rede, de forma semelhante à tubulação de barramento de armazenamento -> barramento de exportação. Interfaces podem ser configuradas para
+estocar algumas coisas e não estocar outras, permitindo empurrar e puxar remotamente através de barramentos de armazenamento, se por algum motivo você quiser fazer isso.
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/interface_pipes.snbt" />
@@ -132,10 +132,10 @@ stock some things and not stock others, allowing you to remotely push and pull t
     Interface
   </BoxAnnotation>
   <BoxAnnotation min="1 0 0" max="1.3 1 1" color="#dddddd" thickness="1">
-    Storage Bus
+    Barramento de Armazenamento
   </BoxAnnotation>
   <BoxAnnotation min="3.7 0 2" max="4 1 3" color="#dddddd" thickness="1">
-    Storage Bus
+    Barramento de Armazenamento
   </BoxAnnotation>
   <BoxAnnotation min="0 1 2" max="1 1.3 3" color="#dddddd" thickness="1">
     Interface
@@ -143,30 +143,30 @@ stock some things and not stock others, allowing you to remotely push and pull t
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## One-To-Many and Many-To One (and many-to-many)
+## Um-Para-Muitos e Muitos-Para-Um (e muitos-para-muitos)
 
-Of course, you don't have to use just one <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> or <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> or <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />
+É claro que você não precisa usar apenas um <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />, <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> ou <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />.
 
 <GameScene zoom="3" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/many_to_many_pipe.snbt" />
   <IsometricCamera yaw="185" pitch="30" />
 </GameScene>
 
-## Providing To Multiple Places
+## Fornecendo Para Múltiplos Locais
 
-From all this, we can derive a method to send ingredients from one <ItemLink id="appliedenergistics2:tile.BlockInterface" /> to many different
-locations, like an array of machines, or several different faces of one machine.
+A partir de tudo isso, podemos derivar um método para enviar ingredientes de uma <ItemLink id="appliedenergistics2:tile.BlockInterface" /> para vários
+locais diferentes, como um conjunto de máquinas ou várias faces diferentes de uma mesma máquina.
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/fluid_interface_storage.snbt" />
   <BoxAnnotation min="2.7 0 1" max="3 1 2" color="#dddddd" thickness="1">
-    Interface (must be flat, not fullblock)
+    Interface (deve ser plana, não bloco completo)
   </BoxAnnotation>
   <BoxAnnotation min="1 0 0" max="1.3 1 4" color="#dddddd" thickness="1">
-    Storage Busses
+    Barramentos de Armazenamento
   </BoxAnnotation>
   <BoxAnnotation min="0 0 0" max="1 1 4" color="#dddddd" thickness="1">
-    Places you want to pattern-provide to (multiple machines, or multiple faces of 1 machine)
+    Locais para onde você quer fornecer padrões (múltiplas máquinas ou múltiplas faces de 1 máquina)
   </BoxAnnotation>
   <IsometricCamera yaw="185" pitch="30" />
 </GameScene>

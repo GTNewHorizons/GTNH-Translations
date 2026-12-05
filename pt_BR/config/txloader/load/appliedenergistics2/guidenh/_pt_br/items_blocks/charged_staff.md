@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Charged Staff
+  title: Cajado Carregado
   icon: appliedenergistics2:item.ToolChargedStaff
 categories:
 - tools
@@ -9,14 +9,14 @@ item_ids:
 - appliedenergistics2:item.ToolChargedStaff
 ---
 
-# Charged Staff
+# Cajado Carregado
 
 <ItemImage id="appliedenergistics2:item.ToolChargedStaff" scale="4" />
 
-The Charged Staff is a stick with a <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:1" /> attached to its tip. It deals 6 points of damage and consumes 300 AE per attack.
+O Cajado Carregado é um graveto com um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:1" /> preso na ponta. Ele causa 6 pontos de dano e consome 300 AE por ataque.
 
-It can be charged in a <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
+Ele pode ser carregado em um <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ToolChargedStaff" />

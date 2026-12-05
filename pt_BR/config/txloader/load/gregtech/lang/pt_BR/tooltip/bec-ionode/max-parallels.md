@@ -1,1 +1,1 @@
-Equivalent to the Power Panel option.
+Equivalente à opção Painel de Energia.

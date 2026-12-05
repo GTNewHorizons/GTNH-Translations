@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Fluid Import Bus
+  title: Barramento de Importação de Fluidos ME
   icon: ae2fc:part_fluid_import
 categories:
 - devices
@@ -9,38 +9,38 @@ item_ids:
 - ae2fc:part_fluid_import
 ---
 
-# ME Fluid Import Bus
+# Barramento de Importação de Fluidos ME
 
 <ItemImage id="ae2fc:part_fluid_import" scale="4" />
 
-*"Mysterious power from AE2FC"*
+*"Poder misterioso do AE2FC"*
 
-The import bus extracts items and fluids from an adjacent container (and additional material types when supported by an
-addon) and stores them in [network storage](../ae2_mechanics/import_export_storage.md).
+O barramento de importação extrai itens e fluidos de um contêiner adjacente (e tipos de materiais adicionais quando suportados por um
+addon) e os armazena no [armazenamento da rede](../ae2_mechanics/import_export_storage.md).
 
-To reduce latency, the bus enters a low-frequency sleep mode when it has not imported anything recently. Importing an item
-wakes it and returns it to full speed, performing four operations per second.
+Para reduzir a latência, o barramento entra em um modo de suspensão de baixa frequência quando não importa nada recentemente. Importar um item
+o desperta e o retorna à velocidade máxima, realizando quatro operações por segundo.
 
-It is a [cable subpart](../ae2_mechanics/cables_subparts.md).
+Ele é uma [subparte de cabo](../ae2_mechanics/cables_subparts.md).
 
-## Filter Settings
+## Configurações de Filtro
 
-By default, all accessible items are imported. Adding an item to a filter slot enables whitelist mode and permits only that
-item. Items can be dragged from NEI into a filter slot even when you do not own them. Right-click a fluid container, such as
-a bucket or tank, to set a fluid filter instead of filtering the container item.
+Por padrão, todos os itens acessíveis são importados. Adicionar um item a um espaço de filtro ativa o modo de lista branca e permite apenas aquele
+item. Itens podem ser arrastados do NEI para um espaço de filtro mesmo quando você não os possui. Clique com o botão direito com um contêiner de fluido, como
+um balde ou tanque, para definir um filtro de fluido em vez de filtrar o item do contêiner.
 
-## Upgrade Support
+## Suporte a Melhorias
 
-The bus supports these [upgrade cards](upgrade_cards.md):
+O barramento suporta estes [cartões de melhoria](upgrade_cards.md):
 
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:27" /> increases the number of filter slots.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> increases the amount transferred per operation.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:31" /> changes the filter to a blacklist.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:26" /> adds redstone control (high, low, or pulse activation).
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:27" /> aumenta o número de espaços de filtro.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> aumenta a quantidade transferida por operação.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:31" /> altera o filtro para uma lista negra.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:26" /> adiciona controle por redstone (ativação por sinal alto, baixo ou pulso).
 
-## Transfer Rate
+## Taxa de Transferência
 
-| Speed cards | Amount per operation |
+| Cartões de velocidade | Quantidade por operação |
 | :--- | :--- |
 | 0 | 1 |
 | 1 | 8 |
@@ -48,7 +48,6 @@ The bus supports these [upgrade cards](upgrade_cards.md):
 | 3 | 64 |
 | 4 | 96 |
 
-## Recipe
+## Receita
 
 <RecipeFor id="ae2fc:part_fluid_import" />
-

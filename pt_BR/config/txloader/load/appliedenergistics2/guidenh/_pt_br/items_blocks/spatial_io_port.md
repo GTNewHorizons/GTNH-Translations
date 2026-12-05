@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Spatial IO Port
+  title: Porta de E/S Espacial
   icon: appliedenergistics2:tile.BlockSpatialIOPort
 categories:
 - devices 
@@ -9,14 +9,14 @@ item_ids:
 - appliedenergistics2:tile.BlockSpatialIOPort
 ---
 
-# Spatial I/O Port
+# Porta de E/S Espacial
 
 <BlockImage id="appliedenergistics2:tile.BlockSpatialIOPort" scale="4" />
 
-The Spatial I/O Port is used by [Spatial I/O](../ae2_mechanics/spatial_io.md). It holds [spatial cells](spatial_cells.md) and controls spatial transfer operations.
+A Porta de E/S Espacial é usada pelo [E/S Espacial](../ae2_mechanics/spatial_io.md). Ela comporta [células espaciais](spatial_cells.md) e controla as operações de transferência espacial.
 
-Its cell slot can be filled or emptied by item transport devices such as hoppers and AE2 buses, making automation possible.
+Seu espaço de célula pode ser preenchido ou esvaziado por dispositivos de transporte de itens, como funis e barramentos do AE2, tornando a automação possível.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockSpatialIOPort" />

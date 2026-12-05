@@ -1,55 +1,54 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Level Emitter Autostocking
+  title: Reabastecimento Automático por Emissor de Nível
   icon: appliedenergistics2:item.ItemMultiPart:280
 ---
 
-# Level Emitter Autostocking
+# Reabastecimento Automático por Emissor de Nível
 
-One might ask "How do I keep a certain amount of an item in stock, crafting more as needed?"
+Alguém pode perguntar: "Como faço para manter uma certa quantidade de um item em estoque, criando mais conforme necessário?"
 
-One solution is use of an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" />, <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />, and <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> to automatically request new items
-from your network's [autocrafting](../ae2_mechanics/autocrafting.md). This setup is for maintaining a large quantity of one item.
+Uma solução é usar um <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" />, um <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> e um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> para solicitar automaticamente novos itens da [autocriação](../ae2_mechanics/autocrafting.md) da sua rede. Esta configuração serve para manter uma grande quantidade de um item.
 
-You can of course make your network craft continuously, by omitting the level emitter and redstone card.
+É claro que você também pode fazer sua rede criar continuamente, omitindo o emissor de nível e o cartão de redstone.
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/level_emitter_autostocking.snbt" />
 
   <BoxAnnotation color="#dddddd" min="1 1 0" max="2 1.3 1">
-  (1) Export Bus: Filtered to the desired item. Has a Redstone Card and Crafting Card. Redstone mode set to
-  "Active with signal", Crafting behavior set to "Do not use stocked items".
+  (1) Barramento de Exportação: Filtrado para o item desejado. Possui um Cartão de Redstone e um Cartão de Criação. Modo de redstone definido como
+  "Ativo com sinal", comportamento de criação definido como "Não usar itens estocados".
   <Row><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:26" scale="2" /> <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:53" scale="2" /></Row>
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="0.7 1 0" max="1 2 1">
-  (2) Level Emitter: Configured with the desired item and quantity, set to "Emit when levels are below limit".
+  (2) Emissor de Nível: Configurado com o item e a quantidade desejados, definido como "Emitir quando os níveis estiverem abaixo do limite".
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1 0 0" max="2 1 1">
-  (3) Interface: In its default configuration.
+  (3) Interface: Em sua configuração padrão.
   </BoxAnnotation>
 
   <DiamondAnnotation pos="4 0.5 0.5" color="#00ff00">
-  To Main Network
+  Para a Rede Principal
   </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Configurations
+## Configurações
 
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> (1) is filtered to the desired item. It has a redstone card and a crafting card.
-  The "Redstone Mode" is set to "Active with signal", The "Crafting Behavior" is set to "Do not use stocked items".
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> (2) is configured with the desired item and quantity, and set to "Emit when levels are below limit".
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (3) is in its default configuration.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> (1) é filtrado para o item desejado. Ele possui um cartão de redstone e um cartão de criação.
+  O "Modo de Redstone" é definido como "Ativo com sinal" e o "Comportamento de Criação" é definido como "Não usar itens estocados".
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> (2) é configurado com o item e a quantidade desejados, e definido como "Emitir quando os níveis estiverem abaixo do limite".
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (3) está em sua configuração padrão.
 
-## How It Works
+## Como Funciona
 
-1. If the amount of the desired item in [network storage](../ae2_mechanics/import_export_storage.md) is below the quantity specified in the
-   <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />, it will emit a redstone signal.
-2. Upon receiving a redstone signal (and due to the <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> and being set to not use stocked items),
-   the <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> will request that the network's [autocrafting](../ae2_mechanics/autocrafting.md) craft
-   more of the desired item, then export it.
-3. Upon having an item pushed into it (and not being configured to have anything in its internal inventory), the <ItemLink id="appliedenergistics2:tile.BlockInterface" /> will push that item into network storage.
+1. Se a quantidade do item desejado no [armazenamento da rede](../ae2_mechanics/import_export_storage.md) estiver abaixo da quantidade especificada no
+   <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />, ele emitirá um sinal de redstone.
+2. Ao receber um sinal de redstone (e devido ao <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> e à configuração de não usar itens estocados),
+   o <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> solicitará que a [autocriação](../ae2_mechanics/autocrafting.md) da rede crie
+   mais do item desejado e então o exportará.
+3. Ao ter um item empurrado para dentro dela (e não estando configurada para ter nada em seu inventário interno), a <ItemLink id="appliedenergistics2:tile.BlockInterface" /> empurrará esse item para o armazenamento da rede.

@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Matter Cannon
+  title: Canhão de Matéria
   icon: appliedenergistics2:item.ToolMassCannon
 categories:
 - tools
@@ -9,27 +9,26 @@ item_ids:
 - appliedenergistics2:item.ToolMassCannon
 ---
 
-# Matter Cannon
+# Canhão de Matéria
 
 <ItemImage id="appliedenergistics2:item.ToolMassCannon" scale="4" />
 
-The matter cannon is a portable railgun that fires small items as projectiles, including <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:6" /> and metal nuggets. Damage depends on the ammunition: heavier items such as gold nuggets deal more damage than matter balls. Each shot consumes 1600 AE.
+O canhão de matéria é um canhão eletromagnético portátil que dispara pequenos itens como projéteis, incluindo <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:6" /> e pepitas de metal. O dano depende da munição: itens mais pesados, como pepitas de ouro, causam mais dano do que bolas de matéria. Cada disparo consome 1600 AE.
 
-When `matterCannonBlockDamage` is enabled, the cannon can break blocks according to their hardness and the ammunition's damage. Recharge it in a <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
+Quando `matterCannonBlockDamage` está ativado, o canhão pode quebrar blocos de acordo com sua dureza e o dano da munição. Recarregue-o em um <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
 
-Like a [storage cell](storage_cells.md), the cannon's ammunition magazine can be filled by placing it in the component slot of an <ItemLink id="appliedenergistics2:tile.BlockChest" />.
+Assim como uma [célula de armazenamento](storage_cells.md), o carregador de munição do canhão pode ser preenchido colocando-o no espaço de componente de um <ItemLink id="appliedenergistics2:tile.BlockChest" />.
 
-## Upgrades
+## Melhorias
 
-The cannon supports these [upgrades](upgrade_cards.md), installed with a <ItemLink id="appliedenergistics2:tile.BlockCellWorkbench" />:
+O canhão suporta estas [melhorias](upgrade_cards.md), instaladas com uma <ItemLink id="appliedenergistics2:tile.BlockCellWorkbench" />:
 
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> enables fuzzy matching and NBT-ignoring filters.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:31" /> switches the whitelist to a blacklist.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:30" /> increases energy use per shot and projectile power.
-* ~~<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:68" /> voids excess ammunition when full.~~
-* ~~<ItemLink id="ae2fc:energy_card" /> increases battery capacity.~~
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> ativa a correspondência aproximada e filtros que ignoram NBT.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:31" /> alterna a lista branca para lista negra.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:30" /> aumenta o consumo de energia por disparo e a potência do projétil.
+- ~~<ItemLink id="appliedenergistics2:item.ItemMultiMaterial:68" /> descarta o excesso de munição quando estiver cheio.~~
+- ~~<ItemLink id="ae2fc:energy_card" /> aumenta a capacidade da bateria.~~
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ToolMassCannon" />
-

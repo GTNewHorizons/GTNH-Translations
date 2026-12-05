@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Molecular Assembler
+  title: Montador Molecular
   icon: appliedenergistics2:tile.BlockMolecularAssembler
 categories:
 - machines
@@ -9,33 +9,32 @@ item_ids:
 - appliedenergistics2:tile.BlockMolecularAssembler
 ---
 
-# Molecular Assembler
+# Montador Molecular
 
 <ItemImage id="appliedenergistics2:tile.BlockMolecularAssembler" scale="8" />
 
-The molecular assembler takes item inputs and performs the operation defined by an adjacent <ItemLink id="appliedenergistics2:tile.BlockInterface" /> or by an inserted <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />, <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />, or <ItemLink id="appliedenergistics2:item.ItemTunnelPattern" />. It pushes results to adjacent inventories.
+O montador molecular recebe entradas de itens e executa a operação definida por uma <ItemLink id="appliedenergistics2:tile.BlockInterface" /> adjacente ou por um <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />, <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" /> ou <ItemLink id="appliedenergistics2:item.ItemTunnelPattern" /> inserido. Ele empurra os resultados para inventários adjacentes.
 
-The assembler below contains a pattern for “1 oak log = 4 oak planks”. Feed oak logs into the upper hopper and it will craft, then eject oak planks into the lower hopper.
+O montador abaixo contém um padrão para “1 tronco de carvalho = 4 tábuas de carvalho”. Alimente troncos de carvalho no funil superior e ele fabricará, ejetando em seguida as tábuas de carvalho no funil inferior.
 
 <GameScene zoom="6" showBackground={false}>
   <ImportStructure src="../assets/structures/standalone_assembler.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Main Use
+## Uso Principal
 
-The main use of a molecular assembler is next to an <ItemLink id="appliedenergistics2:tile.BlockInterface" />. An interface sends the relevant pattern and ingredients to adjacent assemblers. Because assemblers automatically eject results to adjacent inventories (the interface return slot), an assembler next to an interface is sufficient to automate crafting patterns.
+O uso principal de um montador molecular é ao lado de uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />. Uma interface envia o padrão relevante e os ingredientes para os montadores adjacentes. Como os montadores ejetam automaticamente os resultados para inventários adjacentes (o espaço de retorno da interface), um montador ao lado de uma interface é suficiente para automatizar padrões de fabricação.
 
 <GameScene zoom="4" showBackground={false}>
   <ImportStructure src="../assets/structures/assembler_tower.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Upgrades
+## Melhorias
 
-The molecular assembler supports <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:30" /> (the acceleration card).
+O montador molecular suporta <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:30" /> (o cartão de aceleração).
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockMolecularAssembler" />
-

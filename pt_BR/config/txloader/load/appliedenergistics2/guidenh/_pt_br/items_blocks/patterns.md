@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Pattern
+  title: Padrão
   icon: appliedenergistics2:item.ItemMultiMaterial:52
   position: 410
 categories:
@@ -10,35 +10,35 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:52
 ---
 
-# Patterns
+# Padrões
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:52" scale="4" />
 
-Patterns are made in an <ItemLink id="appliedenergistics2:item.ItemMultiPart:340" /> from blank patterns. They can be
-placed in <ItemLink id="appliedenergistics2:tile.BlockInterface" />s and <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" />s.
+Os padrões são feitos em um <ItemLink id="appliedenergistics2:item.ItemMultiPart:340" /> a partir de padrões em branco. Eles podem ser
+colocados em <ItemLink id="appliedenergistics2:tile.BlockInterface" />s e <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" />s.
 
-There are several types of pattern for different processing methods:
+Existem vários tipos de padrão para diferentes métodos de processamento:
 
-*   <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />s encode crafting-table recipes. They can be placed directly
-    in a <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> to craft the result when ingredients are inserted,
-    but their main use is in an <ItemLink id="appliedenergistics2:tile.BlockInterface" /> next to a molecular assembler.
-    ME Interfaces send the pattern and its ingredients to adjacent assemblers, which automatically eject their results.
+-   <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />s codificam receitas de bancada de trabalho. Eles podem ser colocados diretamente
+    em um <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> para fabricar o resultado quando os ingredientes são inseridos,
+    mas seu uso principal é em uma <ItemLink id="appliedenergistics2:tile.BlockInterface" /> ao lado de um montador molecular.
+    As Interfaces ME enviam o padrão e seus ingredientes para montadores adjacentes, que ejetam seus resultados automaticamente.
 
-*   <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s are processing patterns and provide the most
-    flexibility. They only state that, if an ME Interface sends the listed inputs to adjacent inventories, the ME network
-    will receive the listed outputs at some point. The machine or process between the inputs and outputs does not matter.
+-   <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s são padrões de processamento e oferecem a maior
+    flexibilidade. Eles apenas indicam que, se uma Interface ME enviar as entradas listadas para inventários adjacentes, a rede ME
+    receberá as saídas listadas em algum momento. A máquina ou o processo entre as entradas e as saídas não importa.
 
-The source also registers <ItemLink id="appliedenergistics2:item.ItemTunnelPattern" />, a processing-pattern variant used
-only by tunnel-pattern setups.
+A origem também registra <ItemLink id="appliedenergistics2:item.ItemTunnelPattern" />, uma variante de padrão de processamento usada
+apenas por configurações de padrões de túnel.
 
-Multiple interfaces with identical patterns work in parallel. A pattern can also represent a whole batch, such as
-8 cobblestone = 8 stone instead of 1 cobblestone = 1 stone, so the interface sends eight inputs per operation.
+Várias interfaces com padrões idênticos trabalham em paralelo. Um padrão também pode representar um lote inteiro, como
+8 pedregulhos = 8 pedras em vez de 1 pedregulho = 1 pedra, de modo que a interface envia oito entradas por operação.
 
-This fork also adds the <ItemLink id="appliedenergistics2:item.ItemMultiPart:473" />. Place a pair facing each other on
-separate ME networks, then use a Certus Quartz Wrench on a repeater to switch it between **Provider** and **Accessor**
-mode. The Provider mirrors the crafting patterns and craftable items from the network in front of it, allowing the other
-network to use them for autocrafting. Both repeaters must be connected to powered ME networks.
+Este fork também adiciona o <ItemLink id="appliedenergistics2:item.ItemMultiPart:473" />. Posicione um par de frente um para o outro em
+redes ME separadas e, em seguida, use uma Chave Inglesa de Quartzo Certus em um repetidor para alterná-lo entre os modos **Provedor** e **Acessador**.
+O Provedor espelha os padrões de fabricação e os itens fabricáveis da rede à sua frente, permitindo que a outra
+rede os utilize para autocriação. Ambos os repetidores devem estar conectados a redes ME energizadas.
 
-## Recipes
+## Receitas
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:52" />

@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Network Tool
+  title: Ferramenta de Rede
   icon: appliedenergistics2:item.ToolNetworkTool
 categories:
 - tools
@@ -10,21 +10,20 @@ item_ids:
 - appliedenergistics2:item.ToolAdvancedNetworkTool
 ---
 
-# Network Tool
+# Ferramenta de Rede
 
 <ItemImage id="appliedenergistics2:item.ToolNetworkTool" scale="4" />
 
-The Network Tool is a modified [wrench](wrench.md) that shows network diagnostics and stores [upgrade cards](upgrade_cards.md). It can still quickly disassemble devices and remove [subparts](../ae2_mechanics/cables_subparts.md) from cables, but it cannot rotate blocks.
+A Ferramenta de Rede é uma [chave inglesa](wrench.md) modificada que exibe diagnósticos da rede e armazena [cartões de melhoria](upgrade_cards.md). Ela ainda pode desmontar dispositivos rapidamente e remover [subpartes](../ae2_mechanics/cables_subparts.md) dos cabos, mas não pode rotacionar blocos.
 
-It has nine upgrade-card slots; cards are available in AE2 device UIs while the tool is anywhere in your inventory.
+Ela possui nove espaços para cartões de melhoria; os cartões ficam disponíveis nas interfaces dos dispositivos do AE2 enquanto a ferramenta estiver em qualquer lugar do seu inventário.
 
-Right-clicking any part of a network opens a diagnostic window, similar to right-clicking a <ItemLink id="appliedenergistics2:tile.BlockController" />. It shows channel usage, energy storage and flow, and a list of network devices. This is useful when working with [subnetworks](../ae2_mechanics/subnetworks.md).
+Clicar com o botão direito em qualquer parte de uma rede abre uma janela de diagnóstico, semelhante a clicar com o botão direito em um <ItemLink id="appliedenergistics2:tile.BlockController" />. Ela mostra o uso de canais, o armazenamento e fluxo de energia, e uma lista dos dispositivos da rede. Isso é útil ao trabalhar com [sub-redes](../ae2_mechanics/subnetworks.md).
 
-## Hiding Facades
+## Ocultando Fachadas
 
-[Facades](facades.md) are hidden while holding the network tool, allowing interaction with blocks behind them.
+As [fachadas](facades.md) ficam ocultas enquanto você segura a ferramenta de rede, permitindo interagir com os blocos atrás delas.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ToolNetworkTool" />
-

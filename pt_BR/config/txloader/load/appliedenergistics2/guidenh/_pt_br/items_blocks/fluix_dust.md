@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Fluix Dust
+  title: Poeira de Fluix
   icon: appliedenergistics2:item.ItemMultiMaterial:8
 categories:
 - misc ingredients blocks
@@ -10,13 +10,12 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:8
 ---
 
-# Fluix Dust
+# Poeira de Fluix
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:8" scale="4" />
 
-Fluix Crystal crushed by a <ItemLink id="gregtech:gt.metatool.01:12" />. It is used to make several AE2 machines and components.
+Cristal de Fluix triturado por uma <ItemLink id="gregtech:gt.metatool.01:12" />. É usado para fazer várias máquinas e componentes do AE2.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:8" />
-

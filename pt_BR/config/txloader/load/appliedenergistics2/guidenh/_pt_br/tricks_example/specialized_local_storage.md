@@ -1,71 +1,71 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Specialized Local Storage
+  title: Armazenamento Local Especializado
   icon: appliedenergistics2:tile.BlockDrive
 ---
 
-# Specialized Local Storage
+# Armazenamento Local Especializado
 
-Utilizing one of the [special behaviors of the Interface](../items_blocks/interface.md#special-interactions), a
-[subnetwork](../ae2_mechanics/subnetworks.md) can present the contents of its storage to the main network, without being able
-to see the main network's storage, and taking up only 1 [channel](../ae2_mechanics/channels.md).
+Utilizando um dos [comportamentos especiais da Interface](../items_blocks/interface.md#special-interactions), uma
+[sub-rede](../ae2_mechanics/subnetworks.md) pode exibir o conteúdo do seu armazenamento para a rede principal, sem conseguir
+ver o armazenamento da rede principal e ocupando apenas 1 [canal](../ae2_mechanics/channels.md).
 
-This is useful for local storage at some farm, so that the items will not overflow into your main storage.
+Isso é útil para armazenamento local em alguma fazenda, de modo que os itens não transbordem para o seu armazenamento principal.
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/local_storage.snbt" />
 
   <BoxAnnotation color="#dddddd" min="4 0 0" max="5 2 1">
-  (1) Some method of importing items (in this case an interface)
+  (1) Algum método de importação de itens (neste caso, uma interface)
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="3 0 0" max="4 1 1">
-  (2) Drive: Has some cells in it. The cells should be filtered to whatever the farm outputs.
-  The cells can have Equal Distribution Cards and Overflow Destruction Cards.
+  (2) Drive: Possui algumas células dentro. As células devem ser filtradas para o que a fazenda produzir.
+  As células podem ter Cartões de Distribuição Igualitária e Cartões de Destruição por Excesso.
   <Row><ItemImage id="appliedenergistics2:item.ItemBasicStorageCell.4k" scale="2" /> <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:69" scale="2" /> <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:68" scale="2" /></Row>
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="3 1 0" max="4 2 0.3">
-  (3) Crafting Terminal: This can see the contents of the Drive on the subnet, but not the contents of your main network's storage.
+  (3) Terminal de Criação: Consegue ver o conteúdo do Drive na sub-rede, mas não o conteúdo do armazenamento da rede principal.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2 0 0" max="2.3 1 1">
-  (4) Interface #2: In its default configuration.
+  (4) Interface #2: Em sua configuração padrão.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1.7 0 0" max="2 1 1">
-  (5) Storage Bus: Has priority set higher than the main storage, can be filtered to whatever the farm outputs.
+  (5) Barramento de Armazenamento: Tem prioridade definida como maior que a do armazenamento principal e pode ser filtrado para o que a fazenda produzir.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1 1 0" max="2 2 0.3">
-  Crafting Terminal: This can see both the contents of the main network's storage *and* the subnetwork.
+  Terminal de Criação: Consegue ver tanto o conteúdo do armazenamento da rede principal *quanto* o da sub-rede.
   </BoxAnnotation>
 
   <DiamondAnnotation pos="0 0.5 0.5" color="#00ff00">
-  To Main Network
+  Para a Rede Principal
   </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Configurations
+## Configurações
 
-* The first <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) simply accepts items from whatever farm you have and pushes them into the subnet.
-* The <ItemLink id="appliedenergistics2:tile.BlockDrive" /> (2) has some [cells](../items_blocks/storage_cells.md) in it. The cells should be
-  [partitioned](../items_blocks/cell_workbench.md) to whatever the farm outputs.
-The cells can have <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:69" />s and <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:68" />s.
-* The second <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (4) is in its default configuration.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> has its [priority](../ae2_mechanics/import_export_storage.md#storage-priority) set
-  higher than the main storage. It can be filtered to whatever the farm outputs.
+- A primeira <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) simplesmente aceita os itens da sua fazenda e os empurra para a sub-rede.
+- O <ItemLink id="appliedenergistics2:tile.BlockDrive" /> (2) contém algumas [células](../items_blocks/storage_cells.md). As células devem ser
+  [particionadas](../items_blocks/cell_workbench.md) para o que a fazenda produzir.
+As células podem ter <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:69" />s e <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:68" />s.
+- A segunda <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (4) está em sua configuração padrão.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> tem sua [prioridade](../ae2_mechanics/import_export_storage.md#storage-priority) definida como
+  maior que a do armazenamento principal. Ele pode ser filtrado para o que a fazenda produzir.
 
-## How It Works
+## Como Funciona
 
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> on the subnet shows the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> on the main network the contents of
-the <ItemLink id="appliedenergistics2:tile.BlockDrive" />. This means the storage bus can directly pull items from and push items to the cells in the drive.
-* The storage bus is set to high [priority](../ae2_mechanics/import_export_storage.md#storage-priority) so that items are preferentially
-  put back in the subnet instead of in your main storage.
-* Importantly, if the cells in the subnet fill up, the items will not overflow into the main network. If the farm is of a type
-that breaks if it backs up, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:68" />s can be used to delete the excess items instead. 
-* If the farm outputs multiple items, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:69" />s can stop one item from filling all the cells
-and not letting the other items be stored.
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> na sub-rede mostra ao <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> na rede principal o conteúdo
+do <ItemLink id="appliedenergistics2:tile.BlockDrive" />. Isso significa que o barramento de armazenamento pode puxar e empurrar itens diretamente das células no drive.
+- O barramento de armazenamento é definido com alta [prioridade](../ae2_mechanics/import_export_storage.md#storage-priority) para que os itens sejam colocados
+  preferencialmente de volta na sub-rede em vez de no seu armazenamento principal.
+- É importante notar que, se as células na sub-rede encherem, os itens não transbordarão para a rede principal. Se a fazenda for do tipo
+que quebra ao entupir, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:68" />s podem ser usados para deletar os itens excedentes. 
+- Se a fazenda produzir múltiplos itens, <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:69" />s podem impedir que um único item preencha todas as células
+e impeça o armazenamento dos outros itens.

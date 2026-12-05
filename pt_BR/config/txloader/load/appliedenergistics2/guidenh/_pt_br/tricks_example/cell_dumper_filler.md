@@ -1,66 +1,66 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Cell Dumper or Filler
+  title: Esvaziador ou Preenchedor de Células
   icon: appliedenergistics2:tile.BlockIOPort
 ---
 
-# Cell Dumper Or Filler
+# Esvaziador ou Preenchedor de Células
 
-One might ask "How do I quickly empty a cell into a chest or drawer array or backpack, or, inversely, fill a cell from the same?"
+Alguém pode perguntar: "Como faço para esvaziar rapidamente uma célula em um baú, conjunto de gavetas ou mochila, ou, inversamente, preencher uma célula a partir deles?"
 
-The answer is use of an <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> and some subnetting to restrict where it can put the items, or pull items from.
+A resposta é o uso de uma <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> e de alguma sub-rede para restringir onde ela pode colocar os itens ou de onde pode puxá-los.
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/cell_dumper_filler.snbt" />
 
   <BoxAnnotation color="#dddddd" min="1 1 0" max="2 2 1">
-  (1) IO Port: Can be set to either "Transfer data to Network" or "Transfer data to Storage Cell" using the arrow button
-  in the middle of the GUI. Has 3 Acceleration Cards.
+  (1) Porta de E/S: Pode ser definida como "Transferir dados para a Rede" ou "Transferir dados para a Célula de Armazenamento" usando o botão de seta
+  no meio da interface gráfica. Possui 3 Cartões de Aceleração.
   <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:30" scale="2" />
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="0 0.7 0" max="1 1 1">
-  (2) Storage Bus: In its default configuration.
+  (2) Barramento de Armazenamento: Em sua configuração padrão.
   </BoxAnnotation>
 
   <BoxAnnotation color="#33dd33" min="0 1 0" max="1 2 1">
-  Place whatever you want to fill or empty here.
+  Coloque o que você quiser preencher ou esvaziar aqui.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2 0.35 0.35" max="2.3 0.65 0.65">
-  Quartz Fiber: Only needed if the energy source is another network.
+  Fibra de Quartzo: Necessária apenas se a fonte de energia for outra rede.
   </BoxAnnotation>
 
   <DiamondAnnotation pos="3 0.5 0.5" color="#00ff00">
-  To some energy source, like another network, or an energy acceptor.
+  Para alguma fonte de energia, como outra rede ou um aceitador de energia.
   </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Configurations
+## Configurações
 
-* The <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> (1) can be set to either "Transfer data to Network" or "Transfer data to Storage Cell" using the arrow button
-  in the middle of the GUI. It has 3 acceleration cards for maximum speed.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (2) is in its default configuration.
+- A <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> (1) pode ser definida como "Transferir dados para a Rede" ou "Transferir dados para a Célula de Armazenamento" usando o botão de seta
+  no meio da interface gráfica. Ela possui 3 cartões de aceleração para velocidade máxima.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (2) está em sua configuração padrão.
 
-## How It Works
+## Como Funciona
 
-### In "Transfer To Network" Mode
+### No Modo "Transferir Para a Rede"
 
-1. The <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> attempts to dump the contents of the inserted [storage cell](../items_blocks/storage_cells.md).
-    into [network storage](../ae2_mechanics/import_export_storage.md).
-2. The only storage on the subnet is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />, which stores the items or fluids or etc. in whatever
-    you put in front of it.
-* The <ItemLink id="appliedenergistics2:tile.BlockEnergyCell" /> provides a large enough buffer of [energy](../ae2_mechanics/energy.md) that the network does
-    not run out from the power draw of transferring so many items per gametick.
+1. A <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> tenta despejar o conteúdo da [célula de armazenamento](../items_blocks/storage_cells.md) inserida
+    no [armazenamento da rede](../ae2_mechanics/import_export_storage.md).
+2. O único armazenamento na sub-rede é o <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />, que armazena os itens, fluidos, etc. no que
+    você colocar na frente dele.
+- A <ItemLink id="appliedenergistics2:tile.BlockEnergyCell" /> fornece um buffer de [energia](../ae2_mechanics/energy.md) grande o suficiente para que a rede não
+    fique sem energia devido ao consumo de transferir tantos itens por tick de jogo.
 
-### In "Transfer To Storage Cell" Mode
+### No Modo "Transferir Para a Célula de Armazenamento"
 
-1. The <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> attempts to dump the contents of the [network's storage](../ae2_mechanics/import_export_storage.md)
-   into the inserted [storage cell](../items_blocks/storage_cells.md).
-2. The only storage on the subnet is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />, which pulls the items or fluids or etc. out of whatever
-   you put in front of it.
-* The <ItemLink id="appliedenergistics2:tile.BlockEnergyCell" /> provides a large enough buffer of [energy](../ae2_mechanics/energy.md) that the network does
-  not run out from the power draw of transferring so many items per gametick.
+1. A <ItemLink id="appliedenergistics2:tile.BlockIOPort" /> tenta despejar o conteúdo do [armazenamento da rede](../ae2_mechanics/import_export_storage.md)
+   na [célula de armazenamento](../items_blocks/storage_cells.md) inserida.
+2. O único armazenamento na sub-rede é o <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />, que puxa os itens, fluidos, etc. do que
+   você colocar na frente dele.
+- A <ItemLink id="appliedenergistics2:tile.BlockEnergyCell" /> fornece um buffer de [energia](../ae2_mechanics/energy.md) grande o suficiente para que a rede não
+  fique sem energia devido ao consumo de transferir tantos itens por tick de jogo.

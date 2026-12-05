@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Energy Acceptor
+  title: Aceitador de Energia
   icon: appliedenergistics2:tile.BlockEnergyAcceptor
 categories:
 - network infrastructure
@@ -9,21 +9,20 @@ item_ids:
 - appliedenergistics2:tile.BlockEnergyAcceptor
 ---
 
-# Energy Acceptor
+# Aceitador de Energia
 
 <Row gap="20">
 <BlockImage id="appliedenergistics2:tile.BlockEnergyAcceptor" scale="4" />
 </Row>
 
-The energy acceptor converts other technology mods' energy systems into AE2's internal [energy](../ae2_mechanics/energy.md), AE. An <ItemLink id="appliedenergistics2:tile.BlockController" /> can also perform this conversion, but controller faces are valuable, so a dedicated acceptor is usually preferable.
+O aceitador de energia converte os sistemas de energia de outros mods de tecnologia na [energia](../ae2_mechanics/energy.md) interna do AE2, AE. Um <ItemLink id="appliedenergistics2:tile.BlockController" /> também pode realizar essa conversão, mas as faces do controlador são valiosas, portanto um aceitador dedicado geralmente é preferível.
 
-Conversion speed depends entirely on how much AE the network can store. The conversion ratios can be adjusted in the mod configuration; common defaults include 1 EU = 2 AE and 2 RF/FE = 1 AE.
+A velocidade de conversão depende inteiramente de quanto AE a rede pode armazenar. As taxas de conversão podem ser ajustadas na configuração do mod; os padrões comuns incluem 1 EU = 2 AE e 2 RF/FE = 1 AE.
 
-## Variants
+## Variantes
 
-Energy acceptors have normal and flat/[subpart](../ae2_mechanics/cables_subparts.md) variants for compact layouts. The two forms can be converted in a crafting grid.
+Os aceitadores de energia possuem variantes normais e planas/[subparte](../ae2_mechanics/cables_subparts.md) para layouts compactos. As duas formas podem ser convertidas em uma grade de fabricação.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockEnergyAcceptor" />
-

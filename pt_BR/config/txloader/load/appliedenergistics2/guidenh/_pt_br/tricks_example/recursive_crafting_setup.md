@@ -1,17 +1,17 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Recursive Crafting
+  title: Criação Recursiva
   icon: witchery:ingredient:130
 ---
 
-# Recursive Crafting Setup
+# Configuração de Criação Recursiva
 
-As mentioned in [Autocrafting](../ae2_mechanics/autocrafting.md), the autocrafting planner cannot handle a recipe whose primary output is also an input. For example, it cannot handle the recipe that duplicates <ItemLink id="witchery:ingredient:130" />.
+Conforme mencionado em [Autocriação](../ae2_mechanics/autocrafting.md), o planejador de autocriação não consegue lidar com uma receita cuja saída principal também seja uma entrada. Por exemplo, ele não consegue lidar com a receita que duplica <ItemLink id="witchery:ingredient:130" />.
 
-One solution is to use an <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> as a [pattern](../items_blocks/patterns.md).
+Uma solução é usar um <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> como um [padrão](../items_blocks/patterns.md).
 
-The standard level emitter can then be used to start a small setup that crafts continuously. This section uses a setup that duplicates <ItemImage id="witchery:ingredient:130" /><ItemLink id="witchery:ingredient:130" /> as an example.
+O emissor de nível padrão pode então ser usado para iniciar uma pequena configuração que cria continuamente. Esta seção usa como exemplo uma configuração que duplica <ItemImage id="witchery:ingredient:130" /><ItemLink id="witchery:ingredient:130" />.
 
 <RecipeFor id="witchery:ingredient:130" />
 
@@ -21,10 +21,10 @@ The standard level emitter can then be used to start a small setup that crafts c
   <ImportStructure src="../assets/structures/recursive_recipe_setup.snbt" />
   <IsometricCamera yaw="15" pitch="30" />
   <DiamondAnnotation pos="3.5 0.5 1.5" color="#00ff00">
-    To the main network
+    Para a rede principal
   </DiamondAnnotation>
   <BlockAnnotation pos="2 0 1">
-    (1) Interface: configure it to store the extra materials required: magma cream, blaze powder, and a Small Pile of Nether Star Dust.
+    (1) Interface: configure-a para armazenar os materiais extras necessários: creme de magma, pó de blaze e uma Pequena Pilha de Pó de Estrela do Nether.
     <Row>
       <ItemImage id="minecraft:magma_cream" scale="2" />
       <ItemImage id="minecraft:blaze_powder" scale="2" />
@@ -32,19 +32,19 @@ The standard level emitter can then be used to start a small setup that crafts c
     </Row>
   </BlockAnnotation>
   <BlockAnnotation pos="0 0 0">
-    (5) Molecular Assembler: contains the pattern for duplicating <ItemLink id="witchery:ingredient:130" />.
+    (5) Montador Molecular: contém o padrão para duplicar <ItemLink id="witchery:ingredient:130" />.
     <Row><RecipeFor id="witchery:ingredient:130" /></Row>
-    One ingredient must be placed in it manually when setting it up.
+    Um ingrediente deve ser colocado nele manualmente durante a montagem.
   </BlockAnnotation>
   <BoxAnnotation min="1.3 1 1.3" max="1.7 1.3 1.7">
-    (2) Standard level emitter: configure it for “<ItemLink id="witchery:ingredient:130" />” and set it to “emit a redstone signal to craft the item”.
+    (2) Emissor de nível padrão: configure-o para “<ItemLink id="witchery:ingredient:130" />” e defina para “emitir um sinal de redstone para criar o item”.
     <Row>
       <ItemImage id="witchery:ingredient:130" scale="2" />
       <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:53" scale="2" />
     </Row>
   </BoxAnnotation>
   <BoxAnnotation min="1.7 0 1" max="2 1 2">
-    (3) Import bus #1: filter it to the items stored in the interface. Install a redstone card. Set the redstone mode to “active with a redstone signal”.
+    (3) Barramento de importação #1: filtre-o para os itens armazenados na interface. Instale um cartão de redstone. Defina o modo de redstone para “ativo com sinal de redstone”.
     <Row>
       <ItemImage id="minecraft:magma_cream" scale="2" />
       <ItemImage id="minecraft:blaze_powder" scale="2" />
@@ -53,42 +53,42 @@ The standard level emitter can then be used to start a small setup that crafts c
     </Row>
   </BoxAnnotation>
   <BoxAnnotation min="1 0 0" max="1.3 1 1">
-    (6) Import bus #2: default configuration.
+    (6) Barramento de importação #2: configuração padrão.
   </BoxAnnotation>
   <BoxAnnotation min="0 1 0" max="1 1.3 1">
-    (4) Storage bus #1: priority higher than the other storage bus. This is very important.
+    (4) Barramento de armazenamento #1: prioridade maior que a do outro barramento de armazenamento. Isso é muito importante.
   </BoxAnnotation>
   <BoxAnnotation min="2 0 0.7" max="3 1 1">
-    (7) Storage bus #2: filter “<ItemLink id="witchery:ingredient:130" />”. Its priority is lower than the other storage bus.
+    (7) Barramento de armazenamento #2: filtre para “<ItemLink id="witchery:ingredient:130" />”. Sua prioridade é menor que a do outro barramento de armazenamento.
     <Row>
       <ItemImage id="witchery:ingredient:130" scale="2" />
     </Row>
   </BoxAnnotation>
 </GameScene>
 
-## Configuration
+## Configuração
 
-* <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) Configure it to store the extra materials required: magma cream, blaze powder, and a Small Pile of Nether Star Dust.
-* <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> (2) Configure it for “<ItemLink id="witchery:ingredient:130" />” and set it to “emit a redstone signal to craft the item”.
-* The first <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (3) is set to filter the items stored in the interface. Install a redstone card and set the redstone mode to “active with a redstone signal”.
-* The priority of the first <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (4) must be *higher* than that of the second storage bus. See [Priority](../ae2_mechanics/import_export_storage.md#storage-priority).
-* The <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> (5) contains the pattern for duplicating <ItemLink id="witchery:ingredient:130" /> and one manually inserted <ItemLink id="witchery:ingredient:130" />.
+- <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) Configure-a para armazenar os materiais extras necessários: creme de magma, pó de blaze e uma Pequena Pilha de Pó de Estrela do Nether.
+- <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> (2) Configure-o para “<ItemLink id="witchery:ingredient:130" />” e defina para “emitir um sinal de redstone para criar o item”.
+- O primeiro <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (3) é configurado para filtrar os itens armazenados na interface. Instale um cartão de redstone e defina o modo de redstone para “ativo com sinal de redstone”.
+- A prioridade do primeiro <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (4) deve ser *maior* que a do segundo barramento de armazenamento. Veja [Prioridade](../ae2_mechanics/import_export_storage.md#storage-priority).
+- O <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> (5) contém o padrão para duplicar <ItemLink id="witchery:ingredient:130" /> e um <ItemLink id="witchery:ingredient:130" /> inserido manualmente.
 
-  *Pattern*
+  *Padrão*
   <RecipeFor id="witchery:ingredient:130" />
 
-* The second <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (6) uses the default configuration.
-* The second <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (7) is filtered to “<ItemLink id="witchery:ingredient:130" />”. Its [priority](../ae2_mechanics/import_export_storage.md#storage-priority) is *lower* than that of the first storage bus.
+- O segundo <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (6) usa a configuração padrão.
+- O segundo <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (7) é filtrado para “<ItemLink id="witchery:ingredient:130" />”. Sua [prioridade](../ae2_mechanics/import_export_storage.md#storage-priority) é *menor* que a do primeiro barramento de armazenamento.
 
-## How It Works
+## Como Funciona
 
-1. Because it contains an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> and is set to “emit a redstone signal to craft the item”, the <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> acts as a [pattern](../items_blocks/patterns.md). “<ItemLink id="witchery:ingredient:130" />” appears in the [terminal](../items_blocks/terminals.md) as an item that can be [autocrafted](../ae2_mechanics/autocrafting.md).
-2. When a crafting request is received from a player or the system, the standard level emitter turns on.
-3. The first <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> is activated by the standard level emitter and extracts the materials from the <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
-4. The only <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> in the network that can store these materials is the one on the assembler.
-5. The <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> receives the materials (with one <ItemLink id="witchery:ingredient:130" /> already inside), starts crafting, and produces two <ItemLink id="witchery:ingredient:130" />.
-6. The second <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> extracts one <ItemLink id="witchery:ingredient:130" />.
-7. The first storage bus has the higher priority, so <ItemLink id="witchery:ingredient:130" /> returns to the assembler.
-8. The second <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> extracts one <ItemLink id="witchery:ingredient:130" />.
-9. The assembler can no longer accept <ItemLink id="witchery:ingredient:130" />, so the second <ItemLink id="witchery:ingredient:130" /> enters the lower-priority storage bus and is sent to the interface.
-10. The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (which is not configured to store <ItemLink id="witchery:ingredient:130" />) sends it back to the network.
+1. Por conter um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> e estar configurado para “emitir um sinal de redstone para criar o item”, o <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> atua como um [padrão](../items_blocks/patterns.md). “<ItemLink id="witchery:ingredient:130" />” aparece no [terminal](../items_blocks/terminals.md) como um item que pode ser produzido por [autocriação](../ae2_mechanics/autocrafting.md).
+2. Quando uma solicitação de criação é recebida de um jogador ou do sistema, o emissor de nível padrão é ativado.
+3. O primeiro <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> é ativado pelo emissor de nível padrão e extrai os materiais da <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
+4. O único <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> na rede que pode armazenar esses materiais é o que está no montador.
+5. O <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> recebe os materiais (com um <ItemLink id="witchery:ingredient:130" /> já dentro), inicia a criação e produz dois <ItemLink id="witchery:ingredient:130" />.
+6. O segundo <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> extrai um <ItemLink id="witchery:ingredient:130" />.
+7. O primeiro barramento de armazenamento tem a maior prioridade, então <ItemLink id="witchery:ingredient:130" /> retorna para o montador.
+8. O segundo <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> extrai um <ItemLink id="witchery:ingredient:130" />.
+9. O montador não consegue mais aceitar <ItemLink id="witchery:ingredient:130" />, então o segundo <ItemLink id="witchery:ingredient:130" /> entra no barramento de armazenamento de menor prioridade e é enviado para a interface.
+10. A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (que não está configurada para armazenar <ItemLink id="witchery:ingredient:130" />) o envia de volta para a rede.

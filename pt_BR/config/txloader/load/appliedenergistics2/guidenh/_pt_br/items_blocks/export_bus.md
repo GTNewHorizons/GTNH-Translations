@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Export Bus
+  title: Barramento de Exportação ME
   icon: appliedenergistics2:item.ItemMultiPart:260
 categories:
 - devices

@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Crystal Growth Accelerator
+  title: Acelerador de Crescimento de Cristais
   icon: appliedenergistics2:tile.BlockQuartzGrowthAccelerator
 categories:
 - machines
@@ -9,22 +9,21 @@ item_ids:
 - appliedenergistics2:tile.BlockQuartzGrowthAccelerator
 ---
 
-# Crystal Growth Accelerator
+# Acelerador de Crescimento de Cristais
 
 <BlockImage id="appliedenergistics2:tile.BlockQuartzGrowthAccelerator" scale="4" />
 
-The crystal growth accelerator speeds the growth of Fluix, Certus Quartz, and Nether Quartz seeds. When water, including flowing water, touches a working accelerator, seeds growing in that water receive the acceleration.
+O acelerador de crescimento de cristais acelera o crescimento de sementes de Fluix, Quartzo Certus e Quartzo do Nether. Quando a água, incluindo água corrente, toca um acelerador em funcionamento, as sementes crescendo nessa água recebem a aceleração.
 
-It runs on AE energy. An energy acceptor or ME controller can convert other energy systems, and the accelerator can connect to an ME network. Only the top and bottom black faces accept power; the other four faces do not. It consumes 8 AE/t and flashes purple when powered.
+Ele funciona com energia AE. Um aceitador de energia ou controlador ME pode converter outros sistemas de energia, e o acelerador pode se conectar a uma rede ME. Apenas as faces pretas superior e inferior aceitam energia; as outras quatro faces não. Ele consome 8 AE/t e pisca em roxo quando energizado.
 
-For manual power, place an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:46" /> (wooden crank) on the top or bottom and right-click. Cables connect only at the ends with pink Fluix decorations.
+Para energia manual, coloque uma <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:46" /> (manivela de madeira) na parte superior ou inferior e clique com o botão direito. Os cabos se conectam apenas nas extremidades com decorações rosas de Fluix.
 
 <GameScene width="300" zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/growth_accelerator.snbt" />
   <IsometricCamera yaw="210" pitch="30" />
 </GameScene>
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockQuartzGrowthAccelerator" />
-

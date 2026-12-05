@@ -47,174 +47,174 @@ thaumicenergistics.item.storage.component.1024k.name=Componente de Armazenamento
 thaumicenergistics.item.storage.component.4096k.name=Componente de Armazenamento de Essência ME de §c4096k§r
 thaumicenergistics.item.storage.component.16384k.name=Componente de Armazenamento de Essência ME de §516384k§r
 thaumicenergistics.item.material.name=Material
-thaumicenergistics.item.material.diffusion.core.name=Diffusion Core
-thaumicenergistics.item.material.coalescence.core.name=Coalescence Core
-thaumicenergistics.item.material.iron.gear.name=Iron Gear
-thaumicenergistics.item.knowledge.core.name=Knowledge Core
-thaumicenergistics.item.focus.aewrench.name=Wand Focus: AE Wrench
-thaumicenergistics.item.focus.aewrench.disabled.name=Wand Focus: AE Wrench - Wrench Mode Disabled
-thaumicenergistics.item.golem.wifi.backpack.name=Wireless Golem Backpack
-thaumicenergistics.item.cell.microscope.name=Cell Microscope
+thaumicenergistics.item.material.diffusion.core.name=Núcleo de Difusão
+thaumicenergistics.item.material.coalescence.core.name=Núcleo de Coalescência
+thaumicenergistics.item.material.iron.gear.name=Engrenagem de Ferro
+thaumicenergistics.item.knowledge.core.name=Núcleo de Conhecimento
+thaumicenergistics.item.focus.aewrench.name=Foco de Varinha: Chave Inglesa ME
+thaumicenergistics.item.focus.aewrench.disabled.name=Foco de Varinha: Chave Inglesa ME - Modo Chave Inglesa Desativado
+thaumicenergistics.item.golem.wifi.backpack.name=Mochila de Golem Sem Fio
+thaumicenergistics.item.cell.microscope.name=Microscópio de Células
 
 #Tooltips
-thaumicenergistics.tooltip.itemstack.details=Hold §eCTRL§f for details.
-thaumicenergistics.tooltip.essentia.cell.contains=Contains
+thaumicenergistics.tooltip.itemstack.details=Segure §eCTRL§f para detalhes.
+thaumicenergistics.tooltip.essentia.cell.contains=Contém
 thaumicenergistics.tooltip.essentia.cell.creative=Fornece todos os tipos de essência infinitamente.
-thaumicenergistics.tooltip.essentia.cell.bytes=Bytes Used.
-thaumicenergistics.tooltip.essentia.cell.types=essentia types stored.
-thaumicenergistics.tooltip.button.void=Allow Void?
-thaumicenergistics.tooltip.button.void.disabled=Do not void essentia
-thaumicenergistics.tooltip.button.void.allowed=Void essentia if jar is full
-thaumicenergistics.tooltip.button.void.note=Only applies to void jars
-thaumicenergistics.tooltip.button.inscriber.invalid=Invalid Arcane Recipe
-thaumicenergistics.tooltip.button.inscriber.full=Knowledge Core Is Full
-thaumicenergistics.tooltip.button.inscriber.delete=Erase Pattern From Knowledge Core
-thaumicenergistics.tooltip.button.inscriber.save=Save Pattern To Knowledge Core
-thaumicenergistics.tooltip.button.inscriber.missing=Requires Knowledge Core
-thaumicenergistics.tooltip.button.swap.armor=Swaps your currently equipped armor with the armor stored in the terminal.
-thaumicenergistics.tooltip.button.swap.armor.title=Swap Armor
-thaumicenergistics.tooltip.arcane.assembler.hasVis=Contains Stored Vis
-thaumicenergistics.tooltip.button.reset.aspect=Reset the aspects
-thaumicenergistics.tooltip.button.reset.aspect.description=Reset the left-hand aspects table to its original state
-thaumicenergistics.tooltip.advanced.infusion.provider.working.on=Working Mode
-thaumicenergistics.tooltip.advanced.infusion.provider.normal=Normal Provider
-thaumicenergistics.tooltip.advanced.infusion.provider.advanced=Advanced Provider
-thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=Total bound to %d matrices
+thaumicenergistics.tooltip.essentia.cell.bytes=Bytes Usados.
+thaumicenergistics.tooltip.essentia.cell.types=tipos de essência armazenados.
+thaumicenergistics.tooltip.button.void=Permitir Descarte?
+thaumicenergistics.tooltip.button.void.disabled=Não descartar essência
+thaumicenergistics.tooltip.button.void.allowed=Descartar essência se o frasco estiver cheio
+thaumicenergistics.tooltip.button.void.note=Aplica-se apenas a frascos do vazio
+thaumicenergistics.tooltip.button.inscriber.invalid=Receita Arcana Inválida
+thaumicenergistics.tooltip.button.inscriber.full=O Núcleo de Conhecimento Está Cheio
+thaumicenergistics.tooltip.button.inscriber.delete=Apagar Padrão do Núcleo de Conhecimento
+thaumicenergistics.tooltip.button.inscriber.save=Salvar Padrão no Núcleo de Conhecimento
+thaumicenergistics.tooltip.button.inscriber.missing=Requer Núcleo de Conhecimento
+thaumicenergistics.tooltip.button.swap.armor=Troca sua armadura atualmente equipada pela armadura armazenada no terminal.
+thaumicenergistics.tooltip.button.swap.armor.title=Trocar Armadura
+thaumicenergistics.tooltip.arcane.assembler.hasVis=Contém Vis Armazenado
+thaumicenergistics.tooltip.button.reset.aspect=Redefinir os aspectos
+thaumicenergistics.tooltip.button.reset.aspect.description=Redefinir a tabela de aspectos à esquerda para seu estado original
+thaumicenergistics.tooltip.advanced.infusion.provider.working.on=Modo de Trabalho
+thaumicenergistics.tooltip.advanced.infusion.provider.normal=Provedor Normal
+thaumicenergistics.tooltip.advanced.infusion.provider.advanced=Provedor Avançado
+thaumicenergistics.tooltip.advanced.infusion.provider.totalbind=Total vinculado a %d matrizes
 
 #GUI
 thaumicenergistics.gui.arcane.assembler.title=Montador Arcano
 thaumicenergistics.gui.knowledge.inscriber.title=Inscritor de Conhecimento
 thaumicenergistics.gui.distillation.encoder.title=Codificador de Padrão de Destilação
 
-thaumicenergistics.gui.selected.amount=Amount
+thaumicenergistics.gui.selected.amount=Quantidade
 thaumicenergistics.gui.selected.aspect=Aspecto
-thaumicenergistics.gui.digivis.source.name=DigiVis Source
-thaumicenergistics.gui.vibration.chamber.stored=Stored: %d %s
-thaumicenergistics.gui.vibration.chamber.processing=Processing: %s
+thaumicenergistics.gui.digivis.source.name=Fonte DigiVis
+thaumicenergistics.gui.vibration.chamber.stored=Armazenado: %d %s
+thaumicenergistics.gui.vibration.chamber.processing=Processando: %s
 
-thaumicenergistics.gui.essentia=Essentia
+thaumicenergistics.gui.essentia=Essência
 
 #Waila
-thaumicenergistics.waila.vis.linked.devices=Linked devices: %d
-thaumicenergistics.waila.vis.source=Vis source: %d, %d, %d
-thaumicenergistics.waila.vis.source.dimension=Vis source: %d, %d, %d (%s)
-thaumicenergistics.waila.vis.source.none=Vis source: none
-thaumicenergistics.waila.vis.source.unreachable=Vis source: unreachable
+thaumicenergistics.waila.vis.linked.devices=Dispositivos vinculados: %d
+thaumicenergistics.waila.vis.source=Fonte de Vis: %d, %d, %d
+thaumicenergistics.waila.vis.source.dimension=Fonte de Vis: %d, %d, %d (%s)
+thaumicenergistics.waila.vis.source.none=Fonte de Vis: nenhuma
+thaumicenergistics.waila.vis.source.unreachable=Fonte de Vis: inacessível
 
 #Research Tab
-tc.research_category.thaumicenergistics=Energistics
+tc.research_category.thaumicenergistics=Energética
 
 # Research basics
 tc.research_name.thaumicenergistics.TERESEARCH=Thaumic Energistics
-tc.research_text.thaumicenergistics.TERESEARCH=Thaumaturgy Enters the Digital Age
-thaumicenergistics.research_page.TERESEARCH.1=As both a scientist and an arcane scholar, you have postulated that it must be possible to combine technology and magic in a stable and productive way.<BR>You will need to study the principles of matter-energy conversion in detail to accomplish this. It is likely there are aspects of Thaumaturgy that can accomplish this, as well as technology capable of doing the same.<BR>This will require extensive study, but you are sure that it will be a worthwhile investment of your time.
+tc.research_text.thaumicenergistics.TERESEARCH=A Taumaturgia Entra na Era Digital
+thaumicenergistics.research_page.TERESEARCH.1=Como cientista e estudioso arcano, você postulou que deve ser possível combinar tecnologia e magia de forma estável e produtiva.<BR>Você precisará estudar os princípios da conversão matéria-energia em detalhes para alcançar isso. É provável que existam aspectos da Taumaturgia capazes de realizar isso, bem como tecnologias capazes de fazer o mesmo.<BR>Isso exigirá um estudo extenso, mas você tem certeza de que será um investimento valioso do seu tempo.
 
 # Research conversion cores
-tc.research_name.thaumicenergistics.TECORES=Digi-sentia
-tc.research_text.thaumicenergistics.TECORES=Digital Essentia
-thaumicenergistics.research_page.TECORES.1=Having discovered how to distill essentia, it occurs to you that you may be able store it digitally.<BR>Examining the §lFormation Core§r and §lAnnihilation Core§r you realize that with some minor modifications they could serve as a means to convert essentia to and from a digital format.<BR>However, due to the corrosive nature of certain types of essentia, a layer of quicksilver around the circuitry is required to prevent decay.
-thaumicenergistics.research_page.TECORES.2=§lDiffusion Core§r<BR>The relatively high volatility and immense energy in distilled essentia requires that it first be diffused then digitized. A buffer chamber of some kind will likely be required to hold the diffused essentia.<LINE>§lCoalescence Core§r<BR>Compresses and binds re-materialized essentia diffusion back into its raw form. A buffer chamber will also likely be needed.
+tc.research_name.thaumicenergistics.TECORES=Digi-ssência
+tc.research_text.thaumicenergistics.TECORES=Essência Digital
+thaumicenergistics.research_page.TECORES.1=Tendo descoberto como destilar essência, ocorre-lhe que talvez possa armazená-la digitalmente.<BR>Examinando o §lNúcleo de Formação§r e o §lNúcleo de Aniquilação§r, você percebe que, com algumas pequenas modificações, eles poderiam servir como um meio de converter essência de e para um formato digital.<BR>No entanto, devido à natureza corrosiva de certos tipos de essência, uma camada de mercúrio líquido ao redor dos circuitos é necessária para evitar a deterioração.
+thaumicenergistics.research_page.TECORES.2=§lNúcleo de Difusão§r<BR>A volatilidade relativamente alta e a imensa energia na essência destilada exigem que ela seja primeiro difundida e depois digitalizada. Uma câmara de buffer de algum tipo provavelmente será necessária para reter a essência difundida.<LINE>§lNúcleo de Coalescência§r<BR>Comprime e liga a difusão de essência rematerializada de volta à sua forma bruta. Uma câmara de buffer também provavelmente será necessária.
 
 # Research storage
-tc.research_name.thaumicenergistics.TESTORAGE=Digi-sentia Storage
-tc.research_text.thaumicenergistics.TESTORAGE=Can this thing really store essentia?
-thaumicenergistics.research_page.TESTORAGE.1=Upon inspecting existing digital storage mediums you have concluded that you can in fact store digitized essentia.<BR>By infusing §lCertus Quartz§r with concentrated essence, it will gain the ability to store the essentia, which remains remarkably active even in digital form.<BR>You conclude that the higher the concentration of essence, the more it should be able to store, although there are inherent limits as to how much the quartz itself can store.
-thaumicenergistics.research_page.TESTORAGE.2=§lComponents§r<BR>Stores the essentia in its digital format. Non-operational unless a cell housing is used to interface with a digital network.<BR>§lCell Housing§r<BR>Provides an interface and protects a storage component.
+tc.research_name.thaumicenergistics.TESTORAGE=Armazenamento de Digi-ssência
+tc.research_text.thaumicenergistics.TESTORAGE=Será que isso realmente consegue armazenar essência?
+thaumicenergistics.research_page.TESTORAGE.1=Ao inspecionar meios de armazenamento digital existentes, você concluiu que de fato pode armazenar essência digitalizada.<BR>Ao infundir §lQuartzo Certus§r com essência concentrada, ele ganhará a capacidade de armazenar a essência, que permanece notavelmente ativa mesmo em formato digital.<BR>Você conclui que quanto maior a concentração de essência, mais ela deve conseguir armazenar, embora existam limites inerentes ao quanto o próprio quartzo pode armazenar.
+thaumicenergistics.research_page.TESTORAGE.2=§lComponentes§r<BR>Armazena a essência em seu formato digital. Inoperante a menos que um invólucro de célula seja usado para fazer interface com uma rede digital.<BR>§lInvólucro de Célula§r<BR>Fornece uma interface e protege um componente de armazenamento.
 
 # Research IO
-tc.research_name.thaumicenergistics.TEIO=Digi-sentia Transportation
-tc.research_text.thaumicenergistics.TEIO=Moving Essentia Digitally!
-thaumicenergistics.research_page.TEIO.1=Now that you know how to digitize essentia, it's time to put that knowledge to work.<LINE>§lImport & Export§r<BR>By binding the appropriate core to an essentia tube and chamber, you are able to move essentia in and out of the storage network. The use of a filter tube allows you to specify what aspects are allowed to be transferred.
-thaumicenergistics.research_page.TEIO.2=§lStorage Bus§r<BR>Combining the import and export buses into a single device allows you to use external essentia containers as network storage.<BR>As well as storage, the bus can also be used to remove excess essentia from the network by using a void jar or ME Condenser. If using a void jar, you must select the allow void button in the GUI. Setting a low priority on the storage bus is recommended here.
+tc.research_name.thaumicenergistics.TEIO=Transporte de Digi-ssência
+tc.research_text.thaumicenergistics.TEIO=Movendo Essência Digitalmente!
+thaumicenergistics.research_page.TEIO.1=Agora que você sabe como digitalizar essência, é hora de colocar esse conhecimento para trabalhar.<LINE>§lImportação e Exportação§r<BR>Ao vincular o núcleo apropriado a um tubo de essência e a uma câmara, você consegue mover essência para dentro e para fora da rede de armazenamento. O uso de um tubo com filtro permite especificar quais aspectos têm permissão para serem transferidos.
+thaumicenergistics.research_page.TEIO.2=§lBarramento de Armazenamento§r<BR>Combinar os barramentos de importação e exportação em um único dispositivo permite usar recipientes externos de essência como armazenamento da rede.<BR>Além do armazenamento, o barramento também pode ser usado para remover o excesso de essência da rede usando um frasco do vazio ou um Condensador ME. Se estiver usando um frasco do vazio, você deve selecionar o botão permitir descarte na interface. Recomenda-se definir uma prioridade baixa no barramento de armazenamento neste caso.
 
 # Research Arcane crafting terminal
 tc.research_name.thaumicenergistics.TEARCANETERM=Terminal de Criação Arcano
-tc.research_text.thaumicenergistics.TEARCANETERM=Crafting with magic §oand technology§r
-thaumicenergistics.research_page.TEARCANETERM.1=You have discovered that using primal aspects to bind a §lTerminal§r to an §lArcane Worktable§r allows you to imbue the terminal with the worktable's ability to craft arcane items.<BR>The terminal retains its ability to access items on the ME network allowing faster and more plentiful crafting, as well as store and swap a set of armor for when you need a quick vis discount.
+tc.research_text.thaumicenergistics.TEARCANETERM=Criando com magia §oe tecnologia§r
+thaumicenergistics.research_page.TEARCANETERM.1=Você descobriu que usar aspectos primais para vincular um §lTerminal§r a uma §lBancada de Trabalho Arcana§r permite imbuir o terminal com a habilidade da bancada de criar itens arcanos.<BR>O terminal mantém sua habilidade de acessar itens na rede ME, permitindo criações mais rápidas e abundantes, além de armazenar e trocar um conjunto de armadura para quando você precisar de um desconto rápido de vis.
 
 # Research Essentia Provider
 tc.research_name.thaumicenergistics.TEESSPROV=Provedor de Essência
-tc.research_text.thaumicenergistics.TEESSPROV=Ask and you shall receive
-thaumicenergistics.research_page.TEESSPROV.1=While import and export buses are useful for an array of jobs, they lack the flexibility to interface with complex alchemical constructs. To overcome this limitation you have created a device that will allow these constructs to request any essentia directly from the network.<BR>Using the §lEssentia Provider§r should prove to be a simple task. Simply connect it to both the network and construct, and it will do the rest.<BR>Like an essentia buffer it has a small amount of suction(8).
+tc.research_text.thaumicenergistics.TEESSPROV=Peça e receberá
+thaumicenergistics.research_page.TEESSPROV.1=Embora os barramentos de importação e exportação sejam úteis para uma variedade de tarefas, falta-lhes flexibilidade para interagir com construtos alquímicos complexos. Para superar essa limitação, você criou um dispositivo que permitirá que esses construtos solicitem qualquer essência diretamente da rede.<BR>Usar o §lProvedor de Essência§r deve ser uma tarefa simples. Basta conectá-lo tanto à rede quanto ao construto, e ele fará o resto.<BR>Assim como um buffer de essência, ele possui uma pequena quantidade de sucção (8).
 
 # Research Infusion Provider
 tc.research_name.thaumicenergistics.TEINFPROV=Provedor de Infusão
-tc.research_text.thaumicenergistics.TEINFPROV=Infusion made easier
-thaumicenergistics.research_page.TEINFPROV.1=By researching the process of essentia infusion, you have discovered a method for instantaneous conversion between digi-sentia and essentia.<BR>By placing an §lInfusion Provider§r near a thaumic device, the device can draw essentia directly from the network as if it were a warded jar. If the provider attempts to draw essentia of an aspect that is not present on your network, it will attempt to craft a batch of 32 if a pattern and crafting CPU are available.<BR>This could prove to be very useful for the Infusion Altar.
+tc.research_text.thaumicenergistics.TEINFPROV=Infusão facilitada
+thaumicenergistics.research_page.TEINFPROV.1=Ao pesquisar o processo de infusão de essência, você descobriu um método para conversão instantânea entre digi-ssência e essência.<BR>Ao colocar um §lProvedor de Infusão§r perto de um dispositivo táumico, o dispositivo pode extrair essência diretamente da rede como se fosse um frasco protegido. Se o provedor tentar extrair essência de um aspecto que não esteja presente na sua rede, ele tentará criar um lote de 32 caso um padrão e uma CPU de criação estejam disponíveis.<BR>Isso pode se mostrar muito útil para o Altar de Infusão.
 
 
 # Research Advanced Infusion Provider
 tc.research_name.thaumicenergistics.TEADVINFPROV=Provedor de Infusão Avançado
-tc.research_text.thaumicenergistics.TEADVINFPROV=Easiest Infusion
-thaumicenergistics.research_page.TEADVINFPROV.1=As you continue to optimize your ME network autocrafting, you've been vexed by the slow speed of infusion recipes countless times.<BR>The §lAdvanced Infusion Provider§r will instantly inject all required essentia into active infusions and automatically order the exact amount of any essentia that is missing. It can bind to any number of infusion matrices up to 12 blocks away horizontally (on both axes) and 5 blocks away vertically.
+tc.research_text.thaumicenergistics.TEADVINFPROV=Infusão Mais Fácil
+thaumicenergistics.research_page.TEADVINFPROV.1=À medida que você continua otimizando a criação automática da sua rede ME, já se irritou incontáveis vezes com a lentidão das receitas de infusão.<BR>O §lProvedor de Infusão Avançado§r injetará instantaneamente toda a essência necessária nas infusões ativas e solicitará automaticamente a quantidade exata de qualquer essência que esteja faltando. Ele pode se vincular a qualquer número de matrizes de infusão a até 12 blocos de distância horizontalmente (em ambos os eixos) e 5 blocos de distância verticalmente.
 
 # Research Vis Interface
 tc.research_name.thaumicenergistics.TEVISINT=Interface de Relé Vis
-tc.research_text.thaumicenergistics.TEVISINT=Using Vis Digitally
-thaumicenergistics.research_page.TEVISINT.1=Having discovered the vis power network, you now pursue the means of linking your digital system to this network.<BR>After observing how vis flows through the network of §lvis relays§r, you believe you can construct a digital device to harness the vis. By utilizing the peer-to-peer capabilities of the digital network, vis can be imported, tunneled, and used by your digital devices.<BR>Storing it however, will require more research.
-thaumicenergistics.research_page.TEVISINT.2=To use the §lVis Relay Interface§r, attach it to the digital network and place a vis relay on it. The base of the relay must be against the interface.<BR>In order for a device to receive vis it must be linked with the interface. Linking other devices to the interface will require the use of a §lMemory Card§r. Each device can only be linked with one interface.<BR>Shift right-click on the interface with a memory card, then right-click on a device to create the link.<BR>Right clicking the other device with a blank memory card will remove the link.
-thaumicenergistics.research_page.TEVISINT.3=§lLinks§r<LINE>§lVis Relay Interface§r.Constructs a P2P vis tunnel.<BR>§lArcane Crafting Terminal§r. Charges the wand in the A.C.T.<BR>§lArcane Assembler§r. Fills vis storage, used for crafting.
+tc.research_text.thaumicenergistics.TEVISINT=Usando Vis Digitalmente
+thaumicenergistics.research_page.TEVISINT.1=Tendo descoberto a rede de energia de vis, você agora busca os meios de conectar seu sistema digital a essa rede.<BR>Após observar como o vis flui pela rede de §lrelés de vis§r, você acredita que pode construir um dispositivo digital para aproveitar o vis. Ao utilizar os recursos ponto-a-ponto da rede digital, o vis pode ser importado, tunelado e usado pelos seus dispositivos digitais.<BR>Armazená-lo, no entanto, exigirá mais pesquisa.
+thaumicenergistics.research_page.TEVISINT.2=Para usar a §lInterface de Relé de Vis§r, conecte-a à rede digital e coloque um relé de vis nela. A base do relé deve estar encostada na interface.<BR>Para que um dispositivo receba vis, ele deve estar vinculado à interface. Vincular outros dispositivos à interface exigirá o uso de um §lCartão de Memória§r. Cada dispositivo só pode ser vinculado a uma interface.<BR>Clique com o botão direito agachado na interface com um cartão de memória e, em seguida, clique com o botão direito em um dispositivo para criar o vínculo.<BR>Clicar com o botão direito no outro dispositivo com um cartão de memória em branco removerá o vínculo.
+thaumicenergistics.research_page.TEVISINT.3=§lVínculos§r<LINE>§lInterface de Relé de Vis§r. Constrói um túnel P2P de vis.<BR>§lTerminal de Criação Arcano§r. Carrega a varinha no T.C.A.<BR>§lMontador Arcano§r. Preenche o armazenamento de vis, usado para criação.
 
 # Research Iron Gear Box
 tc.research_name.thaumicenergistics.TEIRONGEARBOX=Caixa de Engrenagens de Ferro
-tc.research_text.thaumicenergistics.TEIRONGEARBOX=One Turn At A Time
-thaumicenergistics.research_page.TEIRONGEARBOX.1=Your experiences with the §lWooden Crank§r has left you to wonder, could this be improved?<BR>You have devised a way of setting up a series of gears in a box so that when any side is turned, all other sides will also turn. However you will need a stronger material than wood, to that end you have created the §lIron Gear§r by bonding iron to a wooden gear.<BR>The §lIron Gear Box§r will allow you to crank multiple devices simultaneously. You will need to orient the devices so that their input faces the gearbox.
-thaumicenergistics.research_page.TEIRONGEARBOX.2=When cranking multiple devices, such as a two grinders & a charger, the crank power will be split evenly between all devices that are currently able to be cranked.<BR>Another advantage of the gearbox is that it can be used by multiple people simultaneously. Each person cranking the gearbox will add to the crank power output.<BR>Now if only you had someone who would stand around all day and crank this for you...
+tc.research_text.thaumicenergistics.TEIRONGEARBOX=Um Turno de Cada Vez
+thaumicenergistics.research_page.TEIRONGEARBOX.1=Suas experiências com a §lManivela de Madeira§r fizeram você se perguntar se isso poderia ser melhorado.<BR>Você idealizou uma maneira de montar uma série de engrenagens em uma caixa de modo que, quando qualquer lado for girado, todos os outros lados também girem. No entanto, você precisará de um material mais resistente que madeira; para esse fim, você criou a §lEngrenagem de Ferro§r unindo ferro a uma engrenagem de madeira.<BR>A §lCaixa de Engrenagens de Ferro§r permitirá que você gire vários dispositivos simultaneamente. Você precisará orientar os dispositivos de modo que suas entradas fiquem voltadas para a caixa de engrenagens.
+thaumicenergistics.research_page.TEIRONGEARBOX.2=Ao girar vários dispositivos, como dois trituradores e um carregador, a potência da manivela será dividida igualmente entre todos os dispositivos que puderem ser girados no momento.<BR>Outra vantagem da caixa de engrenagens é que ela pode ser usada por várias pessoas simultaneamente. Cada pessoa girando a caixa de engrenagens aumentará a saída de potência da manivela.<BR>Agora, se ao menos você tivesse alguém que ficasse parado o dia todo girando isso para você...
 
 # Research Thaumium Gear Box
 tc.research_name.thaumicenergistics.TETHAUMGBOX=Caixa de Engrenagens de Táumio
-tc.research_text.thaumicenergistics.TETHAUMGBOX=Little Labor Force
-thaumicenergistics.research_page.TETHAUMGBOX.1=Now that your golems can right-click on your behalf, its time you updated the gearbox to accommodate them. Adding a dash of metal and magic, you have retrofitted the §lIron Gear Box§r and created the §lThaumium Gear Box§r.<BR>The redesigned model will allow any golem with the §lUse Core§r to crank the gearbox.
+tc.research_text.thaumicenergistics.TETHAUMGBOX=Pequena Força de Trabalho
+thaumicenergistics.research_page.TETHAUMGBOX.1=Agora que seus golens podem clicar com o botão direito em seu nome, é hora de atualizar a caixa de engrenagens para acomodá-los. Adicionando uma pitada de metal e magia, você adaptou a §lCaixa de Engrenagens de Ferro§r e criou a §lCaixa de Engrenagens de Táumio§r.<BR>O modelo reprojetado permitirá que qualquer golem com o §lNúcleo de Uso§r gire a caixa de engrenagens.
 
 # Research Certus Quartz Duplication
-tc.research_name.thaumicenergistics.TECERTUSDUPE=Quartz Duplication
-tc.research_text.thaumicenergistics.TECERTUSDUPE=Impurities Intact
-thaumicenergistics.research_page.TECERTUSDUPE.1=You are now able to alchemically duplicate §lCertus Quartz Crystal§r and §lNether Quartz§r.
+tc.research_name.thaumicenergistics.TECERTUSDUPE=Duplicação de Quartzo
+tc.research_text.thaumicenergistics.TECERTUSDUPE=Impurezas Intactas
+thaumicenergistics.research_page.TECERTUSDUPE.1=Agora você consegue duplicar alquimicamente §lCristal de Quartzo Certus§r e §lQuartzo do Nether§r.
 
 # Research Knowledge Inscriber + Core
-tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=Knowledge Inscription
-tc.research_text.thaumicenergistics.TEKNOWLEDGEINSCRIBER=Magical Patterns
-thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=With the §lArcane Assembler§r constructed, you will need a way to teach it what it will be assembling.<BR>You have devised the §lKnowledge Core§r, a device capable of storing arcane recipes. The core serves as pattern storage, giving the assembler instructions on how to build items.<BR>To encode recipe patterns on the core, you will need to use the §lKnowledge Inscriber§r.
-thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.2=Using The §lKnowledge Inscriber§r<BR>First place a §lKnowledge Core§r into the top-right slot. Next, use the crafting grid to setup the recipe for the item. If you have the required knowledge(research) for the recipe, the resulting item will be displayed. Pressing the save button will then inscribe the recipe onto the core. The finished product will then show in the stored-pattern area.<BR>To remove an inscribed recipe from the core, first select a pattern from the stored-pattern area. The selected patterns recipe will then display in the crafting area. Finally, clicking the delete button will remove the pattern from the core.
+tc.research_name.thaumicenergistics.TEKNOWLEDGEINSCRIBER=Inscrição de Conhecimento
+tc.research_text.thaumicenergistics.TEKNOWLEDGEINSCRIBER=Padrões Mágicos
+thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.1=Com o §lMontador Arcano§r construído, você precisará de uma forma de ensiná-lo o que ele irá montar.<BR>Você idealizou o §lNúcleo de Conhecimento§r, um dispositivo capaz de armazenar receitas arcanas. O núcleo funciona como um armazenamento de padrões, dando ao montador instruções sobre como construir itens.<BR>Para codificar padrões de receita no núcleo, você precisará usar o §lInscritor de Conhecimento§r.
+thaumicenergistics.research_page.TEKNOWLEDGEINSCRIBER.2=Usando o §lInscritor de Conhecimento§r<BR>Primeiro, coloque um §lNúcleo de Conhecimento§r no espaço superior direito. Em seguida, use a grade de criação para configurar a receita do item. Se você tiver o conhecimento (pesquisa) necessário para a receita, o item resultante será exibido. Pressionar o botão salvar irá inscrever a receita no núcleo. O produto final aparecerá então na área de padrões armazenados.<BR>Para remover uma receita inscrita do núcleo, primeiro selecione um padrão na área de padrões armazenados. A receita do padrão selecionado será exibida na área de criação. Por fim, clicar no botão excluir removerá o padrão do núcleo.
 
 # Research Arcane Assembler
 tc.research_name.thaumicenergistics.TEARCANEASSEMBLER=Montador Arcano
-tc.research_text.thaumicenergistics.TEARCANEASSEMBLER=Magical Molecule Assembly
-thaumicenergistics.research_page.TEARCANEASSEMBLER.1=While examining the §lMolecular Assembler§r it occurs to you that it may be possible to modify the assembler to produce arcane items. You conclude that by infusing the assembler with the appropriate shards it will be able to regulate vis flow into items. It will also need a moderate amount of vis storage, and the §lSilverwood Scepter§r seems the best choice.<BR>Note: The scepter is infused into the assembler, and must be fully charged.
-thaumicenergistics.research_page.TEARCANEASSEMBLER.2=§lPattern Storage§r<BR>The assembler itself does not store crafting recipes. Further research may be required to devise a pattern storage medium.<BR>§lVis Replenishment§r<BR>Replenishing the assembler's internal vis storage will require the services of a §lVis Relay Interface§r.<BR>§lAcceleration Cards§r<BR>Each card decreases crafting time by 20% and increases power required by 50%.
-thaumicenergistics.research_page.TEARCANEASSEMBLER.3=§lVis Discounts§r<BR>Due to the inclusion of the crafting scepter, the assembler has a base vis discount equal to that of the scepter. The discount can be further enhanced by providing the assembler vis discount armor. The discount for each aspect can be viewed by hovering over the aspect in the GUI.<BR>The assembler is not immune to the effects of warping gear; For each point of warp the assembler must draw an additional 15% power to remain stable while crafting.
+tc.research_text.thaumicenergistics.TEARCANEASSEMBLER=Montagem de Molécula Mágica
+thaumicenergistics.research_page.TEARCANEASSEMBLER.1=Ao examinar o §lMontador Molecular§r, ocorre-lhe que pode ser possível modificar o montador para produzir itens arcanos. Você conclui que, ao infundir o montador com os fragmentos apropriados, ele será capaz de regular o fluxo de vis para os itens. Ele também precisará de uma quantidade moderada de armazenamento de vis, e o §lCetro de Madeira Prateada§r parece a melhor escolha.<BR>Nota: O cetro é infundido no montador e deve estar totalmente carregado.
+thaumicenergistics.research_page.TEARCANEASSEMBLER.2=§lArmazenamento de Padrões§r<BR>O próprio montador não armazena receitas de criação. Mais pesquisas podem ser necessárias para desenvolver um meio de armazenamento de padrões.<BR>§lReabastecimento de Vis§r<BR>Reabastecer o armazenamento interno de vis do montador exigirá os serviços de uma §lInterface de Relé de Vis§r.<BR>§lCartões de Aceleração§r<BR>Cada cartão reduz o tempo de criação em 20% e aumenta a energia necessária em 50%.
+thaumicenergistics.research_page.TEARCANEASSEMBLER.3=§lDescontos de Vis§r<BR>Devido à inclusão do cetro de criação, o montador possui um desconto base de vis igual ao do cetro. O desconto pode ser aumentado ainda mais fornecendo ao montador armaduras com desconto de vis. O desconto para cada aspecto pode ser visto passando o cursor sobre o aspecto na interface.<BR>O montador não é imune aos efeitos de equipamentos com distorção; para cada ponto de distorção, o montador deve consumir 15% a mais de energia para permanecer estável durante a criação.
 
 # Research Wrench Focus
-tc.research_name.thaumicenergistics.TEFOCUSWRENCH=Wand Focus: AE Wrench
-tc.research_text.thaumicenergistics.TEFOCUSWRENCH=Some Assembly Required
-thaumicenergistics.research_page.TEFOCUSWRENCH.1=This wand focus interacts with blocks and machinery as if it were an AE2 wrench.<BR>Sneak + left click: Rotate.<BR>Sneak + right click: Dismantle.
+tc.research_name.thaumicenergistics.TEFOCUSWRENCH=Foco de Varinha: Chave Inglesa ME
+tc.research_text.thaumicenergistics.TEFOCUSWRENCH=Montagem Parcialmente Necessária
+thaumicenergistics.research_page.TEFOCUSWRENCH.1=Este foco de varinha interage com blocos e máquinas como se fosse uma chave inglesa do AE2.<BR>Agachar + clique esquerdo: Girar.<BR>Agachar + clique direito: Desmontar.
 
 # Research Essentia Vibration Chamber
-tc.research_name.thaumicenergistics.TEESSVIBCMBR=Vibration Chamber
-tc.research_text.thaumicenergistics.TEESSVIBCMBR=Essentia Powered Network
+tc.research_name.thaumicenergistics.TEESSVIBCMBR=Câmara de Vibração
+tc.research_text.thaumicenergistics.TEESSVIBCMBR=Rede Alimentada por Essência
 thaumicenergistics.research_page.TEESSVIBCMBR.1=Getting power for your network until this point has relied on burning items in the §lVibration Chamber§r. That is about to change!<BR>You have constructed a simple device that unleashes the energies of essentia to fuel the vibration chamber. By using distilled §lIgnis or Potentia§r essentia, you can generate more power than simply burning the item.<BR>Be aware that it has the same regulation behavior as the original chamber: It minimizes wasted power by slowing the reaction if the network is fully powered, but so long as there is essentia to use, it will use it.
-thaumicenergistics.research_page.TEESSVIBCMBR.2=§l§nOperation§r<BR>By breaking down an item, such as coal, into Ignis or Potentia much more power can be generated from the essentia. Your early estimates show an increase of roughly 350% for processing coal essentia v.s. burning the coal directly. Potentia essentia seems to be much more potent than Ignis.<BR>The §lE.V.C.§r will rotate which essentia it is requesting on a regular interval when empty. When essentia is stored, it will only request more of the stored essentia.
-thaumicenergistics.research_page.TEESSVIBCMBR.3=Opening the GUI shows how much and what type of essentia is stored. What is currently being processed, and the time remaining. As well as the current power production level.<LINE>§l§nNotes§r<BR>The §lE.V.C.§r can be placed in an §lEssentia Terminal§r to quickly fill or drain the stored essentia.<BR>The §lEssentia Export Bus§r, §lEssentia Provider§r, and essentia tubes can be used to keep the §lE.V.C.§r full.
+thaumicenergistics.research_page.TEESSVIBCMBR.2=§l§nOperação§r<BR>Ao decompor um item, como carvão, em Ignis ou Potentia, muito mais energia pode ser gerada a partir da essência. Suas estimativas iniciais mostram um aumento de aproximadamente 350% ao processar a essência do carvão em comparação à queima direta do carvão. A essência de Potentia parece ser muito mais potente que a de Ignis.<BR>A §lC.V.E.§r alternará qual essência está solicitando em um intervalo regular quando estiver vazia. Quando houver essência armazenada, ela solicitará apenas mais da essência armazenada.
+thaumicenergistics.research_page.TEESSVIBCMBR.3=Abrir a interface mostra quanto e qual tipo de essência está armazenado, o que está sendo processado no momento e o tempo restante, bem como o nível atual de produção de energia.<LINE>§l§nNotas§r<BR>A §lC.V.E.§r pode ser colocada em um §lTerminal de Essência§r para encher ou drenar rapidamente a essência armazenada.<BR>O §lBarramento de Exportação de Essência§r, o §lProvedor de Essência§r e os tubos de essência podem ser usados para manter a §lC.V.E.§r cheia.
 
 # Research Distillation Pattern Encoder
 tc.research_name.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=Codificador de Padrão de Destilação
-tc.research_text.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=Ordering More
-thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=Expanding on the principles of AE's autocrafing system, you have created a way to encode the essentia distillation process onto an §lEncoded Pattern§r.<BR>Placing an item into the Thaumometer slot will reveal what you know of the items composition. After selecting the preferred aspect, it can then be encoded onto the encoded pattern or an available blank pattern.
+tc.research_text.thaumicenergistics.TEDISTILLATIONPATTERNENCODER=Solicitando Mais
+thaumicenergistics.research_page.TEDISTILLATIONPATTERNENCODER.1=Expandindo os princípios do sistema de criação automática do AE, você criou uma maneira de codificar o processo de destilação de essência em um §lPadrão Codificado§r.<BR>Colocar um item no espaço do Taumômetro revelará o que você sabe sobre a composição do item. Após selecionar o aspecto preferido, ele pode ser codificado no padrão codificado ou em um padrão em branco disponível.
 
 # Research Golem Wifi Backpack
-tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=Golem Wifi Backpack
-tc.research_text.thaumicenergistics.TEGOLEMWIFIBACKPACK=DigitalGolem423@ae2.net
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=After watching your golems running around depositing gathered items into a chest for you to collect and store later, you wondered if you could cut out the middle-man.  Inspiration struck when you realized that you could utilize your networks wireless capabilities to do just that.<BR>After spending hours feverishly working, you created a backpack that will give your golems access to the network. The backpack does come with some limitations however. Golems must be in range of an §lAccess Point§r to communicate with the network. The fluix pearl atop the antenna serves as an indicator to whether or not the golem can communicate with the network.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=As communicating with the network takes power, you retro-fitted a charger to draw power from two embedded Nitor. When charged the backpack will be able to transmit for only a short time before starting another charge cycle. During this window of opportunity the golem will be able to interact with the network.<BR>To link the backpack with your network, place it in the security terminal.<LINE>As you progress with your golemancy research, check back here for potential new uses of the backpack.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§nFacades§r<BR>Facades can be used to apply a variety of styles to the backpack: Thaumium Block(default), Greatwood Log, Bricks, Hay Bale, Tallow Block, Flesh Block, Stone, Iron Block, Gold Block and Diamond Block.<BR>Right click on a golem wearing a backpack with the facade in hand to apply it.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREGATHER=§nGather Core Unlocked§r<IMG>thaumicenergistics:textures/gui/states.png:16:0:16:16:1.0</IMG>A golem equipped with a §lGather Core§r will be able to deposit gathered items directly into the network. The maximum number of items deposited is determined by how efficiently the golem manages each charge.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREFILL=§nFill Core Unlocked§r<IMG>thaumicenergistics:textures/gui/states.png:32:0:16:16:1.0</IMG>A golem equipped with a §lFill Core§r will be able to extract items from the network. The maximum number of items extracted is determined by the golems GUI, and how efficiently the golem manages each charge.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.CORELIQUID=§nDecanting Core Unlocked§r<IMG>thaumicenergistics:textures/gui/states.png:48:0:16:16:1.0</IMG>A golem equipped with a §lDecanting Core§r will be able to extract fluid from the network. The maximum amount of fluid extracted is determined by how efficiently the golem manages each charge.<LINE>Special note: Storing fluids in the AE network requires the services of another mod, such as Extra Cells 2.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREALCHEMY=§nAlchemy Core Unlocked§r<IMG>thaumicenergistics:textures/gui/states.png:64:0:16:16:1.0</IMG>A golem equipped with an §lAlchemy Core§r will be able to insert and extract essentia from the network. The maximum amount of essentia transferred is determined by how efficiently the golem manages each charge.<BR>When the golem is placed against an essentia source, such as the Alchemical Furnace, it will deposit the gathered essentia.<BR>When the golem has been instructed to fill essentia containers, such as jars, it will extract essentia from the network.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.UPGRADEORDER=§nOrder Upgrade Unlocked§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>Golems equipped with the order upgrade will better manage each backpack charge, increasing the amount of work they can perform per charge.
-thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§nAdvanced Golems§r<IMG>thaumcraft:textures/items/brain.png:0:0:255:255:0.0625</IMG>Advanced golems are able to perform twice as much work per charge.
+tc.research_name.thaumicenergistics.TEGOLEMWIFIBACKPACK=Mochila Wi-Fi para Golem
+tc.research_text.thaumicenergistics.TEGOLEMWIFIBACKPACK=GolemDigital423@ae2.net
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.1=Depois de observar seus golens correndo de um lado para o outro depositando itens coletados em um baú para você recolher e armazenar mais tarde, você se perguntou se poderia eliminar o intermediário. A inspiração surgiu quando você percebeu que poderia utilizar os recursos sem fio da sua rede para fazer exatamente isso.<BR>Após passar horas trabalhando febrilmente, você criou uma mochila que dará aos seus golens acesso à rede. A mochila, no entanto, vem com algumas limitações. Os golens devem estar dentro do alcance de um §lPonto de Acesso§r para se comunicar com a rede. A pérola de fluix no topo da antena serve como um indicador para mostrar se o golem consegue ou não se comunicar com a rede.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.2=Como a comunicação com a rede consome energia, você adaptou um carregador para extrair energia de dois Nitor embutidos. Quando carregada, a mochila poderá transmitir por apenas um curto período antes de iniciar outro ciclo de carga. Durante essa janela de oportunidade, o golem poderá interagir com a rede.<BR>Para vincular a mochila à sua rede, coloque-a no terminal de segurança.<LINE>Conforme você avança na sua pesquisa de golemancia, volte aqui para conferir possíveis novos usos da mochila.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.3=§nFachadas§r<BR>Fachadas podem ser usadas para aplicar uma variedade de estilos à mochila: Bloco de Táumio (padrão), Tronco de Madeira Grande, Tijolos, Fardo de Feno, Bloco de Sebo, Bloco de Carne, Pedra, Bloco de Ferro, Bloco de Ouro e Bloco de Diamante.<BR>Clique com o botão direito em um golem usando uma mochila com a fachada na mão para aplicá-la.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREGATHER=§nNúcleo de Coleta Desbloqueado§r<IMG>thaumicenergistics:textures/gui/states.png:16:0:16:16:1.0</IMG>Um golem equipado com um §lNúcleo de Coleta§r poderá depositar itens coletados diretamente na rede. O número máximo de itens depositados é determinado pela eficiência com que o golem gerencia cada carga.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREFILL=§nNúcleo de Preenchimento Desbloqueado§r<IMG>thaumicenergistics:textures/gui/states.png:32:0:16:16:1.0</IMG>Um golem equipado com um §lNúcleo de Preenchimento§r poderá extrair itens da rede. O número máximo de itens extraídos é determinado pela interface do golem e pela eficiência com que o golem gerencia cada carga.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.CORELIQUID=§nNúcleo de Decantação Desbloqueado§r<IMG>thaumicenergistics:textures/gui/states.png:48:0:16:16:1.0</IMG>Um golem equipado com um §lNúcleo de Decantação§r poderá extrair fluidos da rede. A quantidade máxima de fluido extraída é determinada pela eficiência com que o golem gerencia cada carga.<LINE>Nota especial: Armazenar fluidos na rede AE requer os serviços de outro mod, como o Extra Cells 2.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.COREALCHEMY=§nNúcleo de Alquimia Desbloqueado§r<IMG>thaumicenergistics:textures/gui/states.png:64:0:16:16:1.0</IMG>Um golem equipado com um §lNúcleo de Alquimia§r poderá inserir e extrair essência da rede. A quantidade máxima de essência transferida é determinada pela eficiência com que o golem gerencia cada carga.<BR>Quando o golem for colocado contra uma fonte de essência, como a Fornalha Alquímica, ele depositará a essência coletada.<BR>Quando o golem for instruído a encher recipientes de essência, como jarros, ele extrairá essência da rede.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.UPGRADEORDER=§nMelhoria de Ordem Desbloqueada§r<IMG>thaumcraft:textures/items/golem_upgrade_order.png:0:0:255:255:0.0625</IMG>Golens equipados com a melhoria de ordem gerenciarão melhor cada carga da mochila, aumentando a quantidade de trabalho que podem realizar por carga.
+thaumicenergistics.research_page.TEGOLEMWIFIBACKPACK.ADVANCEDGOLEM=§nGolens Avançados§r<IMG>thaumcraft:textures/items/brain.png:0:0:255:255:0.0625</IMG>Golens avançados são capazes de realizar o dobro de trabalho por carga.
 
 # Research Cell Microscope
-tc.research_name.thaumicenergistics.TECELLMICROSCOPE=Cell Microscopy
-tc.research_text.thaumicenergistics.TECELLMICROSCOPE=Aer Quarks and Terra Quarks
-thaumicenergistics.research_page.TECELLMICROSCOPE.1=Through careful study and experimentation, you have developed a microscopic scanning device that can produce a detailed image of energy contained within a storage cell. This is an intricate task, requiring the cell to be on the ground during the process.<LINE>All contents contained within the cell will be scanned as if looked at through a §lThaumometer§r.
+tc.research_name.thaumicenergistics.TECELLMICROSCOPE=Microscópio de Células
+tc.research_text.thaumicenergistics.TECELLMICROSCOPE=Quarks de Aer e Quarks de Terra
+thaumicenergistics.research_page.TECELLMICROSCOPE.1=Por meio de estudo cuidadoso e experimentação, você desenvolveu um dispositivo de varredura microscópica capaz de produzir uma imagem detalhada da energia contida em uma célula de armazenamento. Essa é uma tarefa complexa, exigindo que a célula esteja no chão durante o processo.<LINE>Todo o conteúdo contido na célula será escaneado como se fosse observado através de um §lTaumômetro§r.

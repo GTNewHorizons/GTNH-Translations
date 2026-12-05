@@ -1,2 +1,2 @@
-{color_speed:{var:speed}%} Speed {color_speed:+{var:speed_bonus}%} per {color_name:Heating Coil} Tier
-{color_efficiency:{var:eu_eff}%} {EU} Usage {color_efficiency:x{var:eu_eff_bonus}} per {color_name:Heating Coil} Tier
+{color_speed:{var:speed}%} de Velocidade {color_speed:+{var:speed_bonus}%} por Nível de {color_name:Bobina de Aquecimento}
+{color_efficiency:{var:eu_eff}%} de Uso de {EU} {color_efficiency:x{var:eu_eff_bonus}} por Nível de {color_name:Bobina de Aquecimento}

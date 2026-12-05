@@ -1,30 +1,30 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Network Connections
+  title: Conexões de Rede
   icon: appliedenergistics2:item.ItemMultiPart:16
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAFMQ=="}
-  - {type: "betterquesting", id: "tM8pT_W3RCqZNDAovERxFg=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAFMQ=="}
+- {type: "betterquesting", id: "tM8pT_W3RCqZNDAovERxFg=="}
 ---
 
-# Network Connections
+# Conexões de Rede
 
-Within the same ME Network, devices in different areas can connect to each other in various ways, either wired or wireless.
+Dentro da mesma Rede ME, dispositivos em diferentes áreas podem se conectar uns aos outros de várias maneiras, seja com ou sem fio.
 
-## Wired Connections
-* Devices within the same ME Network can connect via cables to transmit channels, or they can transmit channels through the devices themselves to adjacent cables and devices. A maximum of 8 channels can be transmitted through a device, equivalent to a standard cable.
+## Conexões com Fio
+- Dispositivos dentro da mesma Rede ME podem se conectar por meio de cabos para transmitir canais, ou podem transmitir canais através dos próprios dispositivos para cabos e dispositivos adjacentes. Um máximo de 8 canais pode ser transmitido por um dispositivo, o equivalente a um cabo padrão.
 
-* Channels can be transmitted for wired connections using **ME P2P Tunnels**. For more details, refer to [P2P](./p2p_tunnels.md).
+- Os canais podem ser transmitidos em conexões com fio usando **Túneis P2P ME**. Para mais detalhes, consulte [P2P](./p2p_tunnels.md).
 
-* In GTNH, ME Hatches/Buses (<ItemLink id="gregtech:gt.blockmachines:2718" showIcon="left"/>, <ItemLink id="gregtech:gt.blockmachines:2717" showIcon="left"/>, <ItemLink id="gregtech:gt.blockmachines:2710" showIcon="left"/>, or <ItemLink id="gregtech:gt.blockmachines:2713" showIcon="left"/>, etc.) can be toggled into adjacent connection mode by right-clicking them with a <ItemLink id="gregtech:gt.metatool.01:26" showIcon="left"/>. This allows them to transmit channels to adjacent ME Hatches/Buses, AE devices, or cables, just like AE devices. This connection method also transmits a maximum of 8 channels.
+- No GTNH, Escotilhas/Barramentos ME (<ItemLink id="gregtech:gt.blockmachines:2718" showIcon="left"/>, <ItemLink id="gregtech:gt.blockmachines:2717" showIcon="left"/>, <ItemLink id="gregtech:gt.blockmachines:2710" showIcon="left"/>, ou <ItemLink id="gregtech:gt.blockmachines:2713" showIcon="left"/>, etc.) podem ser alternados para o modo de conexão adjacente clicando neles com o botão direito usando uma <ItemLink id="gregtech:gt.metatool.01:26" showIcon="left"/>. Isso permite que transmitam canais para Escotilhas/Barramentos ME adjacentes, dispositivos do AE ou cabos, assim como os dispositivos do AE. Esse método de conexão também transmite no máximo 8 canais.
 
-## Wireless Connections
-* GTNH includes the AE2 Stuff add-on, which provides the <ItemLink id="appliedenergistics2:tile.BlockWirelessConnector" showIcon="left"/> and the <ItemLink id="appliedenergistics2:tile.BlockWirelessHub" showIcon="left"/>. A pair can wirelessly transmit up to 32 channels but <Color id="RED">cannot connect across dimensions</Color>. They can be paired using the <ItemLink id="appliedenergistics2:item.ToolWirelessKit" showIcon="left"/>. The former is for 1-to-1 connections, while the latter can do 1-to-many connections like [P2P Tunnels](./p2p_tunnels.md). Wireless connectors can place a heavy burden on your power grid at the stage when you first establish an ME network, so please calculate power consumption in advance. For specific information, refer to the quest book page "<QuestLink id="AAAAAAAAAAAAAAAAAAAFMQ==" />".
+## Conexões Sem Fio
+- O GTNH inclui o add-on AE2 Stuff, que fornece o <ItemLink id="appliedenergistics2:tile.BlockWirelessConnector" showIcon="left"/> e o <ItemLink id="appliedenergistics2:tile.BlockWirelessHub" showIcon="left"/>. Um par pode transmitir sem fio até 32 canais, mas <Color id="RED">não pode conectar entre dimensões</Color>. Eles podem ser pareados usando o <ItemLink id="appliedenergistics2:item.ToolWirelessKit" showIcon="left"/>. O primeiro é para conexões 1 para 1, enquanto o segundo pode fazer conexões 1 para vários, como os [Túneis P2P](./p2p_tunnels.md). Conectores sem fio podem sobrecarregar bastante a sua grade de energia na fase em que você estabelece uma rede ME pela primeira vez, então calcule o consumo de energia com antecedência. Para informações específicas, consulte a página do livro de missões "<QuestLink id="AAAAAAAAAAAAAAAAAAAFMQ==" />".
 
-* Vanilla AE2 provides a way to connect networks wirelessly: the Quantum Ring. Each pair can wirelessly transmit up to 32 channels and <Color id="GREEN">can connect across dimensions</Color>. For details, see [Quantum Ring](./quantum_bridge.md).
+- O AE2 padrão oferece uma forma de conectar redes sem fio: o Anel Quântico. Cada par pode transmitir sem fio até 32 canais e <Color id="GREEN">pode conectar entre dimensões</Color>. Para detalhes, veja [Anel Quântico](./quantum_bridge.md).
 
-* The <ItemLink id="RIO:tile.remote_interface" showIcon="left"/> is a block from the RemoteIO mod. The Remote Interface acts similarly to a <ItemLink id="ThaumicTinkerer:interface" showIcon="left" />; it can remotely proxy a block, gaining all the functions of the target block while proxying. Additionally, it <Color id="GREEN">can connect across dimensions</Color>. Its crafting cost has the highest tech requirements among cross-dimensional networking solutions, requiring the ability to craft <ItemLink id="dreamcraft:CircuitIV" showIcon="left"/> and <ItemLink id="gregtech:gt.metaitem.01:32654" showIcon="left"/>.
-  * With a <ItemLink id="RIO:item.chip.location" showIcon="left"/> in hand (during crafting, the circuit board must be stamped as any circuit board), Shift+Right-click the ME Controller.
-  * Place the Remote Interface at the destination, hold the Location Chip, and Right-click the interface block to load the target.
-  * Right-click the Remote Interface with an <ItemLink id="RIO:item.chip.transfer:20" showIcon="left"/> in hand. After these operations, the Remote Interface can transmit channels.
+- O <ItemLink id="RIO:tile.remote_interface" showIcon="left"/> é um bloco do mod RemoteIO. A Interface Remota funciona de forma semelhante a uma <ItemLink id="ThaumicTinkerer:interface" showIcon="left" />; ela pode fazer proxy remoto de um bloco, obtendo todas as funções do bloco alvo enquanto faz o proxy. Além disso, ela <Color id="GREEN">pode conectar entre dimensões</Color>. Seu custo de criação tem os maiores requisitos tecnológicos entre as soluções de rede interdimensionais, exigindo a capacidade de criar <ItemLink id="dreamcraft:CircuitIV" showIcon="left"/> e <ItemLink id="gregtech:gt.metaitem.01:32654" showIcon="left"/>.
+  - Com um <ItemLink id="RIO:item.chip.location" showIcon="left"/> em mãos (durante a criação, a placa de circuito deve ser estampada como qualquer placa de circuito), clique com Shift + botão direito no Controlador ME.
+  - Posicione a Interface Remota no destino, segure o Chip de Localização e clique com o botão direito no bloco de interface para carregar o alvo.
+  - Clique com o botão direito na Interface Remota com um <ItemLink id="RIO:item.chip.transfer:20" showIcon="left"/> em mãos. Após essas operações, a Interface Remota pode transmitir canais.

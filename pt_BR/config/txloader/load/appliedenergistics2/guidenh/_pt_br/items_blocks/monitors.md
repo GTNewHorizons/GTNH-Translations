@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Monitors
+  title: Monitores
   icon: appliedenergistics2:item.ItemMultiPart:400
 categories:
 - devices
@@ -12,4 +12,3 @@ item_ids:
 - ae2fc:part_fluid_conversion_monitor
 - appliedenergistics2:item.ItemMultiPart:410
 ---
-

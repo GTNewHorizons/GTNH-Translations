@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Annihilation Plane
+  title: Plano de Aniquilação ME
   icon: appliedenergistics2:item.ItemMultiPart:300
 categories:
 - devices
@@ -10,42 +10,42 @@ item_ids:
 - appliedenergistics2:item.ItemMultiPart:301
 ---
 
-# ME Annihilation Plane
+# Plano de Aniquilação ME
 
 <GameScene zoom="8" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/annihilation_plane.snbt" />
 </GameScene>
 
-The Annihilation Plane can break blocks and pick up items. It inserts items into [network storage](../ae2_mechanics/import_export_storage.md), working similarly to an <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />. Under normal circumstances, it actively picks up items near the target position after breaking a block. For items that directly collide with the plane, it only picks up items within the collision range on the surface of the plane.
+O Plano de Aniquilação pode quebrar blocos e coletar itens. Ele insere itens no [armazenamento da rede](../ae2_mechanics/import_export_storage.md), funcionando de forma semelhante a um <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />. Em circunstâncias normais, ele coleta ativamente os itens próximos à posição alvo após quebrar um bloco. Para itens que colidem diretamente com o plano, ele coleta apenas os itens dentro do alcance de colisão na superfície do plano.
 
-The Annihilation Plane can only break blocks that meet certain conditions. For example, it cannot break air, fluids, bedrock, end portals, end portal frames, or command blocks. The block must also have non-negative hardness and pass the mining permission check.
+O Plano de Aniquilação só pode quebrar blocos que atendam a certas condições. Por exemplo, ele não pode quebrar ar, fluidos, rocha matriz, portais do End, molduras de portal do End ou blocos de comando. O bloco também deve ter dureza não negativa e passar na verificação de permissão de mineração.
 
-An <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> and tools enchanted with this enchantment behave the same way, but the energy cost is 16 times that of the Annihilation Plane.
+Um <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> e ferramentas encantadas com esse encantamento se comportam da mesma forma, mas o custo de energia é 16 vezes maior que o do Plano de Aniquilação.
 
-The Annihilation Plane is a [cable subpart](../ae2_mechanics/cables_subparts.md).
+O Plano de Aniquilação é uma [subparte de cabo](../ae2_mechanics/cables_subparts.md).
 
-**REMEMBER TO ENABLE FAKE PLAYERS IN YOUR CHUNK CLAIM**
+**LEMBRE-SE DE ATIVAR JOGADORES FALSOS NA SUA ÁREA REIVINDICADA**
 
-## Filtering
+## Filtragem
 
-The Annihilation Plane will only break a block or pick up an item if the drops or items can be stored in its network. This means to filter one, *you must restrict what can be stored on its network*, most likely by putting it on a [subnetwork](../ae2_mechanics/subnetworks.md). An <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> or [partitioning](cell_workbench.md) the [cells](storage_cells.md) can achieve this.
+O Plano de Aniquilação só quebrará um bloco ou coletará um item se os drops ou itens puderem ser armazenados na sua rede. Isso significa que, para filtrar um, *você deve restringir o que pode ser armazenado na rede dele*, provavelmente colocando-o em uma [sub-rede](../ae2_mechanics/subnetworks.md). Um <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> ou o [particionamento](cell_workbench.md) das [células](storage_cells.md) pode alcançar isso.
 
 <GameScene width="300" height="200" zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/annihilation_filtering.snbt" />
 
   <DiamondAnnotation pos="1 0.5 0.5" color="#00ff00">
-    Filter the drops from the target block.
+    Filtra os drops do bloco alvo.
   </DiamondAnnotation>
 
   <DiamondAnnotation pos=".5 0.5 2.5" color="#00ff00">
-    Partition the storage for the drops.
+    Particiona o armazenamento para os drops.
   </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-The Annihilation Plane filters *by item drops*. Therefore, if you want to break only <ItemLink id="etfuturum:amethyst_cluster_2:6" />, the plane must be enchanted with silk touch. Not fully grown amethyst buds drop nothing, and the network can always store "nothing", so a normal Annihilation Plane will keep breaking them.
+O Plano de Aniquilação filtra *pelos drops do item*. Portanto, se você quiser quebrar apenas <ItemLink id="etfuturum:amethyst_cluster_2:6" />, o plano deve estar encantado com Toque de Seda. Brotos de ametista não totalmente crescidos não dropam nada, e a rede sempre pode armazenar "nada", então um Plano de Aniquilação normal continuará quebrando-os.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiPart:300" />

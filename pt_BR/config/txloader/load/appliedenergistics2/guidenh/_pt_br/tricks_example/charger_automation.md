@@ -1,43 +1,43 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Charger Automation
+  title: Automação de Carregador
   icon: appliedenergistics2:tile.BlockCharger
 ---
 
-# Charger Automation
+# Automação de Carregador
 
-This setup uses an <ItemLink id="appliedenergistics2:tile.BlockInterface" />, so it is intended to work with an [autocrafting](../ae2_mechanics/autocrafting.md) system. For a standalone <ItemLink id="appliedenergistics2:tile.BlockCharger" />, use hoppers, chests, or another item pipe.
+Esta configuração usa uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />, portanto foi projetada para funcionar com um sistema de [autocriação](../ae2_mechanics/autocrafting.md). Para um <ItemLink id="appliedenergistics2:tile.BlockCharger" /> independente, use funis, baús ou outro cano de itens.
 
-The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> sends ingredients into the charger. A [pipe subnet](pipe_subnet.md) or another item pipe returns the charged result to the interface.
+A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> envia os ingredientes para o carregador. Uma [sub-rede de tubulação](pipe_subnet.md) ou outro cano de itens retorna o resultado carregado para a interface.
 
 <GameScene>
   <ImportStructure src="../assets/structures/charger_automation.snbt" />
   <BlockAnnotation pos="1 0 0">
-  (1) ME Interface: default configuration, with the relevant pattern. It also supplies power.
+  (1) Interface ME: configuração padrão, com o padrão relevante. Ela também fornece energia.
 
-  <FloatingImage src="../assets/images/charger_pattern.png" displayWidth="150" title="Charger Pattern" />
+  <FloatingImage src="../assets/images/charger_pattern.png" displayWidth="150" title="Padrão de Carregador" />
   </BlockAnnotation>
   <BoxAnnotation min="0.25 1 0.25" max="0.75 1.3 0.75">
-  (2) Import Bus: default configuration.
+  (2) Barramento de Importação: configuração padrão.
   </BoxAnnotation>
   <BoxAnnotation min="1.15 1 0.15" max="1.85 1.25 0.85">
-  (3) Storage Bus: default configuration.
+  (3) Barramento de Armazenamento: configuração padrão.
   </BoxAnnotation>
 </GameScene>
 
-## Configuration
+## Configuração
 
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) is in its default configuration and contains the relevant <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />. It also powers the <ItemLink id="appliedenergistics2:tile.BlockCharger" />, like a [cable](../items_blocks/cables.md).
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) está em sua configuração padrão e contém o <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" /> relevante. Ela também alimenta o <ItemLink id="appliedenergistics2:tile.BlockCharger" />, como um [cabo](../items_blocks/cables.md).
 
-  <FloatingImage src="../assets/images/charger_pattern.png" displayWidth="150" title="Charger Pattern" />
+  <FloatingImage src="../assets/images/charger_pattern.png" displayWidth="150" title="Padrão de Carregador" />
 
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (2) is in its default configuration.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (3) is in its default configuration.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (2) está em sua configuração padrão.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (3) está em sua configuração padrão.
 
-## How It Works
+## Como Funciona
 
-1. The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> sends ingredients into the <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
-2. The charger charges the item.
-3. The <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> on the green subnet pulls out the result and attempts to store it in [network storage](../ae2_mechanics/import_export_storage.md).
-4. The only storage on the green subnet is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />, which sends the result back into the ME interface and then to the main network.
+1. A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> envia os ingredientes para o <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
+2. O carregador carrega o item.
+3. O <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> na sub-rede verde puxa o resultado e tenta armazená-lo no [armazenamento da rede](../ae2_mechanics/import_export_storage.md).
+4. O único armazenamento na sub-rede verde é o <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />, que envia o resultado de volta para a Interface ME e depois para a rede principal.

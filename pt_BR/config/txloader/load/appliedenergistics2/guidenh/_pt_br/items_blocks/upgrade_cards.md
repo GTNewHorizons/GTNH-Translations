@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Upgrade Cards
+  title: Cartões de Melhoria
   icon: appliedenergistics2:item.ItemMultiMaterial:25
   position: 410
 categories:
@@ -27,7 +27,7 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:67
 ---
 
-# Upgrade Cards
+# Cartões de Melhoria
 <Column>
   <Row>
     <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:26" scale="2" />
@@ -65,10 +65,9 @@ item_ids:
     <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:66" scale="2" />
   </Row>
 </Column>
-Upgrade cards change the behavior of AE2 devices and machines, increasing their speed, improving their
-filter capacity, enabling redstone control, etc.
+Cartões de melhoria alteram o comportamento de dispositivos e máquinas do AE2, aumentando sua velocidade, melhorando sua capacidade de filtro, ativando controle por redstone, etc.
 
-## Card Components
+## Componentes de Cartão
 
 <Row>
   <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:25" scale="2" />
@@ -76,7 +75,7 @@ filter capacity, enabling redstone control, etc.
   <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:28" scale="2" />
 </Row>
 
-Upgrade cards are crafted using either a Basic Card or an Advanced Card as the base.
+Cartões de melhoria são criados usando um Cartão Básico ou um Cartão Avançado como base.
 
 <Row>
   <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:25" />
@@ -84,182 +83,182 @@ Upgrade cards are crafted using either a Basic Card or an Advanced Card as the b
   <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:28" />
 </Row>
 
-## Redstone Card
+## Cartão de Redstone
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:26" scale="2" />
 
-Redstone Cards add redstone control to a device, including a toggle in its GUI for switching between redstone modes.
+Cartões de Redstone adicionam controle por redstone a um dispositivo, incluindo uma chave na interface gráfica para alternar entre modos de redstone.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:26" />
 
-## Capacity Card
+## Cartão de Capacidade
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:27" scale="2" />
 
-Capacity Cards increase the number of filter slots in Import Buses, Export Buses, Storage Buses, and Formation Planes.
+Cartões de Capacidade aumentam o número de slots de filtro em Barramentos de Importação, Barramentos de Exportação, Barramentos de Armazenamento e Planos de Formação.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:27" />
 
-## Overflow Void Card
+## Cartão de Anulação por Excesso
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:68" scale="2" />
 
-Overflow Void Cards can be applied to [Storage Cells](storage_cells.md) in a <ItemLink id="appliedenergistics2:tile.BlockCellWorkbench" />.
-They delete incoming items when the cell is full. Make sure to [partition](cell_workbench.md) your cells first.
-When combined with an Equal Distribution Card, an item is voided as soon as its own partition is full, even if other partitions still have room.
+Cartões de Anulação por Excesso podem ser aplicados a [Células de Armazenamento](storage_cells.md) em uma <ItemLink id="appliedenergistics2:tile.BlockCellWorkbench" />.
+Eles deletam os itens que chegam quando a célula está cheia. Certifique-se de [particionar](cell_workbench.md) suas células primeiro.
+Quando combinados com um Cartão de Distribuição Igualitária, um item é anulado assim que sua própria partição estiver cheia, mesmo que outras partições ainda tenham espaço.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:68" />
 
-## Fuzzy Card
+## Cartão Difuso
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:29" scale="2" />
 
-Fuzzy Cards let filtered devices and tools match by durability and/or ignore item NBT. That allows you to export
-all iron axes regardless of durability or enchantments, or export only damaged diamond swords instead of fully repaired ones.
+Cartões Difusos permitem que dispositivos e ferramentas filtrados façam correspondência por durabilidade e/ou ignorem o NBT do item. Isso permite exportar
+todos os machados de ferro independentemente da durabilidade ou encantamentos, ou exportar apenas espadas de diamante danificadas em vez das totalmente reparadas.
 
-Below is an example of how fuzzy durability comparison modes work. The left side shows the bus configuration, and the top row shows the compared item.
+Abaixo está um exemplo de como os modos de comparação difusa de durabilidade funcionam. O lado esquerdo mostra a configuração do barramento e a linha superior mostra o item comparado.
 
-| 25%                    | 10% Damaged Pickaxe | 30% Damaged Pickaxe | 80% Damaged Pickaxe | Full Repair Pickaxe |
-| :--------------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
-| Nearly Broken Pickaxe  | ✔                   | \*\*\*\*            | \*\*\*\*            | \*\*\*\*            |
-| Fully Repaired Pickaxe | \*\*\*\*            | ✔                   | ✔                   | ✔                   |
-
----
-
-| 50%                    | 10% Damaged Pickaxe | 30% Damaged Pickaxe | 80% Damaged Pickaxe | Full Repair Pickaxe |
-| :--------------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
-| Nearly Broken Pickaxe  | ✔                   | ✔                   | \*\*\*\*            | \*\*\*\*            |
-| Fully Repaired Pickaxe | \*\*\*\*            | \*\*\*\*            | ✔                   | ✔                   |
+| 25%                    | Picareta 10% Danificada | Picareta 30% Danificada | Picareta 80% Danificada | Picareta Totalmente Reparada |
+| :--------------------: | :---------------------: | :---------------------: | :---------------------: | :--------------------------: |
+| Picareta Quase Quebrada | ✔                       | \*\*\*\*                | \*\*\*\*                | \*\*\*\*                     |
+| Picareta Totalmente Reparada | \*\*\*\*             | ✔                       | ✔                       | ✔                            |
 
 ---
 
-| 75%                    | 10% Damaged Pickaxe | 30% Damaged Pickaxe | 80% Damaged Pickaxe | Full Repair Pickaxe |
-| :--------------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
-| Nearly Broken Pickaxe  | ✔                   | ✔                   | \*\*\*\*            | \*\*\*\*            |
-| Fully Repaired Pickaxe | \*\*\*\*            |                     | ✔                   | ✔                   |
+| 50%                    | Picareta 10% Danificada | Picareta 30% Danificada | Picareta 80% Danificada | Picareta Totalmente Reparada |
+| :--------------------: | :---------------------: | :---------------------: | :---------------------: | :--------------------------: |
+| Picareta Quase Quebrada | ✔                       | ✔                       | \*\*\*\*                | \*\*\*\*                     |
+| Picareta Totalmente Reparada | \*\*\*\*             | \*\*\*\*                | ✔                       | ✔                            |
 
 ---
 
-| 99%                    | 10% Damaged Pickaxe | 30% Damaged Pickaxe | 80% Damaged Pickaxe | Full Repair Pickaxe |
-| :--------------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
-| Nearly Broken Pickaxe  | ✔                   | ✔                   | ✔                   | \*\*\*\*            |
-| Fully Repaired Pickaxe | \*\*\*\*            | \*\*\*\*            | \*\*\*\*            | ✔                   |
+| 75%                    | Picareta 10% Danificada | Picareta 30% Danificada | Picareta 80% Danificada | Picareta Totalmente Reparada |
+| :--------------------: | :---------------------: | :---------------------: | :---------------------: | :--------------------------: |
+| Picareta Quase Quebrada | ✔                       | ✔                       | \*\*\*\*                | \*\*\*\*                     |
+| Picareta Totalmente Reparada | \*\*\*\*             |                         | ✔                       | ✔                            |
 
 ---
 
-| Ignore                 | 10% Damaged Pickaxe | 30% Damaged Pickaxe | 80% Damaged Pickaxe | Full Repair Pickaxe |
-| :--------------------: | :-----------------: | :-----------------: | :-----------------: | :-----------------: |
-| Nearly Broken Pickaxe  | ✔                   | ✔                   | ✔                   | **✔**               |
-| Fully Repaired Pickaxe | **✔**               | **✔**               | **✔**               | ✔                   |
+| 99%                    | Picareta 10% Danificada | Picareta 30% Danificada | Picareta 80% Danificada | Picareta Totalmente Reparada |
+| :--------------------: | :---------------------: | :---------------------: | :---------------------: | :--------------------------: |
+| Picareta Quase Quebrada | ✔                       | ✔                       | ✔                       | \*\*\*\*                     |
+| Picareta Totalmente Reparada | \*\*\*\*             | \*\*\*\*                | \*\*\*\*                | ✔                            |
+
+---
+
+| Ignorar                | Picareta 10% Danificada | Picareta 30% Danificada | Picareta 80% Danificada | Picareta Totalmente Reparada |
+| :--------------------: | :---------------------: | :---------------------: | :---------------------: | :--------------------------: |
+| Picareta Quase Quebrada | ✔                       | ✔                       | ✔                       | **✔**                        |
+| Picareta Totalmente Reparada | **✔**                  | **✔**                   | **✔**                   | ✔                            |
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:29" />
 
-## Acceleration Card
+## Cartão de Aceleração
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:30" scale="2" />
 
-Acceleration Cards speed things up. They let Import and Export Buses move more items per operation, and make Inscribers
-and Molecular Assemblers work faster.
+Cartões de Aceleração agilizam os processos. Eles permitem que Barramentos de Importação e Exportação movam mais itens por operação e fazem com que Inscritores
+e Montadores Moleculares trabalhem mais rápido.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:30" />
 
-## Hyper-Acceleration Card
+## Cartão de Hiperaceleração
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:56" scale="2" />
 
-Hyper-Acceleration Cards are a faster version of normal Acceleration Cards, but they can only be used in the ME-IO Port,
-ME Import/Export Buses, and ME Fluid Import/Export Buses.
+Cartões de Hiperaceleração são uma versão mais rápida dos Cartões de Aceleração normais, mas só podem ser usados na Porta ME-IO,
+Barramentos de Importação/Exportação ME e Barramentos de Importação/Exportação de Fluidos ME.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:56" />
 
-## Superluminal Acceleration Card
+## Cartão de Aceleração Superluminal
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:67" scale="2" />
 
-The Superluminal Acceleration Card is the fastest AE card for moving items or fluids, but it can only be used in the
-ME-IO Port and ME Import/Export Buses.
+O Cartão de Aceleração Superluminal é o cartão AE mais rápido para mover itens ou fluidos, mas só pode ser usado na
+Porta ME-IO e em Barramentos de Importação/Exportação ME.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:67" />
 
-## Inverter Card
+## Cartão Inversor
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:31" scale="2" />
 
-Inverter Cards switch a device or tool filter from whitelist mode to blacklist mode.
+Cartões Inversores alternam o filtro de um dispositivo ou ferramenta do modo de lista branca para o modo de lista negra.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:31" />
 
-## Crafting Card
+## Cartão de Criação
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:53" scale="2" />
 
-Crafting Cards let the device send requests to your [autocrafting](../ae2_mechanics/autocrafting.md)
-system for the items it needs.
+Cartões de Criação permitem que o dispositivo envie solicitações ao seu sistema de [autocriação](../ae2_mechanics/autocrafting.md)
+para os itens de que precisa.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:53" />
 
-## Equal Distribution Card
+## Cartão de Distribuição Igualitária
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:69" scale="2" />
 
-Equal Distribution Cards can be applied to [Storage Cells](storage_cells.md) in a <ItemLink id="appliedenergistics2:tile.BlockCellWorkbench" />.
-They divide the cell into equal partitions based on how the card is [partitioned](cell_workbench.md), which prevents a single item type from filling the whole cell.
+Cartões de Distribuição Igualitária podem ser aplicados a [Células de Armazenamento](storage_cells.md) em uma <ItemLink id="appliedenergistics2:tile.BlockCellWorkbench" />.
+Eles dividem a célula em partições iguais com base em como o cartão é [particionado](cell_workbench.md), o que impede que um único tipo de item preencha a célula inteira.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:69" />
 
-## Pattern Capacity Card
+## Cartão de Capacidade de Padrão
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:54" scale="2" />
 
-Each Pattern Capacity Card provides an additional 9 pattern slots to the interface, up to a maximum of 3 cards per interface.
+Cada Cartão de Capacidade de Padrão fornece 9 slots de padrão adicionais à interface, até o máximo de 3 cartões por interface.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:54" />
 
-## Ore Dictionary Filter Card
+## Cartão de Filtro de Dicionário de Minérios
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:55" scale="2" />
 
-Allows filtering by Ore Dictionary entry and supports regular expression matching.
+Permite filtrar por entrada do Dicionário de Minérios e suporta correspondência por expressão regular.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:55" />
 
-## Sticky Card
+## Cartão Adesivo
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:64" scale="2" />
 
-Any items, fluids, or essentia partitioned onto this cell may only be stored in cells or Storage Buses that also have Sticky Cards, and nowhere else in the network.
+Quaisquer itens, fluidos ou essência particionados nesta célula só poderão ser armazenados em células ou Barramentos de Armazenamento que também possuam Cartões Adesivos, e em nenhum outro lugar na rede.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:64" />
 
-## Advanced Blocking Card
+## Cartão de Bloqueio Avançado
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:63" scale="2" />
 
-Advanced Blocking Cards extend blocking to the entire connected ME network instead of only adjacent inventories. When enabled, the interface prevents recipe ingredients from being inserted if the target network already contains the relevant items or fluids.
+Cartões de Bloqueio Avançado estendem o bloqueio para toda a rede ME conectada em vez de apenas inventários adjacentes. Quando ativada, a interface impede que ingredientes de receita sejam inseridos se a rede de destino já contiver os itens ou fluidos relevantes.
 
-In Default mode, blocking is triggered only when recipe-relevant items or fluids are present in the network (excluding catalysts such as lenses, circuits, or molds).
+No modo Padrão, o bloqueio é disparado apenas quando itens ou fluidos relevantes para a receita estão presentes na rede (excluindo catalisadores como lentes, circuitos ou moldes).
 
-In Loose mode, blocking is triggered by the presence of any item or fluid in the network.
+No modo Livre, o bloqueio é disparado pela presença de qualquer item ou fluido na rede.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:63" />
 
-## Locking Card
+## Cartão de Bloqueio
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:65" scale="2" />
 
-This card has 4 modes:
+Este cartão possui 4 modos:
 
-*   Mode 1: Never locks crafting
-*   Mode 2: Locks crafting until a redstone pulse is received
-*   Mode 3: Locks crafting when a redstone signal is present
-*   Mode 4: Locks crafting when no redstone signal is present
+-   Modo 1: Nunca bloqueia a criação
+-   Modo 2: Bloqueia a criação até que um pulso de redstone seja recebido
+-   Modo 3: Bloqueia a criação quando um sinal de redstone está presente
+-   Modo 4: Bloqueia a criação quando não há sinal de redstone presente
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:65" />
 
-## Fake Crafting Card
+## Cartão de Criação Falsa
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:66" scale="2" />
 
-If an Interface is equipped with this card, it immediately completes the **crafting job** after submitting it, without waiting for the result to return. This only works if the submitted job's final output is the intended product.
+Se uma Interface estiver equipada com este cartão, ela conclui imediatamente a **tarefa de criação** após enviá-la, sem aguardar o retorno do resultado. Isso só funciona se a saída final da tarefa enviada for o produto pretendido.
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:66" />

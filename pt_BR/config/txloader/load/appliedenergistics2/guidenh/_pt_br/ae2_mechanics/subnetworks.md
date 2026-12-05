@@ -1,75 +1,70 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Subnetworks
+  title: Sub-redes
   icon: appliedenergistics2:item.ItemMultiPart:140
 ---
 
-# Subnetworks
+# Sub-redes
 
 <GameScene width="600" height="400" zoom={4} rotateX={25} rotateY={-45}>
   <ImportStructure src="../assets/structures/subnet_demonstration.snbt" />
 
   <DiamondAnnotation pos="1.5 2.5 9.5" color="#00ff00">
-  Transports the assembler outputs into the barrel.
+  Transporta as saídas do montador para o barril.
   </DiamondAnnotation>
 
   <DiamondAnnotation pos="1.5 2.5 8.5" color="#00ff00">
-  Transports the top Super Tank's fluids into the bottom one.
+  Transporta os fluidos do Super Tank superior para o inferior.
   </DiamondAnnotation>
 
   <DiamondAnnotation pos="1.5 2.5 7.5" color="#00ff00">
-  Redstone P2P subnet, transmitting the redstone block \
-  power into the redstone lamp.
+  Sub-rede P2P de redstone, transmitindo a energia do bloco de redstone \
+  para a lâmpada de redstone.
   </DiamondAnnotation>
 
   <DiamondAnnotation pos="1.5 2.5 6.5" color="#00ff00">
-  Transports the barrel's contents into an item void cell.
+  Transporta o conteúdo do barril para uma célula de anulação de itens.
   </DiamondAnnotation>
 
   <DiamondAnnotation pos="1.5 2.5 5.5" color="#00ff00">
-  Subnet using the Interface-Storage Bus interaction to \
-  act as a local sub-storage that the main network can \
-  access.
+  Sub-rede usando a interação Interface-Barramento de Armazenamento para \
+  atuar como um sub-armazenamento local que a rede principal pode \
+  acessar.
   </DiamondAnnotation>
 
   <DiamondAnnotation pos="2.5 0.5 3.5" color="#00ff00">
-  EBF autocrafting subnet that transports a pattern's contents \
-  into the EBF's inputs, then outputting back to the main network \
-  from the same interface that the patterns came through.
+  Sub-rede de autocriação de EBF que transporta o conteúdo de um padrão \
+  para as entradas do EBF, enviando de volta para a rede principal \
+  pela mesma interface por onde os padrões entraram.
   </DiamondAnnotation>
 </GameScene>
 
-"Subnetwork" is a rather loosely-defined term, but one might say that a subnetwork is any [network](./me_network_connections.md) that supports your
-main network or does some small task. Early on, they are typically small enough to not require controllers, however that changes very quickly with the introduction of multiblocks into your AE2 system.
+"Sub-rede" é um termo definido de forma bem ampla, mas pode-se dizer que uma sub-rede é qualquer [rede](./me_network_connections.md) que dá suporte à sua rede principal ou executa alguma pequena tarefa. No início, elas costumam ser pequenas o suficiente para não exigirem controladores, porém isso muda bem rápido com a introdução de multiblocks no seu sistema AE2.
 
-Their main 3 uses tend to be:
+Os 3 usos principais delas costumam ser:
 
-* To restrict what [devices](./devices.md) have access to what storage (for example, you don't want your ore processing subnet to dump its products into your main network, but you still want to see them from the main network).
-* To save channels on your main network, like having an interface with patterns output to an interface connected to several storage buses on several machines, using 1 channel (from main network) instead of putting an interface on several machines, using several channels. 
-* To save on dense cables and space, packaging up to 32 main network channels into a single channel on a [P2P](./p2p_tunnels.md) carrier sub-network for efficient channel transport over long distances.
+- Restringir quais [dispositivos](./devices.md) têm acesso a qual armazenamento (por exemplo, você não quer que sua sub-rede de processamento de minérios despeje seus produtos na sua rede principal, mas ainda quer visualizá-los a partir da rede principal).
+- Economizar canais na sua rede principal, como ter uma interface com padrões enviando para uma interface conectada a vários barramentos de armazenamento em várias máquinas, usando 1 canal (da rede principal) em vez de colocar uma interface em várias máquinas, usando vários canais.
+- Economizar cabos densos e espaço, empacotando até 32 canais da rede principal em um único canal em uma sub-rede transportadora [P2P](./p2p_tunnels.md) para transporte eficiente de canais por longas distâncias.
 
-Very important in making a subnet is keeping track of the [network connections](./me_network_connections.md).
-Often, people put together some jumble of interfaces and busses and stuff and expect it to be a subnet when
-all the devices are still connected to the main network through various fullblock devices.
+Ao criar uma sub-rede, é muito importante acompanhar as [conexões de rede](./me_network_connections.md). Muitas vezes, as pessoas montam um emaranhado de interfaces, barramentos e afins e esperam que funcione como uma sub-rede quando todos os dispositivos ainda estão conectados à rede principal por meio de vários dispositivos de bloco completo.
 
 > [!NOTE]
-> Cables with different colors have nothing to do with making a subnetwork other than that they won't connect to each other.
+> Cabos de cores diferentes não têm relação com a criação de uma sub-rede, exceto pelo fato de que não se conectam entre si.
 
-Some use cases for subnets are:
+Alguns casos de uso para sub-redes são:
 
-* <Color id="BLUE"> Abstraction</Color>. Manage all the details of a complex crafting operation from your subnetwork, so from the perspective
-  of your main net, the entire factory "looks like" one machine.
-* <Color id="GREEN"> Parallelism</Color>. Replace a slow machine with 10 copies of the slow machine. From the perspective of your main net, nothing's changed, and you aren't even using any more channels.
-* <Color id="YELLOW"> Multiblock patterning</Color>. Send all your ingredients to the same input buses/hatches with ease on a subnet.
+- <Color id="BLUE"> Abstração</Color>. Gerenciar todos os detalhes de uma operação de criação complexa a partir da sua sub-rede, de modo que, na perspectiva da sua rede principal, toda a fábrica "pareça" uma única máquina.
+- <Color id="GREEN"> Paralelismo</Color>. Substituir uma máquina lenta por 10 cópias da máquina lenta. Na perspectiva da sua rede principal, nada mudou, e você nem está usando mais canais.
+- <Color id="YELLOW"> Padronização de multiblocks</Color>. Enviar todos os seus ingredientes para os mesmos barramentos/escotilhas de entrada com facilidade em uma sub-rede.
 
-Some examples include:
+Alguns exemplos incluem:
 
-* An import bus and storage bus set up to transfer items or fluids from one container to another like an item or fluid pipe.
-* An annihilation plane and storage bus, so that the only place the annihilation plane can put what it breaks is the storage bus, allowing you to filter the plane.
-* An interface and formation plane, so that whatever is inserted into the interface gets pushed to the formation plane and placed/dropped in the world.
-* A specialized storage system accessible from the main network via the special Storage Bus on Interface interaction, in order to store the output of a farm without endlessly overflowing your main storage.
-* And so on
+- Um barramento de importação e um barramento de armazenamento configurados para transferir itens ou fluidos de um contêiner para outro, como um duto de itens ou fluidos.
+- Um plano de aniquilação e um barramento de armazenamento, de modo que o único lugar onde o plano de aniquilação pode colocar o que quebra seja o barramento de armazenamento, permitindo filtrar o plano.
+- Uma interface e um plano de formação, de modo que tudo o que for inserido na interface seja empurrado para o plano de formação e posicionado/dropado no mundo.
+- Um sistema de armazenamento especializado acessível a partir da rede principal por meio da interação especial de Barramento de Armazenamento na Interface, a fim de armazenar a saída de uma farm sem transbordar infinitamente o seu armazenamento principal.
+- E assim por diante.
 
-Very useful for making subnetworks is the <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" showIcon="left" />. It transfers power between networks without
-connecting them, allowing you to power subnets without needing to put energy acceptors and power cables everywhere.
+Muito útil para criar sub-redes é a <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" showIcon="left" />. Ela transfere energia entre redes sem conectá-las, permitindo alimentar sub-redes sem precisar colocar aceitadores de energia e cabos de energia por toda parte.

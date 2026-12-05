@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME-IO Port
+  title: Porta de E/S ME
   icon: appliedenergistics2:tile.BlockIOPort
 categories:
 - devices
@@ -9,25 +9,25 @@ item_ids:
 - appliedenergistics2:tile.BlockIOPort
 ---
 
-# ME I/O Port
+# Porta de E/S ME
 
 <BlockImage id="appliedenergistics2:tile.BlockIOPort"/>
 
-The I/O Port rapidly fills or empties [storage cells](storage_cells.md) from [network storage](../ae2_mechanics/import_export_storage.md). It can be rotated with a <ItemLink id="appliedenergistics2:item.ToolCertusQuartzWrench" />.
+A Porta de E/S enche ou esvazia rapidamente [células de armazenamento](storage_cells.md) a partir do [armazenamento da rede](../ae2_mechanics/import_export_storage.md). Ela pode ser rotacionada com uma <ItemLink id="appliedenergistics2:item.ToolCertusQuartzWrench" />.
 
-## Settings
+## Configurações
 
-* Move the cell to the output slot when it is empty, full, or when the operation completes.
-* Install <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:26" /> for redstone conditions.
-* The center arrow selects transfer direction: cell to network storage, or network storage to cell.
+- Move a célula para o espaço de saída quando estiver vazia, cheia ou quando a operação for concluída.
+- Instale <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:26" /> para condições de redstone.
+- A seta central seleciona a direção da transferência: da célula para o armazenamento da rede, ou do armazenamento da rede para a célula.
 
-## Upgrades
+## Melhorias
 
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:30" /> increases the amount moved per operation.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:26" /> adds high, low, and pulse redstone control.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:30" /> aumenta a quantidade movida por operação.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:26" /> adiciona controle por redstone de sinal alto, baixo e pulso.
 
-In a cold state it operates every 5 ticks, then every tick while hot. Each operation transfers 256 x 2^n items, where n is the number of acceleration cards.
+Em estado frio, ela opera a cada 5 ticks e, em seguida, a cada tick enquanto estiver aquecida. Cada operação transfere 256 x 2^n itens, onde n é o número de cartões de aceleração.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockIOPort" />

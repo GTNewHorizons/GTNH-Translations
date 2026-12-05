@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Channels
+  title: Canais
   parent: /ae2_mechanics_index.md
   icon: appliedenergistics2:item.ItemMultiPart:56
 ---
 
-# Channels
+# Canais
 
-## What Are Channels?
+## O que são Canais?
 
-Channels are a resource consumed by devices in an AE2 [ME Network](me_network_connections.md). An ME network uses channels to support [devices](devices.md) that provide networked storage and other network services. The number of channels available on cables is limited: each cable can only carry so many channels. When you connect a channel-using device to the network by cable, that device occupies one channel on the cable. Once the cable runs out of channels, newly added devices can no longer connect to the ME network.
+Canais são um recurso consumido por dispositivos em uma [Rede ME](me_network_connections.md) do AE2. Uma rede ME utiliza canais para dar suporte a [dispositivos](devices.md) que fornecem armazenamento em rede e outros serviços de rede. O número de canais disponíveis nos cabos é limitado: cada cabo só pode transportar uma certa quantidade de canais. Quando você conecta um dispositivo que usa canais à rede por meio de um cabo, esse dispositivo ocupa um canal no cabo. Assim que o cabo ficar sem canais disponíveis, novos dispositivos adicionados não conseguirão mais se conectar à rede ME.
 
 <GameScene zoom="4" showBackground={false} width="300" rotateX={20} rotateY={-75}>
   <ImportStructure src="../assets/structures/channels_channel_count.snbt" />
@@ -90,80 +90,80 @@ Channels are a resource consumed by devices in an AE2 [ME Network](me_network_co
   color="#ff0000"
   thickness="1"
   alwaysOnTop={true}>
-  All 8 channels in the cable have been used, so the Drive does not get one. 
+  Todos os 8 canais no cabo foram usados, então a Unidade ME não recebe nenhum. 
   </LineAnnotation>
   <DiamondAnnotation pos="0.5 0.55 2" color="#ff0000">
-    All 8 channels in the cable have been used, so the Drive does not get one. 
+    Todos os 8 canais no cabo foram usados, então a Unidade ME não recebe nenhum. 
   </DiamondAnnotation>
 </GameScene>
 
-Normal cables can carry 8 channels, while dense cables can carry 32 channels. An easy way to observe channel usage is to use [Smart Cables](../items_blocks/cables.md#Smart Cable), which show channel usage with their textures and lighting.
+Cabos normais podem transportar 8 canais, enquanto cabos densos podem transportar 32 canais. Uma maneira fácil de observar o uso de canais é utilizar [Cabos Inteligentes](../items_blocks/cables.md#Smart Cable), que mostram o uso de canais por meio de suas texturas e iluminação.
 
 
-# Channel Routing
+# Roteamento de Canais
 
-In an ME network with an <ItemLink id="appliedenergistics2:tile.BlockController" showIcon="left" />, channels are routed in three steps:
+Em uma rede ME com um <ItemLink id="appliedenergistics2:tile.BlockController" showIcon="left" />, os canais são roteados em três etapas:
 
-1. The channel takes the shortest path from the adjacent device to the nearest normal cable, whether that is Glass Cable, Covered Cable, or Smart Cable.
-2. It then continues along that normal cable to the nearest dense cable.
-3. It finally travels along that dense cable to the ME Controller.
+1. O canal segue o caminho mais curto do dispositivo adjacente até o cabo normal mais próximo, seja ele um Cabo de Vidro, Cabo Coberto ou Cabo Inteligente.
+2. Em seguida, ele continua ao longo desse cabo normal até o cabo denso mais próximo.
+3. Por fim, ele percorre esse cabo denso até o Controlador ME.
 
-If the shortest path is already full, some devices may fail to receive the channels they need.
+Se o caminho mais curto já estiver cheio, alguns dispositivos podem não receber os canais de que precisam.
 
-You can use cable coloring, <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" showIcon="left"/>, and <ItemImage id="appliedenergistics2:item.ItemMultiPart:120" yOffset="2" /><ItemLink id="appliedenergistics2:item.ItemMultiPart:120"/> to force channels to travel along the path you want. Color does not affect channel priority. It only prevents cables of different colors from connecting to each other, which helps control channel routing.
+Você pode usar a coloração de cabos, <ItemLink id="appliedenergistics2:item.ItemMultiPart:140" showIcon="left"/> e <ItemImage id="appliedenergistics2:item.ItemMultiPart:120" yOffset="2" /><ItemLink id="appliedenergistics2:item.ItemMultiPart:120"/> para forçar os canais a seguirem pelo caminho desejado. A cor não afeta a prioridade dos canais. Ela apenas impede que cabos de cores diferentes se conectem entre si, o que ajuda a controlar o roteamento dos canais.
 
 > [!NOTE]
-> Uncolored (Fluix) cables can connect to cables of any color.
+> Cabos sem cor (Fluix) podem se conectar a cabos de qualquer cor.
 
-For example, in the following setup the cables form a loop. Because channels always try to use the shortest path, some Drives end up losing channels and going offline.
+Por exemplo, na configuração a seguir, os cabos formam um loop. Como os canais sempre tentam usar o caminho mais curto, algumas Unidades ME acabam perdendo canais e ficando offline.
 
 <GameScene zoom="2" showBackground={false} width="200" rotateX={90} rotateY={-90}>
     <ImportStructure src="../assets/structures/channels_channel_loop1.snbt" />
 </GameScene>
 
-This can be fixed by carefully constraining channel paths with cable colors, Quartz Fiber, and Cable Anchors. Network structures should be tree-like, with as few loops and ambiguous mesh paths as possible.
+Isso pode ser corrigido restringindo cuidadosamente os caminhos dos canais com cores de cabos, Fibra de Quartzo e Âncoras de Cabo. As estruturas de rede devem ter formato de árvore, com o mínimo possível de loops e caminhos em malha ambíguos.
 
 <GameScene zoom="2" showBackground={false} width="200" rotateX={90} rotateY={-90}>
     <ImportStructure src="../assets/structures/channels_channel_loop2.snbt" />
 </GameScene>
 
 
-# Network Design
+# Design de Rede
 
-As described above, ME networks should be designed as branching trees. Use dense cables as the main trunk carrying channels out of the controller, then split off normal cables from the dense line to feed devices. Each normal cable group should serve no more than 8 devices. If you need more, split off another normal cable branch from the dense cable.
+Conforme descrito acima, as redes ME devem ser projetadas como árvores ramificadas. Use cabos densos como o tronco principal transportando canais a partir do controlador e, em seguida, ramifique cabos normais a partir da linha densa para alimentar os dispositivos. Cada grupo de cabos normais deve atender no máximo 8 dispositivos. Se precisar de mais, ramifique outro ramo de cabo normal a partir do cabo denso.
 
-The following is an example of a <Color id="RED">poorly structured</Color> network. It is full of loops: the cables form loops, and direct channel transmission between devices also creates loops. The result is a network that is hard to read, hard to analyze, and likely to leave some components offline because they do not receive channels.
+A seguir está um exemplo de uma rede <Color id="RED">mal estruturada</Color>. Ela está cheia de loops: os cabos formam loops e a transmissão direta de canais entre dispositivos também cria loops. O resultado é uma rede difícil de ler, difícil de analisar e com grande probabilidade de deixar alguns componentes offline por não receberem canais.
 
 <GameScene zoom="4" showBackground={false} width="400" rotateX={30} rotateY={100}>
     <ImportStructure src="../assets/structures/channels_bad_design.snbt" />
 </GameScene>
 
-Here is an example of a <Color id="GREEN">well-structured</Color> network:
+Aqui está um exemplo de uma rede <Color id="GREEN">bem estruturada</Color>:
 <GameScene zoom="2" showBackground={false} width="400" rotateY={-115} rotateX={30}>
     <ImportStructure src="../assets/structures/channels_good_design.snbt" />
     <BoxAnnotation min="11 0 8" max="13 1 5" color="#00ff1a" thickness="1">
-      Use different cable colors to separate sections so they are easier to identify and less likely to connect accidentally.
+      Use cores de cabos diferentes para separar as seções, tornando-as mais fáceis de identificar e menos propensas a se conectarem acidentalmente.
     </BoxAnnotation>
     <BoxAnnotation min="5 0 4" max="3 4 6" color="#00ff1a" thickness="1">
-      This normal cable carries exactly 8 channels for 8 Interfaces. There is no channel shortage and no waste here, because Molecular Assemblers themselves do not use channels.
+      Este cabo normal transporta exatamente 8 canais para 8 Interfaces. Não há falta de canais nem desperdício aqui, pois os Montadores Moleculares em si não usam canais.
     </BoxAnnotation>
 </GameScene>
 
-# Ad-Hoc Networks
+# Redes Ad-Hoc
 
-A network without an <ItemLink id="appliedenergistics2:tile.BlockController" showIcon="left" /> is an ad-hoc network. It can support at most 8 channel-using devices. If you exceed 8 devices, the entire network fails instead of only the extra devices going offline. At that point, you must either remove some devices or add an ME Controller.
+Uma rede sem um <ItemLink id="appliedenergistics2:tile.BlockController" showIcon="left" /> é uma rede ad-hoc. Ela pode suportar no máximo 8 dispositivos que usam canais. Se você ultrapassar 8 dispositivos, toda a rede falhará em vez de apenas os dispositivos extras ficarem offline. Nesse ponto, você deve remover alguns dispositivos ou adicionar um Controlador ME.
 
-Unlike a normal controller-based network, Smart Cables in an ad-hoc network show the total number of channels in use across the whole network, not the number passing through that specific cable.
+Diferente de uma rede normal baseada em controlador, os Cabos Inteligentes em uma rede ad-hoc mostram o número total de canais em uso em toda a rede, e não o número que passa por aquele cabo específico.
 
-In practice, every device in an ad-hoc network occupies one channel on every cable in the entire network. That is completely different from how an ME Controller allocates channels by shortest path. In other words, all used channels are spread evenly across the entire ad-hoc network, and there is no real notion of a routed channel path.
+Na prática, cada dispositivo em uma rede ad-hoc ocupa um canal em cada cabo de toda a rede. Isso é completamente diferente de como um Controlador ME aloca canais pelo caminho mais curto. Em outras palavras, todos os canais usados são distribuídos uniformemente por toda a rede ad-hoc, e não há uma noção real de um caminho de canal roteado.
 
-<FloatingImage src="../assets/images/channels_normal_network.png"  wrap="top-bottom" align="left"  displayWidth="300" title="Normal Network" >
+<FloatingImage src="../assets/images/channels_normal_network.png"  wrap="top-bottom" align="left"  displayWidth="300" title="Rede Normal" >
   <ImageAnnotation>
-  Normal Network
+  Rede Normal
   </ImageAnnotation>
 </FloatingImage>
-<FloatingImage src="../assets/images/channels_ad_hoc_network.png"  wrap="top-bottom" align="left"  displayWidth="300" title="Ad-Hoc Network" >
+<FloatingImage src="../assets/images/channels_ad_hoc_network.png"  wrap="top-bottom" align="left"  displayWidth="300" title="Rede Ad-Hoc" >
   <ImageAnnotation>
-  Ad-Hoc Network
+  Rede Ad-Hoc
   </ImageAnnotation>
 </FloatingImage>

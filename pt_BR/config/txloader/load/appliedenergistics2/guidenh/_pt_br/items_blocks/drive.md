@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Drive
+  title: Drive ME
   icon: appliedenergistics2:tile.BlockDrive
 categories:
 - devices
@@ -9,38 +9,37 @@ item_ids:
 - appliedenergistics2:tile.BlockDrive
 ---
 
-# ME Drive
+# Drive ME
 
 <ItemImage id="appliedenergistics2:tile.BlockDrive" scale="4" />
 
-The ME Drive is a [device](../ae2_mechanics/devices.md) for holding [storage cells](storage_cells.md). Cells inside
-the drive count as [network storage](../ae2_mechanics/import_export_storage.md), and it has ten slots for individual cells.
+O Drive ME é um [dispositivo](../ae2_mechanics/devices.md) para acomodar [células de armazenamento](storage_cells.md). As células dentro
+do drive contam como [armazenamento da rede](../ae2_mechanics/import_export_storage.md), e ele possui dez espaços para células individuais.
 
-Cells can be inserted or extracted with any logistics method, such as hoppers or AE2 buses.
+As células podem ser inseridas ou extraídas por qualquer método logístico, como funis ou barramentos do AE2.
 
-The drive can be rotated with a <ItemLink id="appliedenergistics2:item.ToolCertusQuartzWrench" />.
+O drive pode ser rotacionado com uma <ItemLink id="appliedenergistics2:item.ToolCertusQuartzWrench" />.
 
-## Cell Status LEDs
+## LEDs de Status das Células
 
-The LEDs on cells in the drive show their current status:
+Os LEDs nas células dentro do drive mostram seu status atual:
 
-| Color | Status |
+| Cor | Status |
 | :--- | :--- |
-| Green | Empty |
-| Blue | Contains items |
-| Orange | [Types](../ae2_mechanics/bytes_and_types.md) are full; no new types can be added |
-| Red | [Bytes](../ae2_mechanics/bytes_and_types.md) are full; no new items can be added |
-| Black | No power or the drive has no [channel](../ae2_mechanics/channels.md) |
+| Verde | Vazia |
+| Azul | Contém itens |
+| Laranja | Os [tipos](../ae2_mechanics/bytes_and_types.md) estão cheios; nenhum novo tipo pode ser adicionado |
+| Vermelho | Os [bytes](../ae2_mechanics/bytes_and_types.md) estão cheios; nenhum novo item pode ser adicionado |
+| Preto | Sem energia ou o drive não possui [canal](../ae2_mechanics/channels.md) |
 
-## Priority
+## Prioridade
 
-Click the wrench in the top-right corner of the GUI to set a priority. Items entering the network prefer the highest
-priority storage location. If two locations have the same priority, the one that already contains the item is preferred.
-Partitioned cells from the [Cell Workbench](cell_workbench.md) count as already containing their partitioned items when
-priorities are equal. Items leaving storage are extracted from the lowest-priority location first. This fills high-priority
-storage while emptying low-priority storage during normal import and export.
+Clique na chave inglesa no canto superior direito da interface gráfica para definir uma prioridade. Os itens que entram na rede preferem o local de
+armazenamento com maior prioridade. Se dois locais tiverem a mesma prioridade, aquele que já contém o item tem preferência.
+Células particionadas na [Bancada de Células](cell_workbench.md) contam como se já contivessem seus itens particionados quando
+as prioridades são iguais. Os itens que saem do armazenamento são extraídos primeiro do local de menor prioridade. Isso preenche o
+armazenamento de alta prioridade enquanto esvazia o armazenamento de baixa prioridade durante a importação e exportação normais.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockDrive" />
-

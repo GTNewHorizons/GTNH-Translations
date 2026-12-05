@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Entropy Manipulator
+  title: Manipulador de Entropia
   icon: appliedenergistics2:item.ToolEntropyManipulator
 categories:
 - tools
@@ -9,17 +9,17 @@ item_ids:
 - appliedenergistics2:item.ToolEntropyManipulator
 ---
 
-# The Entropy Manipulator
+# O Manipulador de Entropia
 
 <ItemImage id="appliedenergistics2:item.ToolEntropyManipulator" scale="4" />
 
-The Entropy Manipulator allows you to heat and cool things by right-clicking and shift-right-clicking respectively. It can't do much,
-just things like evaporating or freezing water, solidifying lava to obsidian, smelting logs to charcoal, and smelting cobble to stone in-world.
+O Manipulador de Entropia permite aquecer e resfriar coisas clicando com o botão direito e clicando com o botão direito enquanto segura Shift, respectivamente. Ele não faz muita coisa,
+apenas ações como evaporar ou congelar água, solidificar lava em obsidiana, fundir troncos em carvão vegetal e fundir pedregulho em pedra diretamente no mundo.
 
-If there is not a specific thing it can do to a block, it will act as a flint-and-steel.
+Se não houver uma ação específica que ele possa realizar em um bloco, ele agirá como uma pederneira.
 
-Its energy can be recharged in a <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
+Sua energia pode ser recarregada em um <ItemLink id="appliedenergistics2:tile.BlockCharger" />.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ToolEntropyManipulator" />

@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Crafting CPU Multiblock (Storage, Coprocessor, Monitor, Unit)
+  title: Multibloco CPU de Criação (Armazenamento, Coprocessador, Monitor, Unidade)
   icon: appliedenergistics2:tile.BlockSingularityCraftingStorage
 categories:
 - devices
@@ -26,7 +26,7 @@ item_ids:
 - appliedenergistics2:tile.BlockSingularityCraftingStorage
 ---
 
-# Crafting CPU
+# CPU de Criação
 
 <GameScene width="350" height="220" zoom="4" showBackground={false}>
   <ImportStructure src="../assets/structures/crafting_cpus.snbt" />
@@ -43,29 +43,29 @@ item_ids:
   <BlockImage id="appliedenergistics2:tile.BlockCraftingUnit:0" scale="4" />
 </Row>
 
-Crafting CPUs manage crafting requests and jobs. They store intermediate products while multi-step crafting jobs are in progress, and affect the maximum size of jobs and, to some degree, how quickly they complete. See [autocrafting](../ae2_mechanics/autocrafting.md) for more details.
+As CPUs de Criação gerenciam solicitações e trabalhos de criação. Elas armazenam produtos intermediários enquanto trabalhos de criação em várias etapas estão em andamento e afetam o tamanho máximo dos trabalhos e, até certo ponto, a rapidez com que eles são concluídos. Veja [autocriação](../ae2_mechanics/autocrafting.md) para mais detalhes.
 
-Right-click a Crafting CPU to open the crafting status UI and check the progress of its active job.
+Clique com o botão direito em uma CPU de Criação para abrir a interface de status de criação e verificar o progresso do trabalho ativo.
 
-## Settings
+## Configurações
 
-*   A Crafting CPU can accept requests from players only, automation only (such as an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> with an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" />), or both.
+-   Uma CPU de Criação pode aceitar solicitações apenas de jogadores, apenas de automação (como um <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> com um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" />), ou de ambos.
 
-## Construction
+## Construção
 
-Crafting CPUs are multiblocks and must be solid rectangular prisms with no gaps. They are made from several components.
+As CPUs de Criação são multiblocos e devem ser prismas retangulares sólidos sem espaços vazios. Elas são feitas a partir de vários componentes.
 
-Each CPU must contain at least one Crafting Storage block; the smallest valid CPU is a single 1k Crafting Storage block.
+Cada CPU deve conter pelo menos um bloco de Armazenamento de Criação; a menor CPU válida é um único bloco de Armazenamento de Criação de 1k.
 
-# Crafting Unit
+# Unidade de Criação
 
 <BlockImage id="appliedenergistics2:tile.BlockCraftingUnit" scale="4" />
 
-(Optional) Crafting Units fill space in a CPU so that it remains a solid rectangular prism when there are not enough other components. They are also an ingredient in the other components.
+(Opcional) Unidades de Criação preenchem espaço em uma CPU para que ela continue sendo um prisma retangular sólido quando não há componentes suficientes de outros tipos. Elas também são um ingrediente nos outros componentes.
 
 <RecipeFor id="appliedenergistics2:tile.BlockCraftingUnit" />
 
-# Crafting Storage
+# Armazenamento de Criação
 
 <Row>
   <BlockImage id="appliedenergistics2:tile.BlockCraftingStorage:0" scale="4" />
@@ -85,7 +85,7 @@ Each CPU must contain at least one Crafting Storage block; the smallest valid CP
   <BlockImage id="appliedenergistics2:tile.BlockAdvancedCraftingStorage:3" scale="4" />
 </Row>
 
-(Required) Crafting Storage is available in all standard cell sizes: 1k, 4k, 16k, 64k, and 256k. It stores the ingredients and intermediate products of a crafting job, so jobs with more ingredients require larger or additional storage blocks.
+(Obrigatório) O Armazenamento de Criação está disponível em todos os tamanhos padrão de célula: 1k, 4k, 16k, 64k e 256k. Ele armazena os ingredientes e produtos intermediários de um trabalho de criação, portanto trabalhos com mais ingredientes exigem blocos de armazenamento maiores ou adicionais.
 
 <Column>
   <Row>
@@ -109,20 +109,20 @@ Each CPU must contain at least one Crafting Storage block; the smallest valid CP
   </Row>
 </Column>
 
-# Crafting Coprocessing Unit
+# Unidade de Coprocessamento de Criação
 
 <BlockImage id="appliedenergistics2:tile.BlockCraftingUnit:1" scale="4" />
 
-(Optional) Crafting Coprocessing Units increase the CPU's operating rate, allowing the system to send ingredient batches from an <ItemLink id="appliedenergistics2:tile.BlockInterface" /> more frequently and keep up with fast machines. For example, when an interface surrounded by <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" />s can send batches faster than one assembler can process them, it distributes batches among the assemblers.
+(Opcional) Unidades de Coprocessamento de Criação aumentam a taxa de operação da CPU, permitindo que o sistema envie lotes de ingredientes a partir de uma <ItemLink id="appliedenergistics2:tile.BlockInterface" /> com mais frequência e acompanhe máquinas rápidas. Por exemplo, quando uma interface cercada por <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" />s consegue enviar lotes mais rápido do que um único montador consegue processá-los, ela distribui os lotes entre os montadores.
 
-Some complex recipes have multiple steps that can run in parallel, such as making planks and books at the same time for bookshelves. In the crafting status UI, opened by right-clicking a CPU or using the hammer icon in a [terminal](terminals.md), these steps appear as “scheduled”. Each Coprocessing Unit allows one additional such step to run in parallel, where it appears as “crafting”. In practice, Coprocessing Units are usually added for batch insertion speed rather than for the number of parallel recipe steps.
+Algumas receitas complexas têm múltiplas etapas que podem rodar em paralelo, como fazer tábuas e livros ao mesmo tempo para estantes. Na interface de status de criação, aberta clicando com o botão direito em uma CPU ou usando o ícone de martelo em um [terminal](terminals.md), essas etapas aparecem como “agendadas”. Cada Unidade de Coprocessamento permite que uma etapa adicional desse tipo rode em paralelo, onde aparece como “criando”. Na prática, Unidades de Coprocessamento costumam ser adicionadas pela velocidade de inserção de lotes em vez do número de etapas paralelas da receita.
 
 <RecipeFor id="appliedenergistics2:tile.BlockCraftingUnit:1" />
 
-# Crafting Monitor
+# Monitor de Criação
 
 <BlockImage id="appliedenergistics2:tile.BlockCraftingMonitor" scale="4" />
 
-(Optional) A Crafting Monitor displays the job currently handled by its CPU. Its screen can be dyed with a <ItemLink id="appliedenergistics2:item.ToolColorApplicator" />.
+(Opcional) Um Monitor de Criação exibe o trabalho atualmente tratado por sua CPU. A tela dele pode ser tingida com um <ItemLink id="appliedenergistics2:item.ToolColorApplicator" />.
 
 <RecipeFor id="appliedenergistics2:tile.BlockCraftingMonitor" />

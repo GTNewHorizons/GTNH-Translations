@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Facades
+  title: Fachadas
   icon: appliedenergistics2:item.ItemFacade:0:{itemname:"stone",x:[1,0,],modid:"minecraft"}
   position: 110
 categories:
@@ -10,37 +10,37 @@ item_ids:
 - appliedenergistics2:item.ItemFacade
 ---
 
-# Facades
+# Fachadas
 
-Facades can be used to make your base look cleaner. They can cover both sizes of cable and can be made from many kinds of blocks.
+As fachadas podem ser usadas para deixar sua base com um visual mais limpo. Elas podem cobrir ambos os tamanhos de cabo e podem ser feitas a partir de vários tipos de blocos.
 
 <GameScene zoom="6" showBackground={false} interactive={false}>
   <ImportStructure src="../assets/structures/facades_1.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-They can cover all sides of a cable, but still allow [subparts](../ae2_mechanics/cables_subparts.md) and cable connections to protrude through them.
+Elas podem cobrir todos os lados de um cabo, mas ainda permitem que [subpartes](../ae2_mechanics/cables_subparts.md) e conexões de cabos se projetem através delas.
 
 <GameScene zoom="6"  interactive={true}>
   <ImportStructure src="../assets/structures/facades_2.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-Used well, they can improve your base aesthetics or let you build blocks with different textures on each side.
+Quando bem usadas, elas podem melhorar a estética da sua base ou permitir construir blocos com texturas diferentes em cada lado.
 
 <GameScene zoom="4" interactive={true}>
   <ImportStructure src="../assets/structures/facades_3.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Hiding Facades
+## Ocultando Fachadas
 
-Facades are hidden while you are holding a <a href="network_tool.md">Network Tool</a> in either hand.
+As fachadas ficam ocultas enquanto você estiver segurando uma <a href="network_tool.md">Ferramenta de Rede</a> em qualquer uma das mãos.
 
-You can interact with the blocks behind hidden facades without removing the facades first.
+Você pode interagir com os blocos atrás das fachadas ocultas sem precisar removê-las primeiro.
 
-## Recipe
+## Receita
 
-Place the block whose texture you want in the middle of 4 <ItemLink id="appliedenergistics2:item.ItemMultiPart:120" />s.
+Coloque o bloco cuja textura você deseja no meio de 4 <ItemLink id="appliedenergistics2:item.ItemMultiPart:120" />s.
 
 <RecipeFor id='appliedenergistics2:item.ItemFacade:0:{itemname:"stone",x:[1,0,],modid:"minecraft"}'/>

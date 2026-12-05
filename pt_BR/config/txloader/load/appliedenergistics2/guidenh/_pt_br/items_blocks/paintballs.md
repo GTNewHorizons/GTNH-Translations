@@ -1,14 +1,14 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Paint Balls
+  title: Bolas de Tinta
   icon: appliedenergistics2:item.ItemPaintBall
 categories:
 - tools
 item_id: appliedenergistics2:item.ItemPaintBall:*
 ---
 
-# Paintballs
+# Bolas de Tinta
 
 <Row gap="-8">
   <ItemImage id="appliedenergistics2:item.ItemPaintBall" scale="4" />
@@ -17,11 +17,11 @@ item_id: appliedenergistics2:item.ItemPaintBall:*
   <ItemImage id="appliedenergistics2:item.ItemPaintBall:11" scale="4" />
 </Row>
 
-Paintballs are used in a <ItemLink id="appliedenergistics2:item.ToolColorApplicator" /> to paint colorable blocks such as [cables](cables.md), wool, terracotta, glass, and concrete. They can also be fired from a <ItemLink id="appliedenergistics2:item.ToolMassCannon" />.
+As bolas de tinta são usadas em um <ItemLink id="appliedenergistics2:item.ToolColorApplicator" /> para pintar blocos coloríveis, como [cabos](cables.md), lã, terracota, vidro e concreto. Elas também podem ser disparadas por um <ItemLink id="appliedenergistics2:item.ToolMassCannon" />.
 
-## Recipes
+## Receitas
 
-Eight matter balls around a dye create a paintball.
+Oito bolas de matéria ao redor de um corante criam uma bola de tinta.
 
 <Column>
   <Row>

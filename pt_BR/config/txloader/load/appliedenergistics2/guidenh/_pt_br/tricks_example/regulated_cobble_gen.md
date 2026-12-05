@@ -1,73 +1,73 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Auto-Regulated Cobblestone Generator
+  title: Gerador de Pedregulho Autorregulado
   icon: minecraft:cobblestone
 ---
 
-# Auto-Regulated Cobblestone Generator
+# Gerador de Pedregulho Autorregulado
 
-Automation of a cobblestone generator is simple, just face an <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" /> into a standard vanilla
-manual cobblestone generator. However, doing this will eventually jam your network full of cobblestone, so some regulation
-is desired.
+Automatizar um gerador de pedregulho é simples, basta apontar um <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" /> para um gerador de pedregulho manual
+padrão do vanilla. No entanto, fazer isso acabará entupindo sua rede com pedregulho, então alguma regulação
+é desejável.
 
-Due to how annihilation planes work (they act like <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />s), we cannot simply put a <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />
-facing an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> with a redstone card (since you cannot go directly import to export
-with no storage in between). We have to be a bit more roundabout.
+Devido à forma como os planos de aniquilação funcionam (eles agem como <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />s), não podemos simplesmente colocar um <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />
+apontado para um <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> com um cartão de redstone (já que não é possível ir diretamente de importação para exportação
+sem armazenamento no meio). Precisamos dar uma volta um pouco maior.
 
-<ItemLink id="appliedenergistics2:item.ItemMultiPart:80" />s allow you to connect and disconnect parts of your network with redstone signals, but they cause
-the network to reboot whenever they do this. There is a simple workaround: put the toggle bus on a [subnetwork](../ae2_mechanics/subnetworks.md)
-such that it only reboots the subnet.
+<ItemLink id="appliedenergistics2:item.ItemMultiPart:80" />s permitem conectar e desconectar partes da sua rede com sinais de redstone, mas fazem
+a rede reiniciar sempre que fazem isso. Há uma solução simples: coloque o barramento de alternância em uma [sub-rede](../ae2_mechanics/subnetworks.md)
+de modo que ele reinicie apenas a sub-rede.
 
-We can have a self-contained <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" /> and <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> [subnetwork](../ae2_mechanics/subnetworks.md)
-push into an <ItemLink id="appliedenergistics2:tile.BlockInterface" /> on the main network. The toggle bus will connect and disconnect the subnet from a
-quartz fiber, cutting power to the planes.
+Podemos ter uma [sub-rede](../ae2_mechanics/subnetworks.md) autônoma de <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" /> e <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" />
+empurrando itens para uma <ItemLink id="appliedenergistics2:tile.BlockInterface" /> na rede principal. O barramento de alternância conectará e desconectará a sub-rede de uma
+fibra de quartzo, cortando a energia dos planos.
 
 <GameScene zoom="4" interactive={true}>
   <ImportStructure src="../assets/structures/regulated_cobble_gen.snbt" />
 
   <BoxAnnotation color="#dddddd" min="3 2 2" max="7 2.3 3">
-  (1) Annihilation Planes: No GUI to configure, but can be enchanted with Efficiency and Unbreaking to reduce power draw.
+  (1) Planos de Aniquilação: Sem interface gráfica para configurar, mas podem ser encantados com Eficiência e Inquebrável para reduzir o consumo de energia.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2 2 2" max="2.3 3 3">
-  (2) Storage Bus: In its default configuration.
+  (2) Barramento de Armazenamento: Em sua configuração padrão.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2.3 2.3 2" max="2.7 2.7 2.3">
-  (3) Toggle Bus: Very important that the toggle bus is on the
-  subnetwork, and not the main network.
+  (3) Barramento de Alternância: Muito importante que o barramento de alternância esteja na
+  sub-rede, e não na rede principal.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2.3 3 2.3" max="2.7 3.3 2.7">
-  (4) Level Emitter: Configured with cobblestone and the desired quantity, set to "Emit when levels are below limit".
+  (4) Emissor de Nível: Configurado com pedregulho e a quantidade desejada, definido para "Emitir quando os níveis estiverem abaixo do limite".
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1 2 3" max="2 3 2">
-  (5) Interface: In its default configuration.
+  (5) Interface: Em sua configuração padrão.
   </BoxAnnotation>
 
   <DiamondAnnotation pos="0 2.5 1.5" color="#00ff00">
-  To Main Network
+  Para a Rede Principal
   </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Configurations
+## Configurações
 
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" />s (1) Have no GUI to configure, but can be enchanted with Efficiency and Unbreaking to reduce power draw.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (2) is in its default configuration.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:80" /> (3) must be on the subnetwork side of the quartz fiber, not the main network, or the main
-  network will reboot every time it toggles.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> (4) is configured with the desired item and quantity, and set to "Emit when levels are below limit".
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (5) is in its default configuration.
+- Os <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" />s (1) não possuem interface gráfica para configurar, mas podem ser encantados com Eficiência e Inquebrável para reduzir o consumo de energia.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (2) está em sua configuração padrão.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:80" /> (3) deve estar no lado da sub-rede da fibra de quartzo, não na rede principal, ou a rede principal
+  reiniciará toda vez que ele alternar.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> (4) é configurado com o item e a quantidade desejados, e definido para "Emitir quando os níveis estiverem abaixo do limite".
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (5) está em sua configuração padrão.
 
-## How It Works
+## Como Funciona
 
-1. The cobblestone generator makes some cobblestone.
-2. The <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" />s break the cobblestone. 
-3. The <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> stores the cobblestone in the <ItemLink id="appliedenergistics2:tile.BlockInterface" />, sending it into the main network.
-4. When the amount of cobblestone in the main network exceeds the set amount, the <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> stops
-   sending a signal, turning off the <ItemLink id="appliedenergistics2:item.ItemMultiPart:80" />.
-5. This cuts power to the subnetwork, stopping the annihilation planes from working.
+1. O gerador de pedregulho produz um pouco de pedregulho.
+2. Os <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" />s quebram o pedregulho. 
+3. O <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> armazena o pedregulho na <ItemLink id="appliedenergistics2:tile.BlockInterface" />, enviando-o para a rede principal.
+4. Quando a quantidade de pedregulho na rede principal excede o valor definido, o <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> para
+   de enviar sinal, desligando o <ItemLink id="appliedenergistics2:item.ItemMultiPart:80" />.
+5. Isso corta a energia da sub-rede, fazendo com que os planos de aniquilação parem de funcionar.

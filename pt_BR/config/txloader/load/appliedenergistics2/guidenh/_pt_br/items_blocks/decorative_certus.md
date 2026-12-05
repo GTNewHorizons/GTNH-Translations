@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Decorative Certus Blocks
+  title: Blocos Decorativos de Certus
   icon: appliedenergistics2:tile.QuartzStairBlock
 categories:
 - misc ingredients blocks

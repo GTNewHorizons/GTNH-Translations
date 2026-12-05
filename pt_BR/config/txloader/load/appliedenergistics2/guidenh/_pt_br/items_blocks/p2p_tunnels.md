@@ -1,15 +1,15 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: P2P Tunnels
+  title: Túneis P2P
   icon: appliedenergistics2:item.ItemMultiPart:460
 categories:
 - devices
 ---
 
-# Point-to-Point Tunnels
+# Túneis Ponto a Ponto
 
-P2P tunnel usage and behavior are described in [AE2 Mechanics - P2P Tunnels](../ae2_mechanics/p2p_tunnels.md).
+O uso e o comportamento dos túneis P2P são descritos em [Mecânicas do AE2 - Túneis P2P](../ae2_mechanics/p2p_tunnels.md).
 
 <Row>
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:460" scale="4" />
@@ -26,11 +26,11 @@ P2P tunnel usage and behavior are described in [AE2 Mechanics - P2P Tunnels](../
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:472" scale="4" />
 </Row>
 
-P2P tunnels transfer items, fluids, redstone signals, energy, light, and [channels](../ae2_mechanics/channels.md) through a network without directly interacting with it. Each variant transports one type of thing. They act like portals connecting two block faces at a distance, with defined input and output ends rather than a bidirectional connection.
+Os túneis P2P transferem itens, fluidos, sinais de redstone, energia, luz e [canais](../ae2_mechanics/channels.md) através de uma rede sem interagir diretamente com ela. Cada variante transporta um tipo de coisa. Eles funcionam como portais conectando duas faces de bloco à distância, com extremidades de entrada e saída definidas em vez de uma conexão bidirecional.
 
 ![Portal](../assets/images/p2p_portal.png)
 
-For example, a hopper facing an Item P2P tunnel behaves as if it were connected directly to the barrel on the other end. Two barrels next to each other do not transfer items through the tunnel.
+Por exemplo, um funil voltado para um túnel P2P de Itens comporta-se como se estivesse conectado diretamente ao barril na outra extremidade. Dois barris um ao lado do outro não transferem itens pelo túnel.
 
 <GameScene width="300" height="200" zoom="4" showBackground={false}>
   <ImportStructure src="../assets/structures/p2p_hopper_barrel.snbt" />
@@ -42,59 +42,59 @@ For example, a hopper facing an Item P2P tunnel behaves as if it were connected 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## Types And Attunement
+## Tipos e Sintonia
 
 <GameScene width="400" zoom="6" showBackground={false}>
   <ImportStructure src="../assets/structures/p2p_tunnels.snbt" />
   <IsometricCamera yaw="180" pitch="0" />
 </GameScene>
 
-All the ME P2P tunnels are directly craftable. Specifically, right-click any P2P tunnel with the appropriate item to attune it:
+Todos os túneis P2P ME podem ser fabricados diretamente. Especificamente, clique com o botão direito em qualquer túnel P2P com o item apropriado para sintonizá-lo:
 
-- ME P2P: any [cable](cables.md)
-- Redstone P2P: a redstone component
-- Item P2P: a chest or hopper
-- Fluid P2P: an iron bucket or glass bottle
-- Energy P2P: an energy container
-- Light P2P: a torch or glowstone
+- P2P ME: qualquer [cabo](cables.md)
+- P2P de Redstone: um componente de redstone
+- P2P de Itens: um baú ou funil
+- P2P de Fluidos: um balde de ferro ou frasco de vidro
+- P2P de Energia: um contêiner de energia
+- P2P de Luz: uma tocha ou pedra luminosa
 
-ME P2P channels cannot pass through another ME P2P tunnel. Energy P2P tunnels effectively tax 2.5% of transported FE/E through their own [energy](../ae2_mechanics/energy.md) consumption.
+Canais de P2P ME não podem passar por outro túnel P2P ME. Túneis P2P de Energia efetivamente cobram 2,5% da FE/E transportada por meio de seu próprio consumo de [energia](../ae2_mechanics/energy.md).
 
-## Common Uses
+## Usos Comuns
 
-ME P2P tunnels are commonly used to transport many [channels](../ae2_mechanics/channels.md) efficiently. Eight input tunnels can take 256 (8 x 32) channels from a controller and eight output tunnels can deliver them elsewhere, while each end consumes only one channel. Because the tunnels can be placed on a dedicated [subnetwork](../ae2_mechanics/subnetworks.md), they need not consume channels on the main network.
+Os túneis P2P ME são comumente usados para transportar muitos [canais](../ae2_mechanics/channels.md) com eficiência. Oito túneis de entrada podem levar 256 (8 x 32) canais de um controlador e oito túneis de saída podem entregá-los em outro lugar, enquanto cada extremidade consome apenas um canal. Como os túneis podem ser colocados em uma [sub-rede](../ae2_mechanics/subnetworks.md) dedicada, eles não precisam consumir canais na rede principal.
 
 <GameScene width="350" height="300" zoom="2.5" interactive={true}>
   <ImportStructure src="../assets/structures/p2p_compact_channels.snbt" />
   <IsometricCamera yaw="120" pitch="30" />
 </GameScene>
 
-## Nesting
+## Aninhamento
 
-ME P2P channels cannot pass through other ME P2P tunnels, so they cannot be nested indefinitely. Other tunnel types can pass through ME P2P tunnels; for example, a redstone P2P tunnel in the same arrangement can still work.
+Canais de P2P ME não podem passar por outros túneis P2P ME, então eles não podem ser aninhados indefinidamente. Outros tipos de túneis podem passar por túneis P2P ME; por exemplo, um túnel P2P de redstone na mesma disposição ainda pode funcionar.
 
 <GameScene width="350" height="300" zoom="3" showBackground={false}>
   <ImportStructure src="../assets/structures/p2p_nesting.snbt" />
   <IsometricCamera yaw="225" pitch="30" />
 </GameScene>
 
-## Linking
+## Vinculação
 
 <GameScene zoom="6" showBackground={false}>
   <ImportStructure src="../assets/structures/p2p_linking_frequency.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-Use a <ItemLink id="appliedenergistics2:item.ToolMemoryCard" /> to link P2P tunnels. The connection frequency is shown as a 2x2 color array on the back of each tunnel.
+Use um <ItemLink id="appliedenergistics2:item.ToolMemoryCard" /> para vincular túneis P2P. A frequência de conexão é exibida como uma matriz de cores 2x2 na parte traseira de cada túnel.
 
-- Shift-right-click a tunnel to generate a new frequency.
-- Right-click to paste settings, an upgrade card, or a frequency.
+- Clique com o botão direito enquanto segura Shift em um túnel para gerar uma nova frequência.
+- Clique com o botão direito para colar configurações, um cartão de melhoria ou uma frequência.
 
-The tunnel shift-right-clicked is the input; the tunnel right-clicked is the output. Multiple outputs are allowed, but ME P2P channels are divided between them instead of being copied to every output.
+O túnel clicado com o botão direito segurando Shift é a entrada; o túnel clicado com o botão direito é a saída. Múltiplas saídas são permitidas, mas os canais de P2P ME são divididos entre elas em vez de serem copiados para cada saída.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiPart:460" />
 
-# P2P Tunnels
-For the usage and behavior of P2P Tunnels, see [AE2 Mechanics - P2P Tunnels](../ae2_mechanics/p2p_tunnels.md).
+# Túneis P2P
+Para o uso e comportamento dos Túneis P2P, consulte [Mecânicas do AE2 - Túneis P2P](../ae2_mechanics/p2p_tunnels.md).

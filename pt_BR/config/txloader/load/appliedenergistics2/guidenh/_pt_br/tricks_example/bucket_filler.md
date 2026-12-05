@@ -1,30 +1,25 @@
 ---
 navigation:
   parent: ../tricks_example_index.md
-  title: Bucket Filler
+  title: Preenchedor de Balde
   icon: minecraft:water_bucket
 ---
 
-# Bucket Filler
+# Preenchedor de Balde
 
-Also see [Bucket Emptier](bucket_emptier.md).
+Veja também [Esvaziador de Balde](bucket_emptier.md).
 
-Note that since this uses a <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
-setup.
+Observe que, como isso usa uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />, o objetivo é integrar na sua configuração de [autocriação](../ae2_mechanics/autocrafting.md).
 
-Sometimes, life is inconvenient and you need buckets of a fluid instead of the fluid itself. Sometimes a machine might do this for you
-(like the Fluid Transposer from Thermal Expansion), but you might not always have a mod that does it conveniently for you. Luckily
-vanilla Minecraft has a slightly-less-convenient way, the <ItemLink id="minecraft:dispenser" />.
+Às vezes, a vida não ajuda e você precisa de baldes de um fluido em vez do fluido em si. Às vezes uma máquina faz isso por você (como o Transpositor de Fluidos do Thermal Expansion), mas nem sempre você terá um mod que faça isso de forma prática. Felizmente, o Minecraft vanilla tem um jeito um pouco menos prático: o <ItemLink id="minecraft:dispenser" />.
 
-**Note that you often don't have to do this because Fluid Substitutions in a
-[Pattern Encoding Terminal](../items_blocks/terminals.md#pattern-encoding-terminal) allow you to use the fluid itself in
-a crafting recipe instead of a bucket.**
+**Observe que muitas vezes você não precisa fazer isso porque as Substituições de Fluido em um [Terminal de Codificação de Padrões](../items_blocks/terminals.md#pattern-encoding-terminal) permitem usar o fluido em si em uma receita de criação em vez de um balde.**
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/structures/bucket_filler.snbt" />
 
   <BoxAnnotation color="#dddddd" min="2 1 0" max="3 2 1">
-  (1) ME Interface: Set to lock crafting "With redstone signal", with the relevant processing patterns.
+  (1) Interface ME: Configurada para bloquear a criação "Com sinal de redstone", com os padrões de processamento relevantes.
 
   <Row>
     <FloatingImage src="../assets/images/water_fill_pattern.png" displayWidth="150" />
@@ -33,58 +28,55 @@ a crafting recipe instead of a bucket.**
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="3 1.1 0.1" max="3.2 1.9 0.9">
-  (2) Interface: In its default configuration.
+  (2) Interface: Em sua configuração padrão.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="3.1 1.1 0.8" max="3.9 1.9 1">
-  (3) Storage Bus #1: In its default configuration.
+  (3) Barramento de Armazenamento #1: Em sua configuração padrão.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="4.05 1.05 0.8" max="4.95 1.95 1">
-  (4) Formation Plane: Filtered to blacklist buckets, using an inverter card.
+  (4) Plano de Formação: Filtrado para bloquear baldes na lista negra, usando um cartão inversor.
   <Row><ItemImage id="minecraft:bucket" scale="2" /><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:31" scale="2" /></Row>
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="3.2 2 1.2" max="3.8 2.2 1.8">
-  (5) Import Bus: Filtered to blacklist buckets, using an inverter card.
+  (5) Barramento de Importação: Filtrado para bloquear baldes na lista negra, usando um cartão inversor.
   <Row><ItemImage id="minecraft:bucket" scale="2" /><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:31" scale="2" /></Row>
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2.1 2 0.1" max="2.9 2.2 0.9">
-  (6) Storage Bus #2: In its default configuration.
+  (6) Barramento de Armazenamento #2: Em sua configuração padrão.
   </BoxAnnotation>
 
   <DiamondAnnotation pos="0 1.5 0.5" color="#00ff00">
-  To Main Network
+  Para a Rede Principal
   </DiamondAnnotation>
 
   <IsometricCamera yaw="225" pitch="45" />
 </GameScene>
 
-## Configurations
+## Configurações
 
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) is set to lock crafting "With redstone signal", with the relevant <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s.
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (1) está configurada para bloquear a criação "Com sinal de redstone", com os <ItemLink id="appliedenergistics2:item.ItemEncodedUltimatePattern" />s relevantes.
   
-    ![Charger Pattern](../assets/images/water_fill_pattern.png)
-    ![Charger Pattern](../assets/images/lava_fill_pattern.png)
+    ![Padrão de Carregador](../assets/images/water_fill_pattern.png)
+    ![Padrão de Carregador](../assets/images/lava_fill_pattern.png)
 
-* The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (2) is in its default configuration.
-* The first <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (3) is in its default configuration.
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:320" /> (4) is filtered to blacklist buckets, using an inverter card.
+- A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> (2) está em sua configuração padrão.
+- O primeiro <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (3) está em sua configuração padrão.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:320" /> (4) é filtrado para bloquear baldes na lista negra, usando um cartão inversor.
   <Row><ItemImage id="minecraft:bucket" scale="2" /><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:31" scale="2" /></Row>
-* The <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (5) is filtered to blacklist buckets, using an inverter card.
+- O <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> (5) é filtrado para bloquear baldes na lista negra, usando um cartão inversor.
   <Row><ItemImage id="minecraft:bucket" scale="2" /><ItemImage id="appliedenergistics2:item.ItemMultiMaterial:31" scale="2" /></Row>
-* The second <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (6) is in its default configuration.
+- O segundo <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> (6) está em sua configuração padrão.
 
-## How It Works
+## Como Funciona
 
-1. The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> pushes the ingredients into the interface.
-   (Actually, as an optimization, it pushes directly through the storage bus and formation plane as if they were extensions of the provider's faces. The items never actually enter the interface.)
-2. Through mechanisms described in [pipe subnets](pipe_subnet.md#providing-to-multiple-places) and <ItemLink id="appliedenergistics2:item.ItemMultiPart:320" />,
-   the bucket ends up in the <ItemLink id="minecraft:dispenser" /> and the fluid is placed by the formation plane.
-3. The <ItemLink id="minecraft:comparator" /> detects the bucket in the dispenser and thus simultaneously powers the dispenser and locks
-   the ME interface.
-4. The dispenser scoops up the fluid with the bucket, it now has a filled bucket in itself.
-5. The <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> pulls the filled bucket out of the dispenser and stores it through the
-   <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> into the ME Interface, returning it to the main network.
-6. The comparator sees the dispenser is empty, unlocking the provider.
+1. A <ItemLink id="appliedenergistics2:tile.BlockInterface" /> empurra os ingredientes para a interface.
+   (Na verdade, como uma otimização, ela empurra diretamente através do barramento de armazenamento e do plano de formação como se fossem extensões das faces do provedor. Os itens nunca chegam a entrar na interface.)
+2. Por meio dos mecanismos descritos em [sub-redes de tubulação](pipe_subnet.md#providing-to-multiple-places) e <ItemLink id="appliedenergistics2:item.ItemMultiPart:320" />, o balde acaba indo parar no <ItemLink id="minecraft:dispenser" /> e o fluido é posicionado pelo plano de formação.
+3. O <ItemLink id="minecraft:comparator" /> detecta o balde no ejetor e, assim, alimenta o ejetor e bloqueia a Interface ME simultaneamente.
+4. O ejetor coleta o fluido com o balde, ficando agora com um balde cheio dentro dele.
+5. O <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> puxa o balde cheio de dentro do ejetor e o armazena através do <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> na Interface ME, devolvendo-o para a rede principal.
+6. O comparador vê que o ejetor está vazio, desbloqueando o provedor.

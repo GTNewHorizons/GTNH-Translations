@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Wireless Access Point
+  title: Ponto de Acesso Sem Fio ME
   icon: appliedenergistics2:tile.BlockWireless
 categories:
 - devices
@@ -10,22 +10,21 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:42
 ---
 
-# The Wireless Access Point
+# O Ponto de Acesso Sem Fio
 
 <BlockImage id="appliedenergistics2:tile.BlockWireless" scale="8" />
 
-Allows wireless access through a <ItemLink id="appliedenergistics2:item.ToolWirelessTerminal" />. Range and power usage depend on installed <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:42" />. A network can use any number of access points and boosters. It requires a [channel](../ae2_mechanics/channels.md) and is also used to bind wireless terminals.
+Permite acesso sem fio por meio de um <ItemLink id="appliedenergistics2:item.ToolWirelessTerminal" />. O alcance e o consumo de energia dependem dos <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:42" /> instalados. Uma rede pode usar qualquer quantidade de pontos de acesso e reforçadores. Ele exige um [canal](../ae2_mechanics/channels.md) e também é usado para vincular terminais sem fio.
 
-Booster range and power usage scale exponentially rather than linearly.
+O alcance e o consumo de energia dos reforçadores aumentam exponencialmente, em vez de linearmente.
 
-## Wireless Booster
+## Reforçador Sem Fio
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:42" scale="2" />
 
-Boosters increase the access point's range.
+Os reforçadores aumentam o alcance do ponto de acesso.
 
-## Recipes
+## Receitas
 
 <RecipeFor id="appliedenergistics2:tile.BlockWireless" />
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:42" />
-

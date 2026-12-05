@@ -1,66 +1,66 @@
 ---
 navigation:
   parent: /ae2_mechanics_index.md
-  title: Spatial IO
+  title: E/S Espacial
   icon: appliedenergistics2:tile.BlockSpatialPylon
 ---
 
-# Spatial IO
+# E/S Espacial
 
-Spatial IO is a way to cut-and-paste physical volumes of space in your world. Through a multiblock structure composed of <ItemLink id="appliedenergistics2:tile.BlockSpatialPylon" showIcon="left"/> and <ItemLink id="appliedenergistics2:tile.BlockSpatialIOPort" showIcon="left"/>, it allows you to compress a defined volume of space into a Spatial Storage Cell, carry it with you, and release the stored contents anywhere. You can even move end portal frames!
+A E/S Espacial é uma forma de recortar e colar volumes físicos de espaço no seu mundo. Por meio de uma estrutura multiblock composta por <ItemLink id="appliedenergistics2:tile.BlockSpatialPylon" showIcon="left"/> e <ItemLink id="appliedenergistics2:tile.BlockSpatialIOPort" showIcon="left"/>, ela permite comprimir um volume definido de espaço em uma Célula de Armazenamento Espacial, carregá-la com você e liberar o conteúdo armazenado em qualquer lugar. Você pode até mover molduras de portal do End!
 
-Spatial Pylons can move blocks and entities, which means if you have the means to move storage cells across dimensions and automate the Spatial IO system, you can even use Spatial Pylons to teleport living entities, including players, across dimensions. However, do note that the energy cost of Spatial Pylons is quite significant. During periods when power generation is tight, it is best to calculate the operating cost in advance.
+Os Pilones Espaciais podem mover blocos e entidades, o que significa que, se você tiver meios para mover células de armazenamento entre dimensões e automatizar o sistema de E/S Espacial, poderá até usar Pilones Espaciais para teleportar entidades vivas, incluindo jogadores, entre dimensões. No entanto, observe que o custo de energia dos Pilones Espaciais é bem alto. Em períodos em que a geração de energia está apertada, é melhor calcular o custo operacional com antecedência.
 
-# Spatial Pylon Multiblock Structure
-The operation of Spatial IO requires a defined area, and the volume of this space must be less than or equal to the volume of the Spatial Storage Cell used.
+# Estrutura Multiblock de Pilone Espacial
+A operação da E/S Espacial exige uma área definida, e o volume desse espaço deve ser menor ou igual ao volume da Célula de Armazenamento Espacial utilizada.
 
-The area of effect is defined by Spatial Pylon blocks. All Spatial Pylons must be in the same ME Network; using a subnetwork is recommended. Using 1\*1\*n (n > 1) adjacent Spatial Pylon blocks can form a Spatial Pylon pillar. Multiple pillars will construct a 1-block-thick square shell, and the space inside it is the area of effect for the Spatial IO system. In other words, the area of effect for Spatial IO is one block smaller than the bounds of the entire Spatial Pylon multiblock structure.
+A área de efeito é definida pelos blocos de Pilone Espacial. Todos os Pilones Espaciais devem estar na mesma Rede ME; o uso de uma sub-rede é recomendado. Usar blocos de Pilone Espacial adjacentes em 1\*1\*n (n > 1) pode formar um pilar de Pilone Espacial. Vários pilares construirão uma casca quadrada de 1 bloco de espessura, e o espaço dentro dela é a área de efeito do sistema de E/S Espacial. Em outras palavras, a área de efeito da E/S Espacial é um bloco menor do que os limites de toda a estrutura multiblock de Pilone Espacial.
 
-The construction of the Spatial IO multiblock system follows these rules:
-  * Each Spatial Pylon pillar must be composed of at least 2 Spatial Pylon blocks, and the pillar must be a straight line.
-  * All Spatial Pylon pillars must be in the same ME Network, and each pillar occupies 1 channel.
+A construção do sistema multiblock de E/S Espacial segue estas regras:
+- Cada pilar de Pilone Espacial deve ser composto por pelo menos 2 blocos de Pilone Espacial, e o pilar deve ser uma linha reta.
+- Todos os pilares de Pilone Espaciais devem estar na mesma Rede ME, e cada pilar ocupa 1 canal.
   
 <GameScene zoom="2" rotateY={200} height="200"  >
     <ImportStructure src="../assets/structures/spatial_io_spatial_pylons_rule.snbt" />
     <BoxAnnotation min="3 0 0" max="5 1 1" color="#EE3333" thickness="1">
-      This Spatial Pylon pillar is dark red, indicating it is unpowered. It might be difficult to distinguish the two in this scene, but it is much more obvious in-game.
+      Este pilar de Pilone Espacial está vermelho-escuro, indicando que está sem energia. Pode ser difícil distinguir os dois nesta cena, mas fica muito mais óbvio dentro do jogo.
     </BoxAnnotation>
 </GameScene>
 
-  * The area of effect is defined by the Spatial Pylon blocks with the maximum and minimum X, Y, and Z coordinates across the entire Spatial Pylon system.
-  * The minimum defined area of effect is 1\*1\*1.
-  * All Spatial Pylon pillars must be located on the square shell. There cannot be any active Spatial Pylon pillars within the area of effect inside the shell.
-  * Valid Spatial Pylon textures will connect.
-    * A dotted purple texture indicates an invalid Spatial Pylon structure.
-    * Dark red Spatial Pylons indicate they are unpowered.
-    * Bright red Spatial Pylons indicate a valid Spatial Pylon structure, but the multiblock structure has not formed a valid area of effect.
-    * Bright purple Spatial Pylons indicate that the multiblock structure is fully formed.
+- A área de efeito é definida pelos blocos de Pilone Espacial com as coordenadas X, Y e Z máxima e mínima em todo o sistema de Pilone Espacial.
+- A área de efeito mínima definida é 1\*1\*1.
+- Todos os pilares de Pilone Espaciais devem estar localizados na casca quadrada. Não pode haver nenhum pilar de Pilone Espacial ativo dentro da área de efeito, no interior da casca.
+- Texturas válidas de Pilone Espacial irão se conectar.
+  - Uma textura roxa pontilhada indica uma estrutura de Pilone Espacial inválida.
+  - Pilones Espaciais vermelho-escuros indicam que estão sem energia.
+  - Pilones Espaciais vermelho-brilhantes indicam uma estrutura de Pilone Espacial válida, mas a estrutura multiblock não formou uma área de efeito válida.
+  - Pilones Espaciais roxo-brilhantes indicam que a estrutura multiblock está totalmente formada.
 
 <GameScene zoom="2"  width ="300" height="200" rotateY={225} >
     <ImportStructure src="../assets/structures/spatial_io_spatial_pylons_rule2.snbt" />
     <Block id="appliedenergistics2:tile.BlockCableBus" nbt='{__guidenh_encoded_keys_v1:[0:{v:{id:"appliedenergistics2:item.ItemMultiPart",Count:1b,Damage:36s},k:"def:6"},1:{v:{},k:"extra:6"}],id:"BlockCableBus",hasRedstone:2}' x="2" z="2"/>
     <BoxAnnotation min="5 0 0" max="0 5 5" color="#EE3333" thickness="1" alwaysOnTop={true}>
-      The red box shows the bounds of the Spatial Pylon structure, and the area of effect is located inside the "shell".
+      A caixa vermelha mostra os limites da estrutura de Pilone Espacial, e a área de efeito fica dentro da "casca".
     </BoxAnnotation>
     <BoxAnnotation min="4 1 1" max="1 4 4" color="#00ff00" thickness="1">
-      The green box is the Spatial IO area of effect. Placing a new Spatial Pylon pillar connected to the same network within this area will result in an invalid Spatial Pylon multiblock structure.
+      A caixa verde é a área de efeito da E/S Espacial. Colocar um novo pilar de Pilone Espacial conectado à mesma rede dentro dessa área resultará em uma estrutura multiblock de Pilone Espacial inválida.
     </BoxAnnotation>
 </GameScene>
 
-# Spatial IO Port
-The <ItemLink id="appliedenergistics2:tile.BlockSpatialIOPort" showIcon="left"/> is the control terminal for Spatial IO operations. It displays the statistical information of the multiblock structure.
+# Porta de E/S Espacial
+A <ItemLink id="appliedenergistics2:tile.BlockSpatialIOPort" showIcon="left"/> é o terminal de controle para operações de E/S Espacial. Ela exibe as informações estatísticas da estrutura multiblock.
 
-After building the entire system, if you want to execute a Spatial IO operation, place a Spatial Storage Cell in the input slot and send a redstone pulse to the Spatial IO Port; the Spatial IO system will then activate. Note that any blocks and entities within the area of effect, including yourself, will be stored inside the cell. If you have no way to escape, you will be trapped in the Spatial Storage Cell dimension - a dark, featureless space. You can use this to prank your friends!
+Depois de construir todo o sistema, se você quiser executar uma operação de E/S Espacial, coloque uma Célula de Armazenamento Espacial no slot de entrada e envie um pulso de redstone para a Porta de E/S Espacial; o sistema de E/S Espacial então será ativado. Observe que quaisquer blocos e entidades dentro da área de efeito, incluindo você mesmo, serão armazenados dentro da célula. Se você não tiver como escapar, ficará preso na dimensão da Célula de Armazenamento Espacial — um espaço escuro e sem características. Você pode usar isso para pregar peças nos seus amigos!
 
-# Energy Consumption
-Each activation of the Spatial IO Port consumes the required energy all at once. The value is listed in the Spatial IO Port, so prepare enough [Energy Cells](../items_blocks/energy_cells.md) in advance.
+# Consumo de Energia
+Cada ativação da Porta de E/S Espacial consome a energia necessária de uma só vez. O valor é exibido na Porta de E/S Espacial, então prepare [Células de Energia](../items_blocks/energy_cells.md) suficientes com antecedência.
 
-The energy consumption for a single Spatial IO operation grows rapidly with the volume of the area of effect, and it is influenced by the energy efficiency coefficient. During periods when power generation is tight, improving power generation is a wise choice.
+O consumo de energia para uma única operação de E/S Espacial cresce rapidamente com o volume da área de efeito e é influenciado pelo coeficiente de eficiência energética. Em períodos em que a geração de energia está apertada, melhorar a geração de energia é uma escolha sensata.
 
-Simply put, energy efficiency is positively correlated with the number of Spatial Pylons constituting the multiblock structure, but the reduction effect of energy efficiency on power consumption decreases logarithmically. This means that achieving maximum reduction requires extremely high energy efficiency, which in turn requires more Spatial Pylon blocks. Considering the energy consumption alongside the crafting costs of the Energy Cells and Spatial Pylon blocks themselves, a balance is usually reached at around 50~60% efficiency.
+De forma simples, a eficiência energética tem correlação positiva com o número de Pilones Espaciais que compõem a estrutura multiblock, mas o efeito de redução da eficiência energética sobre o consumo de energia diminui logaritmicamente. Isso significa que alcançar a redução máxima exige uma eficiência energética extremamente alta, o que, por sua vez, exige mais blocos de Pilone Espacial. Considerando o consumo de energia junto aos custos de criação das próprias Células de Energia e blocos de Pilone Espacial, um equilíbrio costuma ser atingido em torno de 50~60% de eficiência.
 
-# Complete Operational Structure
-If you understand all the rules of the multiblock structure, you can see that the structure below is valid and operational.
+# Estrutura Operacional Completa
+Se você entendeu todas as regras da estrutura multiblock, pode ver que a estrutura abaixo é válida e operacional.
 
 <GameScene zoom="2" width="300" rotateY={200} >
     <ImportStructure src="../assets/structures/spatial_io_mess.snbt" />
@@ -70,7 +70,7 @@ If you understand all the rules of the multiblock structure, you can see that th
     </BoxAnnotation>
 </GameScene>
 
-However, it is too messy and not concise enough. In practice, you can refer to the structural designs below:
+Porém, ela é bagunçada demais e pouco concisa. Na prática, você pode consultar os projetos estruturais abaixo:
 <GameScene zoom="2" width="300" rotateY={200} >
     <ImportStructure src="../assets/structures/spatial_io_simple.snbt" />
     <BoxAnnotation min="9 0 0" max="5 4 4" color="#EE3333" thickness="1">
@@ -83,7 +83,7 @@ However, it is too messy and not concise enough. In practice, you can refer to t
     </BoxAnnotation>
 </GameScene>
 
-A structure with higher energy efficiency:
+Uma estrutura com maior eficiência energética:
 
 <GameScene zoom="2" width="300" rotateY={-135} >
     <ImportStructure src="../assets/structures/spatial_io_efficiency.snbt" />
@@ -93,22 +93,22 @@ A structure with higher energy efficiency:
     </BoxAnnotation>
 </GameScene>
 
-Now that everything is ready, let's activate Spatial IO!
+Agora que tudo está pronto, vamos ativar a E/S Espacial!
 
 <GameScene zoom="2" width="400" height="275" rotateY={30}>
     <ImportStructure src="../assets/structures/spatial_io_working.snbt" />
     <ImportPonder src="../assets/ponder/spatial_io_working.json" />
 </GameScene>
 
-# Spatial Storage Cell Dimension
-The working principle of the Spatial Pylon is to swap the entire space within the selected area with a space of the same size inside the [Spatial Storage Cell](../items_blocks/spatial_cells.md). When a new Spatial Storage Cell is used for the first time, the cell creates a dimension that perfectly matches its volume specifications. In other words, you can think of every new Spatial Storage Cell as being filled with air blocks; the first time the Spatial Pylon is used for spatial exchange, it will swap out the correspondingly sized air volume from the storage cell.
+# Dimensão da Célula de Armazenamento Espacial
+O princípio de funcionamento do Pilone Espacial é trocar todo o espaço dentro da área selecionada por um espaço de mesmo tamanho dentro da [Célula de Armazenamento Espacial](../items_blocks/spatial_cells.md). Quando uma nova Célula de Armazenamento Espacial é usada pela primeira vez, a célula cria uma dimensão que corresponde perfeitamente às suas especificações de volume. Em outras palavras, você pode pensar em cada nova Célula de Armazenamento Espacial como preenchida por blocos de ar; na primeira vez em que o Pilone Espacial for usado para troca espacial, ele trocará o volume de ar correspondente da célula de armazenamento.
 
-<Color id="RED">Once a Spatial Storage Cell is used, you cannot reset, format, or adjust its size. If you wish to use a different size, you must craft a new cell.</Color>
+<Color id="RED">Uma vez que uma Célula de Armazenamento Espacial é usada, você não pode redefini-la, formatá-la ou ajustar seu tamanho. Se desejar usar um tamanho diferente, deverá criar uma nova célula.</Color>
 
 <GameScene zoom="2" width="400" height="200" rotateY={200} offsetX={-80} allowLayerSlider={false} gridButtonEnabled={false}>
     <ImportStructure src="../assets/structures/spatial_io_dimension.snbt" />
     <BoxAnnotation min="-3 2 -2" max="-6 5 1" color="#EE3333" thickness="1">
-    Spatial Storage Cell Dimension
+    Dimensão da Célula de Armazenamento Espacial
     </BoxAnnotation>
     <ImportPonder src="../assets/ponder/spatial_io_dimension.json" />
 </GameScene>

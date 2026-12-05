@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Cell Workbench
+  title: Bancada de Células
   icon: appliedenergistics2:tile.BlockCellWorkbench
 categories:
 - machines
@@ -9,33 +9,33 @@ item_ids:
 - appliedenergistics2:tile.BlockCellWorkbench
 ---
 
-# Cell Workbench
+# Bancada de Células
 
 <ItemImage id="appliedenergistics2:tile.BlockCellWorkbench" scale="4" />
 
-The Cell Workbench can be used to configure [storage cells](storage_cells.md) and <ItemLink id="appliedenergistics2:item.ItemViewCell" />.
+A Bancada de Células pode ser usada para configurar [células de armazenamento](storage_cells.md) e <ItemLink id="appliedenergistics2:item.ItemViewCell" />.
 
-You can install [upgrade cards](upgrade_cards.md) into cells, or configure "partitions" to restrict the types of items the cell can store.
+Você pode instalar [cartões de melhoria](upgrade_cards.md) nas células ou configurar "partições" para restringir os tipos de itens que a célula pode armazenar.
 
-If you do not have the required item or fluid, you can drag it from NEI to place it into the filter slot.
+Se você não tiver o item ou fluido necessário, pode arrastá-lo do NEI para colocá-lo no slot de filtro.
 
-Using a fluid container, such as an iron bucket or fluid tank, while pressing <Color id="YELLOW"><KeyBind id="key.container_interaction.desc" /></Color> will set the fluid as the filter instead of the iron bucket or tank item.
+Usar um contêiner de fluido, como um balde de ferro ou tanque de fluido, enquanto pressiona <Color id="YELLOW"><KeyBind id="key.container_interaction.desc" /></Color> definirá o fluido como filtro em vez do item balde de ferro ou tanque.
 
-## Settings
+## Configurações
 
-The Cell Workbench has several buttons in the top-left and top-right. Some buttons are displayed only for cells that support the corresponding feature:
+A Bancada de Células possui vários botões no canto superior esquerdo e no canto superior direito. Alguns botões são exibidos apenas para células que suportam o recurso correspondente:
 
-* **Clear**: Clears all partition settings in the workbench.
-* **Partition Storage**: Automatically fills the partition slots based on the items currently stored in the cell.
-* **Copy Mode**: Determines whether the workbench's partition settings are retained when the cell is removed. They are cleared by default. When retention is enabled, the same partition settings can be copied to other cells. If the new cell already has partition settings, the cell's own settings take priority.
-* **Fuzzy Comparison**: Available when a <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" showIcon="left" linksTo="../items_blocks/upgrade_cards.md#Fuzzy Card"/> is installed. Adjusts how partitions perform fuzzy matching.
-* **Ore Dictionary Filter**: Available when an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:55" showIcon="left" linksTo="../items_blocks/upgrade_cards.md#Ore Dictionary Filter Card"/> is installed. Allows ore dictionary names to be entered for filtering. When enabled, the normal partition slots are hidden, and it takes priority over fuzzy mode.
-* **Cell Restriction**: Click to open the restriction settings GUI:
-  * **Maximum Item Count**: Limits the total number of items stored in the cell, rather than limiting each item type separately.
-  * **Maximum Item Types**: Limits the number of different item types the cell can store.
+- **Limpar**: Limpa todas as configurações de partição na bancada.
+- **Particionar Armazenamento**: Preenche automaticamente os slots de partição com base nos itens atualmente armazenados na célula.
+- **Modo de Cópia**: Determina se as configurações de partição da bancada são mantidas quando a célula é removida. Elas são limpas por padrão. Quando a retenção está ativada, as mesmas configurações de partição podem ser copiadas para outras células. Se a nova célula já possuir configurações de partição, as próprias configurações da célula têm prioridade.
+- **Comparação Difusa**: Disponível quando um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" showIcon="left" linksTo="../items_blocks/upgrade_cards.md#Fuzzy Card"/> está instalado. Ajusta como as partições realizam a correspondência difusa.
+- **Filtro de Dicionário de Minérios**: Disponível quando um <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:55" showIcon="left" linksTo="../items_blocks/upgrade_cards.md#Ore Dictionary Filter Card"/> está instalado. Permite inserir nomes do dicionário de minérios para filtragem. Quando ativado, os slots de partição normais ficam ocultos e ele tem prioridade sobre o modo difuso.
+- **Restrição de Célula**: Clique para abrir a interface de configurações de restrição:
+  - **Contagem Máxima de Itens**: Limita o número total de itens armazenados na célula, em vez de limitar cada tipo de item separadamente.
+  - **Tipos Máximos de Itens**: Limita o número de tipos de itens diferentes que a célula pode armazenar.
 
-  Entering `0` disables the corresponding restriction. Restriction values cannot exceed the cell's own capacity or maximum number of item types. Click the reset button to clear both restrictions.
+  Inserir `0` desativa a restrição correspondente. Os valores de restrição não podem exceder a própria capacidade da célula ou o número máximo de tipos de itens. Clique no botão de redefinir para limpar ambas as restrições.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:tile.BlockCellWorkbench" />

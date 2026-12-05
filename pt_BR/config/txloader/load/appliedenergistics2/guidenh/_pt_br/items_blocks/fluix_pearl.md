@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Fluix Pearl
+  title: Pérola de Fluix
   icon: appliedenergistics2:item.ItemMultiMaterial:9
 categories:
 - misc ingredients blocks
@@ -9,13 +9,12 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:9
 ---
 
-# Fluix Pearl
+# Pérola de Fluix
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:9" scale="4" />
 
-An ender pearl coated in <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:7" />, used in the production of several AE2 components.
+Uma pérola do ender revestida em <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:7" />, usada na produção de vários componentes do AE2.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiMaterial:9" />
-

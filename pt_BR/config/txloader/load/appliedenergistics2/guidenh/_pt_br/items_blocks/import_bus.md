@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Import Bus
+  title: Barramento de Importação ME
   icon: appliedenergistics2:item.ItemMultiPart:240
 categories:
 - devices

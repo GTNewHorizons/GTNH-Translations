@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Certus Quartz Crystal
+  title: Cristal de Quartzo Certus
   icon: gregtech:gt.metaitem.01:8516
 categories:
 - misc ingredients blocks
@@ -10,16 +10,16 @@ item_ids:
 - appliedenergistics2:item.ItemMultiMaterial:10
 ---
 
-# Certus Quartz Crystal
+# Cristal de Quartzo Certus
 
 <ItemImage id="gregtech:gt.metaitem.01:8516" scale="4" />
 
-*"Certus Quartz Crystals possess a unique trait————their crystalline matrix can store large amounts of energy"*
+*"Os Cristais de Quartzo Certus possuem uma característica única ———— sua matriz cristalina pode armazenar grandes quantidades de energia"*
 
-One of the primary crafting materials for AE2 blocks, [devices](../ae2_mechanics/devices.md), and items. Obtained by mining [Certus Quartz Ore](certus_ore.md).
+Um dos principais materiais de criação para blocos, [dispositivos](../ae2_mechanics/devices.md) e itens do AE2. Obtido ao minerar [Minério de Quartzo Certus](certus_ore.md).
 
 
-## Some Alternate Recipes
+## Algumas Receitas Alternativas
 
 <Recipe id="gregtech:gt.metaitem.01:8516" handlerId="smelting" />
 

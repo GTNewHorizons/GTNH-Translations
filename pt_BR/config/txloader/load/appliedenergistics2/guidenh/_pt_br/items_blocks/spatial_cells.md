@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Spatial Storage Cells
+  title: Células de Armazenamento Espacial
   icon: appliedenergistics2:item.ItemSpatialStorageCell.2Cubed
 categories:
 - tools
@@ -19,8 +19,8 @@ item_ids:
 <ItemImage id="appliedenergistics2:item.ItemSpatialStorageCell.128Cubed" scale="4"/>
 </Row>
 
-Spatial Storage Cells are the storage medium used by the [Spatial IO system](../ae2_mechanics/spatial_io.md). When the system runs, the volume of the selected area must be less than or equal to the capacity of the Spatial Storage Cell being used. There are three tiers of Spatial Storage Cell, with capacities of 2, 16, and 128 cubic meters.
+As Células de Armazenamento Espacial são o meio de armazenamento usado pelo [sistema E/S Espacial](../ae2_mechanics/spatial_io.md). Quando o sistema é executado, o volume da área selecionada deve ser menor ou igual à capacidade da Célula de Armazenamento Espacial utilizada. Existem três níveis de Célula de Armazenamento Espacial, com capacidades de 2, 16 e 128 metros cúbicos.
 
-Internally, a Spatial Storage Cell is effectively a separate dimension. A Spatial Pylon setup works by swapping the entire selected region with an equally sized region inside the cell. The first time you use a new Spatial Storage Cell, it creates a dimension matching its internal size. In practice, you can think of each fresh Spatial Storage Cell as being filled with air blocks. The first spatial transfer swaps that air-filled region back out into the world.
+Internamente, uma Célula de Armazenamento Espacial é efetivamente uma dimensão separada. Uma configuração de Pilão Espacial funciona trocando toda a região selecionada por uma região de tamanho igual dentro da célula. Na primeira vez que você usa uma nova Célula de Armazenamento Espacial, ela cria uma dimensão correspondente ao seu tamanho interno. Na prática, você pode pensar em cada Célula de Armazenamento Espacial nova como preenchida por blocos de ar. A primeira transferência espacial troca essa região preenchida por ar de volta para o mundo.
 
-<Color id="RED">Once a Spatial Storage Cell has been used, you cannot reset, reformat, or resize it. If you want a different size, craft a new cell.</Color>
+<Color id="RED">Depois que uma Célula de Armazenamento Espacial for usada, não é possível redefini-la, reformatá-la ou redimensioná-la. Se quiser um tamanho diferente, fabrique uma nova célula.</Color>

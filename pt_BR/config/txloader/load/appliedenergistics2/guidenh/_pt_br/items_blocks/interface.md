@@ -1,16 +1,16 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Interface
+  title: Interface ME
   icon: appliedenergistics2:tile.BlockInterface
 item_ids:
-  - appliedenergistics2:tile.BlockInterface
-  - ae2fc:fluid_interface
+- appliedenergistics2:tile.BlockInterface
+- ae2fc:fluid_interface
 categories:
 - devices
 ---
 
-# ME Interface
+# Interface ME
 
 <Row gap="20">
 <BlockImage id="appliedenergistics2:tile.BlockInterface" scale="4" />
@@ -18,48 +18,48 @@ categories:
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:471" scale="4" />
 </Row>
 
-An interface acts as a small chest and fluid tank. It inserts and extracts from [network storage](../ae2_mechanics/import_export_storage.md) according to the stock levels configured in its slots. It attempts to complete transfers in one game tick, up to nine item stacks per tick, making it a fast input/output method.
+Uma interface atua como um pequeno baú e tanque de fluidos. Ela insere e extrai do [armazenamento da rede](../ae2_mechanics/import_export_storage.md) de acordo com os níveis de estoque configurados em seus espaços. Ela tenta concluir as transferências em um tick de jogo, até nove pilhas de itens por tick, tornando-se um método rápido de entrada/saída.
 
-Unlike most fluid tanks, an interface can store up to nine fluid types as well as items. It is effectively a chest or multi-fluid tank with additional network behavior; disconnecting it from a network disables that behavior. This makes interfaces useful when a small amount of many different things must be stored.
+Ao contrário da maioria dos tanques de fluidos, uma interface pode armazenar até nove tipos de fluidos, além de itens. Ela é efetivamente um baú ou tanque multifluido com comportamento adicional de rede; desconectá-la de uma rede desativa esse comportamento. Isso torna as interfaces úteis quando uma pequena quantidade de muitas coisas diferentes precisa ser armazenada.
 
-## How An Interface Works Internally
+## Como uma Interface Funciona Internamente
 
-An interface is essentially a chest/tank with <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />, <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" />, and <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> attached.
+Uma interface é essencialmente um baú/tanque com <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />, <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> e <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> conectados.
 
 <GameScene width="450" height="200" zoom="3" interactive={true}>
   <ImportStructure src="../assets/structures/interface_internals.snbt" />
-  <BoxAnnotation color="#dddddd" min="2.3 0.3 1.3" max="9.7 1 1.7">Level emitters control the stocking quantity</BoxAnnotation>
-  <BoxAnnotation color="#dddddd" min="2.3 4 1.3" max="9.7 4.7 1.7">Level emitters control the stocking quantity</BoxAnnotation>
-  <BoxAnnotation color="#dddddd" min="2.3 1.3 1.3" max="9.7 2 1.7">Import buses transfer one stack per game tick</BoxAnnotation>
-  <BoxAnnotation color="#dddddd" min="2.3 3 1.3" max="9.7 3.7 1.7">Export buses transfer one stack per game tick</BoxAnnotation>
-  <BoxAnnotation color="#dddddd" min="2 2 1" max="10 3 2">Nine independent internal slots</BoxAnnotation>
+  <BoxAnnotation color="#dddddd" min="2.3 0.3 1.3" max="9.7 1 1.7">Emissores de nível controlam a quantidade em estoque</BoxAnnotation>
+  <BoxAnnotation color="#dddddd" min="2.3 4 1.3" max="9.7 4.7 1.7">Emissores de nível controlam a quantidade em estoque</BoxAnnotation>
+  <BoxAnnotation color="#dddddd" min="2.3 1.3 1.3" max="9.7 2 1.7">Barramentos de importação transferem uma pilha por tick de jogo</BoxAnnotation>
+  <BoxAnnotation color="#dddddd" min="2.3 3 1.3" max="9.7 3.7 1.7">Barramentos de exportação transferem uma pilha por tick de jogo</BoxAnnotation>
+  <BoxAnnotation color="#dddddd" min="2 2 1" max="10 3 2">Nove espaços internos independentes</BoxAnnotation>
   <IsometricCamera yaw="15" pitch="15" />
 </GameScene>
 
-## Special Interactions
+## Interações Especiais
 
-Connecting a <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> to an unconfigured interface exposes the entire [network storage](../ae2_mechanics/import_export_storage.md) of the interface's network to the storage-bus network. The interface network behaves like one large chest. Setting an item in an interface request slot disables this behavior.
+Conectar um <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> a uma interface não configurada expõe todo o [armazenamento da rede](../ae2_mechanics/import_export_storage.md) da rede da interface para a rede do barramento de armazenamento. A rede da interface se comporta como um grande baú. Definir um item em um espaço de solicitação da interface desativa esse comportamento.
 
-An interface connected to another interface can form a [subnetwork](../ae2_mechanics/subnetworks.md): when the source interface has no request, it skips its own inventory and sends items directly to storage on the destination subnetwork, waiting if that storage cannot accept the next batch.
+Uma interface conectada a outra interface pode formar uma [sub-rede](../ae2_mechanics/subnetworks.md): quando a interface de origem não tem solicitação, ela ignora seu próprio inventário e envia itens diretamente para o armazenamento na sub-rede de destino, aguardando caso esse armazenamento não possa aceitar o próximo lote.
 
-## Variants
+## Variantes
 
-Interfaces have normal and flat/[subpart](../ae2_mechanics/cables_subparts.md) variants. Normal interfaces output and receive on all sides and provide network connections. Flat interfaces are cable subparts, so several can share one cable; they can exchange items with their own storage but do not provide a network connection. The two forms can be converted in a crafting grid.
+As interfaces têm variantes normais e planas/[subparte](../ae2_mechanics/cables_subparts.md). Interfaces normais enviam e recebem em todos os lados e fornecem conexões de rede. Interfaces planas são subpartes de cabo, então várias podem compartilhar um cabo; elas podem trocar itens com seu próprio armazenamento, mas não fornecem conexão de rede. As duas formas podem ser convertidas em uma grade de fabricação.
 
-## Settings
+## Configurações
 
-The top row configures items to keep in stock. Items can be placed directly or dragged from NEI; click the wrench above a populated slot to set its amount. Right-click with a fluid container to set the fluid as a filter instead of the container item. A slot configured for stocking will not accept other items.
+A fileira superior configura os itens a serem mantidos em estoque. Os itens podem ser colocados diretamente ou arrastados do NEI; clique na chave inglesa acima de um espaço preenchido para definir sua quantidade. Clique com o botão direito com um contêiner de fluido para definir o fluido como filtro em vez do item do contêiner. Um espaço configurado para estoque não aceitará outros itens.
 
-## Upgrades
+## Melhorias
 
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> enables fuzzy matching and NBT-ignoring filters.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> lets the interface request missing ingredients from the [autocrafting](../ae2_mechanics/autocrafting.md) system.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> ativa a correspondência aproximada e filtros que ignoram NBT.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> permite que a interface solicite ingredientes ausentes do sistema de [autocriação](../ae2_mechanics/autocrafting.md).
 
-## Priority
+## Prioridade
 
-Click the wrench in the top-right of the GUI to set priority. Higher-priority interfaces obtain items before lower-priority interfaces.
+Clique na chave inglesa no canto superior direito da interface gráfica para definir a prioridade. Interfaces com prioridade mais alta obtêm itens antes das interfaces com prioridade mais baixa.
 
-## Recipe
+## Receita
 
 <Row>
 <Recipe id="appliedenergistics2:tile.BlockInterface" />

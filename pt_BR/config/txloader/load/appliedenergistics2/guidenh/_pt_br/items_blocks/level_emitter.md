@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: ME Level Emitter
+  title: Emissor de Nível ME
   icon: appliedenergistics2:item.ItemMultiPart:280
 categories:
 - devices
@@ -9,31 +9,30 @@ item_ids:
 - appliedenergistics2:item.ItemMultiPart:280
 ---
 
-# Level Emitter
+# Emissor de Nível
 
 <ItemImage id="appliedenergistics2:item.ItemMultiPart:280" scale="4" />
 
-The level emitter emits a redstone signal based on the amount of an item in [network storage](../ae2_mechanics/import_export_storage.md). A variant emits according to the network's [energy](../ae2_mechanics/energy.md) level. Items and fluids can be dragged into the filter slot from NEI, or a fluid can be selected by right-clicking with a fluid container.
+O emissor de nível emite um sinal de redstone com base na quantidade de um item no [armazenamento da rede](../ae2_mechanics/import_export_storage.md). Uma variante emite de acordo com o nível de [energia](../ae2_mechanics/energy.md) da rede. Itens e fluidos podem ser arrastados para o espaço de filtro a partir do NEI, ou um fluido pode ser selecionado clicando com o botão direito com um contêiner de fluido.
 
-Level emitters are [cable subparts](../ae2_mechanics/cables_subparts.md) and, unlike most [devices](../ae2_mechanics/devices.md), do not require a [channel](../ae2_mechanics/channels.md).
+Os emissores de nível são [subpartes de cabo](../ae2_mechanics/cables_subparts.md) e, ao contrário da maioria dos [dispositivos](../ae2_mechanics/devices.md), não requerem um [canal](../ae2_mechanics/channels.md).
 
-## Settings
+## Configurações
 
-* The emitter supports “greater than or equal to” and “less than” modes.
-* With <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" />, it can emit while an item is being crafted or emit a signal to craft the item.
+- O emissor suporta os modos “maior ou igual a” e “menor que”.
+- Com <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" />, ele pode emitir enquanto um item está sendo fabricado ou emitir um sinal para fabricar o item.
 
-## Upgrades
+## Melhorias
 
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> enables fuzzy matching and NBT-ignoring filters.
-* <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> enables crafting functionality.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:29" /> ativa a correspondência aproximada e filtros que ignoram NBT.
+- <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> ativa a funcionalidade de fabricação.
 
-## Crafting Functionality
+## Funcionalidade de Fabricação
 
-With the crafting card installed, the emitter enters crafting mode. “Emit while crafting” turns on redstone while [autocrafting](../ae2_mechanics/autocrafting.md) is making the filtered item through an <ItemLink id="appliedenergistics2:tile.BlockInterface" />. “Emit to craft item” creates a virtual [pattern](patterns.md) with no ingredients; requesting that item emits redstone from this emitter. Do not also place a real pattern for the same item in an interface.
+Com o cartão de fabricação instalado, o emissor entra no modo de fabricação. “Emitir enquanto fabrica” ativa a redstone enquanto a [autocriação](../ae2_mechanics/autocrafting.md) está produzindo o item filtrado através de uma <ItemLink id="appliedenergistics2:tile.BlockInterface" />. “Emitir para fabricar item” cria um [padrão](patterns.md) virtual sem ingredientes; solicitar esse item faz com que este emissor emita redstone. Não coloque também um padrão real para o mesmo item em uma interface.
 
-This is useful for infinite farms or machines with probabilistic output, and for [recursive recipes](../tricks_example/recursive_crafting_setup.md) such as “1 cobblestone = 2 cobblestone”.
+Isso é útil para fazendas infinitas ou máquinas com saída probabilística, e para [receitas recursivas](../tricks_example/recursive_crafting_setup.md) como “1 pedregulho = 2 pedregulhos”.
 
-## Recipe
+## Receita
 
 <RecipeFor id="appliedenergistics2:item.ItemMultiPart:280" />
-

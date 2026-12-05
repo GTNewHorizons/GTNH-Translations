@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: /items_blocks_index.md
-  title: Illuminated Panels
+  title: Painéis Iluminados
   icon: appliedenergistics2:item.ItemMultiPart:180
 categories:
 - misc ingredients blocks
@@ -11,7 +11,7 @@ item_ids:
 - appliedenergistics2:item.ItemMultiPart:200
 ---
 
-# Illuminated Panels
+# Painéis Iluminados
 
 <Row>
   <ItemImage id="appliedenergistics2:item.ItemMultiPart:160" scale="4" />
@@ -19,11 +19,11 @@ item_ids:
   <ItemImage id="appliedenergistics2:item.ItemMultiPart:200" scale="4" />
 </Row>
 
-Illuminated panels are decorative light sources and are also used in the production of [terminals](terminals.md).
+Os painéis iluminados são fontes de luz decorativas e também são usados na produção de [terminais](terminals.md).
 
-They are [cable subparts](../ae2_mechanics/cables_subparts.md).
+Eles são [subpartes de cabo](../ae2_mechanics/cables_subparts.md).
 
-## Recipes
+## Receitas
 
 <Row>
   <RecipeFor id="appliedenergistics2:item.ItemMultiPart:160" />
