@@ -2902,8 +2902,8 @@ gt.nei.tgs.tooltip.shears=入力バスに配置すると葉を生産します
 gt.nei.tgs.tooltip.needsShears=生産には§7《§rハサミ§7／Shear》§rが必要です
 gt.nei.tgs.tooltip.knife=入力バスに配置すると実を生産します
 gt.nei.tgs.tooltip.needsKnife=生産には§7《§rナイフ§7／Knife》§rが必要です
-gt.nei.tgs.tooltip.output_multiplier=Output multiplier: %sx
-gt.nei.tgs.output_boost=Output is further boosted\nby machine energy tier\nand tool type
+gt.nei.tgs.tooltip.output_multiplier=出力倍率: %sx
+gt.nei.tgs.output_boost=機械の電圧と\n使用する工具によって\n出力はさらに増加します
 gt.nei.ap.tier=藻類養殖場のTier: %s
 
 GT5U.recipes.recipe_by.original=オリジナルレシピ: %s
@@ -5040,7 +5040,7 @@ GT5U.nei.purified_water.grade_4.1=%s pH/%s
 GT5U.nei.cauldron.consumed=処理毎に消費
 GT5U.nei.cauldron.anystack=スタック数によらず機能します
 GT5U.nei.sparge_tower.remainder=The amount returned is the remainder after all other outputs.
-GT5U.nei.sparge_tower.maximum_output=Maximum Output: %s
+GT5U.nei.sparge_tower.maximum_output=最大出力: %s
 GT5U.nei.foundry_module.chassis_tier=Chassis must match Foundry Tier!
 GT5U.nei.hover_to_see=カーソルを合わせてスタックトレースを見る
 
@@ -10565,7 +10565,7 @@ GT5U.gui.text.bec-speed-divisor=Speed Divisor
 # Misc BEC Tooltips
 gt.tooltip.nanite-tier=Nanite Tier: %s
 GT5U.nanite.tier_description=%s (Tier %s)
-GT5U.nei.bec.max_nanite_tier=Max Nanite Tier:\n%s
+GT5U.nei.bec.max_nanite_tier=ナナイトの最高Tier:\n%s
 GT5U.gui.text.pause-immediately.tooltip=The I/O Node will stop processing when it receives a redstone signal
 GT5U.gui.text.pause-next-step.tooltip=The I/O Node will stop upon transitioning into a new input step when it receives a redstone signal
 GT5U.gui.text.control-pause.tooltip=Control the I/O Node processing flow suspension

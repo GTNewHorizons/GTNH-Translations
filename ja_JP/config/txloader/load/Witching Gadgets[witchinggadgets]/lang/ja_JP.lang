@@ -208,17 +208,17 @@ wg.desc.primal=Primal alignment
 
 wg.desc.infusionStabilizer=§8《§7注入の祭壇§8／Infusion Altar》§7の安定化に使用できます
 
-wg.gui.search=Search
-wg.chat.nodeContents.primal=Primal Aspects within this node: §eAer: %1$s§f, §2Terra: %2$s§f, §cIgnis: %3$s§f, §3Aqua: %4$s§f, §7Ordo: %5$s§f, §8Perditio: %6$s
-wg.chat.infusionWarning.pedestalHeight=Infusion pedestal at %1$s, %2$s, %3$s must not be higher than the Infusion Matrix
-wg.chat.infusionWarning.pedestalPos=Pedestal at %1$s, %2$s, %3$s must not be more than 8 blocks horizontally from the matrix
-wg.chat.infusionWarning.noPartnerItem=Pedestal at %1$s, %2$s, %3$s should have an item to match its partner
-wg.chat.infusionWarning.noPartnerPedestal=Pedestal at %1$s, %2$s, %3$s lacks a symmetrical partner
-wg.chat.infusionWarning.noPartnerStabilizer=Stabilizer at %1$s, %2$s, %3$s lacks a symmetrical partner
-wg.chat.infusionInfo.stabilityTotal=Total Stability booster: %1$s
-wg.chat.infusionInfo.instability=Total Instability of this Infusion: %1$s
-wg.chat.infusionInfo.essentiaMod=This Infusion Enchantment will consume %1$s times the amount of essentia displayed in the Thaumonomicon:
-wg.chat.infusionInfo.essentiaRunicMod=The essentia costs for this Runic Augmentation are to the power of %1$s:
+wg.gui.search=検索
+wg.chat.nodeContents.primal=このオーラ節に含まれる根源相: §eAer: %1$s§f, §2Terra: %2$s§f, §cIgnis: %3$s§f, §3Aqua: %4$s§f, §7Ordo: %5$s§f, §8Perditio: %6$s
+wg.chat.infusionWarning.pedestalHeight=座標(%1$s, %2$s, %3$s)の台座は注入のマトリクスより上にあってはならない
+wg.chat.infusionWarning.pedestalPos=座標(%1$s, %2$s, %3$s)の台座はマトリクスから水平方向に8ブロックより先にあってはならない
+wg.chat.infusionWarning.noPartnerItem=座標(%1$s, %2$s, %3$s)の台座は対になるものと合致するようにアイテムを置かなければならない
+wg.chat.infusionWarning.noPartnerPedestal=座標(%1$s, %2$s, %3$s)の台座は対称の位置にあるものを欠いている
+wg.chat.infusionWarning.noPartnerStabilizer=座標(%1$s, %2$s, %3$s)の安定化ブロックは対称の位置にあるものを欠いている
+wg.chat.infusionInfo.stabilityTotal=合計安定度: %1$s
+wg.chat.infusionInfo.instability=この儀式の合計不安定度: %1$s
+wg.chat.infusionInfo.essentiaMod=この注入エンチャントはソーモノミコンで表示される%1$s倍のエッセンシアを消費する
+wg.chat.infusionInfo.essentiaRunicMod=この魔導障壁の増強にかかるエッセンシアコストは、%1$sの累乗となる
 
 
 wg.potionKnockbackRes=Knockback Res.
@@ -412,8 +412,8 @@ witchinggadgets_research_page.TRANSALUMINUM.1=You have discovered a way to multi
 #INFERNALBLASTFURNACE
 witchinggadgets_research_name.INFERNALBLASTFURNACE=地獄の高炉
 witchinggadgets_research_text.INFERNALBLASTFURNACE=[WG] IT BURNS!...it smelts, actually...
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=Burning with an intensely hot magical flame, this furnace is the Thaumaturge's response to the engineer's tedious steps of cleaning their ores. It will smelt any clusters of metal thrown within it into three ingots, which the occasional nugget added to that.<BR>The speed of this construct can be increased by the same means as on the Infernal Furnace.
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=Burning with an intensely hot magical flame, this furnace is the Thaumaturge's response to the engineer's tedious steps of cleaning their ores. It will smelt any clusters of metal thrown within it into three ingots, which the occasional nugget added to that.<BR>Furthermore, should you require steel for other operations, the impure flame of this devilish artifact is a surefire way to get it. Simply throw in iron ingots or blocks and wait.<BR>The speed of this construct can be increased by the same means as on the Infernal Furnace.
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=Burning with an intensely hot magical flame, this furnace is the Thaumaturge's response to the engineer's tedious steps of cleaning their ores. It will smelt any clusters of metal thrown within it into three ingots, which the occasional nugget added to that.<BR>Unlike the Infernal Furnace, this construct requires a supply of Ignis Essentia to keep its flames burning.
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=Burning with an intensely hot magical flame, this furnace is the Thaumaturge's response to the engineer's tedious steps of cleaning their ores. It will smelt any clusters of metal thrown within it into three ingots, which the occasional nugget added to that.<BR>Furthermore, should you require steel for other operations, the impure flame of this devilish artifact is a surefire way to get it. Simply throw in iron ingots or blocks and wait.<BR>Unlike the Infernal Furnace, this construct requires a supply of Ignis Essentia to keep its flames burning.
 witchinggadgets_research_page.INFERNALBLASTFURNACE.2=For normal smelting purposes however, this flame is far too hot, so don't try throwing chicken into it.<BR>Disclaimer: Though the lava in this furnace has been enhanced by magic, it is still just as (if not more) dangerous. Any items not supposed to go into this furnace will be vapourized, as will any Thaumaturge stupid enough to fall into it.
 witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§oThe Thaumonomicon is a bit imprecise in its depiction of this construct's structure. The stair blocks at the top actually need to face towards the middle block, with the corners fitting in.§r
 

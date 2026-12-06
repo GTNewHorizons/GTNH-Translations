@@ -259,7 +259,7 @@ ingameinfoxml.tag.dimension.desc=ディメンション名。
 ingameinfoxml.tag.dimensionid.desc=ディメンションID。
 ingameinfoxml.tag.biome.desc=バイオーム名。
 ingameinfoxml.tag.biomeid.desc=バイオームID。
-ingameinfoxml.tag.biomeprecipitation.desc=§etrue§r if precipitation can occur in the current biome, §efalse§r otherwise.
+ingameinfoxml.tag.biomeprecipitation.desc=現在のバイオームで降水が発生する可能性がある場合は§etrue§rに、その他の場合は§efalse§rになります。
 ingameinfoxml.tag.daytime.desc=昼であるなら§etrue§r、そうでなければ§efalse§r。
 ingameinfoxml.tag.raining.desc=雨が降っているなら§etrue§r、そうでなければ§efalse§r。
 ingameinfoxml.tag.thundering.desc=雷雨であるなら§etrue§r、そうでなければ§efalse§r。
@@ -302,7 +302,7 @@ ingameinfoxml.tag.tcwarpperm.desc=プレイヤーの永続的な歪み。
 ingameinfoxml.tag.tcwarpsticky.desc=プレイヤーの通常(固着)の歪み。
 ingameinfoxml.tag.tcwarptemp.desc=プレイヤーの一時的な歪み。
 ingameinfoxml.tag.tcwarptotal.desc=プレイヤーの歪みの合計。
-ingameinfoxml.tag.tcwarpequipped.desc=所持しているアイテム、装備しているアーマー、装飾品からの歪み
+ingameinfoxml.tag.tcwarpequipped.desc=所持しているアイテム、装備しているアーマー、装飾品からの歪み。
 
 # gui - tag list - integration - gregtech
 ingameinfoxml.tag.gtnewore.desc=等間隔の鉱脈生成なら§etrue§r、旧来の軸対称生成なら§efalse§r。
