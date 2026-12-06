@@ -843,7 +843,7 @@ gt.blockmachines.multimachine.FOG.plasmamultistep=Многоступенчата
 gt.blockmachines.multimachine.FOG.plasmarecipetier=Тир плазмы: %s
 tt.nei.plasma.fusion_tier.basic=T1-T3
 tt.nei.plasma.fusion_tier.advanced=T4-T5
-tt.nei.plasma.fusion_tier.exotic=Exotic
+tt.nei.plasma.fusion_tier.exotic=Экзотическая
 gt.blockmachines.multimachine.FOG.storedfuel=Количество хранимого топлива:
 gt.blockmachines.multimachine.FOG.storedstartupfuel=Количество звёздного топлива:
 gt.blockmachines.multimachine.FOG.batteryinfo=Установить размер батареи
@@ -1168,11 +1168,11 @@ gt.recipe.condensate=Конденсат Бозе-Эйнштейна
 tt.nei.eoh.total_items=Всего предметов: %s
 tt.nei.eoh.solid_mass=Процент от твердой массы: %s%%
 tt.nei.eoh.item_count=Количество предметов: %s
-tt.nei.fog_exotic.weight.tooltip=Weight: %s
-tt.nei.fog_exotic.chance.tooltip=Request chance: %s%%
-tt.nei.fog_exotic.random_amount.tooltip=Random amount: %s-%s
-tt.nei.fog_exotic.picks=Requests %s random plasma
-tt.nei.fog_exotic.rules=See details in the controller
+tt.nei.fog_exotic.weight.tooltip=Вес: %s
+tt.nei.fog_exotic.chance.tooltip=Вероятность запроса: %s%%
+tt.nei.fog_exotic.random_amount.tooltip=Случайное количество: %s–%s
+tt.nei.fog_exotic.picks=Запрашивает случайную плазму, количество видов: %s
+tt.nei.fog_exotic.rules=Подробности в контроллере
 tt.nei.research.max_eu=Макс. EU: %s EU
 tt.nei.research.computation=Вычисление: %s
 tt.nei.research.min_computation=Мин. вычислений: %s /с
@@ -1229,11 +1229,11 @@ tt.keyword.Structure.StainlessSteelCasing=Чистый корпус из нер�
 tt.wirelessInputData.config.text=Настройте объём вычислений, извлекаемых из беспроводной сети
 
 
-tt.keyphrase.Hint_Details=Hint Details
+tt.keyphrase.Hint_Details=Подробности подсказки
 
 #debug boom
 tt.keyword.BOOM=БУУУУУМ!
-tt.keyword.Hatch=Hatch %s
+tt.keyword.Hatch=Шлюз %s
 tt.keyword.Id=ID
 tt.keyword.Weight=Вес
 tt.keyword.Source=Источник
@@ -1271,11 +1271,11 @@ tt.keyphrase.Tier_Rating=Тир вольтажа
 tt.keyphrase.Amp_Rating=Кол-во ампер §a%s A
 tt.keyphrase.Computation_Available=Доступно вычислений
 tt.keyphrase.Computation_Remaining=Вычислений осталось
-tt.keyphrase.AL_Recipe_Providing=Providing §6%s§7 Assembly Line Recipes
-tt.keyphrase.AL_Recipe_Receiving=Receiving §6%s§7 Assembly Line Recipes
-tt.keyphrase.Computation_Receiving=Receiving §6%s§7 Computation per Second
-tt.keyphrase.Computation_Transmitting=Transmitting §6%s§7 Computation per Second
-tt.keyphrase.AL_Recipe_Transmitting=Transmitting §6%s§7 Assembly Line Recipes
+tt.keyphrase.AL_Recipe_Providing=Доступно рецептов сборочной линии: §6%s§7
+tt.keyphrase.AL_Recipe_Receiving=Получено рецептов сборочной линии: §6%s§7
+tt.keyphrase.Computation_Receiving=Получает §6%s§7 вычислений в секунду
+tt.keyphrase.Computation_Transmitting=Передаёт §6%s§7 вычислений в секунду
+tt.keyphrase.AL_Recipe_Transmitting=Передаётся рецептов сборочной линии: §6%s§7
 tt.keyphrase.AL_Recipe_Header=§7Рецепты сборочной линии:
 tt.keyphrase.AL_Recipe_Desc=§7- §a%s§7
 tt.keyphrase.AL_Recipe_None=§7- Нет
@@ -1301,10 +1301,10 @@ tt.keyphrase.Amperage_IO_(max)=Ампераж I/O (макс.)
 tt.keyphrase.Side_capabilities=Дополнительные возможности
 tt.keyphrase.Ass_line_recipe=Рецепты Сборочной линии
 
-tt.cover.ender_fluid_link.fill=Ender Filling Engaged!
-tt.cover.ender_fluid_link.suck=Ender Suction Engaged!
+tt.cover.ender_fluid_link.fill=Эндер-заполнение включено!
+tt.cover.ender_fluid_link.suck=Эндер-откачка включена!
 
-tt.block.world_accelerator.set_speed=Machine acceleration changed to x%s
+tt.block.world_accelerator.set_speed=Ускорение машины изменено на ×%s
 tt.block.world_accelerator.set_range=Радиус механизма изменён на %s блоков
 tt.block.world_accelerator.set_range_fail=Невозможно изменить диапазон; Механизм находится в режиме TileEntity!
 tt.block.world_accelerator.set_mode=Переключился в режим: %s
@@ -1760,7 +1760,7 @@ tt.infodata.multi.connection_health.decoherence=Обнаружена деког�
 tt.infodata.multi.max_parallel=Макс. параллелей: %s
 tt.infodata.multi.multiplier.recipe_time=Множитель времени рецепта: %s
 tt.infodata.multi.multiplier.energy=Множитель энергии: %s
-tt.infodata.multi.divisor.recipe_time.non_perfect_oc=Recipe time divisor per non-perfect OC: %s
+tt.infodata.multi.divisor.recipe_time.non_perfect_oc=Делитель времени рецепта за каждый несовершенный разгон: %s
 tt.infodata.multi.currently_using=Сейчас использует: %s EU/t
 tt.infodata.multi.capacity.heat=Теплоёмкость: %s
 tt.infodata.multi.capacity.heat.effective=Эффективная теплоёмкость: %s
@@ -1808,7 +1808,7 @@ tt.infodata.eoh.estimated_eu=Расчётные EU/t: %s EU/t
 ## Quantum Computer
 tt.infodata.qc.wireless_mode.enabled=Беспроводной режим: §aвключён
 tt.infodata.qc.wireless_mode.disabled=Беспроводной режим: §cотключён
-tt.infodata.qc.total_wireless_computation=Total wireless computation available: %s
+tt.infodata.qc.total_wireless_computation=Всего доступно беспроводных вычислений: %s
 
 ## Forge of gods
 tt.infodata.fog.rings=Количество колец: %s
@@ -1834,7 +1834,7 @@ tt.spaceminer.step=Циклический шаг
 tt.spaceminer.filterButtonTooltip=Открыть фильтр
 tt.spaceminer.toggleFilter=Переключить фильтр
 tt.spaceminer.clearFilter=Очистить фильтр
-tt.spaceminer.asteroidutilitypanelButtonTooltip=Open Space Miner Utility Panel
+tt.spaceminer.asteroidutilitypanelButtonTooltip=Открыть панель управления космическим добытчиком
 tt.spaceminer.asteroidButtonTooltipInfo=Нажмите, чтобы получить больше информации!
 tt.spaceminer.asteroidButtonFilter=ПКМ, чтобы добавить астероид в фильтр
 tt.spaceminer.textFieldOre=Руда
@@ -1842,32 +1842,32 @@ tt.spaceminer.textFieldDistance=Дистанция
 tt.spaceminer.textFieldTier=Тир
 tt.spaceminer.calculatorButtonTooltip=Открыть калькулятор космического шахтёра
 tt.spaceminer.asteroidutilitypanel.miningDrones=Может быть добыто:
-tt.spaceminer.asteroidutilitypanel.itemUsage=Uses 4 of each per parallel
+tt.spaceminer.asteroidutilitypanel.itemUsage=Расходует по 4 единицы каждого ресурса на параллель
 tt.spaceminer.asteroidutilitypanel.sizeForDrone=Размер астероида с помощью этого дрона: %d-%d
-tt.spaceminer.asteroidutilitypanel.miningTime=Mining operation time with this drone: %ss
-tt.spaceminer.asteroidutilitypanel.distanceRange=Found at: %s%d-%d%s distance
+tt.spaceminer.asteroidutilitypanel.miningTime=Время добычи этим дроном: %s с
+tt.spaceminer.asteroidutilitypanel.distanceRange=Встречается на расстоянии %s%d–%d%s
 tt.spaceminer.asteroidutilitypanel.computation=Требуется %s%d вычислений/с за параллель
 tt.spaceminer.asteroidutilitypanel.moduleTier=Требуется не менее %d тир космического шахтёра
 tt.spaceminer.asteroidutilitypanel.drops=Добывает:
-tt.spaceminer.asteroidutilitypanel.targetAsteroidButtonTooltip=Target this asteroid
+tt.spaceminer.asteroidutilitypanel.targetAsteroidButtonTooltip=Выбрать этот астероид целью
 tt.spaceminer.calculator.missing.distance=Отсутствует настройка дистанции!
 tt.spaceminer.calculator.missing.moduleTier=Отсутствует тир модуля!
 tt.spaceminer.calculator.missing.drone=Отсутствует дрон!
 tt.spaceminer.calculator.calculate=Рассчитать
 tt.spaceminer.calculator.asteroidChance=%s
-tt.spaceminer.filter.minableAsteroids=Currently minable asteroids for
-tt.spaceminer.filter.noValidInputs=No valid inputs!
-tt.spaceminer.filter.addOre=Click to add this ore to the filter
+tt.spaceminer.filter.minableAsteroids=Доступные для добычи астероиды для дрона
+tt.spaceminer.filter.noValidInputs=Нет подходящих входных ресурсов!
+tt.spaceminer.filter.addOre=Нажмите, чтобы добавить эту руду в фильтр
 # Space Pump
-tt.spacepump.batchslider=Modifies the current batch recipe time (in s)
-tt.spacepump.rate=Pumps %s/s
-tt.spacepump.ratemax=Up to %s/s per recipe
-tt.spacepump.pendingqueue=Confirm or modify selected recipes:
+tt.spacepump.batchslider=Меняет длительность текущей партии рецепта (в секундах)
+tt.spacepump.rate=Перекачивает %s/с
+tt.spacepump.ratemax=До %s/с на рецепт
+tt.spacepump.pendingqueue=Подтвердите или измените выбранные рецепты:
 tt.spacepump.planettier=Тир %d:
-tt.spacepump.utilityapply=&aApply&r & &4overwrite&r existing recipes\n&eEmpty slots will unset running recipes!
-tt.spacepump.utilityremove=Click to remove selected fluid
+tt.spacepump.utilityapply=&aПрименить&r и &4заменить&r текущие рецепты\n&eПустые ячейки сбросят текущие рецепты!
+tt.spacepump.utilityremove=Нажмите, чтобы убрать выбранную жидкость
 tt.spacepump.utilityselected=Выбрано: &c%s
-tt.spacepump.utilitypanelButtonTooltip=Open Space Pump Quick Picker\n - &6Click&r any &3fluid&r to add it to list (&aallows multiple&r)\n - &6Click&r on the preview slots at the bottom to free the slot\n - &6Click&r on the &2Apply&r button to change the &3pumps&r config
+tt.spacepump.utilitypanelButtonTooltip=Открыть панель быстрого выбора космического насоса\n - &6Нажмите&r на любую &3жидкость&r, чтобы добавить её в список (&aможно выбрать несколько&r)\n - &6Нажмите&r на ячейку предпросмотра внизу, чтобы освободить её\n - &6Нажмите&r кнопку &2Применить&r, чтобы изменить настройки &3насосов&r
 
 # Gui
 tt.gui.tooltip.power_pass=Передача энергии
@@ -1881,9 +1881,9 @@ tt.gui.tooltip.plasma_module.debug_window=Окно отладки
 tt.gui.tooltip.plasma_module.debug_window.multi_step=мульти-шаг
 tt.gui.tooltip.plasma_module.debug_window.fusion_tier=Тир плазмы
 tt.gui.tooltip.plasma_module.debug_window.parallel=параллель
-tt.gui.tooltip.uncertainty.value_assist=Color vision assist: overlay the value of each of the 16 cells
+tt.gui.tooltip.uncertainty.value_assist=Помощь при нарушении цветового зрения: показать значение в каждой из 16 ячеек
 
-tt.gui.text.debug.set_mode=Click to Set Machine to %s
+tt.gui.text.debug.set_mode=Нажмите, чтобы переключить машину в режим %s
 tt.gui.text.debug.status.inactive=Неактивен
 tt.gui.text.debug.status.disabled=Отключён
 
@@ -1897,7 +1897,7 @@ tt.gui.text.debug_pollutor.status.produce=Загрязнение
 tt.gui.text.debug_pollutor.status.consume=Очистка
 
 tt.gui.text.hatch.uncertainty.status.ok=Статус: ОК
-tt.gui.text.hatch.uncertainty.status.ng=Status: NG
+tt.gui.text.hatch.uncertainty.status.ng=Статус: ошибка
 
 tt.gui.text.hatch.status=Статус механизма: %s
 tt.gui.text.hatch.status.active=Активен

@@ -30,6 +30,9 @@ dashboard.editor.button.done=Done
 dashboard.editor.button.reset=Reset
 dashboard.editor.button.customize=Customize
 dashboard.editor.customize_tooltip=Change how the HUD looks
+dashboard.editor.button.info_text=Info Text
+dashboard.editor.info_text_tooltip=Add your own info to the HUD
+dashboard.editor.info_text_tooltip.content=Text, live values like your position or FPS, and icons
 dashboard.editor.customize_tooltip.bars=Bars: themes, fill direction and numbers
 dashboard.editor.customize_tooltip.sections=Also the crosshair, status effects, screen overlays, hotbar and held items
 dashboard.editor.button.elements=Elements
@@ -134,7 +137,59 @@ dashboard.element.inventory.description=Your 27 inventory slots on a see-through
 
 ## Item Pickups (added by Dashboard)
 dashboard.element.pickup_feed=Item Pickups
+dashboard.element.info_text=Info Text: %s
+
+## Info Text editor
+dashboard.info_text.title=Info Text
+dashboard.info_text.new_block=Add new block
+dashboard.info_text.remove_block=Remove block
+dashboard.info_text.block_name=Block %s
+dashboard.info_text.align=Align
+dashboard.info_text.align.left=Left
+dashboard.info_text.align.center=Center
+dashboard.info_text.align.right=Right
+dashboard.info_text.add_line=Add a line
+dashboard.info_text.rename=Rename the block
+dashboard.info_text.line_up=Move line up
+dashboard.info_text.line_down=Move line down
+dashboard.info_text.line_remove=Remove line
+dashboard.info_text.preview=Preview
+dashboard.info_text.panel.tags=Tags
+dashboard.info_text.panel.preset_lines=Preset Lines
+dashboard.info_text.empty=Make a block to start writing
 dashboard.element.pickup_feed.description=Shows the items you pick up for a moment.\nMore of the same item adds to its row.\nMore settings (time, slide out): Dashboard config > Other\nHidden by default.
+
+dashboard.info_text.group.position=Position
+dashboard.info_text.group.world=World
+dashboard.info_text.group.time=Time
+dashboard.info_text.group.player=Player
+
+### Tags
+dashboard.info_text.panel.tags.tooltip=Live values for your lines
+dashboard.info_text.panel.tags.tooltip.content=§6Click§7 a tag to add it where you are typing\n§6Shift+click§7 a tag to copy it
+
+dashboard.info_text.tag.x=Your X position
+dashboard.info_text.tag.y=Your Y position (height)
+dashboard.info_text.tag.z=Your Z position
+dashboard.info_text.tag.chunk=The chunk you are in
+dashboard.info_text.tag.biome=The biome you are in
+dashboard.info_text.tag.dimension=The dimension you are in
+dashboard.info_text.tag.day=The world's day number
+dashboard.info_text.tag.time=The time of day
+dashboard.info_text.tag.fps=Frames per second
+dashboard.info_text.tag.username=Your player name
+
+### Presets
+dashboard.info_text.panel.preset_lines.tooltip=Ready-made lines
+dashboard.info_text.panel.preset_lines.tooltip.content=§6Click§7 a line to add it below the one you are typing in\n§6Shift+click§7 a line to copy it
+
+dashboard.info_text.preset.position=Your position
+dashboard.info_text.preset.chunk=The chunk you are in
+dashboard.info_text.preset.biome=The biome you are in
+dashboard.info_text.preset.dimension=The dimension you are in
+dashboard.info_text.preset.day_time=The day and time of day
+dashboard.info_text.preset.fps=Frames per second
+dashboard.info_text.preset.player=Your player name
 
 ## Pictures (added by Dashboard)
 dashboard.element.image.pack=A picture from a resource pack\nHide or show all pictures with §6[%s]§7 (%s)\n§6Scroll§7 to zoom, §6middle-drag§7 to look around (in chat, just §6drag§7)
@@ -328,6 +383,8 @@ dashboard.element.ic2.held_item.description=Shows in the Nano or Quantum helmet'
 # Customize screen
 dashboard.customize.title=Customize
 dashboard.customize.section.bars=Bars
+dashboard.customize.section.fold=Click to fold
+dashboard.customize.section.unfold=Click to unfold
 dashboard.customize.all_bars=All Bars
 dashboard.customize.crosshair=Crosshair
 dashboard.customize.crosshair_style=Style
@@ -387,6 +444,7 @@ dashboard.customize.status_effects=Status Effects
 dashboard.customize.screen_overlays=Screen Overlays
 dashboard.customize.hotbar=Hotbar
 dashboard.customize.rendering=Rendering
+dashboard.customize.scoreboard=Scoreboard
 dashboard.customize.placement=Placement
 dashboard.customize.avoid_overlap=Avoid Overlap
 dashboard.customize.avoid_overlap.on=On: elements move aside so they don't cover each other
@@ -402,6 +460,9 @@ dashboard.rendering.add=Add
 dashboard.rendering.held.tooltip=Fill in the item in your hand
 dashboard.rendering.remove=Remove
 dashboard.rendering.unknown=Unknown item
+dashboard.scoreboard.numbers=Numbers
+dashboard.scoreboard.numbers.title=Scoreboard Numbers
+dashboard.scoreboard.numbers.tooltip=The red score next to each name.\nHidden, the scoreboard gets narrower and only fits the names
 
 # Hotbar section
 dashboard.hotbar.numbers=Slot Numbers
@@ -598,6 +659,8 @@ dashboard.config.editor.nausea_strength=Nausea Wobble
 dashboard.config.editor.nausea_strength.tooltip=How much the screen wobbles from nausea and portals, in percent
 dashboard.config.editor.night_vision_flicker=Night Vision Flicker
 dashboard.config.editor.night_vision_flicker.tooltip=Flash the screen while night vision runs out
+dashboard.config.editor.scoreboard_numbers=Scoreboard Numbers
+dashboard.config.editor.scoreboard_numbers.tooltip=Show the red score numbers on the scoreboard
 dashboard.config.editor.status_effect_sort_by_time=Sort Status Effects by Time
 dashboard.config.editor.status_effect_sort_by_time.tooltip=Sort status effects by time left instead of the order they were added
 dashboard.config.editor.status_effect_sort_by_level=Sort Status Effects by Level
