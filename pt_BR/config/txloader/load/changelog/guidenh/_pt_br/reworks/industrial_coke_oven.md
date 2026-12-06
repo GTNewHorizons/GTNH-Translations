@@ -1,59 +1,59 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15543
+- gregtech:gt.blockmachines:15543
 navigation:
-  title: Industrial Coke Oven
+  title: Forno de Coque Industrial
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15543
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Industrial Coke Oven
+# Forno de Coque Industrial
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15543"/>
 </GameScene>
-The <Color id="GREEN" >Industrial Coke Oven (ICO)</Color> is an EV tier multiblock for mass burning logs into charcoal and one fluid byproduct (coal gas, wood gas, wood vinegar, wood tar, or charcoal byproducts). The fluid byproducts are useful for producing organic compounds such as ethylene, benzene, and toluene. The <Color id="GREEN">ICO</Color> is a direct upgrade from the Pyrolyse Oven <ItemImage id="gregtech:gt.blockmachines:15546"/> and Advanced Coke Oven <ItemImage id="Railcraft:machine.alpha:12"/> because it gains a <Color id="RED">2%</Color> energy discount per heating coil tier (multiplicative) and offers <Color id="BLUE">32</Color> parallels plus <Color id="BLUE">16</Color> per additional slice added to the structure. Additional slices are capped at 15 (16 total including the base structure) for all heating coil tiers except eternal, which has no limit. The <Color id="GREEN">ICO</Color> also unlocks the ability to use one <Color id="GREEN">Multi-Amp Energy Hatch</Color> with infinity heating coils or better. 
+O <Color id="GREEN" >Forno de Coque Industrial (ICO)</Color> é um multibloco de nível EV para queimar troncos em massa transformando-os em carvão vegetal e um subproduto fluido (gás de carvão, gás de madeira, vinagre de madeira, alcatrão de madeira ou subprodutos de carvão vegetal). Os subprodutos fluidos são úteis para produzir compostos orgânicos como etileno, benzeno e tolueno. O <Color id="GREEN">ICO</Color> é uma melhoria direta do Forno de Pirólise <ItemImage id="gregtech:gt.blockmachines:15546"/> e do Forno de Coque Avançado <ItemImage id="Railcraft:machine.alpha:12"/> porque ganha um desconto de energia de <Color id="RED">2%</Color> por nível de bobina de aquecimento (multiplicativo) e oferece <Color id="BLUE">32</Color> paralelos mais <Color id="BLUE">16</Color> por fatia adicional adicionada à estrutura. As fatias adicionais são limitadas a 15 (16 no total, incluindo a estrutura base) para todos os níveis de bobina de aquecimento, exceto eterno, que não tem limite. O <Color id="GREEN">ICO</Color> também desbloqueia a capacidade de usar uma <Color id="GREEN">Escotilha de Energia Multi-Ampere</Color> com bobinas de aquecimento de infinito ou superiores. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - "Slice Architecture": The ICO now can have additional "slices", each giving +8/16 parallels depending on structure tier (max 15 slices, eternal coils unlock unlimited slices)
-> - Multi-Amp Support: Using Infinity Coils or higher unlocks the use of single Multi-Amp Hatches!
-> - EU Savings: Instead of -4% EU/t per Voltage Tier, now uses -2% EU/t per Heating Coil (multiplicative)
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - "Arquitetura de Fatias": O ICO agora pode ter "fatias" adicionais, cada uma concedendo +8/16 paralelos dependendo do nível da estrutura (máx. 15 fatias, bobinas eternas desbloqueiam fatias ilimitadas)
+> - Suporte Multi-Ampere: Usar Bobinas de Infinito ou superiores desbloqueia o uso de Escotilhas Multi-Ampere únicas!
+> - Economia de EU: Em vez de -4% de EU/t por Nível de Voltagem, agora usa -2% de EU/t por Bobina de Aquecimento (multiplicativo)
 
-## Construction
-The <Color id="GREEN">ICO</Color> has two tiered components. The coke oven casings determine both the base number of parallels and the additional number of parallels per slice. The heating coils determine the energy discount of the machine. Buses/hatches may replace any structural coke oven casing on the base structure--NOT the additional slices. Laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking or one multi-amp energy hatch if the heating coils are infinity or better. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannels "coke_oven_casing" and "coil" to specify the tier of those components and subchannel "length" to specify the total number of slices. 
+## Construção
+O <Color id="GREEN">ICO</Color> possui dois componentes divididos por nível. As carcaças de forno de coque determinam tanto o número base de paralelos quanto o número adicional de paralelos por fatia. As bobinas de aquecimento determinam o desconto de energia da máquina. Barramentos/escotilhas podem substituir qualquer carcaça estrutural de forno de coque na estrutura base — NÃO nas fatias adicionais. Escotilhas de energia a laser não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking ou uma escotilha de energia multi-ampere se as bobinas de aquecimento forem de infinito ou superiores. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com os subcanais "coke_oven_casing" e "coil" para especificar o nível desses componentes e o subcanal "length" para especificar o número total de fatias. 
 
-### Base Structure Requires:
+### A Estrutura Base Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15543"/><ItemImage id="gregtech:gt.blockmachines:15543"/>
 - 35-48 <ItemLink id="miscutils:miscutils.blockcasings:1"/><ItemImage id="miscutils:miscutils.blockcasings:1"/>
 - 10 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
-- 8 Heating Coil (Tiered) <ItemImage id="gregtech:gt.blockcasings5:3"/>
-- 8 Heat Resistant/Proof Coke Oven Casing <ItemImage id="miscutils:miscutils.blockcasings:2"/> / <ItemImage id="miscutils:miscutils.blockcasings:3"/>
-- 1+ Energy Hatch (any structural casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any structural casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any structural casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any structural casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any structural casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any structural casing) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any structural casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 8 Bobina de Aquecimento (por Nível) <ItemImage id="gregtech:gt.blockcasings5:3"/>
+- 8 Carcaça de Forno de Coque Resistente/à Prova de Calor <ItemImage id="miscutils:miscutils.blockcasings:2"/> / <ItemImage id="miscutils:miscutils.blockcasings:3"/>
+- 1+ Escotilha de Energia (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer carcaça estrutural) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Each Additional Slice Requires:
+### Cada Fatia Adicional Requer:
 - 19 <ItemLink id="miscutils:miscutils.blockcasings:1"/><ItemImage id="miscutils:miscutils.blockcasings:1"/>
 - 10 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
-- 8 Heating Coil (Tiered) <ItemImage id="gregtech:gt.blockcasings5:3"/>
-- 5 Heat Resistant/Proof Coke Oven Casing <ItemImage id="miscutils:miscutils.blockcasings:2"/> / <ItemImage id="miscutils:miscutils.blockcasings:3"/>
+- 8 Bobina de Aquecimento (por Nível) <ItemImage id="gregtech:gt.blockcasings5:3"/>
+- 5 Carcaça de Forno de Coque Resistente/à Prova de Calor <ItemImage id="miscutils:miscutils.blockcasings:2"/> / <ItemImage id="miscutils:miscutils.blockcasings:3"/>
 - 3 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
 
-### Wallsharing
-<Color id="GREEN">ICOs</Color> may wallshare nearly their entire structure with another one on the opposite end and flipped horizontally. This is highly recommended because it saves an incredible amount of casings, frame boxes, and heating coils--the second machine is basically free. However, buses/hatches are limited to the base structure and therefore cannot be shared in that configuration. No recipe uses more than 1A of power regardless of the energy discount so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+Os <Color id="GREEN">ICOs</Color> podem compartilhar quase toda a sua estrutura com outro na extremidade oposta e invertido horizontalmente. Isso é altamente recomendado porque economiza uma quantidade incrível de carcaças, caixas de estrutura e bobinas de aquecimento — a segunda máquina sai praticamente de graça. No entanto, barramentos/escotilhas são limitados à estrutura base e, portanto, não podem ser compartilhados nessa configuração. Nenhuma receita usa mais de 1A de energia, independentemente do desconto de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">ICO</Color> is a direct upgrade from the Pyrolyse Oven and Advanced Coke Oven because it gains a 2% energy discount per heating coil tier (multiplicative) and offers 32 parallels plus 16 per additional slice added to the structure, as seen in the following tables. Additional slices are capped at 15 (16 total including the base structure) for all heating coil tiers except eternal, which has no limit. 
+## Uso
+O <Color id="GREEN">ICO</Color> é uma melhoria direta do Forno de Pirólise e do Forno de Coque Avançado porque ganha um desconto de energia de 2% por nível de bobina de aquecimento (multiplicativo) e oferece 32 paralelos mais 16 por fatia adicional adicionada à estrutura, conforme visto nas tabelas a seguir. As fatias adicionais são limitadas a 15 (16 no total, incluindo a estrutura base) para todos os níveis de bobina de aquecimento, exceto eterno, que não tem limite. 
 
-The <Color id="GREEN">ICO</Color> is primarily used to burn logs into charcoal with the option of ONE fluid byproduct--determined by the programmed circuit in the input bus or controller. The most common choice is charcoal byproducts because it breaks down into dimethylbenzene, wood gas, wood vinegar, and wood tar in a Distillation Tower <ItemImage id="gregtech:gt.blockmachines:1126"/>. Another common choice is wood tar for making nitrobenzene more directly/efficiently. There is also the option to use 250L of nitrogen gas per 4 logs to double the processing speed of the machine, which is again determined by the programmed circuit in the input bus or controller.
+O <Color id="GREEN">ICO</Color> é usado principalmente para queimar troncos em carvão vegetal com a opção de UM subproduto fluido — determinado pelo circuito programado no barramento de entrada ou no controlador. A escolha mais comum são os subprodutos de carvão vegetal, porque se decompõem em dimetilbenzeno, gás de madeira, vinagre de madeira e alcatrão de madeira em uma Torre de Destilação <ItemImage id="gregtech:gt.blockmachines:1126"/>. Outra escolha comum é o alcatrão de madeira para produzir nitrobenzeno de forma mais direta/eficiente. Há também a opção de usar 250L de gás nitrogênio a cada 4 troncos para dobrar a velocidade de processamento da máquina, o que também é determinado pelo circuito programado no barramento de entrada ou no controlador.

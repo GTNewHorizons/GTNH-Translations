@@ -1,69 +1,69 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15564
+- gregtech:gt.blockmachines:15564
 navigation:
-  title: Integrated Ore Factory
+  title: Fábrica de Minérios Integrada
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15564
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-23
 ---
 
-# Integrated Ore Factory
+# Fábrica de Minérios Integrada
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15564"/>
 </GameScene>
-The <Color id="GREEN">Integrated Ore Factory (IOF)</Color> is a UHV tier multiblock that does all ore processing in a single step. It is designed to completely replace any existing ore processing setups, improve overall throughput, and save on lag. The <Color id="GREEN">IOF</Color> is unlocked shortly after the <ItemLink id="gregtech:gt.blockmachines:14003" /> which is when the player begins accumulating a massive amount of ore and needs an easier/faster way to process it all into dusts. The <Color id="GREEN">IOF</Color> supports all ore variants (crushed, purified, etc.) and can even process different recipes simultaneously if there are enough parallels available. The total number of parallels scales linearly with the input power and has no upper limit. Byproducts are generated based on the current mode of the <Color id="GREEN">IOF</Color>. There are seven modes in total for the seven different ore processing paths (sifting, ore washing, chemical bathing, etc). 
+A <Color id="GREEN">Fábrica de Minérios Integrada (IOF)</Color> é um multibloco de nível UHV que realiza todo o processamento de minérios em uma única etapa. Ela foi projetada para substituir completamente quaisquer configurações existentes de processamento de minérios, melhorar a vazão geral e economizar lag. A <Color id="GREEN">IOF</Color> é desbloqueada logo após o <ItemLink id="gregtech:gt.blockmachines:14003" />, que é quando o jogador começa a acumular uma quantidade massiva de minérios e precisa de uma maneira mais fácil/rápida de processar tudo em pós. A <Color id="GREEN">IOF</Color> suporta todas as variantes de minérios (triturados, purificados etc.) e pode até processar receitas diferentes simultaneamente se houver paralelos suficientes disponíveis. O número total de paralelos escala linearmente com a energia de entrada e não tem limite superior. Os subprodutos são gerados com base no modo atual da <Color id="GREEN">IOF</Color>. Existem sete modos no total para os sete diferentes caminhos de processamento de minérios (peneiração, lavagem de minério, banho químico etc.). 
 <br clear="all"/>
 
 > [!NOTE]
-> The changes from the previous Integrated Ore Factory are as follows (not including new structure):
-> - Laser Support: Now accepts Laser Energy hatches for serious overclocking
-> - Mode Buttons: Now the mode switching button can be found in the GUI
-> - Flexibility: Hatch position restrictions have been hugely reduced, allowing more flexibility in placement
+> As alterações em relação à Fábrica de Minérios Integrada anterior são as seguintes (sem incluir a nova estrutura):
+> - Suporte a Laser: Agora aceita Escotilhas de Energia a Laser para overclocking pesado
+> - Botões de Modo: Agora o botão de troca de modo pode ser encontrado na interface
+> - Flexibilidade: As restrições de posição das escotilhas foram bastante reduzidas, permitindo maior flexibilidade no posicionamento
 
 
-## Construction
-The <Color id="GREEN">IOF</Color> has no tiered components. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any stainless steel machine casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches</Color> are supported for serious throughput. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+## Construção
+A <Color id="GREEN">IOF</Color> não possui componentes divididos por nível. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de máquina de aço inoxidável em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Ampere e a Laser</Color> são suportadas para alta vazão. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-Assuming the <ItemLink id="gregtech:gt.blockmachines:32026" /> is __NOT__ used for component parts, one <Color id="GREEN">IOF</Color> requires 7.21k neutronium, 3.89k iridium, 3.03k cosmic neutronium, 3.02k naquadria, and 880 bedrockium to build, among other things. 
+Assumindo que o <ItemLink id="gregtech:gt.blockmachines:32026" /> __NÃO__ seja usado para peças de componentes, uma <Color id="GREEN">IOF</Color> exige 7,21k de neutrônio, 3,89k de irídio, 3,03k de neutrônio cósmico, 3,02k de naquádria e 880 de bedrockium para ser construída, entre outras coisas. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15564" /> <ItemImage id="gregtech:gt.blockmachines:15564" />
 - 462 <ItemLink id="gregtech:gt.blockcasings8:7" /> <ItemImage id="gregtech:gt.blockcasings8:7" />
 - 0-163 <ItemLink id="gregtech:gt.blockcasings4:1" /> <ItemImage id="gregtech:gt.blockcasings4:1" />
 - 96 <ItemLink id="gregtech:gt.sheetmetal:84" /> <ItemImage id="gregtech:gt.sheetmetal:84" />
-- 90 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15" />
+- 90 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15" />
 - 23 <ItemLink id="gregtech:gt.blockframes:306" /> <ItemImage id="gregtech:gt.blockframes:306" />
 - 7 <ItemLink id="gregtech:gt.blockcasings5:8" /> <ItemImage id="gregtech:gt.blockcasings5:8" />
 - 7 <ItemLink id="miscutils:gtplusplus.blockcasings.2:6" /> <ItemImage id="miscutils:gtplusplus.blockcasings.2:6" />
 - 7 <ItemLink id="gregtech:gt.blockcasings3:10" /> <ItemImage id="gregtech:gt.blockcasings3:10" />
 - 7 <ItemLink id="miscutils:miscutils.blockcasings" /> <ItemImage id="miscutils:miscutils.blockcasings" />
-- 1 Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 1+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 1+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 1+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1 Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 1+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 1+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 1+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">IOFs</Color> may wallshare each of their sides to save on casings, sheetmetal, frame boxes, and buses/hatches. Overlapping the bottom layer with another one directly underneath and upside down is the most effective and highly recommended. However, do not share the energy hatch because the machine pulls as many amps as possible while there are still parallels available. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">IOFs</Color> podem compartilhar cada um de seus lados para economizar carcaças, chapas metálicas, caixas de estrutura e barramentos/escotilhas. Sobrepor a camada inferior com outra diretamente embaixo e de cabeça para baixo é o mais eficaz e altamente recomendado. Porém, não compartilhe a escotilha de energia, pois a máquina puxa o máximo de amperes possível enquanto ainda houver paralelos disponíveis. 
 
-## Usage
-The <Color id="GREEN">IOF</Color> can process almost any ore in GTNH including their variants (crushed, purified, etc). Every ore costs a flat 30 EU/t, 2L of lubricant, and 200L of distilled water. Recipes with other inputs, such as sodium persulfate for chemical bathing, still require them in addition to the default costs. The processing speed depends on the power provided and the mode of the machine.
+## Uso
+A <Color id="GREEN">IOF</Color> pode processar quase qualquer minério no GTNH, incluindo suas variantes (triturados, purificados etc.). Cada minério custa um valor fixo de 30 EU/t, 2L de lubrificante e 200L de água destilada. Receitas com outras entradas, como persulfato de sódio para banho químico, ainda exigem esses insumos além dos custos padrão. A velocidade de processamento depende da energia fornecida e do modo da máquina.
 
-There are seven modes in total for the seven different ore-processing paths, listed below. Switch between modes in the GUI of the controller or by right-clicking the controller with a screwdriver. Sneak right-click the controller with a screwdriver to automatically void stone dust. 
-| Mode | Duration | Path | Max Throughput |
+Existem sete modos no total para os sete diferentes caminhos de processamento de minérios, listados abaixo. Alterne entre os modos na interface do controlador ou clicando com o botão direito no controlador com uma chave de fenda. Clique com o botão direito agachado no controlador com uma chave de fenda para anular automaticamente o pó de pedra. 
+| Modo | Duração | Caminho | Vazão Máx. |
 | --------------- | --------------- | --------------- | --------------- |
-| 1 | 30s | Macerate -> Ore Washer -> Thermal Centrifuge -> Macerate | 357,914 /s |
-| 2 | 15s | Macerate -> Ore Washer -> Macerate -> Centrifuge | 715,828 /s |
-| 3 | 10s | Macerate -> Macerate -> Ore Washer | 1,073,742 /s |
-| 4 | 20s | Macerate -> Ore Washer -> Sifter | 536,871 /s |
-| 5 | 17s | Macerate -> Chemical Bath -> Macerate -> Centrifuge| 631,613 /s |
-| 6 | 32s | Macerate -> Chemical Bath -> Thermal Centrifuge -> Macerate | 335,544 /s |
-| 7 | 1s | Forge Hammer -> Forge Hammer -> Simple Washer| 10,737,418 /s |
+| 1 | 30s | Triturador -> Lavador de Minério -> Centrífuga Térmica -> Triturador | 357.914 /s |
+| 2 | 15s | Triturador -> Lavador de Minério -> Triturador -> Centrífuga | 715.828 /s |
+| 3 | 10s | Triturador -> Triturador -> Lavador de Minério | 1.073.742 /s |
+| 4 | 20s | Triturador -> Lavador de Minério -> Peneirador | 536.871 /s |
+| 5 | 17s | Triturador -> Banho Químico -> Triturador -> Centrífuga | 631.613 /s |
+| 6 | 32s | Triturador -> Banho Químico -> Centrífuga Térmica -> Triturador | 335.544 /s |
+| 7 | 1s | Martelo de Forja -> Martelo de Forja -> Lavador Simples | 10.737.418 /s |
 
-All ore processing recipes are LV tier which is where the base times and power costs originate. The <Color id="GREEN">IOF</Color> does __NOT__ overclock at all but it adds one parallel for every 30 EU/t provided. There is technically no upper limit on the number of parallels, but it still caps out at 10,737,418 or 322,122,540 EU/t due to the max integer limit on distilled water. That means exceeding 256A UHV has no effect on the operation of the machine, and adding more ME stocking input hatches to supply more than 2B distilled water at once also does not help. 
+Todas as receitas de processamento de minérios são de nível LV, de onde se originam os tempos base e os custos de energia. A <Color id="GREEN">IOF</Color> __NÃO__ faz overclock de forma alguma, mas adiciona um paralelo para cada 30 EU/t fornecidos. Tecnicamente não há limite superior para o número de paralelos, mas ainda assim atinge o teto em 10.737.418 ou 322.122.540 EU/t devido ao limite máximo de inteiro para água destilada. Isso significa que exceder 256A de UHV não tem efeito na operação da máquina, e adicionar mais escotilhas de entrada de estoque ME para fornecer mais de 2B de água destilada de uma vez também não ajuda.

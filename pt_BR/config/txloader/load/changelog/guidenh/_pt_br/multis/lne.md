@@ -1,67 +1,67 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31088
+- gregtech:gt.blockmachines:31088
 navigation:
-  title: Large Neutralization Engine
+  title: Grande Motor de Neutralização
   parent: multis.md
   icon: gregtech:gt.blockmachines:31088
 categories:
-    - New Multiblocks
+- New Multiblocks
 author: Skorched
 date: 2026-05-25
 ---
 
-# Large Neutralization Engine
+# Grande Motor de Neutralização
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31088" />
 </GameScene>
-The <Color id="GREEN">Large Neutralization Engine (LNE)</Color> is an EV tier multiblock acid generator for higher voltage tier requirements. The <Color id="GREEN">LNE</Color> is a direct upgrade from the singleblock acid generators because it offers up to <Color id="BLUE">500%</Color> efficiency, can output more than 1A of power, and has configurable fuel consumption rates. <Color color="#55ffff">Bases</Color> can be used to improve the efficiency of the machine. Power is extracted via a dynamo hatch on the back, and <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are supported. The <Color id="GREEN">LNE</Color> has its own danger system in <Color id="RED">Toxic Residue</Color>. If this ever exceeds the capacity of the controller, the multiblock will <Color id="RED">explode!</Color>. Save on fuel by automatically toggling the <Color id="GREEN">LNE</Color> with an RS latch connected to a <ItemLink id="gregtech:gt.blockmachines:13106"/> <ItemImage id="gregtech:gt.blockmachines:13106"/>
+O <Color id="GREEN">Grande Motor de Neutralização (Large Neutralization Engine - LNE)</Color> é um multiblock gerador de ácidos de nível EV para requisitos de níveis de tensão (voltage tier) mais altos. O <Color id="GREEN">LNE</Color> é uma melhoria direta em relação aos geradores de ácido de bloco único (singleblock acid generators), pois oferece até <Color id="BLUE">500%</Color> de eficiência, pode emitir mais de 1A de energia e tem taxas configuráveis de consumo de combustível. <Color color="#55ffff">Bases</Color> podem ser usadas para melhorar a eficiência da máquina. A energia é extraída por meio de uma escotilha de dínamo (dynamo hatch) na parte traseira, e <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> são suportadas. O <Color id="GREEN">LNE</Color> tem seu próprio sistema de perigo em <Color id="RED">Resíduo Tóxico (Toxic Residue)</Color>. Se isso exceder a capacidade do controlador, o multiblock irá <Color id="RED">explodir!</Color>. Economize combustível alternando automaticamente o <Color id="GREEN">LNE</Color> com um latch RS conectado a um <ItemLink id="gregtech:gt.blockmachines:13106"/> <ItemImage id="gregtech:gt.blockmachines:13106"/>
 <br clear="all"/>
 
-## Construction:
-The <Color id="GREEN">LNE</Color> has one tiered component. The "main casing" used determines the machine's tier, which in turn determines the Base Decay and Capacity of the machine. The input hatches, input buses, dynamo, and toxic residue sensor hatch (to be explained) may replace any of the "main" casings. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/> <ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
-| Tier | Casing |
+## Construção:
+O <Color id="GREEN">LNE</Color> possui um componente por nível (tiered). A "carcaça principal" ("main casing") usada determina o nível da máquina, o que, por sua vez, determina o Decaimento Base e a Capacidade da máquina. As escotilhas de entrada, barramentos de entrada, dínamo e escotilha sensora de resíduo tóxico (a ser explicada) podem substituir qualquer uma das carcaças "principais". Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/> <ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura.
+| Nível | Carcaça |
 | -------------- | --------------- |
-| 1 | Strengthened Inanimate Machine Casing <ItemImage id="gregtech:gt.blockcasings12:5"/> |
-| 2 | Precise Stationary Machine Casing <ItemImage id="gregtech:gt.blockcasings12:6"/> |
-| 3 | Ultimately Static Machine Casing <ItemImage id="gregtech:gt.blockcasings12:7"/> |
+| 1 | Carcaça de Máquina Inanimada Reforçada (Strengthened Inanimate Machine Casing) <ItemImage id="gregtech:gt.blockcasings12:5"/> |
+| 2 | Carcaça de Máquina Estacionária Precisa (Precise Stationary Machine Casing) <ItemImage id="gregtech:gt.blockcasings12:6"/> |
+| 3 | Carcaça de Máquina Estática Definitiva (Ultimately Static Machine Casing) <ItemImage id="gregtech:gt.blockcasings12:7"/> |
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:31088"/> <ItemImage id="gregtech:gt.blockmachines:31088"/>
 - 34 <ItemLink id="gregtech:gt.blockframes:473"/><ItemImage id="gregtech:gt.blockframes:473"/>
-- 30-46 Tiered "Main" Casings <ItemImage id="gregtech:gt.blockcasings12:5"/>
+- 30-46 Carcaças "Principais" por Nível <ItemImage id="gregtech:gt.blockcasings12:5"/>
 - 15 <ItemLink id="gregtech:gt.blockcasings8:1"/><ItemImage id="gregtech:gt.blockcasings8:1"/>
-- 1+ Dynamo Hatch (any tiered casing) <ItemImage id="gregtech:gt.blockmachines:15230"/>
-- 1+ Input Hatch (any tiered casing) <ItemImage id="gregtech:gt.blockmachines:50"/>
-- 0+ <ItemLink id="gregtech:gt.blockmachines:3019"/> (any tiered casing)<ItemImage id="gregtech:gt.blockmachines:3019"/>
-- 0+ Input Bus (any tiered casing) <ItemImage id="gregtech:gt.blockmachines:70"/>
+- 1+ Escotilha de Dínamo (qualquer carcaça por nível) <ItemImage id="gregtech:gt.blockmachines:15230"/>
+- 1+ Escotilha de Entrada (qualquer carcaça por nível) <ItemImage id="gregtech:gt.blockmachines:50"/>
+- 0+ <ItemLink id="gregtech:gt.blockmachines:3019"/> (qualquer carcaça por nível)<ItemImage id="gregtech:gt.blockmachines:3019"/>
+- 0+ Barramento de Entrada (qualquer carcaça por nível) <ItemImage id="gregtech:gt.blockmachines:70"/>
 
-### Wallsharing:
-<Color id="GREEN">LNEs</Color> may wallshare each of their sides to save on casings, frame boxes, and buses/hatches.
+### Compartilhamento de Paredes (Wallsharing):
+Os <Color id="GREEN">LNEs</Color> podem compartilhar cada uma de suas laterais para economizar carcaças, caixas de estrutura (frame boxes) e barramentos/escotilhas.
 
-## Usage:
-The <Color id="GREEN">LNE</Color> generates power from acids. A wide variety of acids are available, and many of the available acids have had their EU values tweaked, so it is well worth double checking some of your old favourites. Alongside this, some new acid lines have been added, including the all-new <ItemLink id="gregtech:gt.metaitem.01:2177"/><ItemImage id="gregtech:gt.metaitem.01:2177"/>.
+## Uso:
+O <Color id="GREEN">LNE</Color> gera energia a partir de ácidos. Uma grande variedade de ácidos está disponível, e muitos dos ácidos disponíveis tiveram seus valores de EU ajustados, então vale a pena verificar novamente alguns dos seus favoritos antigos. Além disso, algumas novas linhas de ácidos foram adicionadas, incluindo o inédito <ItemLink id="gregtech:gt.metaitem.01:2177"/><ItemImage id="gregtech:gt.metaitem.01:2177"/>.
 
-### Base Boosting
-The <Color id="GREEN">LNE</Color> can take a base in the input bus to boost the efficiency of your acid fuels, as per the table below. These bases are consumed one by one in order of entry in the input bus.
-| Base | Efficiency | Use Rate |
+### Reforço por Base (Base Boosting)
+O <Color id="GREEN">LNE</Color> pode receber uma base no barramento de entrada para aumentar a eficiência dos seus combustíveis ácidos, conforme a tabela abaixo. Essas bases são consumidas uma por uma na ordem de entrada no barramento de entrada.
+| Base | Eficiência | Taxa de Uso |
 | --------------- | --------------- | --------------- |
-| Sodium Hydroxide | 150% | 60 / minute |
-| Potassium Hydroxide | 190% | 24 / minute |
-| Caesium Hydroxide | 250% | 6 / minute |
-| Francium Hydroxide | 500% | 5 / minute |
+| Hidróxido de Sódio (Sodium Hydroxide) | 150% | 60 / minuto |
+| Hidróxido de Potássio (Potassium Hydroxide) | 190% | 24 / minuto |
+| Hidróxido de Césio (Caesium Hydroxide) | 250% | 6 / minuto |
+| Hidróxido de Frâncio (Francium Hydroxide) | 500% | 5 / minuto |
 
-### Decay Boosting
-The <Color id="GREEN">LNE</Color> can accept <Color id="RED">Robot Arms</Color> in the input bus to increase the Decay Boost. Decay boosted is calculated as $$1.2^{\text{Arm Tier}}$$ if <Color id="GREEN">IV</Color> or below, or $$1.4^{\text{Arm Tier}}$$ if <Color color="#ff55ff">LuV</Color> or above. Insert multiple robot arms up to a maximum of 16 to multiply that Decay Boost by $$\sqrt{\text{Arm Count}}$$. Every minute, the <Color id="GREEN">LNE</Color> has a chance to void __one__ robot arm, calculated by
-<Latex formula="\text{Void Chance} = \frac{\text{Arm Count}}{45 \times (1+\text{Arm Tier})}"/>
+### Reforço de Decaimento (Decay Boosting)
+O <Color id="GREEN">LNE</Color> pode aceitar <Color id="RED">Braços Robóticos (Robot Arms)</Color> no barramento de entrada para aumentar o Reforço de Decaimento. O reforço de decaimento é calculado como $$1.2^{\text{Nível do Braço}}$$ se for <Color id="GREEN">IV</Color> ou inferior, ou $$1.4^{\text{Nível do Braço}}$$ se for <Color color="#ff55ff">LuV</Color> ou superior. Insira vários braços robóticos até um máximo de 16 para multiplicar esse Reforço de Decaimento por $$\sqrt{\text{Contagem de Braços}}$$. A cada minuto, o <Color id="GREEN">LNE</Color> tem uma chance de apagar (void) __um__ braço robótico, calculada por
+<Latex formula="\text{Chance de Apagar} = \frac{\text{Contagem de Braços}}{45 \times (1+\text{Nível do Braço})}"/>
 
-### Toxic Residue
-The <Color id="GREEN">LNE</Color> produces <Color id="RED">Toxic Residue</Color> from the burning of acids. If the amount of residue exceeds the capacity of the machine, the machine will explode. Every tick, the toxic residue will increase __and__ decrease by the following equations:
-<Latex formula="\text{+Residue}=\text{Residue Rate} \times \text{Fuel Consumption(L)} \times \text{Random}(0.5:15)">
-  - <Latex formula="\text{Residue Rate} = 0.05 \times \text{Base Fuel Value (EU/L)}^{0.8}"/>
+### Resíduo Tóxico
+O <Color id="GREEN">LNE</Color> produz <Color id="RED">Resíduo Tóxico (Toxic Residue)</Color> a partir da queima de ácidos. Se a quantidade de resíduo exceder a capacidade da máquina, a máquina irá explodir. A cada tick, o resíduo tóxico irá aumentar __e__ diminuir de acordo com as equações a seguir:
+<Latex formula="\text{+Resíduo}=\text{Taxa de Resíduo} \times \text{Consumo de Combustível(L)} \times \text{Aleatório}(0.5:15)">
+- <Latex formula="\text{Taxa de Resíduo} = 0.05 \times \text{Valor Base do Combustível (EU/L)}^{0.8}"/>
 </Latex>
-<Latex formula="\text{-Residue}=\text{Base Decay} \times \text{Decay Boost} \times (\text{Toxic Residue})^{0.08}"/>
-Residue will decay 10 times slower when the <Color id="GREEN">LNE</Color> is disabled, and as such the equations should not be directly relied on at all times.
+<Latex formula="\text{-Resíduo}=\text{Decaimento Base} \times \text{Reforço de Decaimento} \times (\text{Resíduo Tóxico})^{0.08}"/>
+O resíduo decairá 10 vezes mais devagar quando o <Color id="GREEN">LNE</Color> estiver desativado e, portanto, as equações não devem ser tomadas isoladamente em todos os momentos.
 
-## Toxic Residue Sensor Hatch <ItemImage id="gregtech:gt.blockmachines:3019"/>
-The <Color id="GREEN">Toxic Residue Sensor Hatch</Color> may replace any tiered casing, and allows for easier automation of the generator with specific regard to the danger system. It reads the <Color id="RED">Toxic Residue</Color> of the generator, and has a GUI to allow the configuration of settings allowing redstone inputs based on certain thresholds.
+## Escotilha Sensora de Resíduo Tóxico <ItemImage id="gregtech:gt.blockmachines:3019"/>
+A <Color id="GREEN">Escotilha Sensora de Resíduo Tóxico (Toxic Residue Sensor Hatch)</Color> pode substituir qualquer carcaça por nível e permite uma automação mais fácil do gerador especificamente em relação ao sistema de perigo. Ela lê o <Color id="RED">Resíduo Tóxico</Color> do gerador e possui uma interface gráfica (GUI) para permitir a configuração de parâmetros que possibilitam entradas de redstone com base em determinados limites.

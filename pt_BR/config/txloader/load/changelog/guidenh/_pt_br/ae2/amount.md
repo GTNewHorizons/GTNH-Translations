@@ -1,32 +1,32 @@
 ---
 item_ids:
-  - appliedenergistics2:item.ItemMultiPart:360
+- appliedenergistics2:item.ItemMultiPart:360
 navigation:
-  title: Terminal QoL Changes
+  title: Melhorias de Qualidade de Vida nos Terminais
   parent: ae2.md
 categories:
-    - Applied Energistics 2
+- Applied Energistics 2
 author: Skorched
 date: 2026-05-27
 ---
 
-# Terminal QoL Changes
-Given how much time you spend ~~jumping on machines~~ inside your terminals, they were overdue for some quality of life upgrades!
+# Melhorias de Qualidade de Vida nos Terminais
+Considerando quanto tempo você passa ~~pulando em cima das máquinas~~ dentro dos seus terminais, já estava na hora de receberem algumas melhorias de qualidade de vida!
 
-## Enhanced Pin Management
-Pins are now separated into __Player__ and __Crafting__ sections, both separated and with a maximum of up to 16 for each (depending on resolution). Crafted items will automatically get pinned in the crafting Pin slots. This is all configurable in your mod settings
+## Gerenciamento Aprimorado de Fixados
+Os itens fixados agora são divididos nas seções __Jogador__ e __Fabricação__, ambas separadas e com um máximo de até 16 para cada uma (dependendo da resolução). Os itens fabricados serão automaticamente fixados nos slots de fixação de fabricação. Tudo isso é configurável nas configurações do seu mod
 
-## Configurable Amounts
-If you've ever found that the autocrafting amounts seem odd to you, now you can configure them! When looking to autocraft any item, click the wrench in the bottom left to set new values for use in the future!
+## Quantidades Configuráveis
+Se você já achou que as quantidades de fabricação automática pareciam estranhas, agora você pode configurá-las! Ao procurar fabricar automaticamente qualquer item, clique na chave inglesa no canto inferior esquerdo para definir novos valores para usar no futuro!
 
 <FloatingImage src="../assets/ae2/gui_amount.png" align="left" displayWidth="256">
   <ImageAnnotation>
-    The config page
+    A página de configuração
   </ImageAnnotation>
 </FloatingImage>
 
 <FloatingImage src="../assets/ae2/gui_amount_2.png" align="left" displayWidth="256">
   <ImageAnnotation>
-    The result of that change
+    O resultado dessa alteração
   </ImageAnnotation>
 </FloatingImage>

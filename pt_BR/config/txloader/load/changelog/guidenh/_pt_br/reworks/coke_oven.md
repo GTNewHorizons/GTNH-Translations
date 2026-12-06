@@ -1,72 +1,72 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:236
-  - gregtech:gt.blockmachines:237
-  - gregtech:gt.blockcasings12:0
+- gregtech:gt.blockmachines:236
+- gregtech:gt.blockmachines:237
+- gregtech:gt.blockcasings12:0
 navigation:
-  title: Coke Oven
+  title: Forno de Coque
   parent: reworks.md
   icon: gregtech:gt.blockmachines:236
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Coke Oven
+# Forno de Coque
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:236"/>
 </GameScene>
-The <Color id="GREEN">Coke Oven</Color> is a Stone tier multiblock for burning logs into charcoal and refining coal into coal coke. The process takes 90 seconds per log/coal and produces creosote oil as a byproduct. Creosote oil can be used as fuel in furnaces, the Railcraft Boiler, the Large Boiler, and more. It can also be used to craft torches very efficiently and make lubricant in a distillery, brewery, or Distillation Tower. The Coke Oven is superseded by the Pyrolyse Oven <ItemImage id="gregtech:gt.blockmachines:15543"/> and Advanced Coke Oven <ItemImage id="Railcraft:machine.alpha:12"/> in MV. 
+O <Color id="GREEN">Forno de Coque</Color> é um multibloco de nível Pedra usado para queimar troncos em carvão vegetal e refinar carvão em coque de carvão. O processo leva 90 segundos por tronco/carvão e produz óleo de creosoto como subproduto. O óleo de creosoto pode ser usado como combustível em fornalhas, na Caldeira do Railcraft, na Caldeira Grande e muito mais. Ele também pode ser usado para fabricar tochas com muita eficiência e produzir lubrificante em uma destilaria, cervejaria ou Torre de Destilação. O Forno de Coque é substituído pelo Forno de Pirólise <ItemImage id="gregtech:gt.blockmachines:15543"/> e pelo Forno de Coque Avançado <ItemImage id="Railcraft:machine.alpha:12"/> em MV. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> New Automation: The coke oven now uses special Coke Oven Hatches for automation
-> Wallsharing: Since they are now GT multiblocks, they can be wallshared!
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> Nova Automação: O forno de coque agora usa Escotilhas de Forno de Coque especiais para automação
+> Compartilhamento de Paredes: Como agora são multiblocos do GT, eles podem compartilhar paredes!
 
-## Construction
-The <Color id="GREEN">Coke Oven</Color> is a hollow cube surrounded by coke oven bricks and a controller on one side. Interact with the <Color id="GREEN">Coke Oven</Color> manually through the GUI of the controller, or use <Color id="RED">Coke Oven Hatches</Color> <ItemImage id="gregtech:gt.blockmachines:237"/> to automate inserting inputs and extracting outputs. <Color id="RED">Coke oven hatch(es)</Color> may replace any brick anywhere on the structure and functions in one of three available modes: input, output (items), and output (fluids). Switch modes by right-clicking the hatch with a screwdriver and rotate the hatch by right-clicking it with a wrench. The coke oven hatch does not have its own internal inventory and therefore does not drop items or void fluids when broken--only the controller does that. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
+## Construção
+O <Color id="GREEN">Forno de Coque</Color> é um cubo oco cercado por tijolos de forno de coque e um controlador em um dos lados. Interaja com o <Color id="GREEN">Forno de Coque</Color> manualmente através da interface do controlador, ou use <Color id="RED">Escotilhas de Forno de Coque</Color> <ItemImage id="gregtech:gt.blockmachines:237"/> para automatizar a inserção de entradas e a extração de saídas. A(s) <Color id="RED">escotilha(s) de forno de coque</Color> podem substituir qualquer tijolo em qualquer lugar da estrutura e funcionam em um de três modos disponíveis: entrada, saída (itens) e saída (fluidos). Alterne os modos clicando com o botão direito na escotilha com uma chave de fenda e gire a escotilha clicando com o botão direito nela com uma chave inglesa. A escotilha de forno de coque não possui inventário interno próprio e, portanto, não derruba itens nem anula fluidos ao ser quebrada — apenas o controlador faz isso. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura.
 
-A <Color id="GREEN">Coke Oven</Color> with three hatches requires 114 coke oven bricks (ingots), 54 iron, and 18 bronze to build. The bricks cost 190 sand, 114 clay, and 38 uses of the wooden form. However, it is highly recommended to collect much more than this in the early game to build additional Coke Ovens.
+Um <Color id="GREEN">Forno de Coque</Color> com três escotilhas requer 114 tijolos de forno de coque (lingotes), 54 ferros e 18 bronzes para ser construído. Os tijolos custam 190 areias, 114 argilas e 38 usos da forma de madeira. No entanto, é altamente recomendável coletar muito mais do que isso no início do jogo para construir Fornos de Coque adicionais.
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:236"/><ItemImage id="gregtech:gt.blockmachines:236"/>
 - 0-25 <ItemLink id="gregtech:gt.blockmachines:237"/><ItemImage id="gregtech:gt.blockmachines:237"/>
 - 0+ <ItemLink id="gregtech:gt.blockcasings12"/><ItemImage id="gregtech:gt.blockcasings12"/>
 
-### Wallsharing
+### Compartilhamento de Paredes
 <FloatingImage src="../assets/reworks/coke_oven_wallshare.png" displayWidth="128" align="right">
   <ImageAnnotation>
-    An example of a quad wallshared coke oven
+    Um exemplo de forno de coque quádruplo compartilhando paredes
   </ImageAnnotation>
 </FloatingImage>
-<Color id="GREEN">Coke Ovens</Color> may wallshare each of their sides to save on coke oven bricks and coke oven hatches. This is highly recommended because it saves a significant amount of resources and reduces the number of hatches required. For example, the image to the right depicts four separate coke ovens all using the same coke oven hatch at the center of the structure. 
+Os <Color id="GREEN">Fornos de Coque</Color> podem compartilhar cada um de seus lados para economizar tijolos de forno de coque e escotilhas de forno de coque. Isso é altamente recomendável porque economiza uma quantidade significativa de recursos e reduz o número de escotilhas necessárias. Por exemplo, a imagem à direita retrata quatro fornos de coque separados usando todos a mesma escotilha de forno de coque no centro da estrutura. 
 
-## Usage
-The <Color id="GREEN">Coke Oven</Color> is primarily used to burn logs into charcoal, but there are a few other niche uses as seen in the following table. Bonsai trees are an excellent way to gather a significant amount of logs in the early game. Create bonsais by right-clicking crop sticks with any vanilla sapling--spruce and jungle are the best because they produce more per harvest. Another method is to craft a Tinker's Construct Lumber Axe and repeatedly harvest sacred oak trees, or any other massive tree that can drop thousands of logs at a time. Sacred oak trees spawn naturally in the Sacred Springs biome and their sapling can be earned as a quest reward in the Quest Book.
+## Uso
+O <Color id="GREEN">Forno de Coque</Color> é usado principalmente para queimar troncos em carvão vegetal, mas existem alguns outros usos de nicho, conforme visto na tabela a seguir. Árvores bonsai são uma excelente maneira de coletar uma quantidade significativa de troncos no início do jogo. Crie bonsais clicando com o botão direito em estacas de cultivo com qualquer muda vanilla — abeto e selva são as melhores porque produzem mais por colheita. Outro método é fabricar um Machado Lenhador do Tinker's Construct e colher repetidamente árvores de carvalho sagrado, ou qualquer outra árvore massiva que possa derrubar milhares de troncos de uma vez. Árvores de carvalho sagrado surgem naturalmente no bioma Sacred Springs e sua muda pode ser obtida como recompensa de missão no Livro de Missões.
 
-The <Color id="GREEN">Coke Oven</Color> is also used to refine coal into coal coke. The difference is that coal coke has twice the burn time and can smelt iron into steel 33% faster in the Bricked Blast Furnace <ItemImage id="gregtech:gt.blockmachines:140"/>. Cactus coke and sugar coke are very similar and renewable alternatives but they are not nearly as energy dense. See the following table for a summary of all the available recipes, which are also visible in NEI. 
+O <Color id="GREEN">Forno de Coque</Color> também é usado para refinar carvão em coque de carvão. A diferença é que o coque de carvão tem o dobro do tempo de queima e pode fundir ferro em aço 33% mais rápido no Alto-Forno de Tijolos <ItemImage id="gregtech:gt.blockmachines:140"/>. Coque de cacto e coque de açúcar são alternativas muito semelhantes e renováveis, mas não são nem de longe tão densos em energia. Veja a tabela a seguir para um resumo de todas as receitas disponíveis, que também são visíveis no NEI. 
 
-| Length | Input (Burn Time) | Output (Burn Time) | Byproduct (Burn Time) |
+| Duração | Entrada (Tempo de Queima) | Saída (Tempo de Queima) | Subproduto (Tempo de Queima) |
 | --------------- | --------------- | --------------- | --------------- |
-| 90s | 1 Log (300) | 1 Charcoal (1,600) | 250L Creosote Oil (1,600) |
-| 90s | 1 Coal (1,600) | 1 Coal Coke (3,200) | 500L Creosote Oil (3,200) |
-| 810s | Coal Block (16,000) | 1 Coal Coke Block (32,000) | 4,500L Creosote Oil (28,800) |
-| 25s | 1 Cactus (50) | 1 Cactus Charcoal (400) | 30L Creosote Oil (192) |
-| 25s | 1 Cactus Charcoal (400) | 1 Cactus Coke (800) | 30L Creosote Oil (192) |
-| 25s | 1 Sugar Cane (50) | 1 Sugar Charcoal (400) | 30L Creosote Oil (192) |
-| 25s | 1 Sugar Charcoal (400) | 1 Sugar Coke (800) | 30L Creosote Oil (192) |
+| 90s | 1 Tronco (300) | 1 Carvão Vegetal (1.600) | 250L de Óleo de Creosoto (1.600) |
+| 90s | 1 Carvão (1.600) | 1 Coque de Carvão (3.200) | 500L de Óleo de Creosoto (3.200) |
+| 810s | Bloco de Carvão (16.000) | 1 Bloco de Coque de Carvão (32.000) | 4.500L de Óleo de Creosoto (28.800) |
+| 25s | 1 Cacto (50) | 1 Carvão Vegetal de Cacto (400) | 30L de Óleo de Creosoto (192) |
+| 25s | 1 Carvão Vegetal de Cacto (400) | 1 Coque de Cacto (800) | 30L de Óleo de Creosoto (192) |
+| 25s | 1 Cana-de-Açúcar (50) | 1 Carvão Vegetal de Açúcar (400) | 30L de Óleo de Creosoto (192) |
+| 25s | 1 Carvão Vegetal de Açúcar (400) | 1 Coque de Açúcar (800) | 30L de Óleo de Creosoto (192) |
 
 
-## Creosote Oil
-<Color id="GREEN">Creosote Oil</Color> is a byproduct of nearly all Coke Oven recipes. Extract creosote oil manually with buckets, fluid cells, seared tanks, and super tanks or automatically with fluid pipes attached to a coke oven hatch. Store the creosote oil in a Railcraft Tank, super tank, or any other fluid tank. Creosote oil can be used as fuel in a variety of places including vanilla furnaces, the Railcraft Boiler, and the Large Boiler. It can also be used to craft torches very efficiently and make lubricant in a distillery, brewery, or Distillation Tower.
+## Óleo de Creosoto
+O <Color id="GREEN">Óleo de Creosoto</Color> é um subproduto de quase todas as receitas do Forno de Coque. Extraia o óleo de creosoto manualmente com baldes, células de fluido, tanques chamuscados e super tanques, ou automaticamente com tubos de fluido conectados a uma escotilha de forno de coque. Armazene o óleo de creosoto em um Tanque do Railcraft, super tanque ou qualquer outro tanque de fluido. O óleo de creosoto pode ser usado como combustível em uma variedade de lugares, incluindo fornalhas vanilla, a Caldeira do Railcraft e a Caldeira Grande. Ele também pode ser usado para fabricar tochas com muita eficiência e produzir lubrificante em uma destilaria, cervejaria ou Torre de Destilação.
 
-The Coke Oven automatically stops processing when there is no more room for creosote oil or charcoal/coke. Therefore, it needs to be emptied every so often to continue working. This can be done manually or automatically--see the following section for a guide on the latter. Creosote oil can also be immediately voided by breaking and replacing the controller. 
+O Forno de Coque interrompe automaticamente o processamento quando não há mais espaço para óleo de creosoto ou carvão vegetal/coque. Portanto, ele precisa ser esvaziado de tempos em tempos para continuar funcionando. Isso pode ser feito manual ou automaticamente — veja a seção a seguir para um guia sobre a última opção. O óleo de creosoto também pode ser anulado imediatamente quebrando e recolocando o controlador. 
 
-# Automation
-The Coke Oven can be fully automated with coke oven hatches, as seen in the following video. Coke oven hatches cannot auto-pull from adjacent inventories but they can auto-push, which means a hopper or conveyor module is all that is really required. If using the latter, set the conveyor module to IMPORT because it is probably attached to the item pipe rather than the inventory itself. 
+# Automação
+O Forno de Coque pode ser totalmente automatizado com escotilhas de forno de coque, conforme visto no vídeo a seguir. As escotilhas de forno de coque não conseguem puxar automaticamente de inventários adjacentes, mas conseguem empurrar automaticamente, o que significa que um funil ou módulo esteira é tudo o que realmente é necessário. Se usar o último, defina o módulo esteira para IMPORTAR, pois ele provavelmente estará conectado ao tubo de itens em vez do inventário em si. 
 
 <GameScene width="420" height="280" zoom={3} interactive={true}>
   <ImportStructure src="../assets/reworks/coke_oven.snbt" />

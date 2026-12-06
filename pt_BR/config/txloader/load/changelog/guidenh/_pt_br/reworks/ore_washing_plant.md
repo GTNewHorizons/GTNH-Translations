@@ -1,49 +1,49 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15550
+- gregtech:gt.blockmachines:15550
 navigation:
-  title: Ore Washing Plant
+  title: Planta de Lavagem de Minérios
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15550
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Ore Washing Plant
+# Planta de Lavagem de Minérios
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15550"/>
 </GameScene>
-The <Color id="GREEN">Ore Washing Plant (OWP)</Color> is an EV tier multiblock for washing or simple washing crushed ores. The difference between washing and simple washing is that the latter is significantly faster but does not produce any byproducts from ores. The <Color id="GREEN">OWP</Color> is a direct upgrade from the singleblock ore washer and simple washer because it can process both types of recipes, runs at <Color id="RED">500%</Color> speed, and offers <Color id="BLUE">4</Color> parallels per voltage tier. 
+A <Color id="GREEN">Planta de Lavagem de Minérios (OWP)</Color> é um multibloco de nível EV para lavar ou realizar lavagem simples em minérios triturados. A diferença entre lavagem e lavagem simples é que a segunda é significativamente mais rápida, mas não produz subprodutos dos minérios. A <Color id="GREEN">OWP</Color> é uma melhoria direta do lavador de minérios e do lavador simples de bloco único porque pode processar ambos os tipos de receitas, opera a <Color id="RED">500%</Color> de velocidade e oferece <Color id="BLUE">4</Color> paralelos por nível de voltagem. 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Separation: This multiblock __no longer__ processes chemical bath recipes. Instead see [Industrial Chemical Bath](./chem_bath.md)
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Separação: Este multibloco __não processa mais__ receitas de banho químico. Em vez disso, veja [Banho Químico Industrial](./chem_bath.md)
 
-## Construction
-The <Color id="GREEN">OWP</Color> has no tiered components. Buses/hatches may replace any casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches</Color> are not supported, but there can be multiple regular energy hatches for overclocking. The water is a one-time-cost to prime the machine and inserted into the structure via a reservoir hatch or input hatch. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure. 
+## Construção
+A <Color id="GREEN">OWP</Color> não possui componentes divididos por nível. Barramentos/escotilhas podem substituir qualquer carcaça em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Ampere e a Laser</Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. A água é um custo único para preparar a máquina e é inserida na estrutura por meio de uma escotilha de reservatório ou escotilha de entrada. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15550"/><ItemImage id="gregtech:gt.blockmachines:15550"/>
 - 70-85 <ItemLink id="miscutils:gtplusplus.blockcasings.2:4"/><ItemImage id="miscutils:gtplusplus.blockcasings.2:4"/>
 - 15 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
 - 7 <ItemLink id="gregtech:gt.blockcasings2:3"/><ItemImage id="gregtech:gt.blockcasings2:3"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 1+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 1+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">OWPs</Color> may wallshare each of their sides to save on casings and buses/hatches. That includes the reservoir hatch for supplying water. No recipe uses more than 1A of power so it is possible to share one energy hatch between two machines. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">OWPs</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Isso inclui a escotilha de reservatório para fornecer água. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar uma escotilha de energia entre duas máquinas. 
 
-## Usage
-The <Color id="GREEN">OWP</Color> is a direct upgrade from the singleblock ore washer and simple washer because it can process both types of recipes, runs at 500% speed, and offers 4 parallels per voltage tier.
+## Uso
+A <Color id="GREEN">OWP</Color> é uma melhoria direta do lavador de minérios e do lavador simples de bloco único porque pode processar ambos os tipos de receitas, opera a 500% de velocidade e oferece 4 paralelos por nível de voltagem.
 
 
 | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
@@ -51,7 +51,7 @@ The <Color id="GREEN">OWP</Color> is a direct upgrade from the singleblock ore w
 | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60 |
 
 
-The <Color id="GREEN">OWP</Color> has two operating modes, listed below. Switch modes in the GUI of the controller. The ore washer mode is particularly useful for ore processing setups since it is very fast and produces byproducts.
+A <Color id="GREEN">OWP</Color> possui dois modos de operação, listados abaixo. Alterne os modos na interface do controlador. O modo lavador de minérios é particularmente útil para configurações de processamento de minérios, pois é muito rápido e produz subprodutos.
 
-- Ore Washer - Washes crushed ores with 200L of water each. Does produce byproducts.
-- Simple Washer - Washes crushed ores and impure dusts with 100L of water each. Does not produce byproducts.
+- Lavador de Minérios - Lava minérios triturados com 200L de água cada. Produz subprodutos.
+- Lavador Simples - Lava minérios triturados e pós impuros com 100L de água cada. Não produz subprodutos.

@@ -1,79 +1,79 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15548
+- gregtech:gt.blockmachines:15548
 navigation:
-  title: Industrial Arc Furnace
+  title: Forno a Arco Industrial
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15548
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-31
 ---
 
-# Industrial Arc Furnace
+# Forno a Arco Industrial
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15548"/>
 </GameScene>
-The <Color id="GREEN">Industrial Arc Furnace (IAF)</Color> is an IV tier multiblock for extreme heating and disassembling of materials with an electric arc. The <Color id="GREEN">IAF</Color> is a direct upgrade from the singleblock arc furnace because it can run a variety of modes for different purposes and offers up to <Color id="RED">10x</Color> the speed, doubly perfect (8/4) overclocks, and <Color id="BLUE">1024</Color> parallels. <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are supported for serious overclocking. The <Color id="GREEN">IAF</Color> can also use plasma for most recipes, which is no longer available in singleblock arc furnaces.
+O <Color id="GREEN">Forno a Arco Industrial (IAF)</Color> é um multibloco de nível IV para aquecimento extremo e desmontagem de materiais com um arco elétrico. O <Color id="GREEN">IAF</Color> é uma melhoria direta do forno a arco de bloco único porque pode operar em uma variedade de modos para diferentes propósitos e oferece até <Color id="RED">10x</Color> a velocidade, overclocks duplamente perfeitos (8/4) e <Color id="BLUE">1024</Color> paralelos. <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> são suportadas para overclocking pesado. O <Color id="GREEN">IAF</Color> também pode usar plasma na maioria das receitas, algo que não está mais disponível nos fornos a arco de bloco único.
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Different Modes: "Normal", EBF mode (16x more power EBF recipes), Ore mode (processing raw ores that can be furnace smelted, giving molten metal)
-> - New Electrode Mechanics: IAF now takes an Electrode item that determines the statistics of the machine. See further for detail as changes are comprehensive
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Diferentes Modos: "Normal", modo EBF (receitas de EBF com 16x mais energia), modo Minério (processamento de minérios brutos que podem ser fundidos em fornalha, gerando metal fundido)
+> - Novas Mecânicas de Eletrodo: O IAF agora recebe um item de Eletrodo que determina as estatísticas da máquina. Veja mais adiante para detalhes, pois as mudanças são abrangentes
 
-## Construction
-The <Color id="GREEN">IAF</Color> has no tiered components. Multi-Amp energy hatches are supported for serious overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
+## Construção
+O <Color id="GREEN">IAF</Color> não possui componentes divididos por nível. Escotilhas de energia multi-ampere são suportadas para overclocking pesado. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura.
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15548"/><ItemImage id="gregtech:gt.blockmachines:15548"/>
 - 175 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
 - 10-173 <ItemLink id="gregtech:gt.blockcasings2"/><ItemImage id="gregtech:gt.blockcasings2"/>
 - 101 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
 - 72 <ItemLink id="bartworks:bw.werkstoffblockscasing.01:32090"/><ItemImage id="bartworks:bw.werkstoffblockscasing.01:32090"/>
-- 30 Heating Coil (any) <ItemImage id="gregtech:gt.blockcasings5:13"/>
+- 30 Bobina de Aquecimento (qualquer) <ItemImage id="gregtech:gt.blockcasings5:13"/>
 - 17 <ItemLink id="miscutils:miscutils.blockcasings:14"/><ItemImage id="miscutils:miscutils.blockcasings:14"/>
 - 15 <ItemLink id="gregtech:gt.blockcasings13:4"/><ItemImage id="gregtech:gt.blockcasings13:4"/>
 - 12 <ItemLink id="gregtech:gt.blockcasings13:2"/><ItemImage id="gregtech:gt.blockcasings13:2"/>
 - 12 <ItemLink id="miscutils:miscutils.blockcasings:3"/><ItemImage id="miscutils:miscutils.blockcasings:3"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 1 Electrode Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:14203" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:60" />
-- 0+ Electrode Detector Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:14204" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 1 Escotilha de Eletrodo (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:14203" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 0+ Escotilha Detectora de Eletrodo (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:14204" />
 
 
-### Wallsharing
-<Color id="GREEN">IAFs</Color> may wallshare each of their sides to save on casings and buses/hatches. Care must be taken for sharing energy hatches, as different electrodes can have different amp requirements.
+### Compartilhamento de Paredes
+Os <Color id="GREEN">IAFs</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Deve-se tomar cuidado ao compartilhar escotilhas de energia, pois diferentes eletrodos podem ter diferentes requisitos de amperes.
 
-## Usage
-The <Color id="GREEN">IAF</Color> has 3 operating modes as described below. Regardless of mode selected, there will be a <Color id="BLUE">Startup Time</Color> (6 seconds for normal, 10 for ore mode), and a shutdown phase after the arc work is done. The speed, parallels, overclocks and power use are determined by the mandatory electrode placed in the electrode hatch. Some of the available electrodes have special bonuses, so be sure to check the tooltip in NEI to help choose!
+## Uso
+O <Color id="GREEN">IAF</Color> possui 3 modos de operação, conforme descrito abaixo. Independentemente do modo selecionado, haverá um <Color id="BLUE">Tempo de Inicialização</Color> (6 segundos para o modo normal, 10 para o modo minério) e uma fase de desligamento após o término do trabalho do arco. A velocidade, os paralelos, os overclocks e o consumo de energia são determinados pelo eletrodo obrigatório colocado na escotilha de eletrodo. Alguns dos eletrodos disponíveis possuem bônus especiais, portanto, certifique-se de verificar a dica de ferramenta no NEI para ajudar na escolha!
 
-On startup, the arc furnace must ignite the arc before processing, and after recipes are finished, a 6 second shutdown phase takes place.
+Na inicialização, o forno a arco deve acender o arco antes do processamento e, após o término das receitas, ocorre uma fase de desligamento de 6 segundos.
 
-### Normal Mode:
-The <Color id="GREEN">IAF</Color> processes standard arc furnace recipes in this mode, including recycling recipes. Most normal recipes may also optionally use plasma, something that is no longer possible in the singleblock arc furnace.
+### Modo Normal:
+O <Color id="GREEN">IAF</Color> processa receitas padrão de forno a arco neste modo, incluindo receitas de reciclagem. A maioria das receitas normais também pode usar plasma opcionalmente, algo que não é mais possível no forno a arco de bloco único.
 
-### Blasting Mode:
-The <Color id="GREEN">IAF</Color> can now process all EBF recipes, but at the cost of 16x the power cost. This can potentially alleviate some of the burden on your EBFs if you have the power to spare
+### Modo Alto-Forno (Blasting):
+O <Color id="GREEN">IAF</Color> agora pode processar todas as receitas de EBF, mas ao custo de 16x o consumo de energia. Isso pode aliviar potencialmente parte da carga de seus EBFs se você tiver energia sobrando
 
-### Ore Mode:
-The <Color id="GREEN">IAF</Color> can use this mode to process ores and raw ores directly into molten metal. This will only work if the input ores can be directly smelted in a furnace (not requiring a processing line or EBF for example)
+### Modo Minério:
+O <Color id="GREEN">IAF</Color> pode usar este modo para processar minérios e minérios brutos diretamente em metal fundido. Isso só funcionará se os minérios de entrada puderem ser fundidos diretamente em uma fornalha (não exigindo uma linha de processamento ou EBF, por exemplo)
 
-In this mode, the startup time is 10 seconds. It will consume all ores and raw ores from all input buses. If the queued ore amount exceeds the capacity, startup phase will end immediately. If no ores are entered for 5 ticks, startup will also end immediately.
+Neste modo, o tempo de inicialização é de 10 segundos. Ele consumirá todos os minérios e minérios brutos de todos os barramentos de entrada. Se a quantidade de minérios na fila exceder a capacidade, a fase de inicialização terminará imediatamente. Se nenhum minério entrar por 5 ticks, a inicialização também terminará imediatamente.
 
-## Electrode Maintenance
-Every time a process occurs, the electrode in the electrode hatch will take damage. Electrodes are inserted in the electrode hatch, and taking or swapping the electrode will powerfail the machine. This also include 0 tick swaps, so the machine must be powered down to swap electrodes.
+## Manutenção do Eletrodo
+Toda vez que um processo ocorre, o eletrodo na escotilha de eletrodo sofrerá dano. Os eletrodos são inseridos na escotilha de eletrodo, e retirar ou trocar o eletrodo causará falha de energia na máquina. Isso também inclui trocas de 0 tick, portanto a máquina deve ser desligada para trocar os eletrodos.
 
-- At less than 30% durability, there will be a 5% chance for a random arc surge (restarting the arc again)
-- At less than 10% durability, there will be a 2% chance to void items in the arc
+- Com menos de 30% de durabilidade, haverá 5% de chance de um surto de arco aleatório (reiniciando o arco novamente)
+- Com menos de 10% de durabilidade, haverá 2% de chance de anular itens no arco
 
-As such, it is vital to automate the swapping of electrodes based on damage sustained. This automation can be helped using the Electrode Detector Hatch, which will detect the durability and output a redstone signal at a configurable threshold in its GUI
+Sendo assim, é vital automatizar a troca de eletrodos com base no dano sofrido. Essa automação pode ser auxiliada usando a Escotilha Detectora de Eletrodo, que detectará a durabilidade e emitirá um sinal de redstone em um limite configurável em sua interface
 
-The <Color id="GREEN">IAF</Color> __CANNOT__ tierskip. On startup, the machine will take $$\text{MaxParallels} \times \text{AmpsPerParallel} \times (1+\text{SurgePenalty})$$ amps, which can be quite high depending on the electrode!
+O <Color id="GREEN">IAF</Color> __NÃO PODE__ pular níveis (tierskip). Na inicialização, a máquina consumirá $$\text{MaxParallels} \times \text{AmpsPerParallel} \times (1+\text{SurgePenalty})$$ amperes, o que pode ser bastante alto dependendo do eletrodo!

@@ -1,18 +1,18 @@
 ---
 navigation:
-  title: Quest Book Changes
+  title: Mudanças no Livro de Missões
   parent: qol.md
   icon: questbook:ItemQuestBook
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Quest Book Changes
-The quest book has a fresh new look! Lines connecting quests now show arrows to help visualise the flow of quests, and which way the dependencies are going! Hovering over a quest will animate all lines connected to it. There is also a new button on the left sidebar to toggle the arrows if you prefer the old style.
+# Mudanças no Livro de Missões
+O livro de missões está com um visual novo! As linhas que conectam as missões agora mostram setas para ajudar a visualizar o fluxo das missões e a direção das dependências! Passar o cursor sobre uma missão animará todas as linhas conectadas a ela. Há também um novo botão na barra lateral esquerda para alternar as setas caso você prefira o estilo antigo.
 
-Though there are some obvious changes to the quests (Coins page removal as an example), the Quest Dev team have been working tirelessly to make sure the entire quest book operates as smoothly as possible.
+Embora haja algumas mudanças óbvias nas missões (a remoção da página de Moedas como exemplo), a equipe de desenvolvimento de missões tem trabalhado incansavelmente para garantir que todo o livro de missões funcione da forma mais fluida possível.
 
 > [!NOTE]
-> The animation can be disabled in the config if you so desire
+> A animação pode ser desativada na configuração, se você assim desejar

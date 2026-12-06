@@ -1,103 +1,103 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15522
+- gregtech:gt.blockmachines:15522
 navigation:
-  title: XL Turbo Gas Turbine
+  title: Turbina a Gás Turbo XL
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15522
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# XL Turbo Gas Turbine
+# Turbina a Gás Turbo XL
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15522"/>
 </GameScene>
-The <Color id="GREEN">XL Turbo Gas Turbine (XLGT)</Color> is an LuV tier multiblock for generating immense power from gas. The <Color id="GREEN">XLGT</Color> is a direct upgrade from the Large Gas Turbine because it has 16x the throughput with only 12 turbines, supports multi-amp and laser dynamo hatches, and does not explode if the dynamo hatch is broken while the machine is running. However, the turbines must be identical for the machine to run, there are harsher penalties for exceeding the optimal flow rate, benzene is blacklisted, and the machine must be running for at least 50 seconds to fully warm-up. Save on fuel by automatically toggling the <Color id="GREEN">XLGT</Color> with an RS latch connected to a Lapotronic Supercapacitor <ItemImage id="gregtech:gt.blockmachines:13106"/>. 
+A <Color id="GREEN">Turbina a Gás Turbo XL (XLGT)</Color> é um multibloco de nível LuV para gerar imensa energia a partir de gás. A <Color id="GREEN">XLGT</Color> é uma melhoria direta da Turbina a Gás Grande porque tem 16x a vazão com apenas 12 turbinas, suporta escotilhas dínamo multi-ampere e a laser e não explode se a escotilha dínamo for quebrada enquanto a máquina estiver funcionando. No entanto, as turbinas devem ser idênticas para a máquina funcionar, há penalidades mais severas por exceder a taxa de fluxo ideal, o benzeno está na lista negra e a máquina deve funcionar por pelo menos 50 segundos para aquecer completamente. Economize combustível alternando automaticamente a <Color id="GREEN">XLGT</Color> com um latch RS conectado a um Supercapacitor Lapotrônico <ItemImage id="gregtech:gt.blockmachines:13106"/>. 
 
-[GTNH Power Planner](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
+[Planejador de Energia do GTNH](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure of this multiblock has changed, the mechanics stay the same
+> Apenas a estrutura deste multibloco mudou; as mecânicas permanecem as mesmas
 
-## Construction
-The <Color id="GREEN">XLGT</Color> has no tiered components. The glass can be any tier and has no effect on the operation of the machine. The solenoid coils must be MV specifically and also has no effect on the operation of the machine. Buses/hatches may replace any turbine casing anywhere on the structure. <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are supported for serious power generation, and there can be multiple. Insert turbines through an input bus or the GUI of the controller. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannel "glass" to specify the tier of the glass. 
+## Construção
+A <Color id="GREEN">XLGT</Color> não possui componentes divididos por nível. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. As bobinas solenoides devem ser especificamente de nível MV e também não têm efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de turbina em qualquer lugar da estrutura. <Color id="GREEN">Escotilhas Dínamo Multi-Ampere e a Laser</Color> são suportadas para geração pesada de energia, e pode haver várias. Insira turbinas através de um barramento de entrada ou pela interface do controlador. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15522"/><ItemImage id="gregtech:gt.blockmachines:15522"/>
 - 340-345 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.1:3"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.1:3"/>
-- 104 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 104 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
 - 80 <ItemLink id="gregtech:gt.blockframes:306"/><ItemImage id="gregtech:gt.blockframes:306"/>
 - 76 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
 - 20 <ItemLink id="gregtech:gt.blockcasings.cyclotron_coils"/><ItemImage id="gregtech:gt.blockcasings.cyclotron_coils"/>
 - 16 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.1"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.1"/>
 - 7 <ItemLink id="gregtech:gt.blockcasings2:3"/><ItemImage id="gregtech:gt.blockcasings2:3"/>
-- 1+ Dynamo Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:30"/>
-- 1 Maintenance Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 4 Muffler Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 1+ Input Bus (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 1+ Input Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 1+ Escotilha Dínamo (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:30"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 4 Escotilha de Silenciador (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 1+ Barramento de Entrada (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 1+ Escotilha de Entrada (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:50" />
 
-### Wallsharing
-<Color id="GREEN">XLGTs</Color> may wallshare each of their sides to save on casings, frame boxes, glass, and buses/hatches. However, do NOT share the input hatch because the fuel is not split evenly between the <Color id="GREEN">XLGTs</Color> -- one consumes everything and the other receives nothing. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">XLGTs</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura, vidro e barramentos/escotilhas. No entanto, NÃO compartilhe a escotilha de entrada porque o combustível não é dividido igualmente entre as <Color id="GREEN">XLGTs</Color> — uma consome tudo e a outra não recebe nada. 
 
-## Usage
-The rate (L/t) at which gas enters the <Color id="GREEN">XLGT</Color> is extremely important. Too little gas and only a fraction of the potential power is generated; too much gas and a tremendous amount of fuel is wasted. Ideally, gas enters the <Color id="GREEN">XLGT</Color> at the optimal flow rate of the turbine, which changes significantly with size/material and the operating mode of the machine. Although visible in NEI, the optimal flow rate ($$\dot{m}^*$$) in L/t is calculated with the following equations where $$k$$ is a multiplier associated with each material, size is a constant between 1=small and 4=huge, and $$\eta_0$$ is the base efficiency of the turbine. Note that these are exactly 16x the optimal flow rates of the Large Gas Turbine.
+## Uso
+A taxa (L/t) na qual o gás entra na <Color id="GREEN">XLGT</Color> é extremamente importante. Pouco gás e apenas uma fração da energia potencial é gerada; gás demais e uma quantidade tremenda de combustível é desperdiçada. Idealmente, o gás entra na <Color id="GREEN">XLGT</Color> na taxa de fluxo ideal da turbina, que muda significativamente com o tamanho/material e o modo de operação da máquina. Embora visível no NEI, a taxa de fluxo ideal ($$\dot{m}^*$$) em L/t é calculada com as seguintes equações, onde $$k$$ é um multiplicador associado a cada material, tamanho é uma constante entre 1=pequena e 4=enorme, e $$\eta_0$$ é a eficiência base da turbina. Observe que estes valores são exatamente 16x as taxas de fluxo ideais da Turbina a Gás Grande.
 
 <Latex formula="\dot{m}^* (\text{Tight}) = k \times \text{size} \times 800 \div EU/L">
-  Where:
-  - $$\dot{m}^*$$: Optimal Fuel Rate
-  - $$k$$: Material Multiplier
-  - size: Constant based on turbine size (1=small, 4=huge)
+  Onde:
+- $$\dot{m}^*$$: Taxa de Combustível Ideal
+- $$k$$: Multiplicador de Material
+- tamanho: Constante baseada no tamanho da turbina (1=pequena, 4=enorme)
 </Latex>
 <Latex formula="\dot{m}^* (\text{Loose}) = k \times \text{size} \times 1,600 \div EU/L \times 1.05^{20(\eta_0 - 0.8)}">
-  Where:
-  - $$\dot{m}^*$$: Optimal Fuel Rate
-  - $$k$$: Material Multiplier
-  - size: Constant based on turbine size (1=small, 4=huge)
-  - $$\eta_0$$: Base Efficiency
+  Onde:
+- $$\dot{m}^*$$: Taxa de Combustível Ideal
+- $$k$$: Multiplicador de Material
+- tamanho: Constante baseada no tamanho da turbina (1=pequena, 4=enorme)
+- $$\eta_0$$: Eficiência Base
 </Latex>
 
-The quicker and easier way to calculate the optimal flow rate in tight fitting mode is to divide the optimal gas EU/t (visible in NEI) by the density of the gas, listed below in the following table, and then multiply the result by 16. Some have very low densities and thus very high optimal flow rates -- especially if the <Color id="GREEN">XLGT</Color> is in loose mode. The player may need to upgrade their fluid regulator or add a second input hatch to meet the increased demand. Eventually it becomes necessary to switch to AE2 fluid P2P tunnels which effectively have no transfer limit and no regard for temperature or heat capacity. 
+A maneira mais rápida e fácil de calcular a taxa de fluxo ideal no modo de encaixe apertado é dividir o EU/t ideal do gás (visível no NEI) pela densidade do gás, listada abaixo na tabela a seguir, e então multiplicar o resultado por 16. Alguns têm densidades muito baixas e, portanto, taxas de fluxo ideais muito altas — especialmente se a <Color id="GREEN">XLGT</Color> estiver no modo folgado. O jogador pode precisar aprimorar seu regulador de fluido ou adicionar uma segunda escotilha de entrada para atender à demanda aumentada. Eventualmente, torna-se necessário mudar para túneis P2P de fluido do AE2, que efetivamente não têm limite de transferência nem consideração por temperatura ou capacidade térmica. 
 
 > [!IMPORTANT]
-> Benzene is blacklisted in the <Color id="GREEN">XLGT</Color>
+> O benzeno está na lista negra da <Color id="GREEN">XLGT</Color>
 
-## Power
-The power generated by the <Color id="GREEN">XLGT</Color> depends on the current flow rate ($$\dot{m}$$), the optimal flow rate ($$\dot{m}^*$$), and the efficiency of the turbines ($$\eta$$). Exceeding the optimal flow rate is not only less efficient but it reduces the total amount of power generated. Overflow tier has no effect on the operation of the machine. View the current power output of the machine through WAILA while looking at the controller, or with an industrial information panel.
+## Energia
+A energia gerada pela <Color id="GREEN">XLGT</Color> depende da taxa de fluxo atual ($$\dot{m}$$), da taxa de fluxo ideal ($$\dot{m}^*$$) e da eficiência das turbinas ($$\eta$$). Exceder a taxa de fluxo ideal não é apenas menos eficiente, mas também reduz a quantidade total de energia gerada. O nível de transbordamento não tem efeito na operação da máquina. Veja a saída de energia atual da máquina através do WAILA enquanto olha para o controlador, ou com um painel de informações industrial.
 
-Power is extracted from a laser or multi-amp dynamo hatch anywhere on the structure. Exceeding the maximum EU/t or total EU in the dynamo's buffer is perfectly safe; the <Color id="GREEN">XLGT</Color> will not explode if an attached battery buffer or Lapotronic Supercapacitor (LSC) is full and there is nowhere for the EU to go. Any additional EU is simply voided. It is highly recommended to automatically toggle the <Color id="GREEN">XLGT</Color> with a redstone RS latch to avoid wasting fuel.
+A energia é extraída de uma escotilha dínamo a laser ou multi-ampere em qualquer lugar da estrutura. Exceder o EU/t máximo ou o EU total no buffer do dínamo é perfeitamente seguro; a <Color id="GREEN">XLGT</Color> não explodirá se um buffer de bateria conectado ou Supercapacitor Lapotrônico (LSC) estiver cheio e não houver para onde o EU ir. Qualquer EU adicional é simplesmente anulado. É altamente recomendável alternar automaticamente a <Color id="GREEN">XLGT</Color> com um latch RS de redstone para evitar desperdício de combustível.
 
 <Latex formula="EU/t = \dot{m} \times \Biggl( 1 - \frac{| \dot{m} - \dot{m}^* |}{\dot{m}^*} \Biggr) \times EU/L \times \eta">
-  Where:
-  - $$\dot{m}$$: Current Flow Rate
-  - $$\dot{m}^*$$: Optimal Flow Rate
-  - $$\eta$$: Turbine Efficiency
+  Onde:
+- $$\dot{m}$$: Taxa de Fluxo Atual
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
+- $$\eta$$: Eficiência da Turbina
 </Latex>
 
 <Latex formula="\dot{m}_{max} = \lfloor \dot{m}^* \rfloor \times 1.25">
-  Where:
-  - $$\dot{m}_{max}$$: Maximum Flow Rate
-  - $$\dot{m}^*$$: Optimal Flow Rate
+  Onde:
+- $$\dot{m}_{max}$$: Taxa de Fluxo Máxima
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
 </Latex>
 
-# Turbines
-The 12 turbines must all be the exact same for the machine to run. Turbines come in four different sizes and many different materials each with their own efficiency bonus and optimal flow rate. There are too many different permutations to list them all here, but the planner linked at the top has all the relevant information and even a calculator for determining the power output and lifespan of any turbine with any fuel.
+# Turbinas
+As 12 turbinas devem ser exatamente iguais para a máquina funcionar. As turbinas vêm em quatro tamanhos diferentes e muitos materiais diferentes, cada um com seu próprio bônus de eficiência e taxa de fluxo ideal. Há muitas permutações diferentes para listar todas aqui, mas o planejador vinculado no topo tem todas as informações relevantes e até uma calculadora para determinar a saída de energia e a vida útil de qualquer turbina com qualquer combustível.
 
-- Small turbines are crafted with long magnalium rods (available as early as LV)
-- Normal turbines are crafted with long titanium rods (available at the end of HV after traveling to the moon <ItemImage id="gtneioreplugin:blockDimensionDisplay_Mo"/>)
-- Large turbines are crafted with long tungstensteel rods (available in IV after the tungsten processing line)
-- Huge turbines are crafted with long americium rods (available in ZPM after building a Fusion Reactor Mk-II <ItemImage id="gregtech:gt.blockmachines:32020"/>)
+- Turbinas pequenas são fabricadas com hastes longas de magnálio (disponíveis já em LV)
+- Turbinas normais são fabricadas com hastes longas de titânio (disponíveis no final de HV após viajar para a Lua <ItemImage id="gtneioreplugin:blockDimensionDisplay_Mo"/>)
+- Turbinas grandes são fabricadas com hastes longas de aço de tungstênio (disponíveis em IV após a linha de processamento de tungstênio)
+- Turbinas enormes são fabricadas com hastes longas de amerício (disponíveis em ZPM após construir um Reator de Fusão Mk-II <ItemImage id="gregtech:gt.blockmachines:32020"/>)
 
-## Durability
-The turbines slowly lose durability proportional to the power generated. The total durability of a turbine depends on the material and instantly voids once it reaches 0%. Turbines can be automatically inserted into the controller via the input bus, but they cannot be automatically extracted.
+## Durabilidade
+As turbinas perdem durabilidade lentamente de forma proporcional à energia gerada. A durabilidade total de uma turbina depende do material e é anulada instantaneamente assim que atinge 0%. As turbinas podem ser inseridas automaticamente no controlador através do barramento de entrada, mas não podem ser extraídas automaticamente.
 
-The following equation calculates the lifespan of the turbines (in hours) from the current power output of an <Color id="GREEN">XLGT</Color>. Note that loose fitting mode provides a 25% durability boost to compensate for the reduced lifespan of a higher power output and turbines last much longer here than in the Large Steam Turbine. Turbines generally have lifespans of several hundred hours (or more) so they do not need to be replaced very often. 
+A seguinte equação calcula a vida útil das turbinas (em horas) a partir da saída de energia atual de uma <Color id="GREEN">XLGT</Color>. Observe que o modo de encaixe folgado fornece um aumento de 25% na durabilidade para compensar a vida útil reduzida de uma maior saída de energia, e as turbinas duram muito mais aqui do que na Turbina a Vapor Grande. As turbinas geralmente têm vida útil de várias centenas de horas (ou mais), portanto não precisam ser substituídas com muita frequência. 
 
 <Latex formula="\text{Lifespan } (h) = \frac{50\times \text{Durability}}{36 \times \text{min}(0.04 \times EU/t,(0.2 \times EU/t)^{0.6})}"/>
 
-- Multiply the lifespan result by 1.25 in loose fitting mode.
+- Multiplique o resultado da vida útil por 1,25 no modo de encaixe folgado.

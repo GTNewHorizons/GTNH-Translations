@@ -1,25 +1,25 @@
 ---
 item_ids:
-  - appliedenergistics2:item.ItemTunnelPattern
+- appliedenergistics2:item.ItemTunnelPattern
 navigation:
-  title: Tunnel Patterns
+  title: Padrões de Túnel
   parent: ae2.md
   icon: appliedenergistics2:item.ItemTunnelPattern
 categories:
-    - Applied Energistics 2
+- Applied Energistics 2
 author: Skorched
 date: 2026-05-27
 ---
 
-# Tunnel Patterns
-Tired of updating circuit boards or EBF protective gas in all of your patterns when you get an upgrade? There’s a new way to handle it coming in 2.9:
+# Padrões de Túnel
+Cansado de atualizar placas de circuito ou gás protetor do EBF em todos os seus padrões quando consegue uma melhoria? Há uma nova maneira de lidar com isso chegando na 2.9:
 
-## AE2 Tunnel Patterns!
+## Padrões de Túnel do AE2!
 
-<Color id="GREEN">Tunnel Patterns</Color> are a new **input-only** pattern type. They are designed to reduce repetition and keep setups with large numbers of patterns easier to manage. When you encode a processing pattern with inputs but no outputs, it becomes a Tunnel Pattern. Each one gets a unique ID so it can be referenced reliably.
+Os <Color id="GREEN">Padrões de Túnel</Color> são um novo tipo de padrão **somente de entrada**. Eles foram projetados para reduzir a repetição e manter configurações com grande quantidade de padrões mais fáceis de gerenciar. Quando você codifica um padrão de processamento com entradas, mas sem saídas, ele se torna um Padrão de Túnel. Cada um recebe um ID exclusivo para que possa ser referenciado de forma confiável.
 
-They can be used as modular pattern building blocks by putting a <Color id="GREEN">Tunnel Pattern</Color> in the __inputs of another pattern__. During crafting, if your ME system finds a Tunnel Pattern in a pattern's inputs, it searches for the Tunnel Pattern on your network's ME Interfaces and __adds its inputs into the current recipe__. If the pattern isn’t found, it falls back to the Tunnel Pattern item itself.
+Eles podem ser usados como blocos de construção modulares de padrões ao colocar um <Color id="GREEN">Padrão de Túnel</Color> nas __entradas de outro padrão__. Durante a fabricação, se o seu sistema ME encontrar um Padrão de Túnel nas entradas de um padrão, ele procura pelo Padrão de Túnel nas Interfaces ME da sua rede e __adiciona suas entradas à receita atual__. Se o padrão não for encontrado, ele recorre ao próprio item do Padrão de Túnel.
 
-You can also __chain__ Tunnel Patterns: you can have a mix of as many Tunnel Patterns and regular ingredients as desired set as inputs for another Tunnel Pattern. This allows you to define __usable input groups__ that can be shared across many recipes which can easily be modified later. You can freely rename or modify the Tunnel Pattern's ingredients without having to change <u>__any__</u> of the patterns that reference it!
+Você também pode __encadear__ Padrões de Túnel: é possível definir uma mistura de quantos Padrões de Túnel e ingredientes comuns desejar como entradas para outro Padrão de Túnel. Isso permite definir __grupos de entradas reutilizáveis__ que podem ser compartilhados entre várias receitas e facilmente modificados depois. Você pode renomear ou modificar livremente os ingredientes do Padrão de Túnel sem precisar alterar <u>__nenhum__</u> dos padrões que fazem referência a ele!
 
-A great example of how to use this feature is to use it to include tiered glass, coils, or full sets of input/output hatches and buses in multi-block pseudo-crafting recipes, or for including noble gases in EBF crafts. More use cases are still being discovered!
+Um ótimo exemplo de como usar esse recurso é incluí-lo para adicionar vidros por nível, bobinas ou conjuntos completos de escotilhas e barramentos de entrada/saída em receitas de pseudofabricação de multiblocos, ou para incluir gases nobres em fabricações do EBF. Mais casos de uso ainda estão sendo descobertos!

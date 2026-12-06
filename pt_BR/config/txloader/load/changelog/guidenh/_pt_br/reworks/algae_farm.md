@@ -1,42 +1,42 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15545
+- gregtech:gt.blockmachines:15545
 navigation:
-  title: Algae Farm
+  title: Fazenda de Algas
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15545
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Algae Farm
+# Fazenda de Algas
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15545"/>
 </GameScene>
-The <Color id="GREEN">Algae Farm</Color> is an MV tier multiblock for cultivating different types of algae. The <Color id="GREEN">Algae Farm</Color> requires no inputs other than power to run and produces no pollution. The duration of each iteration and the type/amount of algae produced depends on the tier of the energy hatch. Many outputs are not guaranteed and instead have a 90% chance of being produced. Optionally, supply compost through an input bus to boost the tier of the machine by one. 
+A <Color id="GREEN">Fazenda de Algas</Color> é um multibloco de nível MV para cultivar diferentes tipos de algas. A <Color id="GREEN">Fazenda de Algas</Color> não exige outras entradas além de energia para funcionar e não produz poluição. A duração de cada iteração e o tipo/quantidade de algas produzidas dependem do nível da escotilha de energia. Muitas saídas não são garantidas e têm 90% de chance de serem produzidas. Opcionalmente, forneça composto através de um barramento de entrada para aumentar o nível da máquina em um. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Tiered Glass: Now a requirement of the structure - UMV glass unlocks all above tiers
-> - Power: The structure now __REQUIRES POWER__
-> - Speed: The speed and output amounts per iteration now depend on the power rather than machine casings in the structure
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Vidro por Nível: Agora é um requisito da estrutura — o vidro UMV desbloqueia todos os níveis acima
+> - Energia: A estrutura agora __EXIGE ENERGIA__
+> - Velocidade: A velocidade e as quantidades de saída por iteração agora dependem da energia em vez das carcaças de máquina na estrutura
 
-## Construction
-The <Color id="GREEN">Algae Farm</Color> has one tiered component. The glass determines the maximum tier of the energy hatch. UMV tier glass removes all restrictions. Buses/hatches may replace any algae casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches</Color> are not supported and there can only be ONE regular energy hatch. The water is a one-time-cost to prime the machine and inserted into the structure via a reservoir hatch or input hatch. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/> <ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannel "glass" to specify the tier of the glass. 
+## Construção
+A <Color id="GREEN">Fazenda de Algas</Color> tem um componente por nível. O vidro determina o nível máximo da escotilha de energia. O vidro de nível UMV remove todas as restrições. Barramentos/escotilhas podem substituir qualquer carcaça de algas em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Amp e a Laser</Color> não são suportadas e só pode haver UMA escotilha de energia comum. A água é um custo único para preparar a máquina e é inserida na estrutura através de uma escotilha de reservatório ou escotilha de entrada. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/> <ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro. 
 
-### Wallsharing
-<Color id="GREEN">Algae Farms</Color> may wallshare each of their sides to save on casings, glass, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">Fazendas de Algas</Color> podem compartilhar cada um de seus lados para economizar carcaças, vidro e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">Algae Farm</Color> requires no inputs other than power to run and produces no pollution. The duration of each iteration and the type/amount of algae produced depends on the tier of the energy hatch. Many outputs are not guaranteed and instead have a 90% chance of being produced. For example, an HV Algae Farm always produces 1 brown algae and 90% of the time produces 4 more, for a total of 5 per iteration and an average of 0.066 per second.
+## Uso
+A <Color id="GREEN">Fazenda de Algas</Color> não exige outras entradas além de energia para funcionar e não produz poluição. A duração de cada iteração e o tipo/quantidade de algas produzidas dependem do nível da escotilha de energia. Muitas saídas não são garantidas e têm 90% de chance de serem produzidas. Por exemplo, uma Fazenda de Algas HV sempre produz 1 alga marrom e, em 90% das vezes, produz mais 4, totalizando 5 por iteração e uma média de 0,066 por segundo.
 
-Notice the improved scaling for LuV and above. The recipe length is halved with each tier instead of being reduced by 10 seconds which drastically increases the average algae produced. The very last tier is currently unobtainable because there are no craftable energy hatches above UXV. 
+Observe o escalonamento aprimorado para LuV e acima. A duração da receita é reduzida pela metade a cada nível em vez de ser reduzida em 10 segundos, o que aumenta drasticamente a média de algas produzidas. O último nível é atualmente inobtenível porque não existem escotilhas de energia fabricáveis acima de UXV. 
 
-Optionally, GT++ compost can be supplied through an input bus to artificially increase the tier of the machine by one. An MV Algae Farm, for example, could produce brown algae and have its recipe length reduced from 80s to 70s. The amount of compost required per operation doubles with each tier, up to the maximum of 128.
+Opcionalmente, o composto do GT++ pode ser fornecido através de um barramento de entrada para aumentar artificialmente o nível da máquina em um. Uma Fazenda de Algas MV, por exemplo, poderia produzir algas marrons e ter a duração de sua receita reduzida de 80s para 70s. A quantidade de composto necessária por operação dobra a cada nível, até o máximo de 128.
 
-The algae itself is primarily used in the ExxonMobil Chemical Plant <ItemImage id="gregtech:gt.blockmachines:998"/>as a renewable alternative for methane, sulfuric acid, ethylene, and ammonia. Brown algae is also used to make lithium chloride for smelting MAR-Ce-M200 ingots and red algae is used to make prismarine shards.
+As próprias algas são usadas principalmente na Planta Química da ExxonMobil <ItemImage id="gregtech:gt.blockmachines:998"/> como uma alternativa renovável para metano, ácido sulfúrico, etileno e amônia. As algas marrons também são usadas para fazer cloreto de lítio para fundir lingotes de MAR-Ce-M200 e as algas vermelhas são usadas para fazer fragmentos de prismarinho.

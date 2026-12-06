@@ -1,27 +1,27 @@
 ---
 item_ids:
-  - appliedenergistics2:ToolColorApplicator
+- appliedenergistics2:ToolColorApplicator
 navigation:
-  title: Color Applicator GUI
+  title: GUI do Aplicador de Cores
   parent: ae2.md
   icon: appliedenergistics2:item.ToolColorApplicator
 categories:
-    - Applied Energistics 2
+- Applied Energistics 2
 author: Skorched
 date: 2026-05-27
 ---
 
-# Color Applicator GUI
-Ever get tired of shift-scrolling past your target color three times in a row whilst trying to color code your P2P tunnels? Or just forgot what shade of gray you used on your power line?
+# GUI do Aplicador de Cores
+Já cansou de usar shift + rolagem e passar direto pela cor desejada três vezes seguidas ao tentar codificar por cores seus túneis P2P? Ou simplesmente esqueceu qual tom de cinza usou na sua linha de energia?
 
-The <Color id="GREEN">AE2 Color Applicator</Color><ItemImage id="appliedenergistics2:item.ToolColorApplicator"/> now has a new GUI upgrade!
+O <Color id="GREEN">Aplicador de Cores do AE2</Color><ItemImage id="appliedenergistics2:item.ToolColorApplicator"/> agora tem uma nova melhoria de GUI!
 
-You can now shift right-click with the tool to open a GUI showing all colors, and the amount of dye available for each!
+Agora você pode usar shift + clique direito com a ferramenta para abrir uma GUI mostrando todas as cores e a quantidade de corante disponível para cada uma!
 
-You can also middle-click on any existing colored AE2 part to instantly copy the color to your applicator!
+Você também pode clicar com o botão do meio em qualquer peça colorida do AE2 existente para copiar instantaneamente a cor para o seu aplicador!
 
 <FloatingImage src="../assets/ae2/applicator.png" align="left" displayWidth="384" wrap="square">
   <ImageAnnotation>
-    The GUI for the Color Applicator
+    A GUI do Aplicador de Cores
   </ImageAnnotation>
 </FloatingImage>

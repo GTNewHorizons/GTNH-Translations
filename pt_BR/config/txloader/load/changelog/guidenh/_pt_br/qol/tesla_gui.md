@@ -1,19 +1,19 @@
 ---
 navigation:
-  title: Tesla Tower GUI
+  title: Interface da Torre Tesla
   parent: qol.md
   icon: gregtech:gt.blockmachines:15314
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-25
 ---
 
-# Tesla Tower GUI
-The <Color id="GREEN">Tesla Tower</Color> now comes with a super helpful GUI with lots of features!
-- New panel for managing all of your parameters
-- Real-time load bar to show current throughput
-- Configurable load-over-time chart
-- Heat map for locating your biggest Tesla consumers
+# Interface da Torre Tesla
+A <Color id="GREEN">Torre Tesla (Tesla Tower)</Color> agora vem com uma interface gráfica (GUI) super útil e cheia de recursos!
+- Novo painel para gerenciar todos os seus parâmetros
+- Barra de carga em tempo real para mostrar a transferência atual
+- Gráfico configurável de carga ao longo do tempo
+- Mapa de calor para localizar os maiores consumidores de Tesla
 
-The GUI has far too many different points to show in detail here, so go and experiment!
+A interface tem pontos demais para mostrar em detalhes aqui, então vá lá e experimente!

@@ -5,9 +5,9 @@ navigation:
   icon: cropsnh:reinforcedSpade
 ---
 # CropsNH
-Sick of dealing with the random annoying traits of IC2 crops? Well now you don't have to! Introducing <Color id="GREEN">CropsNH</Color>!
+Cansado de lidar com as características aleatórias e irritantes dos cultivos do IC2? Bem, agora você não precisa mais! Apresentando o <Color id="GREEN">CropsNH</Color>!
 
-<Color id="GREEN">CropsNH</Color> is a fork of Agricraft, inspired by the previous IC2 crops system, but aiming to fix some of the problems players had with certain aspects of that system!
+O <Color id="GREEN">CropsNH</Color> é um fork do Agricraft, inspirado no antigo sistema de cultivos do IC2, mas com o objetivo de corrigir alguns dos problemas que os jogadores tinham com certos aspectos daquele sistema!
 
-This is such a huge feature that this guide will break it down into a few categories, so feel free to click on any of the categories to read the relevant info, and happy farming!
+Este é um recurso tão grande que este guia irá dividi-lo em algumas categorias, então sinta-se à vontade para clicar em qualquer uma das categorias para ler as informações relevantes, e bom cultivo!
 <Category name="Crops" rows="3"/>

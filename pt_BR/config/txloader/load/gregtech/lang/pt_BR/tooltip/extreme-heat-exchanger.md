@@ -1,15 +1,15 @@
-Inputs are {color_hot:Lava}, {color_hot:Hot Coolant}, {color_hot:Hot Solar Salt}, or {color_hot:Plasma}
-Outputs are {color_cold:Pahoehoe Lava}, {color_cold:IC2 Coolant}, {color_cold:Cold Solar Salt}, or {color_cold:Molten Metal}
-Converts distilled water into {color_steam:SH Steam} or {color_steam:SC Steam} in the process
-Outputs {color_steam:SC Steam} if the input rate of hot fluid is above a certain {color_mechanic:threshold}
-{color_danger:Explodes immediately if it runs out of distilled water}
+Entradas são {color_hot:Lava}, {color_hot:Refrigerante Quente}, {color_hot:Sal Solar Quente} ou {color_hot:Plasma}
+Saídas são {color_cold:Lava Pahoehoe}, {color_cold:Refrigerante do IC2}, {color_cold:Sal Solar Frio} ou {color_cold:Metal Fundido}
+Converte água destilada em {color_steam:Vapor Superaquecido} ou {color_steam:Vapor SC} no processo
+Emite {color_steam:Vapor SC} se a taxa de entrada do fluido quente estiver acima de um certo {color_mechanic:limite}
+{color_danger:Explode imediatamente se ficar sem água destilada}
 {hr}
-{color_hot:Lava} | SC Threshold {color_mechanic:80,000 {L}/s} | Max Input {color_hot:160,000 {L}/s} | Max Output {color_steam:640,000 {L}/t SC Steam}
-{color_hot:Hot Coolant} | SC Threshold {color_mechanic:8,000 {L}/s} | Max Input {color_hot:128,000 {L}/s} | Max Output {color_steam:1,280,000 {L}/t SC Steam}
-{color_hot:Hot Solar Salt} | SC Threshold {color_mechanic:1,600 {L}/s} | Max Input {color_hot:3,200 {L}/s} | Max Output {color_steam:160,000 {L}/t SC Steam}
+{color_hot:Lava} | Limite SC {color_mechanic:80,000 {L}/s} | Entrada Máx. {color_hot:160,000 {L}/s} | Saída Máx. {color_steam:640,000 {L}/t Vapor SC}
+{color_hot:Refrigerante Quente} | Limite SC {color_mechanic:8,000 {L}/s} | Entrada Máx. {color_hot:128,000 {L}/s} | Saída Máx. {color_steam:1,280,000 {L}/t Vapor SC}
+{color_hot:Sal Solar Quente} | Limite SC {color_mechanic:1,600 {L}/s} | Entrada Máx. {color_hot:3,200 {L}/s} | Saída Máx. {color_steam:160,000 {L}/t Vapor SC}
 {hr}
-{color_hot:Plasma} always outputs {color_steam:Dense SC Steam} regardless of input rate
-The max input and output rates depend on the plasma's density ({EU}/{L})
+{color_hot:Plasma} sempre emite {color_steam:Vapor SC Denso} independentemente da taxa de entrada
+As taxas máximas de entrada e saída dependem da densidade do plasma ({EU}/{L})
 {hr}
-A circuit in the controller lowers the SC threshold at the cost of steam
-{color_mechanic:-150 {L}/s} SC Threshold and {color_steam:-1.5%} steam output per circuit over 1
+Um circuito no controlador reduz o limite de SC ao custo de vapor
+{color_mechanic:-150 {L}/s} de Limite SC e {color_steam:-1.5%} de saída de vapor por circuito acima de 1

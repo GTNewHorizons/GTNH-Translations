@@ -1,36 +1,36 @@
 ---
 navigation:
-  title: Space Elevator Changes
+  title: Mudanças no Elevador Espacial
   parent: qol.md
   icon: gregtech:gt.blockmachines:14003
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
-# Space Elevator Changes
-A couple of nice quality of life changes have been given to the <Color id="GREEN">Space Elevator</Color> <ItemImage id="gregtech:gt.blockmachines:14003"/>
+# Mudanças no Elevador Espacial
+Algumas boas melhorias de qualidade de vida foram aplicadas ao <Color id="GREEN">Elevador Espacial (Space Elevator)</Color> <ItemImage id="gregtech:gt.blockmachines:14003"/>
 
-# Shared Space Elevator Inputs
-Have you ever wanted to add a few more <Color id="BLUE">Space Elevators</Color> to increase production, but found the redirection of computation to annoying? Now you can share the computation and plasma between __all__ mining modules of Space Elevators!
+# Entradas Compartilhadas do Elevador Espacial
+Já quis adicionar mais alguns <Color id="BLUE">Elevadores Espaciais (Space Elevators)</Color> para aumentar a produção, mas achou o redirecionamento de computação irritante demais? Agora você pode compartilhar a computação e o plasma entre __todos__ os módulos de mineração dos Elevadores Espaciais!
 
-If you still want precise tinkering of computation and/or plasma between modules, that is still possible by putting a hatch on that module as before, and it will only use the given amount of resources.
+Se você ainda quiser fazer ajustes finos de computação e/ou plasma entre os módulos, isso continua possível colocando uma escotilha (hatch) nesse módulo como antes, e ele usará apenas a quantidade de recursos fornecida.
 
 > [!NOTE]
-> This is only applied to mining modules, space assemblers and pumps will not work with this feature.
-> Old setups will still work as before
+> Isso se aplica apenas aos módulos de mineração; montadores espaciais (space assemblers) e bombas (pumps) não funcionarão com esse recurso.
+> Configurações antigas continuarão funcionando como antes
 
-# Space Miner GUI Improvements
+# Melhorias na Interface do Minerador Espacial
 <FloatingImage src="../assets/qol/space_gui.png" align="left" wrap="square" displayWidth="128">
   <ImageAnnotation>
-    The new <Color id="RED">Space Miner Utility</Color> panel
+    O novo painel <Color id="RED">Utilitário do Minerador Espacial (Space Miner Utility)</Color>
   </ImageAnnotation>
 </FloatingImage>
-The <Color id="GREEN">Space Mining Modules</Color> have had a huge interface update, removing a lot of the need to reference out-of-game resources such as spreadsheets!
+Os <Color id="GREEN">Módulos de Mineração Espacial (Space Mining Modules)</Color> receberam uma grande atualização de interface, eliminando boa parte da necessidade de consultar recursos fora do jogo, como planilhas!
 
-3 new panels have been added to the UI:
-- <Color id="BLUE">Space Miner Calculator</Color>: Lets you see what a specific configuration can yield, given a tier and distance setting!
-- <Color id="RED">Space Miner Utility Panel</Color>: Lets you see all of the different asteroids, and lets you see quickly which ones are able to be hit at given distances, miner tiers, or drone tiers
-- <Color color="#00ffff">Asteroid Information Panel</Color>: Shows all relevant information about an asteroid, allowing you to target it by automatically setting the miner distance so that specific asteroid is hit as often as possible!
+3 novos painéis foram adicionados à interface:
+- <Color id="BLUE">Calculadora do Minerador Espacial (Space Miner Calculator)</Color>: Permite ver o que uma configuração específica pode render, dado um nível (tier) e uma configuração de distância!
+- <Color id="RED">Painel Utilitário do Minerador Espacial (Space Miner Utility Panel)</Color>: Permite ver todos os diferentes asteroides e identificar rapidamente quais deles podem ser atingidos em determinadas distâncias, níveis de minerador ou níveis de drone
+- <Color color="#00ffff">Painel de Informações de Asteroide (Asteroid Information Panel)</Color>: Mostra todas as informações relevantes sobre um asteroide, permitindo mirá-lo configurando automaticamente a distância do minerador para que aquele asteroide específico seja atingido com a maior frequência possível!
 
-Everything currently able to be mined is now highlighted in the filter so you can see at a glance what is available!
+Tudo o que pode ser minerado no momento agora é destacado no filtro para que você veja de relance o que está disponível!

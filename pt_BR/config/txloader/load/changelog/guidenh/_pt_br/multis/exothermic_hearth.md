@@ -1,56 +1,56 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15517
+- gregtech:gt.blockmachines:15517
 navigation:
-  title: Exothermic Hearth
+  title: Lareira Exotérmica
   parent: multis.md
   icon: gregtech:gt.blockmachines:15517
 categories:
-    - New Multiblocks
-    - Structure Reworks
+- New Multiblocks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Exothermic Hearth
+# Lareira Exotérmica
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15517" />
 </GameScene>
-The <Color id="GREEN">Exothermic Hearth (ExH)</Color> is a ZPM tier multiblock for mass smelting dusts into ingots, crafting silicon boules, and heating up various materials. It replaces the previous Mega Electric Blast Furnace. The <Color id="GREEN">ExH</Color> is a direct upgrade from the Electric Blast Furnace <ItemImage id="gregtech:gt.blockmachines:1000"/> because it offers up to <Color id="RED">512</Color> parallels, supports <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> for serious overclocking, and has <Color id="BLUE">unlimited tier skips</Color>. That means it can run any recipe regardless of voltage tier as long as there is enough power and heat. The number of available parallels slowly increases up to 512 during activity and decreases back down to 256 while idle. Optionally, enable pyrotheum heating in the GUI of the controller to 6x the rate at which parallels are gained at the cost of 250-500 L/s of blazing pyrotheum. The <Color id="GREEN">ExH</Color> gains a 5% energy discount for every 900K over the recipe requirement and one perfect overclock for every 1,800K over the recipe requirement. The ExH only outperforms the Volcanus <ItemImage id="gregtech:gt.blockmachines:963"/> if it can take full advantage of its 512 parallels (4+ overclocks).
+A <Color id="GREEN">Lareira Exotérmica (Exothermic Hearth - ExH)</Color> é um multiblock de nível ZPM para fundição em massa de pós em lingotes, fabricação de lingotes cilíndricos de silício (silicon boules) e aquecimento de vários materiais. Ela substitui o antigo Mega Alto-Forno Elétrico (Mega Electric Blast Furnace). A <Color id="GREEN">ExH</Color> é uma melhoria direta em relação ao Alto-Forno Elétrico (Electric Blast Furnace) <ItemImage id="gregtech:gt.blockmachines:1000"/>, pois oferece até <Color id="RED">512</Color> paralelos, suporta <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> para overclocks intensos e tem <Color id="BLUE">pulos de nível (tier skips) ilimitados</Color>. Isso significa que ela pode executar qualquer receita independentemente do nível de tensão (voltage tier), contanto que haja energia e calor suficientes. O número de paralelos disponíveis aumenta lentamente até 512 durante a atividade e diminui de volta para 256 quando ociosa. Opcionalmente, ative o aquecimento por pirotéum (pyrotheum heating) na interface (GUI) do controlador para multiplicar por 6 a taxa de ganho de paralelos ao custo de 250-500 L/s de pirotéum incandescente (blazing pyrotheum). A <Color id="GREEN">ExH</Color> ganha um desconto de energia de 5% para cada 900K acima do requisito da receita e um overclock perfeito para cada 1,800K acima do requisito da receita. A ExH só supera o Volcanus <ItemImage id="gregtech:gt.blockmachines:963"/> se puder aproveitar totalmente seus 512 paralelos (4+ overclocks).
 <br clear="all"/>
 
-## Construction:
-The <Color id="GREEN">ExH</Color> has two tiered components. The heating coils determine the maximum tier of recipes, the energy discount, and the number of perfect overclocks. The glass determines the maximum tier of the energy hatch. UMV tier glass removes all restrictions. Buses/hatches may replace any hearth casing anywhere on the structure, except for the muffler hatch which is limited to the center casing on the top layer of the structure. Multi-amp and laser energy hatches are supported, but the latter requires at least UV tier glass. Use the Multiblock Structure Hologram Projector to visualize/build the structure with subchannels "coil" and "glass" to specify the tier of those components. 
-### Requires:
+## Construção:
+A <Color id="GREEN">ExH</Color> possui dois componentes por nível (tiered). As bobinas de aquecimento (heating coils) determinam o nível máximo das receitas, o desconto de energia e a quantidade de overclocks perfeitos. O vidro determina o nível máximo da escotilha de energia. Vidro de nível UMV remove todas as restrições. Barramentos/escotilhas podem substituir qualquer carcaça de lareira (hearth casing) em qualquer parte da estrutura, exceto a escotilha de silenciador (muffler hatch), que é limitada à carcaça central na camada superior da estrutura. Escotilhas de energia multi-ampere e a laser são suportadas, mas esta última exige vidro de nível UV no mínimo. Use o Projetor de Holograma de Estrutura Multiblock (Multiblock Structure Hologram Projector) para visualizar/construir a estrutura com os subcanais "coil" e "glass" para especificar o nível desses componentes. 
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15517"/><ItemImage id="gregtech:gt.blockmachines:15517"/>
 - 1,800-1,918 <ItemLink id="gregtech:gt.blockcasings14:3"/><ItemImage id="gregtech:gt.blockcasings14:3"/>
 - 925 <ItemLink id="gregtech:gt.blockcasings:11"/><ItemImage id="gregtech:gt.blockcasings:11"/>
-- 860 Heating Coil (tiered) <ItemImage id="gregtech:gt.blockcasings5:11"/>
+- 860 Bobina de Aquecimento (por nível) <ItemImage id="gregtech:gt.blockcasings5:11"/>
 - 780 <ItemLink id="miscutils:gtplusplus.blockcasings.2:11"/><ItemImage id="miscutils:gtplusplus.blockcasings.2:11"/>
 - 426 <ItemLink id="gregtech:gt.blockcasings8:10"/><ItemImage id="gregtech:gt.blockcasings8:10"/>
-- 332 Tiered Glass <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 332 Vidro por Nível <ItemImage id="bartworks:BW_GlasBlocks:15"/>
 - 308 <ItemLink id="gregtech:gt.blockcasings11:7"/><ItemImage id="gregtech:gt.blockcasings11:7"/>
 - 280 <ItemLink id="miscutils:miscutils.blockcasings:14"/><ItemImage id="miscutils:miscutils.blockcasings:14"/>
 - 131 <ItemLink id="gregtech:gt.blockcasings2:15"/><ItemImage id="gregtech:gt.blockcasings2:15"/>
 - 56 <ItemLink id="gregtech:gt.blockframes:163"/><ItemImage id="gregtech:gt.blockframes:163"/>
-- 1+ Energy Hatch (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:40"/>
-- 1 <ItemLink id="gregtech:gt.blockmachines:90"/> (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:90"/>
-- 1 Muffler Hatch (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:91"/>
-- 0+ Input Bus (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:70"/>
-- 0+ Input Hatch (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:70"/>
-- 0+ Output Bus (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:80"/>
-- 0+ Output Hatch (any hearth casing)<ItemImage id="gregtech:gt.blockmachines:60"/>
+- 1+ Escotilha de Energia (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:40"/>
+- 1 <ItemLink id="gregtech:gt.blockmachines:90"/> (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:90"/>
+- 1 Escotilha de Silenciador (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:91"/>
+- 0+ Barramento de Entrada (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:70"/>
+- 0+ Escotilha de Entrada (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:70"/>
+- 0+ Barramento de Saída (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:80"/>
+- 0+ Escotilha de Saída (qualquer carcaça de lareira)<ItemImage id="gregtech:gt.blockmachines:60"/>
 
-### Wallsharing:
-<Color id="GREEN">ExHs</Color> may wallshare each of their sides to save on casings and buses/hatches. That does NOT include any of the heating coils or glass. 
-## Usage:
-The <Color id="GREEN">ExH</Color> is a direct upgrade from the Electric Blast Furnace because it offers up to 512 parallels, supports multi-amp and laser energy hatches for serious overclocking, and has unlimited tier skips. That means it can run any recipe regardless of voltage tier as long as there is enough power and heat. For example, a ZPM 256A laser energy hatch can run UIV recipes if the heat capacity is high enough. The glass tier only limits the voltage tier of the energy hatch, NOT the voltage tier of recipes.
+### Compartilhamento de Paredes (Wallsharing):
+As <Color id="GREEN">ExHs</Color> podem compartilhar cada uma de suas laterais para economizar carcaças e barramentos/escotilhas. Isso NÃO inclui nenhuma das bobinas de aquecimento nem o vidro. 
+## Uso:
+A <Color id="GREEN">ExH</Color> é uma melhoria direta em relação ao Alto-Forno Elétrico, pois oferece até 512 paralelos, suporta escotilhas de energia multi-ampere e a laser para overclocks intensos e tem pulos de nível ilimitados. Isso significa que ela pode executar qualquer receita independentemente do nível de tensão, contanto que haja energia e calor suficientes. Por exemplo, uma escotilha de energia a laser ZPM de 256A pode executar receitas UIV se a capacidade térmica for alta o suficiente. O nível do vidro limita apenas o nível de tensão da escotilha de energia, e NÃO o nível de tensão das receitas.
 
-The number of available parallels slowly increases up to 512 during activity and decreases back down to 256 while idle, as seen below. It takes 30 minutes of continuous activity to achieve the maximum 512 parallels but only 4 minutes and 16 seconds to lose it all. Optionally, enable pyrotheum heating in the GUI of the controller to 6x the rate at which parallels are gained at the cost of 250-500 L/s of blazing pyrotheum. The consumption rate scales linearly with the number of additional parallels, but it allows the ExH to achieve the maximum 512 parallels in just 5 minutes instead. Running out of blazing pyrotheum while pyrotheum heating is enabled causes the machine to immediately shutdown and void the current recipe.
+O número de paralelos disponíveis aumenta lentamente até 512 durante a atividade e diminui de volta para 256 quando ociosa, conforme visto abaixo. Leva 30 minutos de atividade contínua para atingir o máximo de 512 paralelos, mas apenas 4 minutos e 16 segundos para perder tudo. Opcionalmente, ative o aquecimento por pirotéum na interface do controlador para multiplicar por 6 a taxa de ganho de paralelos ao custo de 250-500 L/s de pirotéum incandescente. A taxa de consumo escala linearmente com o número de paralelos adicionais, mas permite que a ExH atinja o máximo de 512 paralelos em apenas 5 minutos. Ficar sem pirotéum incandescente enquanto o aquecimento por pirotéum está ativado faz com que a máquina desligue imediatamente e apague (void) a receita atual.
 
-- +0.711 parallels per 5 seconds while active (pyrotheum heating disabled), 30 minutes to max
-- +4.267 parallels per 5 seconds while active (pyrotheum heating enabled), 5 minutes to max
-- -1 parallel per second while idle, 4.26 minutes to min
+- +0.711 paralelos a cada 5 segundos enquanto ativa (aquecimento por pirotéum desativado), 30 minutos até o máximo
+- +4.267 paralelos a cada 5 segundos enquanto ativa (aquecimento por pirotéum ativado), 5 minutos até o máximo
+- -1 paralelo por segundo enquanto ociosa, 4.26 minutos até o mínimo
 
-## Heat Capacity
-Lastly, the <Color id="GREEN">ExH</Color> gains a 5% energy discount for every 900K over the recipe requirement and one perfect overclock for every 1,800K over the recipe requirement. There is also a +100K heat bonus for every voltage tier above MV.
+## Capacidade Térmica
+Por fim, a <Color id="GREEN">ExH</Color> ganha um desconto de energia de 5% para cada 900K acima do requisito da receita e um overclock perfeito para cada 1,800K acima do requisito da receita. Há também um bônus de calor de +100K para cada nível de tensão acima de MV.

@@ -1,10 +1,10 @@
 ---
 navigation:
-  title: Magic Changes
+  title: Mudanças na Magia
   parent: /index.md
   icon: Thaumcraft:WandCasting
 ---
 
-There have been a few changes to magic within the pack! Nothing game-breaking, or changing progression, but some lovely quality of life and balance improvements!
+Houve algumas mudanças na magia dentro do modpack! Nada que quebre o jogo ou altere a progressão, mas algumas ótimas melhorias de qualidade de vida e balanceamento!
 
 <Category name="Magic Changes" rows="3"/>

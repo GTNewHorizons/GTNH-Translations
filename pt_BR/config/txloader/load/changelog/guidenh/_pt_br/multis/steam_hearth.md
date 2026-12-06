@@ -1,75 +1,75 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31087
+- gregtech:gt.blockmachines:31087
 navigation:
-  title: Steam Hearth
+  title: Lareira a Vapor
   parent: multis.md
   icon: gregtech:gt.blockmachines:31087
 categories:
-    - New Multiblocks
+- New Multiblocks
 author: Skorched
 date: 2026-05-25
 ---
 
-# Steam Hearth
+# Lareira a Vapor
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31087" />
 </GameScene>
-The <Color id="GREEN">Steam Hearth</Color> is a Steam tier multiblock for smelting, blasting, and smoking raw materials. The <Color id="GREEN">Steam Hearth</Color> is a direct upgrade from the singleblock steam furnace because it runs at 125% speed, only uses 62.5% of the steam normally required, and offers 8 parallels. There are two tiers of the machine: basic (T1) and high-pressure (T2). As with the other steam-age multiblocks, the high-pressure version consumes twice the amount of steam to run twice as fast. There are also three modes to pick from. The default <Color id="GREEN">Smelting</Color> mode can process any recipe without any restrictions or additional benefits. The <Color id="RED">Blasting</Color> mode restricts the machine to ores/metals for twice the speed and steam usage. The <Color id="BLUE">Smoking</Color> mode restricts the machine to food items for twice the speed and steam usage. The <Color id="GREEN">Steam Hearth</Color> is superseded by the <ItemLink id="gregtech:gt.blockmachines:1003"/> <ItemImage id="gregtech:gt.blockmachines:1003"/> in HV. 
+A <Color id="GREEN">Lareira a Vapor (Steam Hearth)</Color> é um multiblock de nível a Vapor (Steam tier) para fundir (smelting), assar em alto-forno (blasting) e defumar (smoking) matérias-primas. A <Color id="GREEN">Lareira a Vapor</Color> é uma melhoria direta em relação à fornalha a vapor de bloco único (singleblock steam furnace), pois funciona a 125% de velocidade, usa apenas 62.5% do vapor normalmente exigido e oferece 8 paralelos. Há dois níveis da máquina: básico (T1) e alta pressão (T2). Assim como nos outros multiblocks da era do vapor (steam-age), a versão de alta pressão consome o dobro da quantidade de vapor para funcionar duas vezes mais rápido. Há também três modos para escolher. O modo <Color id="GREEN">Fundição (Smelting)</Color> padrão pode processar qualquer receita sem restrições ou benefícios adicionais. O modo <Color id="RED">Alto-Forno (Blasting)</Color> restringe a máquina a minérios/metais em troca do dobro da velocidade e do consumo de vapor. O modo <Color id="BLUE">Defumação (Smoking)</Color> restringe a máquina a itens alimentícios em troca do dobro da velocidade e do consumo de vapor. A <Color id="GREEN">Lareira a Vapor</Color> é substituída pela <ItemLink id="gregtech:gt.blockmachines:1003"/> <ItemImage id="gregtech:gt.blockmachines:1003"/> em HV. 
 <br clear="all"/>
 
-## Construction:
-The only structural difference between the basic and high-pressure Steam Hearth is the material of the casings. Steam is only accepted through a <ItemLink id="gregtech:gt.blockmachines:31040" /> <ItemImage id="gregtech:gt.blockmachines:31040" /> (NOT an input hatch), much like other steam tier multiblocks. The steam input and output bus do not auto-push or auto-pull from adjacent inventories and therefore require hoppers, EnderIO item conduits, or conveyor modules for automation. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure where the number of projectors held in a single stack determines the tier of the machine (1=Basic, 2=High Pressure).
+## Construção:
+A única diferença estrutural entre a Lareira a Vapor básica e a de alta pressão é o material das carcaças. O vapor só é aceito por meio de uma <ItemLink id="gregtech:gt.blockmachines:31040" /> <ItemImage id="gregtech:gt.blockmachines:31040" /> (NÃO uma escotilha de entrada / input hatch), assim como em outros multiblocks de nível a vapor. Os barramentos de entrada e saída de vapor (steam input and output bus) não enviam nem puxam automaticamente de inventários adjacentes e, portanto, exigem funis (hoppers), conduítes de itens do EnderIO ou módulos de esteira (conveyor modules) para automação. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura, onde a quantidade de projetores segurados em uma única pilha determina o nível da máquina (1=Básico, 2=Alta Pressão).
 
-Assuming plates are made in a <ItemLink id="gregtech:gt.blockmachines:112" /> <ItemImage id="gregtech:gt.blockmachines:112" /> and rods are made with a file, a basic <Color id="GREEN">Steam Hearth</Color> (with the necessary hatches) requires 395 bronze ingots and 9 brick blocks to build. A high-pressure <Color id="GREEN">Steam Hearth</Color> requires 359 steel ingots, 63 bronze ingots, and 3 brick blocks to build. 
-### Requires:
+Assumindo que as chapas (plates) sejam feitas em um <ItemLink id="gregtech:gt.blockmachines:112" /> <ItemImage id="gregtech:gt.blockmachines:112" /> e as hastes (rods) sejam feitas com uma lima (file), uma <Color id="GREEN">Lareira a Vapor</Color> básica (com as escotilhas e barramentos necessários) exige 395 lingotes de bronze e 9 blocos de tijolo para ser construída. Uma <Color id="GREEN">Lareira a Vapor</Color> de alta pressão exige 359 lingotes de aço, 63 lingotes de bronze e 3 blocos de tijolo para ser construída. 
+### Requer:
 <Row gap="20" alignItems="center">
 <Column gap="8" alignItems="center">
-__Basic (T1) Requires:__
-  - 1 <ItemLink id="gregtech:gt.blockmachines:31087" /><ItemImage id="gregtech:gt.blockmachines:31087" />
-  - 2-6 <ItemLink id="gregtech:gt.blockcasings:10" /><ItemImage id="gregtech:gt.blockcasings:10" />
-  - 4 <ItemLink id="gregtech:gt.blockcasings2:2" /><ItemImage id="gregtech:gt.blockcasings2:2" />
-  - 4 <ItemLink id="gregtech:gt.blockcasings2:12" /><ItemImage id="gregtech:gt.blockcasings2:12" />
-  - 3 <ItemLink id="gregtech:gt.blockcasings3:13" /><ItemImage id="gregtech:gt.blockcasings3:13"/>
-  - 1+ <ItemLink id="gregtech:gt.blockmachines:31040"/><ItemImage id="gregtech:gt.blockmachines:31040"/>
-  - 1+ <ItemLink id="gregtech:gt.blockmachines:31046" /><ItemImage id="gregtech:gt.blockmachines:31046"/>
-  - 1+ <ItemLink id="gregtech:gt.blockmachines:31047" /><ItemImage id="gregtech:gt.blockmachines:31047"/>
+__Básico (T1) Requer:__
+- 1 <ItemLink id="gregtech:gt.blockmachines:31087" /><ItemImage id="gregtech:gt.blockmachines:31087" />
+- 2-6 <ItemLink id="gregtech:gt.blockcasings:10" /><ItemImage id="gregtech:gt.blockcasings:10" />
+- 4 <ItemLink id="gregtech:gt.blockcasings2:2" /><ItemImage id="gregtech:gt.blockcasings2:2" />
+- 4 <ItemLink id="gregtech:gt.blockcasings2:12" /><ItemImage id="gregtech:gt.blockcasings2:12" />
+- 3 <ItemLink id="gregtech:gt.blockcasings3:13" /><ItemImage id="gregtech:gt.blockcasings3:13"/>
+- 1+ <ItemLink id="gregtech:gt.blockmachines:31040"/><ItemImage id="gregtech:gt.blockmachines:31040"/>
+- 1+ <ItemLink id="gregtech:gt.blockmachines:31046" /><ItemImage id="gregtech:gt.blockmachines:31046"/>
+- 1+ <ItemLink id="gregtech:gt.blockmachines:31047" /><ItemImage id="gregtech:gt.blockmachines:31047"/>
 </Column>
 <Column gap="8" alignItems="center">
-__High-Pressure (T2) Requires:__
-  - 1 <ItemLink id="gregtech:gt.blockmachines:31087" /><ItemImage id="gregtech:gt.blockmachines:31087" />
-  - 2-6 <ItemLink id="gregtech:gt.blockcasings2" /><ItemImage id="gregtech:gt.blockcasings2" />
-  - 4 <ItemLink id="gregtech:gt.blockcasings2:3" /><ItemImage id="gregtech:gt.blockcasings2:3" />
-  - 4 <ItemLink id="gregtech:gt.blockcasings2:13" /><ItemImage id="gregtech:gt.blockcasings2:13" />
-  - 3 <ItemLink id="gregtech:gt.blockcasings3:14" /><ItemImage id="gregtech:gt.blockcasings3:14"/>
-  - 1+ <ItemLink id="gregtech:gt.blockmachines:31040"/><ItemImage id="gregtech:gt.blockmachines:31040"/>
-  - 1+ <ItemLink id="gregtech:gt.blockmachines:31046" /><ItemImage id="gregtech:gt.blockmachines:31046"/>
-  - 1+ <ItemLink id="gregtech:gt.blockmachines:31047" /><ItemImage id="gregtech:gt.blockmachines:31047"/>
+__Alta Pressão (T2) Requer:__
+- 1 <ItemLink id="gregtech:gt.blockmachines:31087" /><ItemImage id="gregtech:gt.blockmachines:31087" />
+- 2-6 <ItemLink id="gregtech:gt.blockcasings2" /><ItemImage id="gregtech:gt.blockcasings2" />
+- 4 <ItemLink id="gregtech:gt.blockcasings2:3" /><ItemImage id="gregtech:gt.blockcasings2:3" />
+- 4 <ItemLink id="gregtech:gt.blockcasings2:13" /><ItemImage id="gregtech:gt.blockcasings2:13" />
+- 3 <ItemLink id="gregtech:gt.blockcasings3:14" /><ItemImage id="gregtech:gt.blockcasings3:14"/>
+- 1+ <ItemLink id="gregtech:gt.blockmachines:31040"/><ItemImage id="gregtech:gt.blockmachines:31040"/>
+- 1+ <ItemLink id="gregtech:gt.blockmachines:31046" /><ItemImage id="gregtech:gt.blockmachines:31046"/>
+- 1+ <ItemLink id="gregtech:gt.blockmachines:31047" /><ItemImage id="gregtech:gt.blockmachines:31047"/>
 </Column>
 </Row>
 
-### Wallsharing:
-<Color id="GREEN">Steam Hearths</Color> may wallshare each of their sides to save on casings and buses/hatches. This is highly recommended because it saves a significant amount of bronze and steel. Sharing also works with other steam tier multiblocks that use the same type of casing. 
+### Compartilhamento de Paredes (Wallsharing):
+As <Color id="GREEN">Lareiras a Vapor</Color> podem compartilhar cada uma de suas laterais para economizar carcaças e barramentos/escotilhas. Isso é altamente recomendado porque economiza uma quantidade significativa de bronze e aço. O compartilhamento também funciona com outros multiblocks de nível a vapor que usam o mesmo tipo de carcaça. 
 
-## Usage:
-The <Color id="GREEN">Steam Hearth</Color> is a direct upgrade from the singleblock steam furnace because it runs at <Color id="GREEN">125%</Color> speed, only uses <Color id="BLUE">62.5%</Color> of the steam normally required, and offers <Color id="RED">8</Color> parallels. Upgrading to high-pressure (T2) doubles both the processing speed and steam consumption, as seen in the following table. Expect to use the <Color id="GREEN">Steam Hearth</Color> up to HV because of its large bonuses over singleblock machines.
+## Uso:
+A <Color id="GREEN">Lareira a Vapor</Color> é uma melhoria direta em relação à fornalha a vapor de bloco único, pois funciona a <Color id="GREEN">125%</Color> de velocidade, usa apenas <Color id="BLUE">62.5%</Color> do vapor normalmente exigido e oferece <Color id="RED">8</Color> paralelos. Atualizar para alta pressão (T2) dobra tanto a velocidade de processamento quanto o consumo de vapor, como visto na tabela a seguir. Espere usar a <Color id="GREEN">Lareira a Vapor</Color> até HV por conta de seus grandes bônus em relação às máquinas de bloco único.
 
-The <Color id="GREEN">Steam Hearth</Color> has three unique modes, listed below, to further increase the throughput of the machine by specializing in particular recipes. Notice that these modes mimic the vanilla furnace, blast furnace, and smoker. Switch modes in the GUI of the controller, or by using a screwdriver on the controller.
+A <Color id="GREEN">Lareira a Vapor</Color> tem três modos exclusivos, listados abaixo, para aumentar ainda mais a vazão da máquina especializando-se em receitas específicas. Note que esses modos imitam a fornalha padrão (vanilla furnace), o alto-forno (blast furnace) e o defumador (smoker). Alterne os modos na interface (GUI) do controlador ou usando uma chave de fenda (screwdriver) no controlador.
 
-- <Color id="GREEN">Smelting</Color> - No restrictions or additional benefits. The default universal mode.
-- <Color id="RED">Blasting</Color> - Restricted to ores/metals for twice the speed and steam consumption.
-- <Color id="BLUE">Smoking</Color> - Restricted to raw foods for twice the speed and steam consumption.
+- <Color id="GREEN">Fundição (Smelting)</Color> - Sem restrições ou benefícios adicionais. O modo universal padrão.
+- <Color id="RED">Alto-Forno (Blasting)</Color> - Restrito a minérios/metais em troca do dobro da velocidade e do consumo de vapor.
+- <Color id="BLUE">Defumação (Smoking)</Color> - Restrito a alimentos crus em troca do dobro da velocidade e do consumo de vapor.
 
-The following tables summarize the steam consumption and speed for both tiers of the <Color id="GREEN">Steam Hearth</Color> and the three different modes. For reference, a vanilla furnace smelts 0.10 items per second and a vanilla blast furnace/smoker smelts 0.20 items per second. 
-### __Basic (T1)__
-|  | <Color id="GREEN">Smelting</Color> | <Color id="RED">Blasting</Color> | <Color id="BLUE">Smoking</Color> |
+As tabelas a seguir resumem o consumo de vapor e a velocidade para ambos os níveis da <Color id="GREEN">Lareira a Vapor</Color> e os três modos diferentes. Como referência, uma fornalha padrão funde 0.10 itens por segundo e um alto-forno/defumador padrão funde 0.20 itens por segundo. 
+### __Básico (T1)__
+|  | <Color id="GREEN">Fundição (Smelting)</Color> | <Color id="RED">Alto-Forno (Blasting)</Color> | <Color id="BLUE">Defumação (Smoking)</Color> |
 | --------------- | --------------- | --------------- | --------------- |
-| Max Steam | 800 L/s | 1,600 L/s | 1,600 L/s |
-| Max Speed | 0.78 Items/s | 1.54 Items/s | 1.54 Items/s |
+| Vapor Máx. | 800 L/s | 1,600 L/s | 1,600 L/s |
+| Velocidade Máx. | 0.78 Itens/s | 1.54 Itens/s | 1.54 Itens/s |
 
-### __High-Pressure (T2)__
+### __Alta Pressão (T2)__
 
-|  | <Color id="GREEN">Smelting</Color> | <Color id="RED">Blasting</Color> | <Color id="BLUE">Smoking</Color> |
+|  | <Color id="GREEN">Fundição (Smelting)</Color> | <Color id="RED">Alto-Forno (Blasting)</Color> | <Color id="BLUE">Defumação (Smoking)</Color> |
 | --------------- | --------------- | --------------- | --------------- |
-| Max Steam | 1,600 L/s | 3,200 L/s | 3,200 L/s |
-| Max Speed | 1.54 Items/s | 3.08 Items/s | 3.08 Items/s |
+| Vapor Máx. | 1,600 L/s | 3,200 L/s | 3,200 L/s |
+| Velocidade Máx. | 1.54 Itens/s | 3.08 Itens/s | 3.08 Itens/s |

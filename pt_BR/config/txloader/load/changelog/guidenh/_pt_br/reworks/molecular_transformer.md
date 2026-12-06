@@ -1,45 +1,45 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15558
+- gregtech:gt.blockmachines:15558
 navigation:
-  title: Molecular Transformer
+  title: Transformador Molecular
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15558
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-23
 ---
 
-# Molecular Transformer
+# Transformador Molecular
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15558"/>
 </GameScene>
-The <Color id="GREEN">Molecular Transformer</Color> is an LuV tier multiblock that changes the molecular structure of items to produce new ones. The <Color id="GREEN">Molecular Transformer</Color> does not have a singleblock equivalent or any tiered bonuses for scaling. Each of the 18 recipes are one-to-one transformations that only require power to run. The <Color id="GREEN">Molecular Transformer</Color> is most commonly used for converting glowstone into sunnarium although Bees, Vacuum Reactors, and Fusion Reactors are all significantly better sources. The graphene throughput is also not worth it. 
+O <Color id="GREEN">Transformador Molecular</Color> é um multibloco de nível LuV que altera a estrutura molecular de itens para produzir novos. O <Color id="GREEN">Transformador Molecular</Color> não possui equivalente de bloco único nem bônus por nível para escalonamento. Cada uma das 18 receitas são transformações um-para-um que exigem apenas energia para funcionar. O <Color id="GREEN">Transformador Molecular</Color> é mais comumente usado para converter pedra luminosa (glowstone) em sunnarium, embora Abelhas, Reatores a Vácuo e Reatores de Fusão sejam fontes significativamente melhores. A vazão de grafeno também não vale a pena. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The only change to this multi made in this version was the structure
+> A única alteração feita neste multi nesta versão foi a estrutura
 
-## Construction
-The <Color id="GREEN">Molecular Transformer</Color> has no tiered components. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any molecular containment casing anywhere on the structure. Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass. 
+## Construção
+O <Color id="GREEN">Transformador Molecular</Color> não possui componentes divididos por nível. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de contenção molecular em qualquer lugar da estrutura. Escotilhas de energia multi-ampere e a laser não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15558" /> <ItemImage id="gregtech:gt.blockmachines:15558" />
 - 95-104 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.1:11" /> <ItemImage id="miscutils:gtplusplus.blockspecialcasings.1:11" />
 - 35 <ItemLink id="GoodGenerator:speedingPipe" /> <ItemImage id="GoodGenerator:speedingPipe" />
-- 30 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15" />
+- 30 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15" />
 - 14 <ItemLink id="gregtech:gt.blockcasings8:7" /> <ItemImage id="gregtech:gt.blockcasings8:7" />
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">Molecular Transformer</Color> may wallshare each of their sides to save on casings and buses/hatches. That includes the iridium casings on the left and right sides, or the glass on the back. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+O <Color id="GREEN">Transformador Molecular</Color> pode compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Isso inclui as carcaças de irídio nas laterais esquerda e direita, ou o vidro na parte traseira. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-There is nothing particularly unique about using the Molecular Transformer. There are no tiered bonuses for scaling and only imperfect overclocks
+## Uso
+Não há nada particularmente único sobre o uso do Transformador Molecular. Não há bônus por nível para escalonamento e apenas overclocks imperfeitos

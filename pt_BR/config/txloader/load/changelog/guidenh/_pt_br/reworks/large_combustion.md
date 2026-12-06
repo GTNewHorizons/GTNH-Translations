@@ -1,59 +1,59 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15533
+- gregtech:gt.blockmachines:15533
 navigation:
-  title: Large Combustion Engine
+  title: Motor de Combustão Grande
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15533
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Large Combustion Engine
+# Motor de Combustão Grande
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15533"/>
 </GameScene>
-The <Color id="GREEN">Large Combustion Engine (LCE)</Color> is an EV tier multiblock for generating power from combustible fuels. The <Color id="GREEN">LCE</Color> is a direct upgrade from singleblock combustion generators because it has much higher fuel efficiency and can output more than 1A of power. However, the <Color id="GREEN">LCE</Color> must be supplied with 1,000 L/h of lubricant to run, and optionally 40 L/s of oxygen to boost the machine. Boosting is highly recommended because it triples the maximum power output and increases the fuel efficiency from 100% to 150%. Power is extracted from a 4A dynamo hatch on the back of the machine. Do not break the dynamo hatch while the machine is running or else it explodes. Save on fuel by automatically toggling the <Color id="GREEN">LCE</Color> with an RS latch connected to a Lapotronic Supercapacitor <ItemImage id="gregtech:gt.blockmachines:13106"/>. The <Color id="GREEN">LCE</Color> is superseded by the Extreme Combustion Engine <ItemImage id="gregtech:gt.blockmachines:15534"/> and the Universal Chemical Fuel Engine <ItemImage id="gregtech:gt.blockmachines:15535"/> in IV. 
+O <Color id="GREEN">Motor de Combustão Grande (LCE)</Color> é um multibloco de nível EV para gerar energia a partir de combustíveis inflamáveis. O <Color id="GREEN">LCE</Color> é uma melhoria direta dos geradores a combustão de bloco único porque possui eficiência de combustível muito maior e pode gerar mais de 1A de energia. No entanto, o <Color id="GREEN">LCE</Color> deve ser abastecido com 1.000 L/h de lubrificante para funcionar e, opcionalmente, 40 L/s de oxigênio para impulsionar a máquina. O impulsionamento é altamente recomendado porque triplica a saída máxima de energia e aumenta a eficiência de combustível de 100% para 150%. A energia é extraída de uma escotilha dínamo de 4A na parte traseira da máquina. Não quebre a escotilha dínamo enquanto a máquina estiver funcionando, caso contrário ela explodirá. Economize combustível alternando automaticamente o <Color id="GREEN">LCE</Color> com um latch RS conectado a um Supercapacitor Lapotrônico <ItemImage id="gregtech:gt.blockmachines:13106"/>. O <Color id="GREEN">LCE</Color> é substituído pelo Motor de Combustão Extrema <ItemImage id="gregtech:gt.blockmachines:15534"/> e pelo Motor de Combustível Químico Universal <ItemImage id="gregtech:gt.blockmachines:15535"/> em IV. 
 
-[GTNH Power Planner](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
+[Planejador de Energia do GTNH](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure itself has changed, the core functionality of the multiblock is the same as previous
+> Apenas a estrutura em si mudou; a funcionalidade principal do multibloco continua igual à anterior
 
-## Construction
-The <Color id="GREEN">LCE</Color> has no tiered components. The maintenance hatch and muffler hatch may replace any stable titanium machine casing that is NOT touching a gear box casing. The input hatch(es) may replace any stable titanium machine casing that IS touching a gear box casing. A quadruple input hatch may be useful for inserting all the necessary fluids. The dynamo hatch is limited to the center casing on the right side of the structure, opposite the controller, and cannot be greater than 4A. There is also mandatory air in front of the engine intake casings. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure. 
+## Construção
+O <Color id="GREEN">LCE</Color> não possui componentes divididos por nível. A escotilha de manutenção e a escotilha de silenciador podem substituir qualquer carcaça de máquina de titânio estável que NÃO esteja tocando uma carcaça de caixa de engrenagens. A(s) escotilha(s) de entrada podem substituir qualquer carcaça de máquina de titânio estável que ESTEJA tocando uma carcaça de caixa de engrenagens. Uma escotilha de entrada quádrupla pode ser útil para inserir todos os fluidos necessários. A escotilha dínamo é limitada à carcaça central no lado direito da estrutura, oposta ao controlador, e não pode ser maior que 4A. Também há ar obrigatório na frente das carcaças de admissão de motor. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15533"/><ItemImage id="gregtech:gt.blockmachines:15533"/>
 - 21 <ItemLink id="gregtech:gt.blockframes:473"/><ItemImage id="gregtech:gt.blockframes:473"/>
 - 19 <ItemLink id="gregtech:gt.blockcasings8"/><ItemImage id="gregtech:gt.blockcasings8"/>
 - 10-15 <ItemLink id="gregtech:gt.blockcasings4:2"/><ItemImage id="gregtech:gt.blockcasings4:2"/>
 - 8 <ItemLink id="gregtech:gt.blockcasings4:13"/><ItemImage id="gregtech:gt.blockcasings4:13"/>
 - 4 <ItemLink id="gregtech:gt.blockcasings2:4"/><ItemImage id="gregtech:gt.blockcasings2:4"/>
-- 1 Dynamo Hatch (right center casing) <ItemImage id="gregtech:gt.blockmachines:30"/>
-- 1 Maintenance Hatch (any titanium casing not next to gearbox) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any titanium casing not next to gearbox) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 1+ Input Hatch (any titanium casing not next to gearbox) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 1 Escotilha Dínamo (carcaça central direita) <ItemImage id="gregtech:gt.blockmachines:30"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de titânio não adjacente à caixa de engrenagens) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça de titânio não adjacente à caixa de engrenagens) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 1+ Escotilha de Entrada (qualquer carcaça de titânio não adjacente à caixa de engrenagens) <ItemImage id="gregtech:gt.blockmachines:50" />
 
-### Wallsharing
-<Color id="GREEN">LCEs</Color> may wallshare each of their sides to save on casings, frame boxes, and buses/hatches. That does NOT include the input hatch due to the restriction on its location. 
+### Compartilhamento de Paredes
+Os <Color id="GREEN">LCEs</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura e barramentos/escotilhas. Isso NÃO inclui a escotilha de entrada devido à restrição em sua localização. 
 
-## Usage
-The <Color id="GREEN">LCE</Color> generates power from combustible diesel fuels. The most popular options are light fuel, diesel, and cetane-boosted diesel. Jet Fuel A and high octane gasoline are also fairly common, but they are typically used in the Extreme Combustion Engine or Universal Chemical Fuel Engine instead. The last two fuels have such high energy values that they cannot be used in the default mode. 
+## Uso
+O <Color id="GREEN">LCE</Color> gera energia a partir de combustíveis diesel inflamáveis. As opções mais populares são combustível leve, diesel e diesel impulsionado com cetano. Combustível de Jato A e gasolina de alta octanagem também são bastante comuns, mas são normalmente usados no Motor de Combustível Químico Universal ou no Motor de Combustão Extrema em vez disso. Os dois últimos combustíveis têm valores energéticos tão altos que não podem ser usados no modo padrão. 
 
-The <Color id="GREEN">LCE</Color> has two operating modes, listed below. The machine automatically switches between them based on the available inputs. Boosting is highly recommended because it triples the maximum EU/t and increases the fuel efficiency from 100% to 150%. The oxygen is not difficult to sustain--simply build a sugar beet or sweed farm and electrolyze the sugar.
+O <Color id="GREEN">LCE</Color> possui dois modos de operação, listados abaixo. A máquina alterna automaticamente entre eles com base nas entradas disponíveis. O impulsionamento é altamente recomendado porque triplica o EU/t máximo e aumenta a eficiência de combustível de 100% para 150%. O oxigênio não é difícil de sustentar — basta construir uma fazenda de beterraba-sacarina ou sweed e eletrolisar o açúcar.
 
-_Default_
-- Inputs: Fuel + 1,000 L/h lubricant
-- Output: Maximum 2,048 EU/t at 100% fuel efficiency.
+_Padrão_
+- Entradas: Combustível + 1.000 L/h de lubrificante
+- Saída: Máximo de 2.048 EU/t com 100% de eficiência de combustível.
 
-_Boosted_
-- Inputs: Fuel + 1,000 L/h lubricant + 40 L/s oxygen
-- Output: Maximum 6,144 EU/t at 150% fuel efficiency.
+_Impulsionado_
+- Entradas: Combustível + 1.000 L/h de lubrificante + 40 L/s de oxigênio
+- Saída: Máximo de 6.144 EU/t com 150% de eficiência de combustível.
 
-The <Color id="GREEN">LCE</Color> also has its own efficiency value that is directly proportional to the power output of the machine. The efficiency of the <Color id="GREEN">LCE</Color> increases linearly while the machine is active and almost immediately resets back to 0% while the machine is idle. It takes 33s (default) or 100s (boosted) to reach maximum efficiency. View the current efficiency by using a Portable Scanner on the controller, or by looking at the efficiency value in WAILA.
+O <Color id="GREEN">LCE</Color> também possui seu próprio valor de eficiência que é diretamente proporcional à saída de energia da máquina. A eficiência do <Color id="GREEN">LCE</Color> aumenta linearmente enquanto a máquina está ativa e retorna quase imediatamente a 0% enquanto a máquina está ociosa. Leva 33s (padrão) ou 100s (impulsionado) para atingir a eficiência máxima. Veja a eficiência atual usando um Scanner Portátil no controlador, ou observando o valor de eficiência no WAILA.
 
-The <Color id="GREEN">LCE</Color> should run for as long as possible but not forever because additional EU is voided once the dynamo hatch is full. The solution is to automatically toggle the <Color id="GREEN">LCE</Color> with an RS latch connected to a Lapotronic Supercapacitor or battery buffer.
+O <Color id="GREEN">LCE</Color> deve funcionar pelo maior tempo possível, mas não para sempre, porque o EU adicional é anulado assim que a escotilha dínamo estiver cheia. A solução é alternar automaticamente o <Color id="GREEN">LCE</Color> com um latch RS conectado a um Supercapacitor Lapotrônico ou buffer de bateria.

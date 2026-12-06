@@ -1,52 +1,52 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15551
+- gregtech:gt.blockmachines:15551
 navigation:
-  title: Industrial Chemical Bath
+  title: Banho Químico Industrial
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15551
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Industrial Chemical Bath
+# Banho Químico Industrial
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15551"/>
 </GameScene>
-The <Color id="GREEN">Industrial Chemical Bath (ICB)</Color> is an EV tier multiblock for chemical bathing various materials. The <Color id="GREEN">ICB</Color> is a direct upgrade from the singleblock chemical bath because it runs at <Color id="RED">500%</Color> speed and offers <Color id="BLUE">4</Color> parallels per voltage tier. 
+O <Color id="GREEN">Banho Químico Industrial (BQI)</Color> é um multibloco de nível EV para o banho químico de vários materiais. O <Color id="GREEN">BQI</Color> é uma melhoria direta em relação ao banho químico de bloco único porque funciona a <Color id="RED">500%</Color> de velocidade e oferece <Color id="BLUE">4</Color> paralelos por nível de tensão. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Separation: The Ore Washing Plant has been separated into individual structures (such as this one!)
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Separação: A Usina de Lavagem de Minérios foi separada em estruturas individuais (como esta!)
 
-## Construction
-The <Color id="GREEN">ICB</Color> has no tiered components. Buses/hatches may replace any wash plant casing anywhere on the structure. <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are not supported, but there can be multiple regular energy hatches for overclocking. The water is a one-time-cost to prime the machine and inserted into the structure via a reservoir hatch or input hatch. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure. 
+## Construção
+O <Color id="GREEN">BQI</Color> não possui componentes por nível. Barramentos/escotilhas podem substituir qualquer carcaça de usina de lavagem em qualquer lugar da estrutura. <Color id="GREEN">Escotilhas de Energia Multi-Amp e a Laser</Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclock. A água é um custo único para preparar a máquina e é inserida na estrutura através de uma escotilha de reservatório ou escotilha de entrada. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15551"/><ItemImage id="gregtech:gt.blockmachines:15551"/>
 - 30-38 <ItemLink id="miscutils:gtplusplus.blockcasings.2:4"/><ItemImage id="miscutils:gtplusplus.blockcasings.2:4"/>
 - 20 <ItemLink id="miscutils:blockFrameGtWatertightSteel"/><ItemImage id="miscutils:blockFrameGtWatertightSteel"/>
 - 4 <ItemLink id="gregtech:gt.blockcasings8"/><ItemImage id="gregtech:gt.blockcasings8"/>
 - 2 <ItemLink id="gregtech:gt.blockmetal8:6"/><ItemImage id="gregtech:gt.blockmetal8:6"/>
 - 2 <ItemLink id="gregtech:gt.blockmetal2:7"/><ItemImage id="gregtech:gt.blockmetal2:7"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">ICBs</Color> may wallshare each of their sides to save on casings and buses/hatches. That includes the reservoir hatch for supplying water. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+Os <Color id="GREEN">BQIs</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Isso inclui a escotilha de reservatório para o fornecimento de água. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">ICB</Color> is a direct upgrade from the singleblock chemical bath because it runs at 500% speed and offers 4 parallels per voltage tier, as seen in the following table. 
+## Uso
+O <Color id="GREEN">BQI</Color> é uma melhoria direta em relação ao banho químico de bloco único porque funciona a 500% de velocidade e oferece 4 paralelos por nível de tensão, conforme visto na tabela a seguir. 
 
 
 | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |

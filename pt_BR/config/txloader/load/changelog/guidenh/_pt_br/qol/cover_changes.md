@@ -1,31 +1,31 @@
 ---
 navigation:
-  title: Cover Changes
+  title: Mudanças nas Tampas
   parent: qol.md
   icon: gregtech:gt.metaitem.01:32659
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Cover Changes
-A few changes have been made to the use of <Color id="GREEN">Covers</Color> for both GregTech machines and their pipes and cables. They are outlined below
+# Mudanças nas Tampas
+Algumas mudanças foram feitas no uso de <Color id="GREEN">Tampas (Covers)</Color> tanto para máquinas do GregTech quanto para seus tubos e cabos. Elas estão descritas abaixo
 
-# Breaking Covers on Machines
-Sometimes the smallest changes can feel the largest!
+# Quebrar Tampas em Máquinas
+Às vezes, as menores mudanças podem parecer as maiores!
 
-Breaking a block with a cover on will now drop the cover if holding Shift whilst breaking. Just breaking will keep the same behaviour
+Quebrar um bloco com uma tampa agora derrubará a tampa se você segurar Shift ao quebrar. Quebrar normalmente manterá o mesmo comportamento
 
-# Dyed Glass Covers
-Ever wished you could add **dyed glass** (or other translucent covers) onto your pipes and machines? Well now you can!
+# Tampas de Vidro Colorido
+Já desejou poder adicionar **vidro colorido** (ou outras tampas translúcidas) nos seus tubos e máquinas? Pois agora você pode!
 
-By crafting an AE2 Facade with your favourite colour of dyed glass and place it on your:
-- Pipes
-- Cables
-- Frames
-- Machines
+Fabricando uma Fachada do AE2 (AE2 Facade) com a sua cor favorita de vidro colorido e colocando-a nos seus:
+- Tubos
+- Cabos
+- Estruturas (Frames)
+- Máquinas
 <RecipeFor id="appliedenergistics2:item.ItemFacade:{itemName:stained_glass,x:[95,1,],modid:minecraft}" />
 
-# Renaming
-Though a minor change, the <Color id="RED">Advanced Redstone Receiver/Transmitter (Internal)</Color> has now been renamed to the <Color id="GREEN">Wireless Machine Controller Cover</Color> <ItemImage id="gregtech:gt.metaitem.01:32747" />
+# Renomeação
+Embora seja uma mudança pequena, o <Color id="RED">Receptor/Transmissor de Redstone Avançado (Interno)</Color> agora foi renomeado para <Color id="GREEN">Tampa Controladora de Máquina sem Fio (Wireless Machine Controller Cover)</Color> <ItemImage id="gregtech:gt.metaitem.01:32747" />

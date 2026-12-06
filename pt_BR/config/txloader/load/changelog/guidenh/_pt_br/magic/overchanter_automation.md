@@ -1,17 +1,17 @@
 ---
 navigation:
-  title: Overchanter Automation
+  title: Automação do Sobre-Encantador
   parent: magic.md
   icon: thaumicbases:overchanter
 categories:
-    - Magic Changes
-    - Quality Of Life
+- Magic Changes
+- Quality Of Life
 author: koolkrafter5
 date: 2026-06-11
 ---
 
-Wish you didn't need to <Color id="RED">babysit</Color> your <ItemLink id="thaumicbases:overchanter"/> <ItemImage id="thaumicbases:overchanter"/> while it <Color id="BLUE">empowers</Color> your gear? Now it can work <Color id="BLUE">on its own</Color>!
+Gostaria de não precisar <Color id="RED">ficar vigiando</Color> o seu <ItemLink id="thaumicbases:overchanter"/> <ItemImage id="thaumicbases:overchanter"/> enquanto ele <Color id="BLUE">fortalece</Color> seu equipamento? Agora ele pode funcionar <Color id="BLUE">sozinho</Color>!
 
-Give it a <Color id="RED">redstone</Color> pulse when it has an item inside, and it will pull <Color id="GREEN">XP</Color> from any <ItemImage id="Automagy:blockXPJar:0:{xp:10545}"/> or <ItemImage id="EnderIO:blockExperienceObelisk"/> nearby.
+Dê a ele um pulso de <Color id="RED">redstone</Color> quando houver um item dentro, e ele puxará <Color id="GREEN">XP</Color> de qualquer <ItemImage id="Automagy:blockXPJar:0:{xp:10545}"/> ou <ItemImage id="EnderIO:blockExperienceObelisk"/> próximo.
 
-Automation will only be able to extract the item when it has <Color id="BLUE">no more enchantments</Color> that can be upgraded.
+A automação só poderá extrair o item quando ele <Color id="BLUE">não tiver mais encantamentos</Color> que possam ser aprimorados.

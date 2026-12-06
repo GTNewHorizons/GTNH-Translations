@@ -1,20 +1,20 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15753
+- gregtech:gt.blockmachines:15753
 navigation:
-  title: Vis-Regulated Maintenance Hatch
+  title: Escotilha de Manutenção Regulada por Vis
   parent: magic.md
   icon: gregtech:gt.blockmachines:15753
 categories:
-    - Magic Changes
-    - Quality Of Life
+- Magic Changes
+- Quality Of Life
 author: Skorched
 date: 2026-05-23
 ---
 
-Ever wished there was a way to automate your maintenance foci to keep your machines going? Well let me introduce to you the <ItemLink id="gregtech:gt.blockmachines:15753"/> <ItemImage id="gregtech:gt.blockmachines:15753"/>! This is an automated magical solution that keeps your machines running by using <Color id="RED">Centi-Vis</Color>
+Já desejou que houvesse uma maneira de automatizar seus focos de manutenção para manter suas máquinas funcionando? Bem, deixe-me apresentar a você a <ItemLink id="gregtech:gt.blockmachines:15753"/> <ItemImage id="gregtech:gt.blockmachines:15753"/>! Esta é uma solução mágica automatizada que mantém suas máquinas operando usando <Color id="RED">Centi-Vis</Color>
 
-To repair maintenance issues, it draws 25 Primal Vis (2,500 Centi-Vis) of each aspect from your network.
+Para reparar problemas de manutenção, ela consome 25 de Vis Primal (2.500 Centi-Vis) de cada aspecto da sua rede.
 
-In order to craft it, you will have to take a small detour into some dark magic and complete some new research in the <Color id="GREEN">EMT Tab</Color>. For those of you deep into magic however it is a worthy investment for having your hatches work for you!
+Para fabricá-la, você terá que fazer um pequeno desvio para a magia negra e concluir algumas novas pesquisas na <Color id="GREEN">Aba EMT</Color>. No entanto, para aqueles que estão profundamente imersos na magia, é um investimento que vale a pena para fazer suas escotilhas trabalharem por você!
 <RecipeFor id="gregtech:gt.blockmachines:15753" />

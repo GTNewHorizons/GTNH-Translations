@@ -1,28 +1,28 @@
 ---
 navigation:
-  title: Bigger Input Buses
+  title: Barramentos de Entrada Maiores
   parent: qol.md
   icon: gregtech:gt.blockmachines:79
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Bigger Input Buses
-There are two main changes being made to larger sized input/output buses as outlined below
+# Barramentos de Entrada Maiores
+Há duas mudanças principais sendo feitas nos barramentos de entrada/saída de tamanhos maiores, conforme descrito abaixo
 
-# Higher Tier Input Buses
+# Barramentos de Entrada de Níveis Superiores
 <FloatingImage src="../assets/qol/uhv_bus.png" align="left" displayWidth="128" wrap="square" >
   <ImageAnnotation>
-    The UI of a UHV Input Bus
+    A interface de um Barramento de Entrada UHV
   </ImageAnnotation>
 </FloatingImage>
-In exchange for a sacrifice of Super Buses, you can now craft <Color id="GREEN">Input</Color> and <Color id="RED">Output</Color> Buses right the way up to UHV!
+Em troca do sacrifício dos Super Barramentos (Super Buses), agora você pode fabricar Barramentos de <Color id="GREEN">Entrada</Color> e de <Color id="RED">Saída</Color> até o nível UHV!
 
-Following on from previous buses, the new ones will have <Color color="#00ffff">n<sup>2</sup></Color> slots, where __n__ is the voltage tier (ULV=1)
+Seguindo a lógica dos barramentos anteriores, os novos terão <Color color="#00ffff">n<sup>2</sup></Color> espaços, onde __n__ é o nível de voltagem (ULV=1)
 
-Super buses already made/placed will remain, however will be uncraftable.
+Super barramentos já fabricados/posicionados permanecerão, porém não poderão mais ser fabricados.
 <br clear="all"/>
-# Quantum/Compressed Buses
-As part of a general revamp for non-AE2 logistics, a new set of input/output buses have been added! The <Color id="GREEN">Quantum Bus</Color> <ItemImage id="gregtech:gt.blockmachines:2757" /> and the <Color id="BLUE">Compressed Bus</Color> <ItemImage id="gregtech:gt.blockmachines:2751" /> are more enhanced equivalents of "regular" I/O buses in that they can now hold more than a stack per slot!
+# Barramentos Quânticos/Comprimidos
+Como parte de uma reformulação geral para a logística não baseada em AE2, um novo conjunto de barramentos de entrada/saída foi adicionado! O <Color id="GREEN">Barramento Quântico (Quantum Bus)</Color> <ItemImage id="gregtech:gt.blockmachines:2757" /> e o <Color id="BLUE">Barramento Comprimido (Compressed Bus)</Color> <ItemImage id="gregtech:gt.blockmachines:2751" /> são equivalentes mais avançados dos barramentos de E/S "comuns", pois agora podem armazenar mais de uma pilha por espaço!

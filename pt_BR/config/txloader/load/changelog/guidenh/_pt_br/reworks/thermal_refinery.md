@@ -1,72 +1,72 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15538
+- gregtech:gt.blockmachines:15538
 navigation:
-  title: Large Thermal Refinery
+  title: Refinaria Térmica Grande
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15538
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-23
 ---
 
-# Large Thermal Refinery
+# Refinaria Térmica Grande
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15538"/>
 </GameScene>
-The <Color id="GREEN">Large Thermal Refinery (LTR)</Color> is an EV tier multiblock for refining crushed ores and recycling depleted fuel rods. The <Color id="GREEN">LTR</Color> is a direct upgrade from the singleblock thermal centrifuge because it runs up to <Color id="RED">320%</Color> speed, uses as little as <Color id="BLUE">39%</Color> of the EU/t normally required, and offers <Color color="#ed6401">8</Color> parallels per voltage tier and 2 parallels per solenoid tier. Furthermore, every heating coil tier gives a 5% speed bonus (additive) and 5% EU/t discount (multiplicative). 
+A <Color id="GREEN">Refinaria Térmica Grande (LTR)</Color> é um multibloco de nível EV para refinar minérios triturados e reciclar barras de combustível esgotadas. A <Color id="GREEN">LTR</Color> é uma melhoria direta da centrífuga térmica de bloco único porque opera a até <Color id="RED">320%</Color> de velocidade, usa apenas <Color id="BLUE">39%</Color> do EU/t normalmente exigido e oferece <Color color="#ed6401">8</Color> paralelos por nível de voltagem e 2 paralelos por nível de solenoide. Além disso, cada nível de bobina de aquecimento concede um bônus de velocidade de 5% (aditivo) e um desconto de 5% no EU/t (multiplicativo). 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multi (aside from the new structure):
-> - Tiered Coils: 5% additive bonus speed per tier, 5% multiplicative power reduction per tier
-> - Tiered Solenoids: 2 parallels per solenoid tier
+> As seguintes alterações foram feitas no multibloco (além da nova estrutura):
+> - Bobinas por Nível: Bônus de velocidade aditivo de 5% por nível, redução de energia multiplicativa de 5% por nível
+> - Solenoides por Nível: 2 paralelos por nível de solenoide
 
-## Construction
-The <Color id="GREEN">LTR</Color> has two tiered components. The <Color id="RED">Heating Coils</Color> increase the speed bonus and energy discount of the machine. The <Color id="BLUE">Solenoids</Color> increase the number of parallels. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any thermal processing casing anywhere on the structure. Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannels "coil", "solenoid", and "glass" to specify the tier of those components. 
+## Construção
+A <Color id="GREEN">LTR</Color> possui dois componentes divididos por nível. As <Color id="RED">Bobinas de Aquecimento</Color> aumentam o bônus de velocidade e o desconto de energia da máquina. Os <Color id="BLUE">Solenoides</Color> aumentam o número de paralelos. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de processamento térmico em qualquer lugar da estrutura. Escotilhas de energia multi-ampere e a laser não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com os subcanais "coil", "solenoid" e "glass" para especificar o nível desses componentes. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15538" /> <ItemImage id="gregtech:gt.blockmachines:15538" />
 - 85-92 <ItemLink id="miscutils:gtplusplus.blockcasings.2" /> <ItemImage id="miscutils:gtplusplus.blockcasings.2" />
 - 20 <ItemLink id="gregtech:gt.blockframes:348" /> <ItemImage id="gregtech:gt.blockframes:348" />
-- 16 Heating Coil <ItemImage id="gregtech:gt.blockcasings5:11" />
-- 6 Solenoid Superconductor Coil <ItemImage id="gregtech:gt.blockcasings.cyclotron_coils:10" />
-- 6 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15" />
+- 16 Bobina de Aquecimento <ItemImage id="gregtech:gt.blockcasings5:11" />
+- 6 Bobina Supercondutora de Solenoide <ItemImage id="gregtech:gt.blockcasings.cyclotron_coils:10" />
+- 6 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15" />
 - 4 <ItemLink id="gregtech:gt.blockcasings:11" /> <ItemImage id="gregtech:gt.blockcasings:11" />
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">LTRs</Color> may wallshare each of their sides to save on casings, glass, frame boxes, and buses/hatches. Many recipes use 2A of power so it is NOT possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines without at least fluxed electrum coils. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">LTRs</Color> podem compartilhar cada um de seus lados para economizar carcaças, vidro, caixas de estrutura e barramentos/escotilhas. Muitas receitas usam 2A de energia, então NÃO é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas sem pelo menos bobinas de electro fundido. 
 
-## Usage
-The <Color id="GREEN">LTR</Color> is a direct upgrade from the singleblock thermal centrifuge because it runs up to <Color id="RED">320%</Color> speed, uses as little as <Color id="BLUE">39%</Color> of the EU/t normally required, and offers <Color color="#ed6401">8</Color> parallels per voltage tier and <Color id="GREEN">2</Color> parallels per solenoid tier, as seen in the following table. Furthermore, every heating coil tier gives a 5% speed bonus (additive) and 5% EU/t discount (multiplicative). 
-### Heating Coils:
-|  Coil | Speed | EU/t |
+## Uso
+A <Color id="GREEN">LTR</Color> é uma melhoria direta da centrífuga térmica de bloco único porque opera a até <Color id="RED">320%</Color> de velocidade, usa apenas <Color id="BLUE">39%</Color> do EU/t normalmente exigido e oferece <Color color="#ed6401">8</Color> paralelos por nível de voltagem e <Color id="GREEN">2</Color> paralelos por nível de solenoide, conforme visto na tabela a seguir. Além disso, cada nível de bobina de aquecimento concede um bônus de velocidade de 5% (aditivo) e um desconto de 5% no EU/t (multiplicativo). 
+### Bobinas de Aquecimento:
+|  Bobina | Velocidade | EU/t |
 | --------------- | --------------- | --------------- |
-| Cupronickel | 255% | 76.0% |
-| Kanthal | 260% | 72.2% |
-| Nichrome | 265% | 68.6% |
-| TPV-Alloy | 270% | 65.2% |
-| HSS-G | 275% | 61.9% |
-| HSS-S | 280% | 58.8% |
-| Naquadah | 285% | 55.9% |
-| Naquadah Alloy | 290% | 53.1% |
-| Trinium | 295% | 50.4% |
-| Fluxed Electrum | 300% | 47.9% |
-| Awakened Draconium | 305% | 45.5% |
-| Infinity | 310% | 43.2% |
-| Hypogen | 315% | 41.1% |
-| Eternal | 320% | 39.0% |
+| Cuproníquel | 255% | 76,0% |
+| Kanthal | 260% | 72,2% |
+| Nicromo | 265% | 68,6% |
+| Liga TPV | 270% | 65,2% |
+| HSS-G | 275% | 61,9% |
+| HSS-S | 280% | 58,8% |
+| Naquadah | 285% | 55,9% |
+| Liga de Naquadah | 290% | 53,1% |
+| Trínio | 295% | 50,4% |
+| Electro Fundido | 300% | 47,9% |
+| Dracônio Desperto | 305% | 45,5% |
+| Infinito | 310% | 43,2% |
+| Hipogênio | 315% | 41,1% |
+| Eterno | 320% | 39,0% |
 
-### Solenoids:
+### Solenoides:
 
 |  | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
 |--------------- | -------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |

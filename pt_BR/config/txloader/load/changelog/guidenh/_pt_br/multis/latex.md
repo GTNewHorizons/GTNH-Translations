@@ -1,12 +1,12 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15752
+- gregtech:gt.blockmachines:15752
 navigation:
   title: L.A.T.E.X.
   parent: multis.md
   icon: gregtech:gt.blockmachines:15752
 categories:
-    - New Multiblocks
+- New Multiblocks
 author: Skorched
 date: 2026-05-25
 ---
@@ -15,55 +15,55 @@ date: 2026-05-25
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15752" />
 </GameScene>
-The <Color id="GREEN">Laminated Application and Thermal Enclosure eXpert (LATEX)</Color>, the mouthful that it is, is an HV tier multiblock for coating cables. The <Color id="GREEN">LATEX</Color> is a direct upgrade from the singleblock assembler for cable coating because it runs at <Color id="GREEN">200%</Color> speed, only uses <Color id="RED">85%</Color> of the EU/t normally required, and offers <Color id="BLUE">8</Color> parallels per voltage tier. There is also an additive 6.25% rubber discount based on the tier of the item pipe casings and the unique opportunity to insert an elastic singularity inside the controller to double the amount of parallels, gain another 25% rubber discount, and unlock the ability to use multi-amp and laser energy hatches. 
+O <Color id="GREEN">Laminated Application and Thermal Enclosure eXpert (LATEX)</Color>, por mais longo que seja esse nome, é um multiblock de nível HV para revestir cabos (coating cables). O <Color id="GREEN">LATEX</Color> é uma melhoria direta em relação ao montador de bloco único (singleblock assembler) para revestimento de cabos, pois funciona a <Color id="GREEN">200%</Color> de velocidade, usa apenas <Color id="RED">85%</Color> do EU/t normalmente exigido e oferece <Color id="BLUE">8</Color> paralelos por nível de tensão (voltage tier). Há também um desconto cumulativo de 6.25% de borracha com base no nível das carcaças de cano de item (item pipe casings) e a oportunidade exclusiva de inserir uma singularidade elástica (elastic singularity) dentro do controlador para dobrar a quantidade de paralelos, ganhar mais 25% de desconto de borracha e desbloquear a capacidade de usar escotilhas de energia multi-ampere e a laser. 
 <br clear="all"/>
 
-## Construction:
-The LATEX has one tiered component. The item pipe casings determine the overall rubber discount of the machine. Buses/hatches may replace any casing anywhere on the structure. The glass must be tiered for the structure to form but has no effect on the operation of the machine. Multi-amp and laser energy hatches are not supported unless there is an elastic singularity in the controller, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannels "item_pipe" and "glass" to specify the tier of those components. 
+## Construção:
+O LATEX possui um componente por nível (tiered). As carcaças de cano de item determinam o desconto geral de borracha da máquina. Barramentos/escotilhas podem substituir qualquer carcaça em qualquer parte da estrutura. O vidro precisa ser por nível para a estrutura se formar, mas não tem efeito na operação da máquina. Escotilhas de energia multi-ampere e a laser não são suportadas a menos que haja uma singularidade elástica no controlador, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com os subcanais "item_pipe" e "glass" para especificar o nível desses componentes. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15752" /><ItemImage id="gregtech:gt.blockmachines:15752"/>
-- 14-36 <ItemLink id="gregtech:gt.blockcasings8"/> <ItemImage id="gregtech:gt.blockcasings8"/>
-- 32 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 14-36 <ItemLink id="gregtech:gt.blockcasings8" /> <ItemImage id="gregtech:gt.blockcasings8"/>
+- 32 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
 - 16 <ItemLink id="gregtech:gt.blockframes:649"/><ItemImage id="gregtech:gt.blockframes:649"/>
-- 6 Item Pipe Casing (Tiered)<ItemImage id="gregtech:gt.blockcasings11:5"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40"/>
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90"/>
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70"/>
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50"/>
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80"/>
-### Wallsharing:
-<Color id="GREEN">LATEXs</Color> may wallshare each of their sides to save on casings, glass, frameboxes, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+- 6 Carcaça de Cano de Item (Por Nível)<ItemImage id="gregtech:gt.blockcasings11:5"/>
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40"/>
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90"/>
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70"/>
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50"/>
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80"/>
+### Compartilhamento de Paredes (Wallsharing):
+Os <Color id="GREEN">LATEXs</Color> podem compartilhar cada uma de suas laterais para economizar carcaças, vidros, caixas de estrutura (frameboxes) e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage:
-The <Color id="GREEN">LATEX</Color> is a direct upgrade from the singleblock assembler for cable coating because it runs at 200% speed, only uses 85% of the EU/t normally required, and offers 8 parallels per voltage tier, as seen in the following table. There is also an additive 6.25% rubber polymer discount based on the tier of the Item Pipe Casings. 
+## Uso:
+O <Color id="GREEN">LATEX</Color> é uma melhoria direta em relação ao montador de bloco único para revestimento de cabos, pois funciona a 200% de velocidade, usa apenas 85% do EU/t normalmente exigido e oferece 8 paralelos por nível de tensão, como visto na tabela a seguir. Há também um desconto cumulativo de 6.25% de polímero de borracha com base no nível das Carcaças de Cano de Item. 
 
-### Parallels:
+### Paralelos:
 |  | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
 | --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |
 |  | 8 | 16 | 24 | 32 | 40 | 48 | 56 | 64 | 72 | 80 | 88 | 96 | 104 | 112 | 120 |
 | ES | 16 | 32 | 48 | 64 | 80 | 96 | 112 | 128 | 144 | 160 | 176 | 192 | 208 | 224 | 240 |
 
 > [!NOTE]
-> "ES" here means that an Elastic Singularity is in the controller
+> "ES" aqui significa que há uma Singularidade Elástica (Elastic Singularity) no controlador
 
-| Item Pipe Casing   | Rubber Discount    |
+| Carcaça de Cano de Item   | Desconto de Borracha    |
 |--------------- | --------------- |
-| Tin   | 6.25%   |
-| Brass   | 12.50%   |
+| Estanho (Tin)   | 6.25%   |
+| Latão (Brass)   | 12.50%   |
 | Electrum   | 18.75%   |
-| Platinum   | 25.00%   |
-| Osmium   | 31.25%   |
+| Platina (Platinum)   | 25.00%   |
+| Ósmio (Osmium)   | 31.25%   |
 | Quantium   | 37.50%   |
-| Fluxed Electrum   | 43.75%   |
-| Black Plutonium   | 50.00%   |
+| Electrum Fundido (Fluxed Electrum)   | 43.75%   |
+| Plutônio Negro (Black Plutonium)   | 50.00%   |
 
 
-## Elastic Singularity
-Insert an elastic singularity into the <Color id="GREEN">LATEX</Color> controller to double the amount of parallels, gain another 25% rubber discount, and unlock the ability to use multi-amp and laser energy hatches. That is a maximum of 240 parallels and a 75% rubber polymer discount. The elastic singularity itself is crafted in a Dire Crafting Table but the five singularities that its comprised of are all made in the Neutronium Compressor or Pseudostable Black Hole Containment Field. That means the upgrade cannot be installed until UV and there is no sharing the singularity between machines. The cost of each singularity is listed below (113,771,520L each).
+## Singularidade Elástica
+Insira uma singularidade elástica no controlador do <Color id="GREEN">LATEX</Color> para dobrar a quantidade de paralelos, ganhar mais 25% de desconto de borracha e desbloquear a capacidade de usar escotilhas de energia multi-ampere e a laser. Isso representa um máximo de 240 paralelos e um desconto de 75% de polímero de borracha. A singularidade elástica em si é fabricada em uma Mesa de Criação Direcional (Dire Crafting Table), mas as cinco singularidades que a compõem são todas feitas no Compressor de Neutrônio (Neutronium Compressor) ou no Campo de Contenção de Buraco Negro Pseudoestável (Pseudostable Black Hole Containment Field). Isso significa que a melhoria não pode ser instalada até UV e não há como compartilhar a singularidade entre máquinas. O custo de cada singularidade está listado abaixo (113,771,520L cada).
 
-- Rubber Singularity - 12,345 superdense rubber sheets or 790,080 individual rubber sheets.
-- Silicone Rubber Singularity - 12,345 superdense silicone rubber sheets or 790,080 individual silicone rubber sheets.
-- Polyvinyl Chloride Singularity - 12,345 superdense polyvinyl chloride sheets or 790,080 individual polyvinyl chloride sheets.
-- Styrene Butadiene Rubber Singularity - 12,345 superdense styrene butadiene rubber sheets or 790,080 individual styrene butadiene rubber sheets.
-- Polyphenylene Sulfide Singularity - 12,345 superdense polyphenylene sulfide sheets or 790,080 individual polyphenylene sulfide sheets.
+- Singularidade de Borracha (Rubber Singularity) - 12,345 chapas superdensas de borracha (superdense rubber sheets) ou 790,080 chapas individuais de borracha.
+- Singularidade de Borracha de Silicone (Silicone Rubber Singularity) - 12,345 chapas superdensas de borracha de silicone ou 790,080 chapas individuais de borracha de silicone.
+- Singularidade de Cloreto de Polivinila (Polyvinyl Chloride Singularity) - 12,345 chapas superdensas de cloreto de polivinila ou 790,080 chapas individuais de cloreto de polivinila.
+- Singularidade de Borracha de Estireno-Butadieno (Styrene Butadiene Rubber Singularity) - 12,345 chapas superdensas de borracha de estireno-butadieno ou 790,080 chapas individuais de borracha de estireno-butadieno.
+- Singularidade de Sulfeto de Polifenileno (Polyphenylene Sulfide Singularity) - 12,345 chapas superdensas de sulfeto de polifenileno ou 790,080 chapas individuais de sulfeto de polifenileno.

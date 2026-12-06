@@ -1,66 +1,66 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:3013
+- gregtech:gt.blockmachines:3013
 navigation:
-  title: Large Hadron Collider
+  title: Grande Colisor de Hádrons
   parent: multis.md
   icon: gregtech:gt.blockmachines:3013
 categories:
-    - New Multiblocks
+- New Multiblocks
 author: Skorched
 date: 2026-05-25
 ---
 
-# Large Hadron Collider
+# Grande Colisor de Hádrons
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:3013" />
 </GameScene>
-The <Color id="GREEN">Large Hadron Collider (LHC)</Color> is a UV tier multiblock that accelerates charged particles and collides them for new particle outputs. The <Color id="GREEN">LHC</Color> is required for progression in various stages of UV and beyond. The <Color id="GREEN">LHC</Color> gains "efficiency" bonuses based on how many cycles have been completed previously.
+O <Color id="GREEN">Grande Colisor de Hádrons (Large Hadron Collider - LHC)</Color> é um multiblock de nível UV que acelera partículas carregadas e as colide para gerar novas saídas de partículas. O <Color id="GREEN">LHC</Color> é necessário para a progressão em várias etapas de UV e além. O <Color id="GREEN">LHC</Color> ganha bônus de "eficiência" com base em quantos ciclos foram concluídos anteriormente.
 <br clear="all"/>
 
-## Construction:
-The <Color id="GREEN">LHC</Color> consists of two rings. The smaller one is the particle accelerator, which consumes power to increase the overall beam energy of the machine. The larger ring is the particle collider, which produces new particles from the collision energy of the beam. The <Color id="GREEN">LHC</Color> has four modules available, and each goes on a designated side of the structure. The difference between them is the type of particles that they produce in their <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>. <Color id="BLUE">Multi-Amp and Laser Energy Hatches</Color> are supported. The neonite blocks are optional and can be any color. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure where the number of the projectors held in a single stack determines how many modules to build.
-### Base Structure Requires:
+## Construção:
+O <Color id="GREEN">LHC</Color> consiste em dois anéis. O menor é o acelerador de partículas, que consome energia para aumentar a energia geral do feixe da máquina. O anel maior é o colisor de partículas, que produz novas partículas a partir da energia de colisão do feixe. O <Color id="GREEN">LHC</Color> tem quatro módulos disponíveis, e cada um vai em um lado designado da estrutura. A diferença entre eles é o tipo de partícula que produzem em sua <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>. <Color id="BLUE">Escotilhas de Energia Multi-Ampere e a Laser</Color> são suportadas. Os blocos de neonita (neonite blocks) são opcionais e podem ser de qualquer cor. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura, onde a quantidade de projetores segurados em uma única pilha determina quantos módulos construir.
+### Requisitos da Estrutura Base:
 - 1 <ItemLink id="gregtech:gt.blockmachines:3013"/><ItemImage id="gregtech:gt.blockmachines:3013"/>
 - 5,664 <ItemLink id="gregtech:gt.blockcasings13:10"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
-- 73 Neonite (any color, optional) <ItemImage id="chisel:neonite:1"/>
+- 73 Neonita (qualquer cor, opcional) <ItemImage id="chisel:neonite:1"/>
 - 20 <ItemLink id="gtnhlanth:tile.casing.shielded_accelerator_glass"/><ItemImage id="gtnhlanth:tile.casing.shielded_accelerator_glass"/>
 - 16 <ItemLink id="gtnhlanth:casing.shielded_accelerator"/><ItemImage id="gtnhlanth:casing.shielded_accelerator"/>
 - 1 <ItemLink id="gregtech:gt.blockmachines:10503"/><ItemImage id="gregtech:gt.blockmachines:10503"/>
-- 1+ Energy Hatch (any collider casing) <ItemImage id="gregtech:gt.blockmachines:40"/>
+- 1+ Escotilha de Energia (qualquer carcaça de colisor) <ItemImage id="gregtech:gt.blockmachines:40"/>
 
-### Electromagnetism Module Requires:
+### Requisitos do Módulo de Eletromagnetismo:
 - 523 <ItemLink id="gregtech:gt.blockcasings13:10"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 148 <ItemLink id="gregtech:gt.blockcasings13:11"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 126 <ItemLink id="gtnhlanth:tile.casing.shielded_accelerator_glass"/><ItemImage id="gtnhlanth:tile.casing.shielded_accelerator_glass"/>
-- 11 Neonite (any color, optional) <ItemImage id="chisel:neonite:1"/>
+- 11 Neonita (qualquer cor, opcional) <ItemImage id="chisel:neonite:1"/>
 - 2 <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>
 
 
-### Weak Interaction Module Requires:
+### Requisitos do Módulo de Interação Fraca:
 - 515 <ItemLink id="gregtech:gt.blockcasings13:10"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 160 <ItemLink id="gregtech:gt.blockcasings13:12"/><ItemImage id="gregtech:gt.blockcasings13:12"/>
 - 126 <ItemLink id="gtnhlanth:tile.casing.shielded_accelerator_glass"/><ItemImage id="gtnhlanth:tile.casing.shielded_accelerator_glass"/>
-- 13 Neonite (any color, optional) <ItemImage id="chisel:neonite:1"/>
+- 13 Neonita (qualquer cor, opcional) <ItemImage id="chisel:neonite:1"/>
 - 2 <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>
 
 
-### Strong Force Module Requires:
+### Requisitos do Módulo de Força Forte:
 - 517 <ItemLink id="gregtech:gt.blockcasings13:10"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 158 <ItemLink id="gregtech:gt.blockcasings13:13"/><ItemImage id="gregtech:gt.blockcasings13:13"/>
 - 140 <ItemLink id="gtnhlanth:tile.casing.shielded_accelerator_glass"/><ItemImage id="gtnhlanth:tile.casing.shielded_accelerator_glass"/>
-- 11 Neonite (any color, optional) <ItemImage id="chisel:neonite:1"/>
+- 11 Neonita (qualquer cor, opcional) <ItemImage id="chisel:neonite:1"/>
 - 2 <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>
 
 
-### Gravity Module Requires:
+### Requisitos do Módulo de Gravidade:
 - 511 <ItemLink id="gregtech:gt.blockcasings13:10"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 144 <ItemLink id="gregtech:gt.blockcasings13:14"/><ItemImage id="gregtech:gt.blockcasings13:14"/>
 - 126 <ItemLink id="gtnhlanth:tile.casing.shielded_accelerator_glass"/><ItemImage id="gtnhlanth:tile.casing.shielded_accelerator_glass"/>
-- 17 Neonite (any color, optional) <ItemImage id="chisel:neonite:1"/>
+- 17 Neonita (qualquer cor, opcional) <ItemImage id="chisel:neonite:1"/>
 - 2 <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>
 
-## Total Requirements:
+## Requisitos Totais:
 - 1 <ItemLink id="gregtech:gt.blockmachines:3013"/><ItemImage id="gregtech:gt.blockmachines:3013"/>
 - 7,730 <ItemLink id="gregtech:gt.blockcasings13:10"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 538 <ItemLink id="gtnhlanth:tile.casing.shielded_accelerator_glass"/><ItemImage id="gtnhlanth:tile.casing.shielded_accelerator_glass"/>
@@ -68,48 +68,48 @@ The <Color id="GREEN">LHC</Color> consists of two rings. The smaller one is the 
 - 158 <ItemLink id="gregtech:gt.blockcasings13:13"/><ItemImage id="gregtech:gt.blockcasings13:13"/>
 - 148 <ItemLink id="gregtech:gt.blockcasings13:11"/><ItemImage id="gregtech:gt.blockcasings13:10"/>
 - 144 <ItemLink id="gregtech:gt.blockcasings13:14"/><ItemImage id="gregtech:gt.blockcasings13:14"/>
-- 125 Neonite (any color, optional) <ItemImage id="chisel:neonite:1"/>
+- 125 Neonita (qualquer cor, opcional) <ItemImage id="chisel:neonite:1"/>
 - 16 <ItemLink id="gtnhlanth:casing.shielded_accelerator"/><ItemImage id="gtnhlanth:casing.shielded_accelerator"/>
 - 8 <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/>
 
-### Wallsharing:
-Though an <Color id="GREEN">LHC</Color> can *technically* be wallshared, it is not advisable for many reasons, mainly the fact that you should never really need more than one!
+### Compartilhamento de Paredes (Wallsharing):
+Embora um <Color id="GREEN">LHC</Color> possa *tecnicamente* compartilhar paredes, não é aconselhável por vários motivos, principalmente pelo fato de que você nunca precisará de mais de um!
 
-## Usage:
-The <Color id="GREEN">LHC</Color> has two modes of use, <Color id="BLUE">Accelerator Mode</Color> and <Color id="RED">Collider Mode</Color>. The controller includes a GUI for configuring a Target Beam Energy (eV), and Max Acceleration Cycles. These parameters cannot be changed in operation of the machine, or it will shut down.
+## Uso:
+O <Color id="GREEN">LHC</Color> tem dois modos de uso: <Color id="BLUE">Modo Acelerador (Accelerator Mode)</Color> e <Color id="RED">Modo Colisor (Collider Mode)</Color>. O controlador inclui uma interface gráfica (GUI) para configurar uma Energia Alvo do Feixe (Target Beam Energy - eV) e o Máximo de Ciclos de Aceleração (Max Acceleration Cycles). Esses parâmetros não podem ser alterados durante a operação da máquina, ou ela desligará.
 
-In the GUI, there are two extra panels that can be used. One is a calculator, allowing the user to tinker with different hypothetical input and target values. The other is a Particle Probability Table, where a target Collision Energy can be provided, and probabilities of each particle are given for each module on the LHC.
+Na interface, há dois painéis extras que podem ser usados. Um é uma calculadora, permitindo ao usuário testar diferentes valores hipotéticos de entrada e alvo. O outro é uma Tabela de Probabilidade de Partículas (Particle Probability Table), onde uma Energia de Colisão alvo pode ser fornecida e as probabilidades de cada partícula são exibidas para cada módulo no LHC.
 
-### Accelerator Mode:
-The <Color id="BLUE">Accelerator Mode</Color> is used to accelerate the beam in the smaller <Color id="GREEN">LHC</Color> ring. It increases the energy stored in the beam by the following equation, until either the target beam energy is reached, or the maximum number of cycles is reached. This operation runs once per second
+### Modo Acelerador:
+O <Color id="BLUE">Modo Acelerador</Color> é usado para acelerar o feixe no anel menor do <Color id="GREEN">LHC</Color>. Ele aumenta a energia armazenada no feixe de acordo com a equação a seguir, até que a energia alvo do feixe seja atingida ou o número máximo de ciclos seja alcançado. Essa operação ocorre uma vez por segundo
 
-<Latex formula="\text{Beam Energy Increase}  \text{EU Consumed in cycle} \times 0.1\text{eV}"/>
+<Latex formula="\text{Aumento de Energia do Feixe} = \text{EU Consumido no ciclo} \times 0.1\text{eV}"/>
 
-If the target beam energy is reached, the beam rate is multiplied by 1.3 repeatedly on subsequent cycles. The power of the machine starts at 1A of UV per beam rate, and increases quadratically with the number of completed cycles as below. When the target beam cycle count is reached, the mode will automatically switch to <Color id="RED">Collider Mode</Color>. Since the power scales based on the cycles, the more cycles ran the closer the machine gets to being a perfect 4/4 overclock
+Se a energia alvo do feixe for atingida, a taxa do feixe (beam rate) é multiplicada por 1.3 repetidamente nos ciclos subsequentes. A potência da máquina começa em 1A de UV por taxa do feixe e aumenta quadraticamente com o número de ciclos concluídos, conforme abaixo. Quando a contagem de ciclos alvo do feixe é atingida, o modo muda automaticamente para o <Color id="RED">Modo Colisor</Color>. Como a potência escala com base nos ciclos, quanto mais ciclos forem executados, mais próxima a máquina fica de ser um overclock perfeito 4/4
 
-<Latex formula="\text{Power} = R_0 \times a^N \times N^2">
-  Where:
-  - $$R_0 = $$ Initial Rate
-  - $$a = $$ Multiplication Factor
-  - $$N = $$ Cycle Count
+<Latex formula="\text{Potência} = R_0 \times a^N \times N^2">
+  Onde:
+- $$R_0 = $$ Taxa Inicial (Initial Rate)
+- $$a = $$ Fator de Multiplicação (Multiplication Factor)
+- $$N = $$ Contagem de Ciclos (Cycle Count)
 </Latex>
-Hover on the above equation for a tooltip showing what each term means
+Passe o mouse sobre a equação acima para ver uma dica de ferramenta (tooltip) mostrando o que cada termo significa
 
-### Beams:
-For those of you that have used the cyclotron in the past, you may notice that the LHC does not output particles as simple "items". Instead, they are now internally stored as "particle packets" that exist within beams, similar to the concept used for data packets in the Research Station. These packets have four attributes; type, energy, rate, and focus.Focus is not used in the LHC or Beam Crafter directly.
+### Feixes:
+Para aqueles que já usaram o cíclotron (cyclotron) no passado, vocês podem notar que o LHC não emite partículas como simples "itens". Em vez disso, elas agora são armazenadas internamente como "pacotes de partículas" (particle packets) que existem dentro de feixes, de forma semelhante ao conceito usado para pacotes de dados na Estação de Pesquisa (Research Station). Esses pacotes têm quatro atributos: tipo, energia, taxa e foco. O foco não é usado diretamente no LHC ou no Criador de Feixes (Beam Crafter).
 
-Beams are transferred using the <ItemLink id="gregtech:gt.blockmachines:10502"/><ItemImage id="gregtech:gt.blockmachines:10502"/> from an output hatch to their destination
+Os feixes são transferidos usando a <ItemLink id="gregtech:gt.blockmachines:10502"/><ItemImage id="gregtech:gt.blockmachines:10502"/> de uma escotilha de saída para o seu destino
 
-### Collider Mode:
-The <Color id="RED">Collider Mode</Color> is automatically switched to upon either the target beam energy beam reached, or the max cycle count being reached. The __collision energy__ is simply $$\text{Beam Energy} \times 2$$. The particles in the output beam are determined by two factors:
-1. The installed modules on the multi
-2. The collision energy of the beam
+### Modo Colisor:
+O <Color id="RED">Modo Colisor</Color> é ativado automaticamente quando a energia alvo do feixe é atingida ou quando a contagem máxima de ciclos é alcançada. A __energia de colisão__ é simplesmente $$\text{Energia do Feixe} \times 2$$. As partículas no feixe de saída são determinadas por dois fatores:
+1. Os módulos instalados no multiblock
+2. A energia de colisão do feixe
 
-Assuming you have the correct modules installed for a particle, any particles with a rest mass _lower_ than the collision energy have a chance to be in the output beam. The rest mass of particles can be found through NEI in the tooltips of the particles. NEI will also show any required modules to get that specific output. Multiple modules may allow for the creation of the same particle. The <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/> can be used to blacklist certain particles from appearing in the output beam.
+Assumindo que você tenha os módulos corretos instalados para uma partícula, quaisquer partículas com massa de repouso _menor_ que a energia de colisão têm chance de aparecer no feixe de saída. A massa de repouso das partículas pode ser encontrada no NEI nas dicas de ferramenta (tooltips) das partículas. O NEI também mostrará quaisquer módulos necessários para obter essa saída específica. Vários módulos podem permitir a criação da mesma partícula. A <ItemLink id="gregtech:gt.blockmachines:3014"/><ItemImage id="gregtech:gt.blockmachines:3014"/> pode ser usada para colocar certas partículas na lista negra (blacklist) para que não apareçam no feixe de saída.
 
-Once your beams are made, you can use beamline pipes to route them to their destination, usually a [Beam Crafter](beamcrafter.md) <ItemImage id="gregtech:gt.blockmachines:3015"/>
+Assim que seus feixes forem criados, você pode usar tubos de linha de feixe (beamline pipes) para encaminhá-los ao seu destino, geralmente um [Criador de Feixes](beamcrafter.md) <ItemImage id="gregtech:gt.blockmachines:3015"/>
 
 ----------
-For a more detailed look at both the LHC, and the accompanying Beam Crafter, feel free to take a look at the [video guide produced by the author himself](https://www.youtube.com/watch?v=8HFQJgyFLHU&t=44s)
+Para dar uma olhada mais detalhada tanto no LHC quanto no Criador de Feixes que o acompanha, fique à vontade para conferir o [guia em vídeo produzido pelo próprio autor](https://www.youtube.com/watch?v=8HFQJgyFLHU&t=44s)
 
-If you want an even more detailed look, head on over to [the wiki page](https://wiki.gtnewhorizons.com/wiki/Large_Hadron_Collider), where the wiki team have written an amount of documentation that would make even CERN blush!
+Se quiser uma visão ainda mais detalhada, acesse [a página da wiki](https://wiki.gtnewhorizons.com/wiki/Large_Hadron_Collider), onde a equipe da wiki escreveu uma quantidade de documentação que faria até o CERN corar!

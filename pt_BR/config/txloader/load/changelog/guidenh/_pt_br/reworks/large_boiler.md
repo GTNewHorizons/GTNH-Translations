@@ -1,71 +1,71 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15529
-  - gregtech:gt.blockmachines:15530
-  - gregtech:gt.blockmachines:15531
-  - gregtech:gt.blockmachines:15532
+- gregtech:gt.blockmachines:15529
+- gregtech:gt.blockmachines:15530
+- gregtech:gt.blockmachines:15531
+- gregtech:gt.blockmachines:15532
 navigation:
-  title: Large Boiler
+  title: Caldeira Grande
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15529
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Large Boiler
+# Caldeira Grande
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15529"/>
 </GameScene>
-The <Color id="GREEN">Large Boiler</Color> is an MV tier multiblock for burning combustible fuels to evaporate water into steam or superheated steam. There are four tiers of the Large Boiler to further improve its efficiency and throughput as better materials are unlocked. Higher density fuels not only burn for longer, but they also receive bonus ticks proportional to their total burn time. The boilers can accept both solid and fluid fuels, giving a 25% output boost. The <Color id="GREEN">Large Boiler</Color> ultimately supersedes the Railcraft Boiler <ItemImage id="Railcraft:machine.beta:5"/>, but the bronze version has slightly less maximum throughput. 
+A <Color id="GREEN">Caldeira Grande</Color> é um multibloco de nível MV para queimar combustíveis inflamáveis a fim de evaporar água em vapor ou vapor superaquecido. Existem quatro níveis da Caldeira Grande para aprimorar ainda mais sua eficiência e vazão à medida que materiais melhores são desbloqueados. Combustíveis de maior densidade não apenas queimam por mais tempo, mas também recebem ticks de bônus proporcionais ao seu tempo total de queima. As caldeiras podem aceitar tanto combustíveis sólidos quanto fluidos, concedendo um aumento de 25% na saída. A <Color id="GREEN">Caldeira Grande</Color> acaba substituindo a Caldeira do Railcraft <ItemImage id="Railcraft:machine.beta:5"/>, mas a versão de bronze possui uma vazão máxima ligeiramente menor. 
 
-[GTNH Power Planner](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit)
+[Planejador de Energia do GTNH](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit)
 <br clear="all"/>
 
 > [!NOTE]
-> The changes from the previous boilers are as follows (apart from new structure):
-> - Base output increased by 20%
-> - Removed the 25% burn time nerf on diesel fuels
-> - Can consume solid and fluid at the same time for a 25% boost
-> - Added high density diesel fuels to acceptable fuels
-> - Changed the bonus formula to $$\log(\text{Burn Time} \div 16,000) \times 0.025$$
-> - Boilers now lose efficiency at 0.2% per second when turned off
+> As alterações em relação às caldeiras anteriores são as seguintes (além da nova estrutura):
+> - Saída base aumentada em 20%
+> - Removida a redução de 25% no tempo de queima de combustíveis diesel
+> - Pode consumir sólido e fluido ao mesmo tempo para um bônus de 25%
+> - Adicionados combustíveis diesel de alta densidade aos combustíveis aceitos
+> - Alterada a fórmula de bônus para $$\log(\text{Burn Time} \div 16,000) \times 0.025$$
+> - As caldeiras agora perdem eficiência a 0,2% por segundo quando desligadas
 
-## Construction
-The <Color id="GREEN">Large Boiler</Color> is available in four tiers but the only structural difference between them is the type of casings and the controller itself. The input and output hatch are limited to the pipe casings anywhere on the structure while the remaining buses/hatches are limited to the regular casings anywhere on the structure. There is no energy hatch because it does not consume power. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
+## Construção
+A <Color id="GREEN">Caldeira Grande</Color> está disponível em quatro níveis, mas a única diferença estrutural entre eles é o tipo de carcaças e o próprio controlador. As escotilhas de entrada e saída são limitadas às carcaças de tubo em qualquer lugar da estrutura, enquanto os barramentos/escotilhas restantes são limitados às carcaças comuns em qualquer lugar da estrutura. Não há escotilha de energia porque ela não consome energia. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura.
 
-Assuming plates are made in a bending machine and rods are made with a file, a Large Bronze Boiler <ItemImage id="gregtech:gt.blockmachines:15529"/> requires 382 bronze ingots and 33 brick blocks to build, but replacing the last two pipe casings with ULV input hatches drops the total down to 342 bronze ingots. A Large Steel Boiler <ItemImage id="gregtech:gt.blockmachines:15530"/> requires 362 steel ingots to build if rods are made in an extruder and the last two pipe casings are replaced with ULV input hatches. 
+Assumindo que as placas sejam feitas em uma máquina de dobramento e as hastes sejam feitas com uma lima, uma Caldeira Grande de Bronze <ItemImage id="gregtech:gt.blockmachines:15529"/> exige 382 lingotes de bronze e 33 blocos de tijolos para ser construída, mas substituir as duas últimas carcaças de tubo por escotilhas de entrada ULV reduz o total para 342 lingotes de bronze. Uma Caldeira Grande de Aço <ItemImage id="gregtech:gt.blockmachines:15530"/> exige 362 lingotes de aço para ser construída se as hastes forem feitas em uma extrusora e as duas últimas carcaças de tubo forem substituídas por escotilhas de entrada ULV. 
 
-### Requires:
-- 1 Large Boiler (Tiered controller) <ItemImage id="gregtech:gt.blockmachines:15529"/>
-- 24-36 Machine Casing (Tiered) <ItemImage id="gregtech:gt.blockcasings:10"/>
-- 3-11 Firebox Casing (Tiered) <ItemImage id="gregtech:gt.blockcasings3:13"/>
-- 0-2 Pipe Casing (Tiered) <ItemImage id="gregtech:gt.blockcasings2:12"/>
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 1+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+### Requer:
+- 1 Caldeira Grande (Controlador por nível) <ItemImage id="gregtech:gt.blockmachines:15529"/>
+- 24-36 Carcaça de Máquina (por Nível) <ItemImage id="gregtech:gt.blockcasings:10"/>
+- 3-11 Carcaça de Fornalha (por Nível) <ItemImage id="gregtech:gt.blockcasings3:13"/>
+- 0-2 Carcaça de Tubo (por Nível) <ItemImage id="gregtech:gt.blockcasings2:12"/>
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 1+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Escotilha de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">Large Boilers</Color> may wallshare each of their sides to save on casings and buses/hatches. That includes the input bus/hatch for fuel and water as well as the output hatch for steam if it is large enough to hold the combined output of all shared machines. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">Caldeiras Grandes</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Isso inclui o barramento/escotilha de entrada para combustível e água, bem como a escotilha de saída para vapor, caso seja grande o suficiente para suportar a saída combinada de todas as máquinas compartilhadas. 
 
-## Usage
-The <Color id="GREEN">Large Boiler</Color> burns combustible fuels to evaporate water into steam or superheated (SH) steam. Higher density fuels naturally burn for longer, but they also receive bonus ticks proportional to their total burn time. Solid fuels with less than 400 burn time are not allowed in the Large Bronze Boiler and solid fuels with less than 1,000 burn time are not allowed in the Large Steel Boiler. Solid super fuel and magic solid super fuel are the only allowed fuels in the Large Titanium Boiler or Large Tungstensteel Boiler.
+## Uso
+A <Color id="GREEN">Caldeira Grande</Color> queima combustíveis inflamáveis para evaporar água em vapor ou vapor superaquecido (SH). Combustíveis de maior densidade naturalmente queimam por mais tempo, mas também recebem ticks de bônus proporcionais ao seu tempo total de queima. Combustíveis sólidos com menos de 400 de tempo de queima não são permitidos na Caldeira Grande de Bronze e combustíveis sólidos com menos de 1.000 de tempo de queima não são permitidos na Caldeira Grande de Aço. Super combustível sólido e super combustível sólido mágico são os únicos combustíveis permitidos na Caldeira Grande de Titânio ou na Caldeira Grande de Aço de Tungstênio.
 
-<Color id="GREEN">Large Boilers</Color> lose efficiency at a rate of 0.2% per second when not running, so aiming for high uptime is ideal. Long burn time fuels are given a boost based on the following formula:
+As <Color id="GREEN">Caldeiras Grandes</Color> perdem eficiência a uma taxa de 0,2% por segundo quando não estão funcionando, portanto, buscar um alto tempo de atividade é ideal. Combustíveis com longo tempo de queima recebem um bônus com base na seguinte fórmula:
 
 <Latex formula="\text{Time Bonus} = \log (\text{Burn Time} \div 16,000) \times 0.025"/>
 
-The rate that water is consumed and the rate at which steam is produced is fixed based on the tier of the machine. However, the Large Bronze Boiler <ItemImage id="gregtech:gt.blockmachines:15529"/> and Large Steel Boiler <ItemImage id="gregtech:gt.blockmachines:15530"/> produce regular steam while the Large Titanium Boiler <ItemImage id="gregtech:gt.blockmachines:15531"/> and Large Tungstensteel Boiler <ItemImage id="gregtech:gt.blockmachines:15532"/> produce superheated (SH) steam. Distilled water may be used in place of regular water if looping the output of the [Large Steam Turbine](large_steam_turbine.md)<ItemImage id="gregtech:gt.blockmachines:15524"/> back into the Large Boiler. Maintenance issues reduce the amount of steam produced by 10% each.
+A taxa em que a água é consumida e a taxa na qual o vapor é produzido são fixas com base no nível da máquina. No entanto, a Caldeira Grande de Bronze <ItemImage id="gregtech:gt.blockmachines:15529"/> e a Caldeira Grande de Aço <ItemImage id="gregtech:gt.blockmachines:15530"/> produzem vapor comum, enquanto a Caldeira Grande de Titânio <ItemImage id="gregtech:gt.blockmachines:15531"/> e a Caldeira Grande de Aço de Tungstênio <ItemImage id="gregtech:gt.blockmachines:15532"/> produzem vapor superaquecido (SH). Água destilada pode ser usada no lugar da água comum ao retornar a saída da [Turbina a Vapor Grande](large_steam_turbine.md)<ItemImage id="gregtech:gt.blockmachines:15524"/> de volta para a Caldeira Grande. Problemas de manutenção reduzem a quantidade de vapor produzido em 10% cada.
 
-Optionally, a programmed circuit can be placed inside the controller to reduce the total steam output by 1,000 L/s per value. For example, a programmed circuit of 3 reduces the steam output by 3,000 L/s. This is rarely ever useful since more steam always produces more power in the LST, even if above the optimal flow rate of the turbine. 
+Opcionalmente, um circuito programado pode ser colocado dentro do controlador para reduzir a saída total de vapor em 1.000 L/s por valor. Por exemplo, um circuito programado de 3 reduz a saída de vapor em 3.000 L/s. Isso raramente é útil, pois mais vapor sempre produz mais energia na LST, mesmo que esteja acima da taxa de fluxo ideal da turbina. 
 
-| Large Boiler | Tier | Water | Steam |
+| Caldeira Grande | Nível | Água | Vapor |
 | --------------- | --------------- | --------------- | --------------- |
-| Bronze | MV | 5.00 L/t | 800 L/t |
-| Steel | HV | 12.50 L/t | 2,000 L/t |
-| Titanium | EV | 16.67 L/t | 2,666 L/t (SH) |
-| Tungstensteel | IV | 66.67 L/t | 10,666 L/t (SH) |
+| Bronze | MV | 5,00 L/t | 800 L/t |
+| Aço | HV | 12,50 L/t | 2.000 L/t |
+| Titânio | EV | 16,67 L/t | 2.666 L/t (SH) |
+| Aço de Tungstênio | IV | 66,67 L/t | 10.666 L/t (SH) |

@@ -1,69 +1,69 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15566
+- gregtech:gt.blockmachines:15566
 navigation:
-  title: Industrial Mixing Machine
+  title: Máquina de Mistura Industrial
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15566
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Industrial Mixing Machine
+# Máquina de Mistura Industrial
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15566"/>
 </GameScene>
-The <Color id="GREEN">Industrial Mixing Machine</Color> is an IV tier multiblock for mixing alloys and other dust blends. The <Color id="GREEN">IMM</Color> is a direct upgrade from the singleblock mixer and the Steam Blender because it runs up to <Color id="RED">900%</Color> speed and offers <Color id="BLUE">8</Color> parallels per voltage tier. UIV+ glass also allows the <Color id="GREEN">IMM</Color> to have one multi-amp energy hatch instead of regular energy hatches. Input separation should be enabled on the <Color id="GREEN">IMM</Color> for using different programmed circuits within the same machine. 
+A <Color id="GREEN">Máquina de Mistura Industrial</Color> é um multibloco de nível IV para misturar ligas e outras misturas de pós. A <Color id="GREEN">IMM</Color> é uma melhoria direta do misturador de bloco único e do Misturador a Vapor porque opera a até <Color id="RED">900%</Color> de velocidade e oferece <Color id="BLUE">8</Color> paralelos por nível de voltagem. Vidro UIV+ também permite que a <Color id="GREEN">IMM</Color> tenha uma escotilha de energia multi-ampere em vez de escotilhas de energia comuns. A separação de entradas deve ser ativada na <Color id="GREEN">IMM</Color> para usar diferentes circuitos programados dentro da mesma máquina. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The changes from the previous Industrial Mixer are as follows (apart from new structure):
-> - Tiered Item Pipes: 200-900% speed depending on item pipe casing tier!
-> - New Casings: Looks cooler!
-> - Multi-Amp Hatches: Now unlocked from infinity glass and beyond!
+> As alterações em relação ao Misturador Industrial anterior são as seguintes (além da nova estrutura):
+> - Tubos de Item por Nível: 200-900% de velocidade dependendo do nível da carcaça de tubo de item!
+> - Novas Carcaças: Fica mais legal!
+> - Escotilhas Multi-Ampere: Agora desbloqueadas a partir do vidro de infinito em diante!
 
-## Construction
-The <Color id="GREEN">IMM</Color> has one tiered component. The item pipe casings determine the speed bonus of the machine. The glass can be any tier and has no effect on the operation of the machine, but UIV+ glass allows the IMM to have one multi-amp energy hatch instead of regular energy hatches. Buses/hatches may replace any mixer casing anywhere on the structure. Laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannels "item_pipe" and "glass" to specify the tier of those components. 
+## Construção
+A <Color id="GREEN">IMM</Color> possui um componente dividido por nível. As carcaças de tubo de item determinam o bônus de velocidade da máquina. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina, mas vidro UIV+ permite que a IMM tenha uma escotilha de energia multi-ampere em vez de escotilhas de energia comuns. Barramentos/escotilhas podem substituir qualquer carcaça de misturador em qualquer lugar da estrutura. Escotilhas de energia a laser não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com os subcanais "item_pipe" e "glass" para especificar o nível desses componentes. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15566" /> <ItemImage id="gregtech:gt.blockmachines:15566" />
 - 5-45 <ItemLink id="gregtech:gt.blockcasings12:13" /> <ItemImage id="gregtech:gt.blockcasings12:13" />
-- 30 Tiered Glass (any)
+- 30 Vidro por Nível (qualquer)
 - 24 <ItemLink id="gregtech:gt.sheetmetal:316" /> <ItemImage id="gregtech:gt.sheetmetal:316" />
-- 10 Item Pipe Casing <ItemImage id="gregtech:gt.blockcasings11" />
+- 10 Carcaça de Tubo de Item <ItemImage id="gregtech:gt.blockcasings11" />
 - 5 <ItemLink id="gregtech:gt.blockcasings4:11" /> <ItemImage id="gregtech:gt.blockcasings4:11" />
-- 1+ Energy Hatch (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any mixer casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer carcaça de misturador) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">IMMs</Color> may wallshare each of their sides to save on casings, sheetmetal, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines, unless using a multi-amp energy hatch. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">IMMs</Color> podem compartilhar cada um de seus lados para economizar carcaças, chapas metálicas e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas, a menos que esteja usando uma escotilha de energia multi-ampere. 
 
-## Usage
-The <Color id="GREEN">IMM</Color> is a direct upgrade from the singleblock mixer and the Steam Blender because it runs up to 900% speed and offers 8 parallels per voltage tier, as seen in the following tables. UIV+ glass also allows the <Color id="GREEN">IMM</Color> to have one multi-amp energy hatch instead of regular energy hatches. 
+## Uso
+A <Color id="GREEN">IMM</Color> é uma melhoria direta do misturador de bloco único e do Misturador a Vapor porque opera a até 900% de velocidade e oferece 8 paralelos por nível de voltagem, conforme visto nas tabelas a seguir. Vidro UIV+ também permite que a <Color id="GREEN">IMM</Color> tenha uma escotilha de energia multi-ampere em vez de escotilhas de energia comuns. 
 
-### Parallels:
+### Paralelos:
 
 | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
 | --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |
 | 8 | 16 | 24 | 32 | 40 | 48 | 56 | 64 | 72 | 80 | 88 | 96 | 104 | 112 | 120 |
 
-### Speed:
-| Tier | Item Pipe Casing | Speed |
+### Velocidade:
+| Nível | Carcaça de Tubo de Item | Velocidade |
 | --------------- | --------------- | --------------- |
-| 1 | Tin | 200% |
-| 2 | Brass | 300% |
-| 3 | Electrum | 400% |
-| 4 | Platinum | 500% |
-| 5 | Osmium | 600% |
-| 6 | Quantium | 700% |
-| 7 | Fluxed Electrum | 800% |
-| 8 | Black Plutonium | 900% |
+| 1 | Estanho | 200% |
+| 2 | Latão | 300% |
+| 3 | Electro | 400% |
+| 4 | Platina | 500% |
+| 5 | Ósmio | 600% |
+| 6 | Quântio | 700% |
+| 7 | Electro Fundido | 800% |
+| 8 | Plutônio Negro | 900% |

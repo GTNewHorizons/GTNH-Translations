@@ -1,57 +1,56 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:12792
+- gregtech:gt.blockmachines:12792
 navigation:
-  title: Extreme Industrial Greenhouse
+  title: Estufa Industrial Extrema
   parent: reworks.md
   icon: gregtech:gt.blockmachines:12792
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-16
 ---
 
-# Extreme Industrial Greenhouse
+# Estufa Industrial Extrema
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:12792"/>
 </GameScene>
-The <Color id="GREEN">Extreme Industrial Greenhouse (EIG)</Color> is an IV tier multiblock for farming thousands of crops without the need for a massive farm. All seeds are grown and harvested within the machine and never physically placed into the world, saving TPS and simplifying logistics. The capacity of the <Color id="GREEN">EIG</Color> is determined by the tier of the energy hatch and therefore the tier of the glass. <Color id="RED">CropsNH</Color> seeds are NOT supported and should be grown in the Industrial Farm instead. Water is required at all times and Weed-EX is required if there are more than 1000 seeds. Otherwise, approximately 1% of seeds are voided with each operation. Fertilizer is optional and boosts the total amount of crops per harvest. 
+A <Color id="GREEN">Estufa Industrial Extrema (EIG)</Color> é um multibloco de nível IV para cultivar milhares de plantações sem a necessidade de uma fazenda gigantesca. Todas as sementes são cultivadas e colhidas dentro da máquina e nunca são colocadas fisicamente no mundo, economizando TPS e simplificando a logística. A capacidade da <Color id="GREEN">EIG</Color> é determinada pelo nível da escotilha de energia e, portanto, pelo nível do vidro. Sementes de <Color id="RED">CropsNH</Color> NÃO são suportadas e devem ser cultivadas na Fazenda Industrial em vez disso. Água é exigida o tempo todo e Weed-EX é exigido se houver mais de 1.000 sementes. Caso contrário, aproximadamente 1% das sementes são anuladas a cada operação. Fertilizante é opcional e aumenta a quantidade total de colheitas por colheita. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> Not only does the <Color id="GREEN">EIG</Color> now look like... well, a greenhouse, but it has automated land preparation features! After a completed structure check, it will automatically till dirt, and place water blocks inside.
-> It also now fully supports auto-placing using the same methods as other multis!<ItemImage id="structurelib:item.structurelib.constructableTrigger" />
+> Além de a <Color id="GREEN">EIG</Color> agora parecer... bem, uma estufa, ela possui recursos automatizados de preparação de solo! Após uma verificação de estrutura concluída, ela arará automaticamente a terra e colocará blocos de água no interior.
+> Agora ela também suporta totalmente o posicionamento automático usando os mesmos métodos de outros multiblocos!<ItemImage id="structurelib:item.structurelib.constructableTrigger" />
 
 
-## Construction
-The <Color id="GREEN">EIG</Color> has one tiered component. The glass determines the maximum tier of the energy hatch. Buses/hatches may replace any sterile farm casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Hatches </Color> are not supported, but there can be multiple regular energy hatches for overclocking. The blocks of dirt inside the <Color id="GREEN">EIG</Color> must be fertilized dirt from the RandomThings mod and the lamps must be purple lamps from the ProjectRed Illumination mod. The lamps cannot be any other color but they can be powered and/or inverted. The dirt is tilled and the water is spawned for free once the structure is formed and therefore does NOT need to be placed manually. A <ItemLink id="gregtech:gt.blockmachines:12972" /> <ItemImage id="gregtech:gt.blockmachines:12972" /> is recommended over an input hatch for supplying water. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass. 
+## Construção
+A <Color id="GREEN">EIG</Color> possui um componente dividido por nível. O vidro determina o nível máximo da escotilha de energia. Barramentos/escotilhas podem substituir qualquer carcaça de fazenda estéril em qualquer lugar da estrutura. <Color id="RED">Escotilhas Multi-Ampere e a Laser </Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Os blocos de terra dentro da <Color id="GREEN">EIG</Color> devem ser terra fertilizada do mod RandomThings e as lâmpadas devem ser lâmpadas roxas do mod ProjectRed Illumination. As lâmpadas não podem ser de nenhuma outra cor, mas podem estar energizadas e/ou invertidas. A terra é arada e a água é gerada gratuitamente assim que a estrutura é formada e, portanto, NÃO precisam ser colocadas manualmente. Uma <ItemLink id="gregtech:gt.blockmachines:12972" /> <ItemImage id="gregtech:gt.blockmachines:12972" /> é recomendada em vez de uma escotilha de entrada para fornecer água. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:12792" /> <ItemImage id="gregtech:gt.blockmachines:12792"/>
-- 102 Tiered Glass (matching voltage tier) <ItemImage id="bartworks:BW_GlasBlocks:15" />
+- 102 Vidro por Nível (correspondente ao nível de voltagem) <ItemImage id="bartworks:BW_GlasBlocks:15" />
 - 70-85 <ItemLink id="miscutils:gtplusplus.blockcasings.2:15" /> <ItemImage id="miscutils:gtplusplus.blockcasings.2:15" />
 - 33 <ItemLink id="gregtech:gt.blockframes:316" /> <ItemImage id="gregtech:gt.blockframes:316" />
 - 21 <ItemLink id="RandomThings:fertilizedDirt" /> <ItemImage id="RandomThings:fertilizedDirt" />
-- 3 Purple Lamps (ProjectRed Illumination, regular or inverted)
+- 3 Lâmpadas Roxas (ProjectRed Illumination, comuns ou invertidas)
 
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">EIGs</Color> may wallshare each of their sides to save on casings, glass, frame boxes, and buses/hatches. That includes the reservoir hatch for supplying water. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">EIGs</Color> podem compartilhar cada um de seus lados para economizar carcaças, vidro, caixas de estrutura e barramentos/escotilhas. Isso inclui a escotilha de reservatório para fornecer água. 
 
-## Usage
-The <Color id="GREEN">EIG</Color> has three operating modes, listed below. Switch modes in the configuration menu inside the controller, or by right-clicking the controller with a screwdriver. Seeds may be inserted or extracted through the GUI of the controller while the machine is disabled regardless of the current mode. The operating mode does NOT generate additional seeds, only products.
+## Uso
+A <Color id="GREEN">EIG</Color> possui três modos de operação, listados abaixo. Alterne os modos no menu de configuração dentro do controlador, ou clicando com o botão direito no controlador com uma chave de fenda. Sementes podem ser inseridas ou extraídas pela interface do controlador enquanto a máquina estiver desativada, independentemente do modo atual. O modo de operação NÃO gera sementes adicionais, apenas produtos.
 
-- <Color id="GREEN">Input</Color> - Inserts seeds (and any necessary blocks) into the EIG via the input bus. Does not consume power.
-- <Color id="RED">Operating</Color> - Grows the seeds and harvests crops. Consumes 1A of power with 1 energy hatch, or 4A of power with 2 energy hatches.
-- <Color id="BLUE">Output</Color> - Extracts seeds (and any necessary blocks) from the EIG via the output bus. Does not consume power.
+- <Color id="GREEN">Entrada</Color> - Insere sementes (e quaisquer blocos necessários) na EIG através do barramento de entrada. Não consome energia.
+- <Color id="RED">Operação</Color> - Faz as sementes crescerem e colhe as plantações. Consome 1A de energia com 1 escotilha de energia, ou 4A de energia com 2 escotilhas de energia.
+- <Color id="BLUE">Saída</Color> - Extrai sementes (e quaisquer blocos necessários) da EIG através do barramento de saída. Não consome energia.
 
-The IC2 mode in the configuration menu was for IC2 seed bags before they were deprecated in GTNH 2.9. Now, it does nothing, along with the humidity mode, and must be disabled for the machine to run. CropsNH seeds are NOT supported and should be grown in the Industrial Farm instead.
-
+O modo IC2 no menu de configuração era para sacos de sementes do IC2 antes de serem obsoletos no GTNH 2.9. Agora, ele não faz nada, assim como o modo de umidade, e deve estar desativado para a máquina funcionar. Sementes de CropsNH NÃO são suportadas e devem ser cultivadas na Fazenda Industrial em vez disso.

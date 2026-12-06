@@ -1,53 +1,53 @@
 ---
 navigation:
-  title: Crop Basics
+  title: Noções Básicas de Cultivos
   parent: crops.md
   icon: cropsnh:plantLens
 categories:
-    - crops
+- crops
 author: Skorched
 date: 2026-05-20
 ---
 
-# Crop Basics
-There is a lot to these crops, so let's get some basics out of the way first! In order to even start on crops, you must have made your first <Color id="RED">GT Tools</Color> in order to craft the Crop Sticks. All CropsNH crops are planted on Crop Sticks, so they're a vital starting point.
+# Noções Básicas de Cultivos
+Há muita coisa sobre esses cultivos, então vamos resolver o básico primeiro! Para sequer começar com os cultivos, você deve ter feito suas primeiras <Color id="RED">Ferramentas GT</Color> para fabricar as Estacas de Cultivo. Todos os cultivos do CropsNH são plantados em Estacas de Cultivo, então elas são um ponto de partida vital.
 
-## Getting Seeds
-<Color id="GREEN">Seeds</Color> can be made in a variety of ways, depending on what crop you are aiming for. Some crops simply require planting a "regular" crop on a crop stick, such as with saplings. Planting a vanilla sapling on Crop Sticks will create a <Color id="GREEN">Bonsai</Color> of the relevant type.
+## Obtendo Sementes
+As <Color id="GREEN">Sementes</Color> podem ser feitas de várias maneiras, dependendo de qual cultivo você busca. Alguns cultivos simplesmente exigem plantar um cultivo "comum" em uma estaca de cultivo, como ocorre com mudas. Plantar uma muda vanilla em Estacas de Cultivo criará um <Color id="GREEN">Bonsai</Color> do tipo correspondente.
 
-To find how to get a seed, you can search it in NEI and find either how to breed it, how to create it, or if it shows nothing, then just use the "regular" version to plant on crop sticks. All of these mechanics will be explained further in this guide.
+Para descobrir como obter uma semente, você pode pesquisá-la no NEI e encontrar como cruzá-la, como criá-la ou, se não mostrar nada, basta usar a versão "comum" para plantar nas estacas de cultivo. Todas essas mecânicas serão explicadas mais adiante neste guia.
 
-Left clicking a planted seed will harvest the crop (if mature) and remove it, potentially dropping a seed depending on the <Color id="RED">resistance</Color> (will be explained next) of the seed. <Color id="BLUE">Spades</Color> <ItemImage id="cropsnh:reinforcedSpade" /> will increase your chance of obtaining seeds.
+Clicar com o botão esquerdo em uma semente plantada colherá o cultivo (se estiver maduro) e o removerá, podendo dropar uma semente dependendo da <Color id="RED">resistência</Color> (será explicada a seguir) da semente. <Color id="BLUE">Pás</Color> <ItemImage id="cropsnh:reinforcedSpade" /> aumentarão sua chance de obter sementes.
 
-# Crop Stats
-There are two main types of stats when it comes to crops:
-- Seed Stats
-- Soil Stats
+# Atributos dos Cultivos
+Existem dois tipos principais de atributos quando se trata de cultivos:
+- Atributos da Semente
+- Atributos do Solo
 
-## Seed Stats
-<Color id="GREEN">Seed Stats</Color> are broken down into 3 parts:
-- <Color id="BLUE">Growth</Color> - Determines how fast your crop will grow if given the correct conditions
-- <Color id="RED">Gain</Color> - Determines the amount of drops on harvesting
-- <Color id="GREEN">Resistance</Color> - Determines a few other mechanics, such as chance of dropping seeds, ease of "trampling" the crop, likelihood of generating weeds and more!
+## Atributos da Semente
+Os <Color id="GREEN">Atributos da Semente</Color> são divididos em 3 partes:
+- <Color id="BLUE">Crescimento</Color> - Determina quão rápido seu cultivo crescerá se receber as condições corretas
+- <Color id="RED">Ganho</Color> - Determina a quantidade de drops na colheita
+- <Color id="GREEN">Resistência</Color> - Determina algumas outras mecânicas, como a chance de dropar sementes, a facilidade de "pisotear" o cultivo, a probabilidade de gerar ervas daninhas e mais!
 
-Growing these stats is vital for getting a good output on your farms!
+Aumentar esses atributos é vital para obter uma boa produção em suas fazendas!
 
-When first placing a crop, you will see the stats (1:1:1 for your first), and all of the relevant info will be on the tooltip, such as growth progress.
+Ao colocar um cultivo pela primeira vez, você verá os atributos (1:1:1 para o seu primeiro), e todas as informações relevantes estarão na dica de tela, como o progresso de crescimento.
 
-## Soil Stats
-Though not an "official" name, these are the stats that determine the behaviour of your planted seed. These are broken into:
-- <Color id="BLUE">Fertilizer</Color> - Speeds up crop growth and prevents stat loss on breeding
-- <Color id="RED">Water</Color> - Helps to prevent your plants from getting sick by keeping them hydrated
-- <Color id="GREEN">Weed-Ex</Color> - Prevents the spreading of sickness
+## Atributos do Solo
+Embora não seja um nome "oficial", esses são os atributos que determinam o comportamento da sua semente plantada. Eles são divididos em:
+- <Color id="BLUE">Fertilizante</Color> - Acelera o crescimento do cultivo e evita a perda de atributos no cruzamento
+- <Color id="RED">Água</Color> - Ajuda a evitar que suas plantas fiquem doentes, mantendo-as hidratadas
+- <Color id="GREEN">Weed-Ex</Color> - Evita a propagação de doenças
 
-These 3 stats can be increased using  <Color id="BLUE">Fertilizer</Color> <ItemImage id="cropsnh:fertilizer" />, <Color id="RED">Watering Cans</Color> <ItemImage id="ExtraUtilities:watering_can" /> or <Color id="GREEN">Weed-Ex Can</Color> <ItemImage id="cropsnh:weedEX" /> respectively.
+Esses 3 atributos podem ser aumentados usando <Color id="BLUE">Fertilizante</Color> <ItemImage id="cropsnh:fertilizer" />, <Color id="RED">Regadores</Color> <ItemImage id="ExtraUtilities:watering_can" /> ou <Color id="GREEN">Lata de Weed-Ex</Color> <ItemImage id="cropsnh:weedEX" /> respectivamente.
 
 > [!NOTE]
-> Some seeds <Color id="RED">CANNOT</Color> be grown in world on *any* soil, and must be farmed using the [Industrial Farm](if.md)
+> Algumas sementes <Color id="RED">NÃO PODEM</Color> ser cultivadas no mundo em *nenhum* solo e devem ser cultivadas usando a [Fazenda Industrial](if.md)
 
-## Helpful Notes on Tiers:
-These are some general rules of thumb regarding crop tiers:
-- Tier 4: Last tier where crops can be planted anywhere
-- Tier 5: Last tier where crops can be planted anywhere if they can see the sky
-- Tier 11: Last tier where crops can be planted anywhere if in an 80%+ humidity biome
-- Tier 12: Last tier where crops can be planted anywhere if they can see the sky <Color id="RED">AND</Color> are in a 80%+ humidity biome.
+## Notas Úteis sobre Níveis:
+Estas são algumas regras gerais sobre os níveis de cultivo:
+- Nível 4: Último nível em que os cultivos podem ser plantados em qualquer lugar
+- Nível 5: Último nível em que os cultivos podem ser plantados em qualquer lugar se puderem ver o céu
+- Nível 11: Último nível em que os cultivos podem ser plantados em qualquer lugar se estiverem em um bioma com 80%+ de umidade
+- Nível 12: Último nível em que os cultivos podem ser plantados em qualquer lugar se puderem ver o céu <Color id="RED">E</Color> estiverem em um bioma com 80%+ de umidade.

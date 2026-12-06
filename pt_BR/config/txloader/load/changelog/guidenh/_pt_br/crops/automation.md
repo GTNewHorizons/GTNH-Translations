@@ -1,16 +1,16 @@
 ---
 navigation:
-  title: Basic Automation
+  title: Automação Básica
   parent: crops.md
   icon: gregtech:gt.blockmachines:28001
 categories:
-    - Crops
+- Crops
 author: Skorched
 date: 2026-05-24
 ---
 
-# Basic Automation
-This page is less about crop specifics, and more about how crops can be automated for constant outputs!
+# Automação Básica
+Esta página trata menos de especificidades de cultivos e mais de como os cultivos podem ser automatizados para obter saídas constantes!
 
 
 <GameScene width="420" height="280" zoom={2.5} interactive={true}>
@@ -18,4 +18,4 @@ This page is less about crop specifics, and more about how crops can be automate
   <ImportPonder src="../assets/crops/auto.json" />
 </GameScene>
 
-If you're lost on how to gather infinite water sources, there are many options depending on your progression! Try searching through some of your favourite methods, from <Color id="RED">Thaumcraft</Color> to <Color id="GREEN">GregTech Multis</Color>!
+Se você estiver com dúvida sobre como obter fontes infinitas de água, existem várias opções dependendo do seu progresso! Tente pesquisar alguns dos seus métodos favoritos, do <Color id="RED">Thaumcraft</Color> aos <Color id="GREEN">Multiblocos do GregTech</Color>!

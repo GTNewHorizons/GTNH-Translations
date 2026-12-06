@@ -1,97 +1,97 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15527
+- gregtech:gt.blockmachines:15527
 navigation:
-  title: Large Gas Turbine
+  title: Turbina a Gás Grande
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15527
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Large Gas Turbine
+# Turbina a Gás Grande
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15527"/>
 </GameScene>
-The <Color id="GREEN">Large Gas Turbine (LGT)</Color> is an EV tier multiblock for generating power from gas. The <Color id="GREEN">Large Gas Turbine</Color> is a direct upgrade from the singleblock gas turbines because it outputs up to 4A of power with much higher efficiency. However, a turbine must be placed inside the controller for the machine to run, the input rate of fuel must be carefully regulated, and it must be running for at least 50 seconds to fully warm-up. Turbines come in four different sizes and many different materials each with their own efficiency bonus and optimal flow rate (L/t). Power is extracted from a 4A dynamo hatch on the back of the structure as the gas turns into pollution. Breaking the dynamo hatch while the machine is running causes it to explode. Save on fuel by automatically toggling the LGT with an RS latch connected to a Lapotronic Supercapacitor <ItemImage id="gregtech:gt.blockmachines:13106"/>.
+A <Color id="GREEN">Turbina a Gás Grande (LGT)</Color> é um multibloco de nível EV para gerar energia a partir de gás. A <Color id="GREEN">Turbina a Gás Grande</Color> é uma melhoria direta das turbinas a gás de bloco único porque gera até 4A de energia com uma eficiência muito maior. No entanto, uma turbina deve ser colocada dentro do controlador para que a máquina funcione, a taxa de entrada de combustível deve ser cuidadosamente regulada e ela deve funcionar por pelo menos 50 segundos para aquecer completamente. As turbinas vêm em quatro tamanhos diferentes e muitos materiais diferentes, cada um com seu próprio bônus de eficiência e taxa de fluxo ideal (L/t). A energia é extraída de uma escotilha dínamo de 4A na parte traseira da estrutura enquanto o gás se transforma em poluição. Quebrar a escotilha dínamo enquanto a máquina estiver funcionando faz com que ela exploda. Economize combustível alternando automaticamente a LGT com um latch RS conectado a um Supercapacitor Lapotrônico <ItemImage id="gregtech:gt.blockmachines:13106"/>.
 
-The <Color id="GREEN">LGT</Color> is superseded by the XL Turbo Gas Turbine which consumes as much gas and produces as much power as 16 <Color id="GREEN">LGT</Color>, but only requires 12 turbines. It also supports multi-amp and laser energy hatches for serious power generation. There is also the Solid-Oxide Fuel Cell which oxidizes gas to generate electricity without a turbine and without polluting the environment. However, it requires 100 L/s of oxygen during operation, is generally locked to 100% efficiency, does not support overflow, and does not have an XL variant. 
+A <Color id="GREEN">LGT</Color> é substituída pela Turbina a Gás Turbo XL, que consome tanto gás e produz tanta energia quanto 16 <Color id="GREEN">LGT</Color>, mas exige apenas 12 turbinas. Ela também suporta escotilhas de energia multi-ampere e a laser para geração pesada de energia. Há também a Célula de Combustível de Óxido Sólido, que oxida gás para gerar eletricidade sem uma turbina e sem poluir o meio ambiente. No entanto, ela exige 100 L/s de oxigênio durante a operação, geralmente fica travada em 100% de eficiência, não suporta transbordamento (overflow) e não possui uma variante XL. 
 
-[GTNH Power Planner](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
+[Planejador de Energia do GTNH](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure has changed, the mechanics of the multiblock are identical
+> Apenas a estrutura mudou; as mecânicas do multibloco são idênticas
 
-## Construction
-The <Color id="GREEN">LGT</Color> has no tiered components. The maintenance hatch, muffler hatch, input hatch, and output hatch may replace any turbine casing on the back half of the structure. The dynamo hatch is limited to the center casing on the very back of the structure and cannot be greater than 4A. The 9 blocks directly in front of the controller are mandatory air. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
+## Construção
+A <Color id="GREEN">LGT</Color> não possui componentes divididos por nível. A escotilha de manutenção, a escotilha de silenciador, a escotilha de entrada e a escotilha de saída podem substituir qualquer carcaça de turbina na metade traseira da estrutura. A escotilha dínamo é limitada à carcaça central bem na parte traseira da estrutura e não pode ser maior que 4A. Os 9 blocos diretamente na frente do controlador são ar obrigatório. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura.
 
-Unique to large turbines is the turbine housing which is effectively a ULV input bus for storing an extra turbine that automatically replaces the one inside the controller once it breaks. It is completely optional and gated to UV, but helps maximize runtime. 
+Exclusivo das turbinas grandes é o alojamento de turbina, que é efetivamente um barramento de entrada ULV para armazenar uma turbina extra que substitui automaticamente a que está dentro do controlador assim que ela quebra. É completamente opcional e bloqueado até UV, mas ajuda a maximizar o tempo de atividade. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15527"/><ItemImage id="gregtech:gt.blockmachines:15527"/>
 - 14 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
 - 8-13 <ItemLink id="gregtech:gt.blockcasings4:10"/><ItemImage id="gregtech:gt.blockcasings4:10"/>
 - 12 <ItemLink id="gregtech:gt.blockcasings11"/><ItemImage id="gregtech:gt.blockcasings11"/>
-- 1 Dynamo Hatch (back center turbine casing) <ItemImage id="gregtech:gt.blockmachines:30"/>
-- 1 Maintenance Hatch (any back turbine casing) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha Dínamo (carcaça de turbina central traseira) <ItemImage id="gregtech:gt.blockmachines:30"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de turbina traseira) <ItemImage id="gregtech:gt.blockmachines:90" />
 - 0+ <ItemLink id="gregtech:gt.blockmachines:31025"/><ItemImage id="gregtech:gt.blockmachines:31025"/>
-- 0+ Input Hatch (any back turbine casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Hatch (any back turbine casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 0+ Escotilha de Entrada (qualquer carcaça de turbina traseira) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Escotilha de Saída (qualquer carcaça de turbina traseira) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">LGTs</Color> may wallshare each of their sides to save on casings, frame boxes, and hatches. However, do NOT share the input hatch because the fuel is not split evenly between the <Color id="GREEN">LGTs</Color> -- one consumes everything and the other receives nothing. The restriction on the hatch locations make that difficult to accomplish anyway. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">LGTs</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura e escotilhas. No entanto, NÃO compartilhe a escotilha de entrada porque o combustível não é dividido igualmente entre as <Color id="GREEN">LGTs</Color> — uma consome tudo e a outra não recebe nada. A restrição nos locais das escotilhas já torna isso difícil de fazer de qualquer maneira. 
 
-## Usage
-The <Color id="GREEN">LGT</Color> has two operating modes, listed below, but see the planner linked at the top for the quantifiable differences between them. The former is better in the early to mid game when gas production is low and the latter is better in the late game when power output is more important than efficiency. Switch modes by using a screwdriver on the controller.
+## Uso
+A <Color id="GREEN">LGT</Color> possui dois modos de operação, listados abaixo, mas veja o planejador vinculado no topo para as diferenças quantificáveis entre eles. O primeiro é melhor no início e meio de jogo, quando a produção de gás é baixa, e o segundo é melhor no final de jogo, quando a saída de energia é mais importante do que a eficiência. Alterne os modos usando uma chave de fenda no controlador.
 
-- Tight Fitting Mode - High efficiency, Low optimal flow rate (power).
-- Loose Fitting Mode - Low efficiency, High optimal flow rate (power).
+- Modo de Encaixe Justo (Tight Fitting) - Alta eficiência, Baixa taxa de fluxo ideal (energia).
+- Modo de Encaixe Folgado (Loose Fitting) - Baixa eficiência, Alta taxa de fluxo ideal (energia).
 
-The speed of the <Color id="GREEN">LGT</Color> increases linearly up to 100% while active and decreases back to 0% while inactive. Speed is directly proportional to the power output of the machine and takes 50 seconds to reach its maximum value regardless of the turbine size/material. Speed decays extremely fast when the <Color id="GREEN">LGT</Color> is disabled, the turbine is removed, the structure is broken, or fuel runs out. View the current speed of the turbine by using a Portable Scanner <ItemImage id="gregtech:gt.metaitem.01:32762"/> on the controller or looking at the "efficiency" value in WAILA. 
+A velocidade da <Color id="GREEN">LGT</Color> aumenta linearmente até 100% enquanto ativa e diminui de volta para 0% enquanto inativa. A velocidade é diretamente proporcional à saída de energia da máquina e leva 50 segundos para atingir seu valor máximo, independentemente do tamanho/material da turbina. A velocidade decai extremamente rápido quando a <Color id="GREEN">LGT</Color> é desativada, a turbina é removida, a estrutura é quebrada ou o combustível acaba. Veja a velocidade atual da turbina usando um Scanner Portátil <ItemImage id="gregtech:gt.metaitem.01:32762"/> no controlador ou observando o valor de "eficiência" no WAILA. 
 
-## Optimal Flow Rate
-The rate (L/t) at which gas enters the <Color id="GREEN">LGT</Color> is extremely important. Too little gas and only a fraction of the potential power is generated; too much gas and a tremendous quantity of fuel is wasted. Ideally, gas enters the <Color id="GREEN">LGT</Color> at the optimal flow rate of the turbine which changes significantly with size/material and the operating mode of the machine. Although visible in NEI, the optimal flow rate ($$\dot{m}$$) in L/t is calculated with the following equations where $$k$$ is a multiplier associated with each material, size is a constant between 1=small and 4=huge, EU/L is the density of the gas, and $$\eta_0$$ is the base efficiency of the turbine. 
+## Taxa de Fluxo Ideal
+A taxa (L/t) na qual o gás entra na <Color id="GREEN">LGT</Color> é extremamente importante. Gás de menos e apenas uma fração da energia potencial é gerada; gás demais e uma quantidade tremenda de combustível é desperdiçada. Idealmente, o gás entra na <Color id="GREEN">LGT</Color> na taxa de fluxo ideal da turbina, que muda significativamente com o tamanho/material e o modo de operação da máquina. Embora visível no NEI, a taxa de fluxo ideal ($$\dot{m}$$) em L/t é calculada com as seguintes equações, onde $$k$$ é um multiplicador associado a cada material, size é uma constante entre 1=pequena e 4=enorme, EU/L é a densidade do gás e $$\eta_0$$ é a eficiência base da turbina. 
 
 <Latex formula="\dot{m}^* \text{Tight} = k \times \text{size} \times 50 \div EU/L">
-  Where:
-  - $$\dot{m}^* =$$ Optimal Flow Rate
-  - $$k =$$ Material Multiplier
-  - size = Turbine size (1=small, 4=huge)
+  Onde:
+- $$\dot{m}^* =$$ Taxa de Fluxo Ideal
+- $$k =$$ Multiplicador do Material
+- size = Tamanho da turbina (1=pequena, 4=enorme)
 </Latex>
 <Latex formula="\dot{m}^* \text{Loose} = k \times \text{size} \times 100 \div EU/L \times 1.05^{20(\eta_0 - 0.8)}">
-  Where:
-  - $$\dot{m}^* =$$ Optimal Flow Rate
-  - $$k =$$ Material Multiplier
-  - size = Turbine size (1=small, 4=huge)
-  - $$\eta_0 =$$ Base Efficiency
+  Onde:
+- $$\dot{m}^* =$$ Taxa de Fluxo Ideal
+- $$k =$$ Multiplicador do Material
+- size = Tamanho da turbina (1=pequena, 4=enorme)
+- $$\eta_0 =$$ Eficiência Base
 </Latex>
 
-The quicker and easier way to calculate the optimal flow rate in tight fitting mode is to divide the optimal gas EU/t (visible in NEI) by the density of the gas, and then divide the result by 2. Some have very low densities and thus very high optimal flow rates--especially if the <Color id="GREEN">LGT</Color> is in loose mode. The player may need to upgrade their fluid regulator or add a second input hatch to meet the increased demand. Eventually it becomes necessary to switch to AE2 fluid P2P tunnels which effectively have no transfer limit and no regard for temperature or heat capacity. 
+A maneira mais rápida e fácil de calcular a taxa de fluxo ideal no modo de encaixe justo é dividir o EU/t ideal do gás (visível no NEI) pela densidade do gás e, em seguida, dividir o resultado por 2. Alguns têm densidades muito baixas e, portanto, taxas de fluxo ideais muito altas — especialmente se a <Color id="GREEN">LGT</Color> estiver no modo folgado. O jogador pode precisar aprimorar seu regulador de fluido ou adicionar uma segunda escotilha de entrada para atender à demanda aumentada. Eventualmente, torna-se necessário mudar para túneis P2P de fluido do AE2, que efetivamente não têm limite de transferência e não se importam com temperatura ou capacidade térmica. 
 
-## Power & Overflow
-The power generated by the <Color id="GREEN">LGT</Color> depends on the current flow rate ($$\dot{m}$$), the optimal flow rate ($$\dot{m}^*$$), and the efficiency of the turbine ($$\eta$$). Exceeding the optimal flow rate generates additional power with diminishing returns based on the overflow tier ($$T$$) of the turbine. There are only three overflow tiers in total and depends strictly on the material of the turbine. A higher overflow tier also increases the maximum flow rate ($$\dot{m}_{max}$$). View the overflow tier of a turbine through NEI and the current power output of the machine through WAILA.
+## Energia e Transbordamento
+A energia gerada pela <Color id="GREEN">LGT</Color> depende da taxa de fluxo atual ($$\dot{m}$$), da taxa de fluxo ideal ($$\dot{m}^*$$) e da eficiência da turbina ($$\eta$$). Exceder a taxa de fluxo ideal gera energia adicional com retornos decrescentes com base no nível de transbordamento ($$T$$) da turbina. Existem apenas três níveis de transbordamento no total e eles dependem estritamente do material da turbina. Um nível de transbordamento mais alto também aumenta a taxa máxima de fluxo ($$\dot{m}_{max}$$). Veja o nível de transbordamento de uma turbina através do NEI e a saída de energia atual da máquina através do WAILA.
 
-Power is extracted from a 4A dynamo hatch on the back of the structure. Do not break the dynamo hatch while the machine is running or else the <Color id="GREEN">LGT</Color> will explode. Exceeding the maximum EU/t or the total EU in the dynamo's buffer is perfectly safe; the <Color id="GREEN">LGT</Color> will not explode if an attached battery buffer or Lapotronic Supercapacitor (LSC) is full and there is nowhere for the EU to go. Any additional EU is simply voided. It is highly recommended to automatically toggle the <Color id="GREEN">LGT</Color> with a redstone RS latch to avoid wasting fuel.
+A energia é extraída de uma escotilha dínamo de 4A na parte traseira da estrutura. Não quebre a escotilha dínamo enquanto a máquina estiver funcionando, caso contrário a <Color id="GREEN">LGT</Color> explodirá. Exceder o EU/t máximo ou o EU total no buffer do dínamo é perfeitamente seguro; a <Color id="GREEN">LGT</Color> não explodirá se um buffer de bateria ou Supercapacitor Lapotrônico (LSC) conectado estiver cheio e não houver para onde o EU ir. Qualquer EU adicional é simplesmente anulado. É altamente recomendável alternar automaticamente a <Color id="GREEN">LGT</Color> com um latch RS de redstone para evitar desperdício de combustível.
 
 
 <Latex formula="\text{EU/t} (\leq \dot{m}^*) = \dot{m} \times \Biggl( 1 - \frac{|\dot{m} - \dot{m}^*|}{\dot{m}^*} \Biggr) \times EU/L \times \eta">
-  - $$\dot{m}$$: Current Flow Rate
-  - $$\dot{m}^*$$: Optimal Flow Rate
-  - $$\eta$$: Efficiency
+- $$\dot{m}$$: Taxa de Fluxo Atual
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
+- $$\eta$$: Eficiência
 </Latex>
 <Latex formula="\text{EU/t} (> \dot{m}^*) = \dot{m} \times \Biggl( 1 - \frac{|\dot{m} - \dot{m}^*|}{\dot{m}^* \times (3T-1)} \Biggr) \times EU/L \times \eta">
-  - $$\dot{m}$$: Current Flow Rate
-  - $$\dot{m}^*$$: Optimal Flow Rate
-  - $$\eta$$: Efficiency
-  - $$T$$: Overflow Tier
+- $$\dot{m}$$: Taxa de Fluxo Atual
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
+- $$\eta$$: Eficiência
+- $$T$$: Nível de Transbordamento
 </Latex>
 
 <Latex formula="\dot{m}_{max} = \lfloor \dot{m}^* \rfloor \times (1.5T)">
-  - $$\dot{m}$$: Current Flow Rate
-  - $$\dot{m}_{max}$$: Maximum Flow Rate
-  - $$T$$ Overflow Tier
+- $$\dot{m}$$: Taxa de Fluxo Atual
+- $$\dot{m}_{max}$$: Taxa de Fluxo Máxima
+- $$T$$ Nível de Transbordamento
 </Latex>

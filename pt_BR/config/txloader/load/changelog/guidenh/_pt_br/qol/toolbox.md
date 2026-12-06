@@ -1,41 +1,41 @@
 ---
 navigation:
-  title: Field Engineer's Toolbox
+  title: Caixa de Ferramentas do Engenheiro de Campo
   parent: qol.md
   icon: gregtech:gt.Item_Toolbox
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Field Engineer's Toolbox
-As part of the changes to unify things, there is now a new and improved <Color id="GREEN">Field Engineer's Toolbox</Color> <ItemImage id="gregtech:gt.Item_Toolbox" />
+# Caixa de Ferramentas do Engenheiro de Campo
+Como parte das mudanças para unificar as coisas, agora há uma nova e aprimorada <Color id="GREEN">Caixa de Ferramentas do Engenheiro de Campo</Color> <ItemImage id="gregtech:gt.Item_Toolbox" />
 
-This is a direct upgrade of the IndustrialCraft2 Toolbox with many new exciting features!
+Esta é uma melhoria direta da Caixa de Ferramentas do IndustrialCraft2 com vários recursos novos e empolgantes!
 
-It comes with dedicated slots for all of your tools, and a dedicated battery slot allowing you to charge on the go! You can also charge the entire toolbox at once in machines as long as the battery is present.
+Ela vem com espaços dedicados para todas as suas ferramentas e um espaço dedicado para bateria, permitindo carregar em movimento! Você também pode carregar a caixa de ferramentas inteira de uma vez em máquinas, desde que a bateria esteja presente.
 
-There are six additional slots for whatever you want to have at hand! <Color id="BLUE">Soldering Irons</Color> will pull soldering materials from these slots.
+Há seis espaços adicionais para o que você quiser ter à mão! <Color id="BLUE">Ferros de Solda (Soldering Irons)</Color> puxarão materiais de soldagem desses espaços.
 
-Pressing _<KeyBind id="key.pickItem" />_ (Default: Middle Mouse) will open a radial menu and allow you to select a tool. This will let you use the tool _without removing it from the toolbox_. The toolbox will act as that tool equipped, and all damage and power discharge is applied directly to the tool being used!
+Pressionar _<KeyBind id="key.pickItem" />_ (Padrão: Botão do Meio do Mouse) abrirá um menu radial e permitirá selecionar uma ferramenta. Isso permitirá que você use a ferramenta _sem removê-la da caixa de ferramentas_. A caixa de ferramentas agirá como aquela ferramenta equipada, e todo o dano e descarga de energia serão aplicados diretamente à ferramenta que está sendo usada!
 
-Pressing _<KeyBind id="key.pickItem" />_ (Default: Middle Mouse) whilst looking at a block with an appropriate required tool will equip that tool if it is stored, skipping the radial menu! For example, if looking at a <Color id="GREEN">Tin Cable</Color>, this will equip the wire cutters you have stored.
+Pressionar _<KeyBind id="key.pickItem" />_ (Padrão: Botão do Meio do Mouse) enquanto olha para um bloco com uma ferramenta exigida apropriada equipará essa ferramenta se ela estiver armazenada, pulando o menu radial! Por exemplo, ao olhar para um <Color id="GREEN">Cabo de Estanho</Color>, isso equipará o alicate de corte (wire cutters) que você tiver armazenado.
 
-Right clicking a maintenance hatch will fix it in the same way that the original IC2 toolbox did.
+Clicar com o botão direito em uma escotilha de manutenção a consertará da mesma forma que a caixa de ferramentas original do IC2 fazia.
 
-Changing a Programmable Circuit <ItemImage id="gregtech:gt.integrated_circuit" /> will look for a screwdriver in your toolbox, even if not equipped!
+Alterar um Circuito Programado <ItemImage id="gregtech:gt.integrated_circuit" /> procurará por uma chave de fenda na sua caixa de ferramentas, mesmo se não estiver equipada!
 
-Tools with "modes" (such as <Color id="BLUE">Line Mode</Color> on the wrench) can be toggled from the toolbox itself as long as the tool is equipped
+Ferramentas com "modos" (como o <Color id="BLUE">Modo de Linha (Line Mode)</Color> na chave inglesa) podem ser alternadas diretamente pela caixa de ferramentas, desde que a ferramenta esteja equipada
 <RecipeFor id="gregtech:gt.Item_Toolbox"/>
 <FloatingImage src="../assets/qol/toolbox_ui.png" wrap="inline" align="left" displayWidth="256">
   <ImageAnnotation>
-    The internal UI of the new toolbox  
+    A interface interna da nova caixa de ferramentas  
 </ImageAnnotation>
 </FloatingImage>
 
 <FloatingImage src="../assets/qol/toolbox_radial.png" wrap="square" align="left" displayWidth="256">
   <ImageAnnotation>
-    The radial menu of the new toolbox  
+    O menu radial da nova caixa de ferramentas  
 </ImageAnnotation>
 </FloatingImage>

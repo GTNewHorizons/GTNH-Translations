@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Wand Component Substitution Handlers
+  title: Manipuladores de Substituição de Componentes de Varinha
   parent: magic_nei.md
   icon: Thaumcraft:WandRod
 categories:
-    - Magic NEI
+- Magic NEI
 author: koolkrafter5
 date: 2026-06-09
 ---
 
-The <Color id="BLUE">Wand Component Substitution</Color> recipes added by <Color id="BLUE">Salis Arcana</Color> in 2.8 now have NEI integration! Searching for uses of a <Color id="GREEN">wand, scepter, or staff</Color> will show all possible recipes to change its <Color id="GREEN">core and caps</Color>. Searching for uses of a wand core or cap will show substitution recipes with example wands:
+As receitas de <Color id="BLUE">Substituição de Componentes de Varinha</Color> adicionadas pelo <Color id="BLUE">Salis Arcana</Color> na 2.8 agora têm integração com o NEI! Pesquisar os usos de uma <Color id="GREEN">varinha, cetro ou cajado</Color> mostrará todas as receitas possíveis para trocar seu <Color id="GREEN">núcleo e ponteiras</Color>. Pesquisar os usos de um núcleo ou ponteira de varinha mostrará receitas de substituição com varinhas de exemplo:
 
 <RecipesUsage id="Thaumcraft:WandRod" handlerId="salisarcana.substitution.core"/>
 <RecipesUsage id="Thaumcraft:WandRod:50" handlerId="salisarcana.substitution.core"/>

@@ -1,61 +1,61 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15513
+- gregtech:gt.blockmachines:15513
 navigation:
-  title: Amazon Warehousing Depot
+  title: Depósito de Armazenamento Amazon
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15513
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-16
 ---
 
-# Amazon Warehousing Depot
+# Depósito de Armazenamento Amazon
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15513"/>
 </GameScene>
-The <Color id="GREEN">Amazon Warehousing Depot (AWD)</Color> is an IV tier multiblock for packaging and unpackaging various items. It is a direct upgrade from the singleblock packager, running up to <Color id="GREEN">900%</Color> speed, only using <Color id="RED">75%</Color> of the EU/t normally required, and offering <Color color="#ed6401">16</Color> parallels.
+O <Color id="GREEN">Depósito de Armazenamento Amazon (AWD)</Color> é um multibloco de nível IV para empacotar e desempacotar vários itens. Ele é uma melhoria direta da empacotadora de bloco único, operando a até <Color id="GREEN">900%</Color> de velocidade, usando apenas <Color id="RED">75%</Color> do EU/t normalmente exigido e oferecendo <Color color="#ed6401">16</Color> paralelos.
 
-The <Color id="GREEN">AWD</Color> can process both packaging and unpackaging recipes, and is across the board __much__ faster than its single predecessor.
+O <Color id="GREEN">AWD</Color> pode processar tanto receitas de empacotamento quanto de desempacotamento e é, em todos os aspectos, __muito__ mais rápido do que seu antecessor de bloco único.
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Tiered Speed: Recipe speed now depends on item pipe casing tier from 200-900% (old max was 600%)
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Velocidade por Nível: A velocidade da receita agora depende do nível da carcaça de tubo de item, variando de 200-900% (o máximo antigo era 600%)
 
-## Construction
-The <Color id="GREEN">AWD</Color> has one tiered component. The item pipe casings determine the speed bonus of the machine. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches </Color> are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannels "item_pipe" and "glass" to specify the tier of those components.
+## Construção
+O <Color id="GREEN">AWD</Color> possui um componente dividido por nível. As carcaças de tubo de item determinam o bônus de velocidade da máquina. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Ampere e a Laser </Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com os subcanais "item_pipe" e "glass" para especificar o nível desses componentes.
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15513" /> <ItemImage id="gregtech:gt.blockmachines:15513" />
 - 4-15 <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" /> <ItemImage id="miscutils:gtplusplus.blockcasings.3:9" />
-- 3 Item Pipe Casing <ItemImage id="gregtech:gt.blockcasings11:5" />
-- 3 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15" />
+- 3 Carcaça de Tubo de Item <ItemImage id="gregtech:gt.blockcasings11:5" />
+- 3 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15" />
 - 2 <ItemLink id="gregtech:gt.blockframes:32" /> <ItemImage id="gregtech:gt.blockframes:32" />
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing:
-<Color id="GREEN">AWDs</Color> may wallshare each of their sides to save on casings, frameboxes, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes:
+Os <Color id="GREEN">AWDs</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">AWD</Color> is a direct upgrade from the singleblock packager and unpackager because it can process both types of recipes, runs up to <Color id="GREEN">900%</Color> speed, only uses <Color id="RED">75%</Color> of the EU/t normally required, and offers <Color color="#ed6401">16</Color> parallels per voltage tier, as seen in the following tables.
-| Tier | Item Pipe Casing | Speed |
+## Uso
+O <Color id="GREEN">AWD</Color> é uma melhoria direta da empacotadora e desempacotadora de bloco único porque pode processar ambos os tipos de receitas, opera a até <Color id="GREEN">900%</Color> de velocidade, usa apenas <Color id="RED">75%</Color> do EU/t normalmente exigido e oferece <Color color="#ed6401">16</Color> paralelos por nível de voltagem, conforme visto nas tabelas a seguir.
+| Nível | Carcaça de Tubo de Item | Velocidade |
 | --------------- | --------------- | --------------- |
-| 1 | Tin | 200% |
-| 2 | Brass | 300% |
-| 3 | Electrum | 400% |
-| 4 | Platinum | 500% |
-| 5 | Osmium | 600% |
-| 6 | Quantium | 700% |
-| 7 | Fluxed Electrum | 800% |
-| 8 | Black Plutonium | 900% |
+| 1 | Estanho | 200% |
+| 2 | Latão | 300% |
+| 3 | Electro | 400% |
+| 4 | Platina | 500% |
+| 5 | Ósmio | 600% |
+| 6 | Quântio | 700% |
+| 7 | Electro Fundido | 800% |
+| 8 | Plutônio Negro | 900% |
 
 ----------
 

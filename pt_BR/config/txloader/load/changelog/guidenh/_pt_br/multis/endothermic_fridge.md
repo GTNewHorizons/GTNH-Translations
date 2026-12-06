@@ -1,30 +1,30 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15518
+- gregtech:gt.blockmachines:15518
 navigation:
-  title: Endothermic Fridge
+  title: Geladeira Endotérmica
   parent: multis.md
   icon: gregtech:gt.blockmachines:15518
 categories:
-    - New Multiblocks
-    - Structure Reworks
+- New Multiblocks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Endothermic Fridge
+# Geladeira Endotérmica
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15518" />
 </GameScene>
-The <Color id="GREEN">Endothermic Fridge (EnF)</Color> is a ZPM tier multiblock for mass cooling hot ingots and fluids. The <Color id="GREEN">ENF</Color> is a direct upgrade from the <ItemLink id="gregtech:gt.blockmachines:1002"/><ItemImage id="gregtech:gt.blockmachines:1002"/> because it runs up to <Color id="BLUE">1,200%</Color> speed, offers <Color id="RED">256</Color> parallels, supports <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> for serious overclocking, and has unlimited tier skips. The <Color id="GREEN">EnF</Color> replaces the Mega Vacuum Freezer That means it can run any recipe regardless of voltage tier as long as there is enough power. The speed slowly increases up to 1.5x during activity and decreases back to   1.0x while idle. Optionally, enable cryotheum cooling in the GUI of the controller to 5x the rate at which the speed modifier increases at the cost of 250-375 L/s of gelid cryotheum. Upgrade the structure with infinity cooled casings to unlock subspace cooling, which further multiplies both the speed of the machine and consumption rate of gelid cryotheum at the cost of exotic coolants. The EnF only outperforms the Cryogenic Freezer <ItemImage id="gregtech:gt.blockmachines:15565"/> if it can take full advantage of its 256 parallels (4+ overclocks) or use subspace cooling. It is also worth noting that the [Cryogenic Freezer](../reworks/cryogenic_freezer.md) has been buffed to accommodate these new changes with double the parallels (8->16), and higher speed (220%->300%) 
+A <Color id="GREEN">Geladeira Endotérmica (EnF)</Color> é um multibloco de nível ZPM para resfriar lingotes e fluidos quentes em massa. A <Color id="GREEN">ENF</Color> é uma melhoria direta do <ItemLink id="gregtech:gt.blockmachines:1002"/><ItemImage id="gregtech:gt.blockmachines:1002"/> porque opera a até <Color id="BLUE">1.200%</Color> de velocidade, oferece <Color id="RED">256</Color> paralelos, suporta <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> para overclocking pesado e possui pulos de nível ilimitados. A <Color id="GREEN">EnF</Color> substitui o Mega Congelador a Vácuo. Isso significa que ela pode executar qualquer receita independentemente do nível de voltagem, desde que haja energia suficiente. A velocidade aumenta lentamente até 1,5x durante a atividade e diminui de volta para 1,0x quando ociosa. Opcionalmente, ative o resfriamento por crioteo na interface do controlador para multiplicar por 5x a taxa na qual o modificador de velocidade aumenta, ao custo de 250-375 L/s de crioteo gélido. Aprimore a estrutura com carcaças resfriadas de infinito para desbloquear o resfriamento subespacial, que multiplica ainda mais tanto a velocidade da máquina quanto a taxa de consumo de crioteo gélido ao custo de refrigerantes exóticos. A EnF só supera o <ItemLink id="gregtech:gt.blockmachines:15565"/><ItemImage id="gregtech:gt.blockmachines:15565"/> se puder aproveitar ao máximo seus 256 paralelos (4+ overclocks) ou usar o resfriamento subespacial. Também vale notar que o [Congelador Criogênico](../reworks/cryogenic_freezer.md) foi aprimorado para acomodar essas novas mudanças, com o dobro de paralelos (8->16) e maior velocidade (220%->300%) 
 
 <br clear="all"/>
 
-## Construction:
-The <Color id="GREEN">EnF</Color> is available in two tiers but the only structural difference between them is the infinity cooled casings <ItemImage id="gregtech:gt.blockcasings8:14"/> added to the T2 structure. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any fridge casing anywhere on the structure. <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are supported for serious overclocking regardless of glass tier. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannel "glass" to specify the tier of the glass and the number of projectors held in a single stack to specify the tier of the machine.
+## Construção:
+A <Color id="GREEN">EnF</Color> está disponível em dois níveis, mas a única diferença estrutural entre eles são as carcaças resfriadas de infinito <ItemImage id="gregtech:gt.blockcasings8:14"/> adicionadas à estrutura N2. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de geladeira em qualquer lugar da estrutura. <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> são suportadas para overclocking pesado independentemente do nível do vidro. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro e a quantidade de projetores segurados em uma única pilha para especificar o nível da máquina.
 
-The 208 infinity cooled casings require 255k (L) infinity, 240k (L) spacetime, and 59.9k (L) hypogen to build. It is recommended to wait until hypogen is craftable in the Dimensionally Transcendent Plasma Forge <ItemImage id="gregtech:gt.blockmachines:1004"/> instead of relying on the Mk-IV Fusion Reactor recipe.
-### T1 Requires:
+As 208 carcaças resfriadas de infinito exigem 255k (L) de infinito, 240k (L) de espaço-tempo e 59,9k (L) de hipogênio para serem construídas. Recomenda-se aguardar até que o hipogênio possa ser fabricado na Forja de Plasma Dimensionalmente Transcendente <ItemImage id="gregtech:gt.blockmachines:1004"/> em vez de depender da receita do Reator de Fusão Mk-IV.
+### Requer para N1:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15518"/><ItemImage id="gregtech:gt.blockmachines:15518"/>
 - 750-773 <ItemLink id="gregtech:gt.blockcasings14:4"/><ItemImage id="gregtech:gt.blockcasings14:4"/>
 - 351 <ItemLink id="gregtech:gt.blockcasings2:1"/><ItemImage id="gregtech:gt.blockcasings2:1"/>
@@ -34,15 +34,15 @@ The 208 infinity cooled casings require 255k (L) infinity, 240k (L) spacetime, a
 - 135 <ItemLink id="gregtech:gt.blockcasings4"/><ItemImage id="gregtech:gt.blockcasings4"/>
 - 51 <ItemLink id="gregtech:gt.blockcasings10:9"/><ItemImage id="gregtech:gt.blockcasings10:9"/>
 - 40 <ItemLink id="gregtech:gt.sheetmetal:390"/><ItemImage id="gregtech:gt.sheetmetal:390"/>
-- 18 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
-- 1+ Energy Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:40"/>
-- 1 Maintenance Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:90"/>
-- 0+ Input Bus (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:70"/>
-- 0+ Input Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:50"/>
-- 0+ Output Bus (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:80"/>
-- 0+ Output Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:60"/>
+- 18 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 1+ Escotilha de Energia (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:40"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:90"/>
+- 0+ Barramento de Entrada (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:70"/>
+- 0+ Escotilha de Entrada (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:50"/>
+- 0+ Barramento de Saída (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:80"/>
+- 0+ Escotilha de Saída (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:60"/>
 
-### T2 Requires:
+### Requer para N2:
 
 - 1 <ItemLink id="gregtech:gt.blockmachines:15518"/><ItemImage id="gregtech:gt.blockmachines:15518"/>
 - 750-773 <ItemLink id="gregtech:gt.blockcasings14:4"/><ItemImage id="gregtech:gt.blockcasings14:4"/>
@@ -54,32 +54,32 @@ The 208 infinity cooled casings require 255k (L) infinity, 240k (L) spacetime, a
 - 135 <ItemLink id="gregtech:gt.blockcasings4"/><ItemImage id="gregtech:gt.blockcasings4"/>
 - 51 <ItemLink id="gregtech:gt.blockcasings10:9"/><ItemImage id="gregtech:gt.blockcasings10:9"/>
 - 40 <ItemLink id="gregtech:gt.sheetmetal:390"/><ItemImage id="gregtech:gt.sheetmetal:390"/>
-- 18 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
-- 1+ Energy Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:40"/>
-- 1 Maintenance Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:90"/>
-- 0+ Input Bus (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:70"/>
-- 0+ Input Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:50"/>
-- 0+ Output Bus (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:80"/>
-- 0+ Output Hatch (any fridge casing) <ItemImage id="gregtech:gt.blockmachines:60"/>
+- 18 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 1+ Escotilha de Energia (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:40"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:90"/>
+- 0+ Barramento de Entrada (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:70"/>
+- 0+ Escotilha de Entrada (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:50"/>
+- 0+ Barramento de Saída (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:80"/>
+- 0+ Escotilha de Saída (qualquer carcaça de geladeira) <ItemImage id="gregtech:gt.blockmachines:60"/>
 
-### Wallsharing:
-<Color id="GREEN">EnFs</Color> may wallshare each of their sides to save on casings and buses/hatches. That does NOT include any of the infinity cooled casings. 
+### Compartilhamento de Paredes:
+As <Color id="GREEN">EnFs</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Isso NÃO inclui nenhuma das carcaças resfriadas de infinito. 
 
-## Usage:
-The <Color id="GREEN">EnF</Color> is a direct upgrade from the Vacuum Freezer because it runs up to 1,200% speed, offers 256 parallels, supports multi-amp and laser energy hatches for serious overclocking, and has unlimited tier skips. That means it can run any recipe regardless of voltage tier as long as there is enough power. For example, a ZPM 256A laser energy hatch can run UIV recipes.
+## Uso:
+A <Color id="GREEN">EnF</Color> é uma melhoria direta do Congelador a Vácuo porque opera a até 1.200% de velocidade, oferece 256 paralelos, suporta escotilhas de energia multi-ampere e a laser para overclocking pesado e possui pulos de nível ilimitados. Isso significa que ela pode executar qualquer receita independentemente do nível de voltagem, desde que haja energia suficiente. Por exemplo, uma escotilha de energia a laser ZPM 256A pode executar receitas de UIV.
 
-The speed modifier of the <Color id="GREEN">EnF</Color> increases up to 1.5x during activity and decreases back down to 1.0x while idle, as seen below. It takes 5 minutes of continuous activity to achieve the maximum speed modifier but only 20 seconds to lose it all. Optionally, enable cryotheum cooling in the GUI of the controller to 5x the rate at which the speed modifier increases at the cost of 250-375 L/s gelid cryotheum. The consumption rate scales linearly with the speed modifier, but it allows the <Color id="GREEN">EnF</Color> to achieve the maximum 1.5x speed modifier in just 1 minute instead. Running out of gelid cryotheum while cryotheum cooling is enabled causes the machine to immediately shutdown and void the current recipe.
+O modificador de velocidade da <Color id="GREEN">EnF</Color> aumenta até 1,5x durante a atividade e diminui de volta para 1,0x quando ociosa, conforme visto abaixo. Leva 5 minutos de atividade contínua para atingir o modificador de velocidade máximo, mas apenas 20 segundos para perdê-lo completamente. Opcionalmente, ative o resfriamento por crioteo na interface do controlador para multiplicar por 5x a taxa na qual o modificador de velocidade aumenta, ao custo de 250-375 L/s de crioteo gélido. A taxa de consumo escala linearmente com o modificador de velocidade, mas permite que a <Color id="GREEN">EnF</Color> atinja o modificador de velocidade máximo de 1,5x em apenas 1 minuto. Ficar sem crioteo gélido enquanto o resfriamento por crioteo está ativado faz com que a máquina desligue imediatamente e anule a receita atual.
 
-- +0.00833 speed modifier per 5 seconds while active (cryotheum cooling disabled), 5 minutes to max
-- +0.04167 speed modifier per 5 seconds while active (cryotheum cooling enabled) 1 minute to max
-- -0.025 speed modifier per second while idle, 20 seconds to min
+- +0,00833 de modificador de velocidade a cada 5 segundos enquanto ativa (resfriamento por crioteo desativado), 5 minutos até o máximo
+- +0,04167 de modificador de velocidade a cada 5 segundos enquanto ativa (resfriamento por crioteo ativado), 1 minuto até o máximo
+- -0,025 de modificador de velocidade por segundo enquanto ociosa, 20 segundos até o mínimo
 
-## Subspace Cooling
-Upgrade the <Color id="GREEN">EnF</Color> structure with infinity cooled casings to unlock subspace cooling, which instantly multiplies the speed of the machine at the cost of exotic coolants. If cryotheum cooling is enabled, the speed boost also applies to the consumption rate of gelid cryotheum. Note that this stacks multiplicatively with the 1.5x speed modifier from earlier to reach up to 1,200% speed. The time to max is still 5 minutes without cryotheum cooling and 1 minute with cryotheum cooling because these speed boosts are applied immediately. The exotic coolants do not stack and running out after supplying them causes the machine to immediately shutdown and void the current recipe. 
+## Resfriamento Subespacial
+Aprimore a estrutura da <Color id="GREEN">EnF</Color> com carcaças resfriadas de infinito para desbloquear o resfriamento subespacial, que multiplica instantaneamente a velocidade da máquina ao custo de refrigerantes exóticos. Se o resfriamento por crioteo estiver ativado, o bônus de velocidade também se aplica à taxa de consumo de crioteo gélido. Observe que isso acumula multiplicativamente com o modificador de velocidade de 1,5x mencionado anteriormente para atingir até 1.200% de velocidade. O tempo até o máximo continua sendo de 5 minutos sem o resfriamento por crioteo e 1 minuto com o resfriamento por crioteo, porque esses bônus de velocidade são aplicados imediatamente. Os refrigerantes exóticos não acumulam, e ficar sem eles após fornecê-los faz com que a máquina desligue imediatamente e anule a receita atual. 
 
-| Exotic Coolant | Input Rate | Speed Boost | Max Speed | Gelid Cryotheum |
+| Refrigerante Exótico | Taxa de Entrada | Bônus de Velocidade | Velocidade Máxima | Crioteo Gélido |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| None | 0 L/s | 1.0x | 150% | 250 - 375 L/s |
-| Molten Infinity | 20 L/s | 2.0x | 300% | 500 - 750 L/s |
-| Molten Spacetime | 20 L/s | 4.0x | 600% | 1,000 - 1,500 L/s |
-| Molten Eternity | 20 L/s | 8.0x | 1,200% | 1,500 - 3,000 L/s |
+| Nenhum | 0 L/s | 1,0x | 150% | 250 - 375 L/s |
+| Infinito Fundido | 20 L/s | 2,0x | 300% | 500 - 750 L/s |
+| Espaço-Tempo Fundido | 20 L/s | 4,0x | 600% | 1.000 - 1.500 L/s |
+| Eternidade Fundida | 20 L/s | 8,0x | 1.200% | 1.500 - 3.000 L/s |

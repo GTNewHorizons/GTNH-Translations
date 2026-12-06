@@ -1,18 +1,18 @@
 ---
 navigation:
-  title: Changes to Dynamo Hatches
+  title: Mudanças nas Escotilhas de Dínamo
   parent: qol.md
   icon: gregtech:gt.blockmachines:16030
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
-# Changes to Dynamo Hatches
-There are two main changes to dynamo hatches that are outlined below.
+# Mudanças nas Escotilhas de Dínamo
+Há duas mudanças principais nas escotilhas de dínamo, descritas abaixo.
 
-## 256A Dynamo Hatches for UV+
-Tired of having multiple 64A dynamos on your Active Transformers? Use these instead!
+## Escotilhas de Dínamo de 256A para UV+
+Cansado de ter vários dínamos de 64A nos seus Transformadores Ativos (Active Transformers)? Use estes no lugar!
 <Row gap="16" alignItems="center">
 <ItemImage id="gregtech:gt.blockmachines:16030"/>
 <ItemImage id="gregtech:gt.blockmachines:16031"/>
@@ -22,13 +22,13 @@ Tired of having multiple 64A dynamos on your Active Transformers? Use these inst
 <ItemImage id="gregtech:gt.blockmachines:16035"/>
 </Row>
 <br clear="none">
-Now you can use 256A dynamo hatches from <Color id="BLUE">UV</Color> and beyond! This will cut down slightly on the duplication of hatches, and allows more effective packing of amps into wires in the late game!
+Agora você pode usar escotilhas de dínamo de 256A a partir de <Color id="BLUE">UV</Color> e superiores! Isso reduzirá um pouco a duplicação de escotilhas e permite empacotar amperes em fios de forma mais eficaz no fim do jogo (late game)!
 
-Unfortunately this also comes with a slight nerf to Multi-Amp Hatches across the board, but you win some and you lose some I guess!
+Infelizmente, isso também traz um leve nerf nas Escotilhas Multi-Ampere (Multi-Amp Hatches) de modo geral, mas umas vêm e outras vão, eu acho!
 <RecipeFor id="gregtech:gt.blockmachines:15100" />
 
-## Buffered Dynamo Removal
-Have you ever used a <ItemLink id="gregtech:gt.blockmachines:904" showIcon="true" /> and wondered why you couldn't just use a TecTech 4A dynamo version? Well now you can! These old relics of the past are now deprecated, and have been completely replaced with 4A dynamo hatches starting at IV.
+## Remoção de Dínamos com Buffer
+Você já usou uma <ItemLink id="gregtech:gt.blockmachines:904" showIcon="true" /> e se perguntou por que não podia simplesmente usar uma versão de dínamo de 4A do TecTech? Pois agora você pode! Essas antigas relíquias do passado agora estão obsoletas e foram completamente substituídas por escotilhas de dínamo de 4A a partir de IV.
 
-For players with crafted buffered versions, they can be crafted simply into a 4A hatch.
+Para os jogadores que já fabricaram versões com buffer, elas podem ser convertidas simplesmente em uma escotilha de 4A.
 <RecipeFor id="gregtech:gt.blockmachines:15200" input="gregtech:gt.blockmachines:904" />

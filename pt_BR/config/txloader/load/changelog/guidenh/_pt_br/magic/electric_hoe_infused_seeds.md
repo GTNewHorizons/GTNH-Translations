@@ -1,13 +1,13 @@
 ---
 navigation:
-  title: Electric Hoe of Growth x Infused Seeds
+  title: Enxada Elétrica do Crescimento x Sementes Infundidas
   parent: magic.md
   icon: EMT:ElectricHoeGrowth
 categories:
-    - Magic Changes
-    - Quality Of Life
+- Magic Changes
+- Quality Of Life
 author: koolkrafter5
 date: 2026-06-11
 ---
 
-The <ItemLink id="EMT:ElectricHoeGrowth"/> <ItemImage id="EMT:ElectricHoeGrowth:0:{charge:200000.0d}"/> is now capable of <Color id="GREEN">accelerating the growth</Color> of <ItemLink id="ThaumicTinkerer:infusedSeeds"/> <ItemImage id="ThaumicTinkerer:infusedSeeds"/>, just like the normal <ItemLink id="Thaumcraft:ItemHoeElemental"/> <ItemImage id="Thaumcraft:ItemHoeElemental"/>!
+A <ItemLink id="EMT:ElectricHoeGrowth"/> <ItemImage id="EMT:ElectricHoeGrowth:0:{charge:200000.0d}"/> agora é capaz de <Color id="GREEN">acelerar o crescimento</Color> de <ItemLink id="ThaumicTinkerer:infusedSeeds"/> <ItemImage id="ThaumicTinkerer:infusedSeeds"/>, assim como a <ItemLink id="Thaumcraft:ItemHoeElemental"/> <ItemImage id="Thaumcraft:ItemHoeElemental"/> normal!

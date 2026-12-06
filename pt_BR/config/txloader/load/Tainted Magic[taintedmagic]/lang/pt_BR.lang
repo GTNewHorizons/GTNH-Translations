@@ -10,6 +10,7 @@ text.voidtouched=Toque do Vazio
 
 text.attackdamageequipped=Dano de Ataque (Quando Equipado)
 text.attackdamage=Dano de Ataque
+text.rangeddamage=Ranged Damage
 text.radius=Raio em Blocos
 
 text.eldritchsapping=Dreno Sinistro
@@ -30,8 +31,8 @@ focus.upgrade.sanity.text=Essa melhoria impedirá que os orbes inflijam warp em 
 focus.upgrade.bloodlust.name=Sede de Sangue
 focus.upgrade.bloodlust.text=Esse aprimoramento permitirá que a maça herde a habilidade Sede de Sangue, igual ao Punhal de Cristal.
 
-focus.upgrade.persistent.name=Persistent
-focus.upgrade.persistent.text=When the target of this focus dies, disappears or moves out of range, the missile will seek another target of the same type nearby.
+focus.upgrade.persistent.name=Persistente
+focus.upgrade.persistent.text=Quando o alvo deste foco morre, desaparece ou sai do alcance, o míssil buscará outro alvo do mesmo tipo por perto.
 
 #=========BLOCK NAMES==================
 
@@ -146,7 +147,7 @@ tc.research_category.TM=Maleficia
 
 tm.name.TAINTEDMAGIC=Uma descoberta perturbadora
 tm.tag.TAINTEDMAGIC=Estou assustado(a)
-tm.text.TAINTEDMAGIC.1=Enquanto você estava explorando e adquirindo conhecimento mágico, você se deparou com algo perturbador - uma página rasgada e manchada de sangue, arrancada do Taumonomicon de outro Taumaturgo. Pelo que você entendeu, isso fornecerá um ideal para um lado mais sombrio da magia...<BR>A escuridão te intriga, mesmo que o caminho seja perigoso. Mas o que você tem a perder? A ideia de uma aventura ao desconhecido te empolga!<BR>A página ainda está ilegível, você só consegue entender alguns trechos... Mas um dia, você decifrará essa página e conquistará uma nova maestria...um dia!
+tm.text.TAINTEDMAGIC.1=Enquanto você andava por aí reunindo conhecimento mágico, você se deparou com algo bastante perturbador - uma página rasgada e manchada de sangue do Thaumonomicon de outro Thaumaturgo. Pelo que você entendeu, ela dá uma ideia para um lado mais sombrio da magia...<BR>A escuridão intriga você, mesmo que garanta um caminho perigoso. Mas o que você tem a perder? O pensamento de uma aventura rumo ao desconhecido deixa você animado!<BR>A página ainda está pouco clara, você só conseguiu distinguir fragmentos... Mas um dia, você decifrará esta página e terá uma maestria recém-descoberta... um dia!
 tm.text.TAINTEDMAGIC.2=<IMG>taintedmagic:textures/misc/PageTAINTEDMAGIC.png:0:255:255:255:.5</IMG><BR><BR>Quem escreveu isso?
 
 #SHADOWMETAL
@@ -185,13 +186,13 @@ tm.text.EVILSHARDS.1=A aplicação de certos aspectos em um Fragmento Balanceado
 
 tm.name.CRIMSONROBES=Costura Carmesim
 tm.tag.CRIMSONROBES=Isso não vai sair na lavagem
-tm.text.CRIMSONROBES.1=Depois de estudar o Sangue Cristalino por algum tempo, você percebeu que as Vestes do Culto Carmesim possuem propriedades muito similares.<BR>Ao tingir Tecido Encantando com Sangue Cristalino, você conseguiu replicar perfeitamente o material que o Culto Carmesim utiliza para suas roupas.<BR>Usando Tecido Tingido de Carmesim (veja à direita) você conseguiu fazer todas as peças do traje. Suas receitas estão descritas nas próximas páginas.
+tm.text.CRIMSONROBES.1=Após estudar o Sangue de Cristal por um bom tempo, você percebeu que as Vestes do Culto Carmesim possuem propriedades muito semelhantes.<BR>Ao tingir Tecido Encantado com Sangue de Cristal, você conseguiu replicar perfeitamente o material que o Culto Carmesim usa em suas vestimentas.<BR>Usando Pano Manchado de Carmesim (veja à direita), você conseguiu fazer todas as peças das vestes. Suas receitas estão inscritas nas páginas seguintes.
 
 #VOIDFORTRESS
 
 tm.name.VOIDFORTRESS=Armadura da Fortaleza Vazia
 tm.tag.VOIDFORTRESS=Nada sairá
-tm.text.VOIDFORTRESS.1=Esta é uma simples melhoria dos conceitos estabelecidos pela descoberta da armadura da fortaleza. Ao usar Metal Vazio ao invés de Táumio, você não só aumenta a efetividade da armadura, como também sua durabilidade.<BR>É claro que algumas pessoas afirmam que vestir uma quantidade tão grande de Metal Vazio provavelmente não é algo bom, mas sempre haverá aqueles que duvidam, e eles devem ser ignorados. Você acha confortante a dor crônica que se instalou nos seus ossos ao usá-la.<BR>Assim como a armadura de fortaleza normal, ela pode ser aprimorada com máscaras e modificações.
+tm.text.VOIDFORTRESS.1=Esta é uma melhoria simples nos conceitos estabelecidos pela descoberta da armadura da fortaleza. Ao usar Metal do Vazio em vez de Thaumium, você não está apenas aumentando a eficácia da armadura, mas também sua durabilidade.<BR>É claro que algumas pessoas afirmam que usar uma quantidade tão grande de metal do Vazio provavelmente não faz bem, mas sempre haverá céticos e eles devem ser ignorados. Você acha reconfortante a dor surda que se instala em seus ossos enquanto a usa.<BR>Assim como a armadura da fortaleza normal, esta armadura pode ser aprimorada com várias placas faciais e modificações diferentes.
 
 #WARPEDGOGGLES
 
@@ -203,13 +204,13 @@ tm.text.WARPEDGOGGLES.1=Ao infundir seus Óculos da Descoberta com Metal Sombrio
 
 tm.name.TAINTFOCUS=Foco de Varinha: Tempestade Maculada
 tm.tag.TAINTFOCUS=A doença precisa ser erradicada!
-tm.text.TAINTFOCUS.1=Depois de observar o poder destrutivo do fluxo, você pensou que seria interessante construir um foco de varinha que aproveita esse poder. O resultado é o foco de Tempestade Maculada.<BR>Esse foco liberará um ataque em área de Bolhas Maculadas em um raio de 10 metros, infligindo um efeito de veneno ao contato, e causando uma quantidade considerável de dano.<BR>Tome cuidado ao usar esse foco, pois há uma chance de você ser infectado com a Gripe de Fluxo ao usá-lo. Mas isso é apenas a consequência de lidar com uma quantidade tão grande de fluxo.
+tm.text.TAINTFOCUS.1=Após ter visto o poder destrutivo do fluxo, você achou que seria interessante fazer um foco de varinha que canalizasse esse poder. O resultado é o foco Tempestade Corrompida.<BR>Este foco disparará um ataque em AoE de Bolhas Corrompidas dentro de um alcance de 10 metros, infligindo um efeito de veneno ao contato e causando uma boa quantidade de dano.<BR>Tenha cautela ao usar este foco, pois há uma chance de você ser infectado com a Gripe do Fluxo ao usá-lo. Mas essa é apenas a consequência de lidar com uma quantidade tão grande de fluxo.
 
 #ELDRITCHFOCUS
 
 tm.name.ELDRITCHFOCUS=Foco de Varinha: Matéria Escura
 tm.tag.ELDRITCHFOCUS=E na escuridão aprisioná-los.
-tm.text.ELDRITCHFOCUS.1=Depois de visitar as terras vazias conhecidas como Terras Exteriores, a raça conhecida como Sinistros despertou o seu interesse. Você está muito intrigado pelos Guardiões Sinistros, especialmente os orbes de matéria escura que eles costumam lançar contra você.<BR>Depois de ter contato com essa matéria escura, você pensou que valeria a pena experimentar com a magia dos Sinistros.<BR>Ao utilizar os poderes da criação, você conseguiu criar um foco que invoca esses orbes de matéria escura ao seu comando.<BR>(Continua)
+tm.text.ELDRITCHFOCUS.1=Após ter feito uma visita à paisagem vazia conhecida como Terras Exteriores, a raça conhecida como Eldritch despertou seu interesse. Você está muito intrigado pelos Guardiões Eldritch e, especialmente, pelos orbes de matéria escura que eles costumam arremessar em você.<BR>Após ter entrado em contato com essa matéria escura, você pensou que poderia valer a pena tentar a magia dos Eldritch.<BR>Utilizando os poderes da criação, você conseguiu criar um foco que invoca esses orbes de matéria escura sob comando.<BR>(Continua)
 tm.text.ELDRITCHFOCUS.2=Devido ao fato de esse foco ser infundido com o poder amplificado do Fragmento da Criação, os orbes se mostraram ainda mais fortes do que aqueles lançados pelos guardiões. Eles causam 5 corações de dano, e infligem o efeito de fraqueza ao contato.<BR>Porém, você deve ter cuidado ao usar esse foco. Cada vez que você usa o foco, e invoca um orbe, existe a chance dele lhe infligir um pouco de corrupção normal... Mas um pouco de corrupção não machuca ninguém certo?
 
 #KNIGHTROBES
@@ -246,7 +247,7 @@ tm.text.VOIDWALKERBOOTS.1=Você tem procurado, procurado incansavelmente por um 
 
 tm.name.CREATIONSHARD=Fragmento da Criação
 tm.tag.CREATIONSHARD=Eu não sou um louco
-tm.text.CREATIONSHARD.1=Você finalmente o encontrou... Algo para desafiar o Sinistro.<BR>O Fragmento da Criação. Esse fragmento de poder concentrado é a fonte de combustível definitiva para a sua magia. Um fragmento que contém o poder para criar.<BR>Esse fragmento deve ser a chave para descobrir como tudo começou, é isso que você sempre procurou.<BR>§oEsse fragmento - assim que a infusão foi completa, uma sensação de claridade pura preencheu a sua mente distorcida, você teve uma revelação, está tudo claro agora. Você não é um maluco, você vai mostrar para eles. Você vai mostrar para todos eles!
+tm.text.CREATIONSHARD.1=Você finalmente o encontrou... Algo para desafiar os Eldritch.<BR>O Fragmento da Criação. Este fragmento de poder condensado é a fonte definitiva de combustível para a sua magia. Um fragmento contendo o poder de criar.<BR>Este fragmento pode ser a chave para descobrir como tudo veio a existir, isto é o que você sempre esteve procurando.<BR>§oEste fragmento - assim que a infusão foi concluída, uma sensação de pura clareza preencheu sua mente distorcida, você teve uma revelação, está tudo claro para você agora. Você não é um louco, você vai mostrar a eles. Você vai mostrar a todos eles!
 #CREATION
 
 tm.name.CREATION=Criação
@@ -267,19 +268,19 @@ tm.text.CREATION.5=Para proteger as Pérolas, eles criaram os guardiões; isso p
 tm.name.THAUMICDISASSEMBLER=Desintegrador Táumico
 tm.tag.THAUMICDISASSEMBLER=Peraí...
 tm.text.THAUMICDISASSEMBLER.1=Corria o boato de que no mundo da tecnologia moderna, existia uma ferramenta conhecida como "O Desintegrador Atômico".<BR>Dizem que essa ferramenta é perfeita - você pode quebrar qualquer bloco na velocidade que desejar. E por apenas um baixo custo de energia.<BR>Você ficou com inveja ao ouvir sobre esses avanços tecnológicos, e sinceramente, você quer essas ferramentas tecnológicas.<BR>Porém, você é um Taumaturgo, e NÃO vai se envolver com tecnologia. Você deve criar uma ferramenta equivalente ao Desintegrador Atômico com o poder da Taumaturgia.
-tm.text.THAUMICDISASSEMBLER.2=O Desintegrador Táumico é exatamente isso; você pode quebrar qualquer bloco, a qualquer momento, em qualquer velocidade que desejar. Porém, quando foi preciso achar uma maneira de energizar essa ferramenta, você ficou sem saber o que fazer por um tempo. Devido ao Táumio na matriz, as propriedades regenerativas do Metal Vazio não se aplicaram.<BR>Finalmente, você percebeu. Bastou uma pequena quantidade de Vis de Perditio para sustentar essa ferramenta.<BR>Você não precisa de tecnologia, pois é um Taumaturgo!
+tm.text.THAUMICDISASSEMBLER.2=O Desmontador Taumático é exatamente isso: você pode quebrar qualquer bloco, a qualquer hora, na velocidade que quiser. Basta usar Shift + Botão direito para alterar a velocidade. No entanto, quando chegou a hora de encontrar uma maneira de energizar esta ferramenta, você ficou perplexo por algum tempo. Devido ao Thaumium na matriz, as propriedades de reparo do Metal do Vazio não se aplicaram.<BR>Finalmente, você teve uma epifania. Bastava uma pequena quantidade de Vis de Perditio para manter esta ferramenta carregada.<BR>Você não precisa de tecnologia, pois você é um Taumaturgo!
 
 #FOCUSTIME
 
 tm.name.FOCUSTIME=Foco de Varinha: Tempo
 tm.tag.FOCUSTIME=Mou ikkai
-tm.text.FOCUSTIME.1=Utilizando os princípios básicos da criação, você criou um foco para modificar o mundo ligeiramente.<BR>O Foco do Tempo é simples. Ao usar o Fragmento da Criação para manipular a fórmula de criação do mundo, você consegue alternar o horário para dia ou noite.<BR>O único problema é o tempo de recarga extremamente longo de 30 segundos.<BR>Esse foco não aceitará melhorias do Manipulador Focal.
+tm.text.FOCUSTIME.1=Usando os princípios básicos da criação, você criou um foco para modificar ligeiramente o mundo.<BR>O foco do Tempo é simples. Usando o Fragmento da Criação para acessar a fórmula criacional do mundo, você é capaz de alterar o tempo de noite para dia e vice-versa.<BR>O único problema é o tempo de recarga imensamente longo de 30 segundos.<BR>Este foco não aceitará melhorias do Manipulador Focal.
 
 #FOCUSWEATHER
 
 tm.name.FOCUSWEATHER=Foco de Varinha: Meteorologia
 tm.tag.FOCUSWEATHER=Segundo o climatempo...
-tm.text.FOCUSWEATHER.1=Utilizando os princípios básicos da criação, não foi difícil criar um foco para alterar o clima atual do mundo.<BR>O foco do clima encerrará uma tempestade caso exista, ou iniciará uma, caso não haja tempestades.<BR>O único problema é o longo tempo de recarga de 30 segundos.<BR>Esse foco não aceitará melhorias do Manipulador Focal.
+tm.text.FOCUSWEATHER.1=Usando os princípios básicos da criação, não foi difícil criar um foco para modificar o clima atual no mundo.<BR>O foco climático encerrará uma tempestade caso exista uma, ou iniciará uma caso não haja nenhuma tempestade presente.<BR>O único problema é o tempo de recarga bastante longo de 30 segundos.<BR>Este foco não aceitará melhorias do Manipulador Focal.
 
 #VOIDSASH
 
@@ -311,7 +312,7 @@ tm.text.MACEFOCUS.1=Com a descoberta dos focos, você percebeu que a maioria dos
 
 tm.name.CRIMSONBLADE=Lâmina Carmesim
 tm.tag.CRIMSONBLADE=Isso será piedoso
-tm.text.CRIMSONBLADE.1=Essa parece ser a conclusão dos seus estudos sobre o Culto Carmesim e Sangue Cristalino, você finalmente conseguiu. Você criou a arma lendária conhecida como a Lâmina Carmesim; a espada empunhada pelo próprio líder do Culto.<BR>Essa lâmina irá infligir fraqueza a tudo que atingir, e possui a habilidade de cristalizar sangue - assim como o Punhal de Cristal.
+tm.text.CRIMSONBLADE.1=Parece que esta é a conclusão dos seus estudos sobre o Culto Carmesim e o Sangue de Cristal, você finalmente conseguiu. Você criou a arma lendária conhecida como A Lâmina Carmesim, a lâmina empunhada pelo líder do Culto.<BR>Esta lâmina infligirá fraqueza em tudo o que atingir, e também possui a habilidade de cristalizar sangue - assim como a Adaga de Cristal.
 
 #SHADOWFORTRESSARMOR
 
@@ -371,7 +372,7 @@ tm.text.THAUMIUMKATANA.1=Ao utilizar um design inspirado na Armadura da Fortalez
 
 tm.name.VOIDMETALKATANA=Lâmina da Fortaleza de Metal Vazio
 tm.tag.VOIDMETALKATANA=Samurai do vazio
-tm.text.VOIDMETALKATANA.1=Ao utilizar o mesmo processo de construção da lâmina da Fortaleza Táumica, mas substituindo o material por Metal Vazio, você criou uma Lâmina da Fortaleza ainda mais poderosa.<BR>A Lâmina da Fortaleza de Metal Vazio não é apenas mais afiada e resistente do que sua contraparte de Táumio, como também possui o efeito Dreno Superior, que enfraquece tudo o que for atingido.<BR>Dizem que carregar essa quantidade Metal Vazio não faz bem ao corpo, mas isso não lhe importa.<BR>Assim como a Lâmina da Fortaleza de Táumio, esta lâmina pode ser aprimorada com diversas inscrições.
+tm.text.VOIDMETALKATANA.1=Usando o mesmo processo de construção da lâmina da Fortaleza de Thaumium, mas substituindo o material por Metal do Vazio, você criou uma Lâmina da Fortaleza que é ainda mais poderosa.<BR>A Lâmina da Fortaleza de Metal do Vazio não é apenas mais afiada e mais forte do que sua contraparte de Thaumium, mas também possui o efeito Drenagem Maior, que enfraquecerá qualquer coisa que você atingir.<BR>Dizem por aí que essa quantidade de Metal do Vazio não faz bem ao corpo, mas você não se importa.<BR>Assim como uma lâmina da Fortaleza de Thaumium, esta lâmina pode ser aprimorada com várias inscrições.
 
 #SHADOWMETALKATANA
 
@@ -383,13 +384,13 @@ tm.text.SHADOWMETALKATANA.1=Depois de descobrir a Armadura da Fortaleza de Metal
 
 tm.name.INSCRIPTIONFIRE=Inscrição Vulcânica
 tm.tag.INSCRIPTIONFIRE=Melhoria para a Lâmina da Fortaleza de Taúmio
-tm.text.INSCRIPTIONFIRE.1=Você aprimorou a sua Lâmina da Fortaleza ao inscrever runas nela.<BR>Essa inscrição irá converter o dano causado em dano de fogo, que ignora armadura. Qualquer alvo atingido será incendiado.<BR>Além disso, ao liberar um golpe totalmente carregado, uma bola de fogo explosiva será emitida pela lâmina. Para cancelar esse efeito e liberar um golpe normal, basta manter a tecla shift pressionada.
+tm.text.INSCRIPTIONFIRE.1=Você aprimorou sua Lâmina da Fortaleza inscrevendo runas nela.<BR>Esta inscrição converterá o dano causado em dano de fogo, que ignorará a armadura. Qualquer alvo atingido será incendiado.<BR>Além disso, ao liberar um golpe totalmente carregado, uma bola de fogo explosiva será emitida pela sua lâmina. Basta manter o Shift pressionado para cancelar este efeito e liberar um golpe normal.
 
 #INSCRIPTIONTAINT
 
 tm.name.INSCRIPTIONTAINT=Inscrição Maculada
 tm.tag.INSCRIPTIONTAINT=Melhoria para a Lâmina da Fortaleza de Taúmio
-tm.text.INSCRIPTIONTAINT.1=Você aprimorou a sua Lâmina da Fortaleza ao inscrever runas nela.<BR>Essa inscrição fará com que a sua lâmina cause dano mágico, ignorando armadura. Qualquer coisa que você acertar será infligida com Veneno Maculado.<BR>Além disso, se você liberar um golpe completamente carregado, uma nuvem de mácula será emitida da sua lâmina. Para cancelar esse efeito e liberar um golpe normal, basta manter a tecla shift pressionada.
+tm.text.INSCRIPTIONTAINT.1=Você aprimorou sua Lâmina da Fortaleza inscrevendo runas nela.<BR>Esta inscrição fará com que sua lâmina cause dano mágico, ignorando a armadura. Qualquer coisa que você atingir também será infectada com Veneno de Corrupção.<BR>Além disso, se você liberar um golpe totalmente carregado, uma nuvem de corrupção será emitida pela sua lâmina. Basta manter o Shift pressionado para cancelar este efeito e liberar um golpe normal.
 
 #INSCRIPTIONUNDEAD
 

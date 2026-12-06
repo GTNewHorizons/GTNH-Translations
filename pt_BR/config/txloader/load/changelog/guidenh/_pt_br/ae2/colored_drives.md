@@ -1,21 +1,21 @@
 ---
 navigation:
-  title: Color Coded ME Drives
+  title: Drives ME Codificados por Cores
   parent: ae2.md
   icon: appliedenergistics2:tile.BlockDrive
 categories:
-    - Applied Energistics 2
+- Applied Energistics 2
 author: Skorched
 date: 2026-05-27
 ---
 
-# Color Coded ME Drives
-The visual rendering of ME Drives has changed! Now when applying a color to a drive, the color is applied to the chassis itself instead of the individual drives!
+# Drives ME Codificados por Cores
+A renderização visual dos Drives ME mudou! Agora, ao aplicar uma cor a um drive, a cor é aplicada ao próprio chassi em vez dos drives individuais!
 
-This allows you to maintain a color-coded storage system, whilst still being able to discern types and tiers of the cells inside from outside the GUI!
+Isso permite que você mantenha um sistema de armazenamento codificado por cores, enquanto ainda consegue distinguir os tipos e níveis das células internas de fora da GUI!
 
 <FloatingImage src="../assets/ae2/colored_drives.png" align="left" displayWidth="256">
   <ImageAnnotation>
-    An example of a color coded set-up using ME Drives
+    Um exemplo de configuração codificada por cores usando Drives ME
   </ImageAnnotation>
 </FloatingImage>

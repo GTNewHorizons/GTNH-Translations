@@ -1,25 +1,25 @@
 ---
 navigation:
-  title: Combo Keybinds
+  title: Atalhos Combinados
   parent: qol.md
   icon: OpenComputers:keyboard
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Combo Keybinds
-Do you like to have every keybind set at once, but hate having to rely on strange buttons such as NUMPAD=? Do you have a smaller factor keyboard and just don't have enough keys to keep up with all the new options?
+# Atalhos Combinados
+Você gosta de ter todos os atalhos configurados de uma vez, mas odeia ter que depender de teclas estranhas como o NUMPAD=? Você tem um teclado de formato menor e simplesmente não tem teclas suficientes para acompanhar todas as novas opções?
 
-Now this is a thing of the past, as we have combination keybinds! This massively increases the amount of __reasonable__ keybinds you can have at once!
+Agora isso é coisa do passado, pois temos atalhos combinados (combination keybinds)! Isso aumenta enormemente a quantidade de atalhos __razoáveis__ que você pode ter de uma vez!
 
 <FloatingImage src="../assets/qol/combo_keys.png" wrap="square" displayWidth="256" align="left">
   <ImageAnnotation>
-    An example of some combo keybinds!
+    Um exemplo de alguns atalhos combinados!
   </ImageAnnotation>
 </FloatingImage>
 <br clear="all"/>
 
 > [!NOTE]
-> Combo Keybinds do not work in interfaces. This is a limitation due to the order of handling within GUIs themselves and is unfortunately unavoidable
+> Atalhos Combinados não funcionam dentro de interfaces. Essa é uma limitação devido à ordem de processamento dentro das próprias GUIs e infelizmente é inevitável

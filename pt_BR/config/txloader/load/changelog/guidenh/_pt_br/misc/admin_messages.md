@@ -1,21 +1,21 @@
 ---
 navigation:
-  title: Title Overlays
+  title: Sobreposições de Título
   parent: misc.md
   icon: Thaumcraft:ItemResearchNotes
 categories:
-    - Miscellaneous Changes
+- Miscellaneous Changes
 author: Skorched
 date: 2026-05-30
 ---
 
-# Title Overlays
-New to 2.9, some of the title and subtitle text displays have been backported to 1.7.10 for use in GTNH! Server admins can now display title and subtitle text on players screens using `/title`. This is also fully compatible with the [Full Color System](./color_system.md) codes you can use in chat!
+# Sobreposições de Título
+Novidade na 2.9: algumas das exibições de texto de título e subtítulo foram retroportadas para o 1.7.10 para uso no GTNH! Administradores de servidores agora podem exibir textos de título e subtítulo nas telas dos jogadores usando `/title`. Isso também é totalmente compatível com os códigos do [Sistema Completo de Cores](./color_system.md) que você pode usar no chat!
 
-Titles can also fade in, stay, and fade out with configurable timings via `/title <player> times <fadeIn> <stay> <fadeOut>`
+Os títulos também podem surgir gradualmente (fade in), permanecer e desaparecer gradualmente (fade out) com tempos configuráveis via `/title <player> times <fadeIn> <stay> <fadeOut>`
 
 <FloatingImage src="../assets/misc/admin_messages.png" displayWidth="384">
   <ImageAnnotation>
-    An example of a title/subtitle overlay being displayed
+    Um exemplo de uma sobreposição de título/subtítulo sendo exibida
   </ImageAnnotation>
 </FloatingImage>

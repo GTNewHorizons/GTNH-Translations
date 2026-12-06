@@ -1,59 +1,59 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15563
+- gregtech:gt.blockmachines:15563
 navigation:
-  title: Electric Implosion Compressor
+  title: Compressor de Implosão Elétrico
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15563
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Electric Implosion Compressor
+# Compressor de Implosão Elétrico
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15563"/>
 </GameScene>
-The <Color id="GREEN">Electric Implosion Compressor (EIC)</Color> is a UHV tier multiblock for compressing plates and dusts with electricity. The <Color id="GREEN">EIC</Color> is a direct upgrade from the Implosion Compressor <ItemImage id="gregtech:gt.blockmachines:1001"/> and Density^2 <ItemImage id="gregtech:gt.blockmachines:15547"/> because it does not consume explosives, reduces the duration of recipes down to 1 tick from 1 second, and offers up to 256 parallels. The <Color id="GREEN">EIC</Color> is also the only machine capable of crafting magnetohydrodynamically constrained star matter (MHDCSM) parts and is therefore mandatory for progression to UXV, but highly recommended to build as soon as possible. 
+O <Color id="GREEN">Compressor de Implosão Elétrico (EIC)</Color> é um multibloco de nível UHV para comprimir placas e pós com eletricidade. O <Color id="GREEN">EIC</Color> é uma melhoria direta do Compressor de Implosão <ItemImage id="gregtech:gt.blockmachines:1001"/> e do Density^2 <ItemImage id="gregtech:gt.blockmachines:15547"/> porque não consome explosivos, reduz a duração das receitas para apenas 1 tick (em vez de 1 segundo) e oferece até 256 paralelos. O <Color id="GREEN">EIC</Color> também é a única máquina capaz de fabricar peças de matéria estelar confinada magnetohidrodinamicamente (MHDCSM) e, portanto, é obrigatório para a progressão até UXV, mas altamente recomendado para ser construído o quanto antes. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Glass: Since the structure now has glass, it is another tiered component. UMV glass removes restrictions.
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Vidro: Como a estrutura agora possui vidro, ele é outro componente dividido por nível. O vidro de nível UMV remove restrições.
 
-## Construction
-The <Color id="GREEN">EIC</Color> has two tiered components. The containment blocks determine the number of parallels and the glass determines the maximum tier of the energy hatch. UMV tier glass removes all restrictions. Buses/hatches may replace any naquadah reinforced block anywhere on the structure. <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are supported for serious overclocking, but the <Color id="GREEN">EIC</Color> can only tier skip one tier. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannels "piston_block" and "glass" to specify the tier of the containment blocks and glass, respectively. 
+## Construção
+O <Color id="GREEN">EIC</Color> possui dois componentes divididos por nível. Os blocos de contenção determinam o número de paralelos e o vidro determina o nível máximo da escotilha de energia. O vidro de nível UMV remove todas as restrições. Barramentos/escotilhas podem substituir qualquer bloco reforçado com naquadah em qualquer lugar da estrutura. <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> são suportadas para overclocking pesado, mas o <Color id="GREEN">EIC</Color> só pode pular um nível. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com os subcanais "piston_block" e "glass" para especificar o nível dos blocos de contenção e do vidro, respectivamente. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15563"/><ItemImage id="gregtech:gt.blockmachines:15563"/>
 - 230-247 <ItemLink id="gregtech:gt.blockreinforced:10"/><ItemImage id="gregtech:gt.blockreinforced:10"/>
 - 36 <ItemLink id="gregtech:gt.blockcasings4"/><ItemImage id="gregtech:gt.blockcasings4"/>
-- 24 Containment Block (Tiered) <ItemImage id="gregtech:gt.blockmetal5:2"/>
-- 22 Tiered Glass <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 24 Bloco de Contenção (por Nível) <ItemImage id="gregtech:gt.blockmetal5:2"/>
+- 22 Vidro por Nível <ItemImage id="bartworks:BW_GlasBlocks:15"/>
 - 10 <ItemLink id="gregtech:gt.blockcasings8:1"/><ItemImage id="gregtech:gt.blockcasings8:1"/>
 - 2 <ItemLink id="gregtech:gt.blockframes:324"/><ItemImage id="gregtech:gt.blockframes:324"/>
-- 1+ Energy Hatch (any reinforced block) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any reinforced block) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 0+ Input Bus (any reinforced block) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any reinforced block) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any reinforced block) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any reinforced block) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer bloco reforçado) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer bloco reforçado) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 0+ Barramento de Entrada (qualquer bloco reforçado) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer bloco reforçado) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer bloco reforçado) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer bloco reforçado) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">EICs</Color> may wallshare each of their sides to save on casings and buses/hatches. That includes all three layers of the wings on the left and right of the structure. That does NOT include the containment blocks due to the restriction on their location. 
+### Compartilhamento de Paredes
+Os <Color id="GREEN">EICs</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. Isso inclui todas as três camadas das asas à esquerda e à direita da estrutura. Isso NÃO inclui os blocos de contenção devido à restrição em sua localização. 
 
-## Usage
-Most <Color id="GREEN">EIC</Color> recipes are rated at UEV voltage and have a length of just 1 tick. That means the <Color id="GREEN">EIC</Color> is incredibly fast and surprisingly energy efficient for not using any explosives. Higher tiers also add a significant number of parallels, as seen in the following table. 
+## Uso
+A maioria das receitas do <Color id="GREEN">EIC</Color> tem classificação de voltagem UEV e duração de apenas 1 tick. Isso significa que o <Color id="GREEN">EIC</Color> é incrivelmente rápido e surpreendentemente eficiente em energia por não usar explosivos. Níveis mais altos também adicionam um número significativo de paralelos, conforme visto na tabela a seguir. 
 
-| Tier | Containment Block | Parallels |
+| Nível | Bloco de Contenção | Paralelos |
 | --------------- | --------------- | --------------- |
-| 1 | Block of Neutronium | 1 |
-| 2 | Block of Infinity | 4 |
-| 3 | Block of Transcendental Metal | 16 |
-| 4 | Block of Spacetime | 64 |
-| 5 | Block of Universium | 256 |
+| 1 | Bloco de Neutrônio | 1 |
+| 2 | Bloco de Infinito | 4 |
+| 3 | Bloco de Metal Transcendental | 16 |
+| 4 | Bloco de Espaço-Tempo | 64 |
+| 5 | Bloco de Universium | 256 |
 
-However, the <Color id="GREEN">EIC</Color> can only tier skip one tier. If a recipe is rated at MAX voltage, for example, then the <Color id="GREEN">EIC</Color> needs at least a 4A UXV energy hatch to run it. No amount of UMV amps will ever be enough. This limitation is most evident when trying to craft molten MHDCSM with eternity nanites. 
+No entanto, o <Color id="GREEN">EIC</Color> só pode pular um nível. Se uma receita tiver classificação de voltagem MAX, por exemplo, então o <Color id="GREEN">EIC</Color> precisará de pelo menos uma escotilha de energia UXV de 4A para executá-la. Nenhuma quantidade de amperes de UMV será suficiente. Essa limitação fica mais evidente ao tentar fabricar MHDCSM fundido com nanites de eternidade. 
 <RecipeFor id="gregtech:gt.metaitem.99:583" input="gregtech:gt.metaitem.03:4141"/>

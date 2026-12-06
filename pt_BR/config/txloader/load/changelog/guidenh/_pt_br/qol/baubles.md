@@ -4,25 +4,25 @@ navigation:
   parent: qol.md
   icon: Thaumcraft:ItemBaubleBlanks
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
 # Baubles
-In an effort to consolidate the inventory, the __Tinker's Inventory Tab__ has been disabled. To accommodate this change, the following additions have been made:
+Em um esforço para consolidar o inventário, a __Aba de Inventário do Tinker's__ foi desativada. Para acomodar essa mudança, as seguintes adições foram feitas:
 
-- Added new <Color id="GREEN">__universal__</Color> bauble slots, which accept _most_ of the baubles in the game
+- Adicionados novos espaços <Color id="GREEN">__universais__</Color> de bauble, que aceitam a _maioria_ dos baubles do jogo
 
-- Added the ability for set Tinker's items to be put inside Bauble slots:
-- - <Color id="GREEN">Travel Belt</Color> - slot type: universal
-- - <Color id="RED">Travel Glove</Color> - slot type: universal
-- - <Color id="BLUE">Heart Cansiters</Color> - custom slots that stack up to 10!
+- Adicionada a capacidade de colocar determinados itens do Tinker's dentro dos espaços de Bauble:
+- - <Color id="GREEN">Cinto de Viagem (Travel Belt)</Color> - tipo de espaço: universal
+- - <Color id="RED">Luva de Viagem (Travel Glove)</Color> - tipo de espaço: universal
+- - <Color id="BLUE">Recipientes de Coração (Heart Canisters)</Color> - espaços personalizados que acumulam até 10!
 
-- Moved the ability to equip torches and blocks into <Color id="GREEN">Custom Cosmetic Armor</Color> - you can now wear your dirt hat in style! This also works with <Color id="GREEN">Dynamic Lighting</Color>
+- Movida a capacidade de equipar tochas e blocos para <Color id="GREEN">Armadura Cosmética Personalizada</Color> — agora você pode usar seu chapéu de terra com estilo! Isso também funciona com <Color id="GREEN">Iluminação Dinâmica</Color>
 
 <FloatingImage src="../assets/qol/baubles.png" wrap="square" align="left" displayWidth="256">
   <ImageAnnotation>
-    An example of some baubles in their new homes! *Ranzu says hi!*
+    Um exemplo de alguns baubles em seus novos lares! *Ranzu manda oi!*
   </ImageAnnotation>
 </FloatingImage>

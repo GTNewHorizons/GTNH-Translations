@@ -1,12 +1,12 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15547
+- gregtech:gt.blockmachines:15547
 navigation:
   title: Density^2
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15547
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
@@ -16,42 +16,42 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15547"/>
 </GameScene>
-The <Color id="GREEN">Density^2</Color> is an IV tier multiblock for compressing plates and dusts with explosives. The <Color id="GREEN">Density^2</Color> is a direct upgrade from the Implosion Compressor <ItemImage id="gregtech:gt.blockmachines:1001"/> because it runs at <Color id="RED">200%</Color> speed, produces half the pollution, and offers one parallel for every two voltage tiers. The <Color id="GREEN">Density^2</Color> is superseded by the [Electric Implosion Compressor](./eic.md) <ItemImage id="gregtech:gt.blockmachines:15563"/> in UHV. 
+O <Color id="GREEN">Density^2</Color> é um multibloco de nível IV para comprimir placas e pós com explosivos. O <Color id="GREEN">Density^2</Color> é uma melhoria direta do Compressor de Implosão <ItemImage id="gregtech:gt.blockmachines:1001"/> porque opera a <Color id="RED">200%</Color> de velocidade, produz metade da poluição e oferece um paralelo a cada dois níveis de voltagem. O <Color id="GREEN">Density^2</Color> é substituído pelo [Compressor de Implosão Elétrico](./eic.md) <ItemImage id="gregtech:gt.blockmachines:15563"/> em UHV. 
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure of this multiblock has changed, the mechanics stay the same
+> Apenas a estrutura deste multibloco mudou; as mecânicas permanecem as mesmas
 
-## Construction
-The <Color id="GREEN">Density^2</Color> has no tiered components. Buses/hatches may replace any tungstensteel machine casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches</Color> are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure. 
+## Construção
+O <Color id="GREEN">Density^2</Color> não possui componentes divididos por nível. Barramentos/escotilhas podem substituir qualquer carcaça de aço de tungstênio em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Ampere e a Laser</Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15547"/><ItemImage id="gregtech:gt.blockmachines:15547"/>
 - 80 <ItemLink id="gregtech:gt.blockcasings13:4"/><ItemImage id="gregtech:gt.blockcasings13:4"/>
 - 50-60 <ItemLink id="gregtech:gt.blockcasings4"/><ItemImage id="gregtech:gt.blockcasings4"/>
 - 24 <ItemLink id="gregtech:gt.blockframes:316"/><ItemImage id="gregtech:gt.blockframes:316"/>
 - 4 <ItemLink id="gregtech:gt.sheetmetal:86"/><ItemImage id="gregtech:gt.sheetmetal:86"/>
 - 4 <ItemLink id="gregtech:gt.blockframes:86"/><ItemImage id="gregtech:gt.blockframes:86"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">Density^2s</Color> may wallshare each of their sides to save on casings, frame boxes, refined graphite blocks, and buses/hatches. That does NOT include the entire graphite ball. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+Os <Color id="GREEN">Density^2s</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura, blocos de grafite refinado e barramentos/escotilhas. Isso NÃO inclui a esfera de grafite inteira. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">Density^2</Color> is a direct upgrade from the Implosion Compressor <ItemImage id="gregtech:gt.blockmachines:1001"/> because it produces half the pollution, operates twice as fast, and offers one parallel for every two voltage tiers, as seen in the following table.
+## Uso
+O <Color id="GREEN">Density^2</Color> é uma melhoria direta do Compressor de Implosão <ItemImage id="gregtech:gt.blockmachines:1001"/> porque produz metade da poluição, opera duas vezes mais rápido e oferece um paralelo a cada dois níveis de voltagem, conforme visto na tabela a seguir.
 
 | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
 | --------------- | --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |
 | 1 | 2 | 2 | 3 | 3 | 4 | 4 | 5 | 5 | 6 | 6 | 7 | 7 | 8 | 8 |
 
 
-Implosion compressor recipes are all LV and require one of the explosives listed below. The number of explosives depends on the type and recipe. Powderbarrels are needed in much higher quantities than the others, but the gunpowder is very easy to craft from carbon, sulfur, and saltpeter. TNT and industrial TNT are mostly just toluene which is obtained by distilling wood tar and/or heavy fuel. Dynamite is mostly just glycerol which is a renewable resource from seed/fish oil. The best and most renewable option, however, is using the explosive bee to passively generate a lot of industrial TNT directly -- no chemistry needed.
+As receitas do compressor de implosão são todas de nível LV e exigem um dos explosivos listados abaixo. A quantidade de explosivos depende do tipo e da receita. Barris de pólvora são necessários em quantidades muito maiores do que os outros, mas a pólvora é bem fácil de fabricar a partir de carbono, enxofre e salitre. TNT e TNT industrial são basicamente apenas tolueno, obtido destilando alcatrão de madeira e/ou combustível pesado. Dinamite é basicamente apenas glicerol, que é um recurso renovável a partir de óleo de sementes/peixe. A opção melhor e mais renovável, no entanto, é usar a abelha explosiva para gerar passivamente bastante TNT industrial direto — sem precisar de química.
 
-- Powderbarrel
+- Barril de Pólvora
 - TNT
-- Dynamite
-- Industrial TNT
+- Dinamite
+- TNT Industrial

@@ -1,52 +1,52 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15542
+- gregtech:gt.blockmachines:15542
 navigation:
-  title: Large Sifter
+  title: Peneirador Grande
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15542
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Large Sifter
+# Peneirador Grande
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15542"/>
 </GameScene>
-The <Color id="GREEN">Large Sifter</Color> is an HV tier multiblock for sifting gems and minerals. The <Color id="GREEN">Large Sifter</Color> is a direct upgrade from the singleblock sifter because it runs at <Color id="RED">500%</Color> speed, only uses <Color id="BLUE">75%</Color> of the EU/t normally required, and offers <Color id="GREEN">4</Color> parallels per voltage tier. It is recommended to passively sift dusts and liquids with no other use. 
+O <Color id="GREEN">Peneirador Grande</Color> é um multibloco de nível HV para peneirar gemas e minerais. O <Color id="GREEN">Peneirador Grande</Color> é uma melhoria direta do peneirador de bloco único porque opera a <Color id="RED">500%</Color> de velocidade, usa apenas <Color id="BLUE">75%</Color> do EU/t normalmente exigido e oferece <Color id="GREEN">4</Color> paralelos por nível de voltagem. Recomenda-se peneirar passivamente pós e líquidos sem outra utilidade. 
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure of this multiblock has changed, the mechanics stay the same
+> Apenas a estrutura deste multibloco mudou; as mecânicas permanecem as mesmas
 
-## Construction
-The <Color id="GREEN">Large Sifter</Color> has no tiered components. Buses/hatches may replace any casing anywhere on the structure. Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure. 
+## Construção
+O <Color id="GREEN">Peneirador Grande</Color> não possui componentes divididos por nível. Barramentos/escotilhas podem substituir qualquer carcaça em qualquer lugar da estrutura. Escotilhas de energia multi-ampere e a laser não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15542"/><ItemImage id="gregtech:gt.blockmachines:15542"/>
 - 45-59 <ItemLink id="miscutils:gtplusplus.blockcasings.2:5"/><ItemImage id="miscutils:gtplusplus.blockcasings.2:5"/>
 - 19 <ItemLink id="miscutils:gtplusplus.blockcasings.2:6"/><ItemImage id="miscutils:gtplusplus.blockcasings.2:6"/>
 - 16 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Input Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 0+ Output Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Escotilha de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 0+ Escotilha de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">Large Sifters</Color> may wallshare each of their sides to save on casings, frame boxes, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+Os <Color id="GREEN">Peneiradores Grandes</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">Large Sifter</Color> is a direct upgrade from the singleblock sifter because it runs at 500% speed, only uses 75% of the EU/t normally required, and offers 4 parallels per voltage tier, as seen in the following table.
+## Uso
+O <Color id="GREEN">Peneirador Grande</Color> é uma melhoria direta do peneirador de bloco único porque opera a 500% de velocidade, usa apenas 75% do EU/t normalmente exigido e oferece 4 paralelos por nível de voltagem, conforme visto na tabela a seguir.
 
 | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
 | --------------- | --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |
 | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60 |
 
 
-There are a few dusts and liquids in GTNH that are only ever used in the sifter and serve no other purpose. It is highly recommended to put these in ME stocking buses/hatches, or an AE2 subnetwork with partitioned storage cells and sticky cards. 
+Existem alguns pós e líquidos no GTNH que só são usados no peneirador e não servem para nenhum outro propósito. É altamente recomendável colocá-los em barramentos/escotilhas de estoque ME, ou em uma sub-rede AE2 com células de armazenamento particionadas e cartões adesivos (sticky cards).

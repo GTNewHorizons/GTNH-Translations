@@ -1,58 +1,58 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15511
+- gregtech:gt.blockmachines:15511
 navigation:
-  title: Industrial Wire Factory
+  title: Fábrica de Fios Industrial
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15511
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-26
 ---
 
-# Industrial Wire Factory
+# Fábrica de Fios Industrial
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15511"/>
 </GameScene>
-The <Color id="GREEN">Industrial Wire Factory (IWF)</Color> is an IV tier multiblock for drawing wire from metals. The <Color id="GREEN">IWF</Color> is a direct upgrade from the singleblock wiremill because it gains up to a 400% speed bonus depending on item pipe casing tier, only uses 75% of the EU/t normally required, and offers 4 parallels per voltage tier. Input separation should be enabled on the IWF for using different programmed circuits within the same machine.
+A <Color id="GREEN">Fábrica de Fios Industrial (FFI)</Color> é um multibloco de nível IV para trefilar fios a partir de metais. A <Color id="GREEN">FFI</Color> é uma melhoria direta do laminador de fios de bloco único porque ganha até 400% de bônus de velocidade dependendo do nível da carcaça de tubo de item, usa apenas 75% do EU/t normalmente exigido e oferece 4 paralelos por nível de voltagem. A separação de entradas deve ser ativada na FFI para usar diferentes circuitos programados dentro da mesma máquina.
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> - Tiered Item Pipes: Speed bonus ranging from 50-400% (previous max 300%) based on Item Pipe Casing tiers
-> - Structure: More space for casings, allowing more buses and hatches
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> - Tubos de Item por Nível: Bônus de velocidade variando de 50 a 400% (máx. anterior de 300%) com base nos níveis de Carcaça de Tubo de Item
+> - Estrutura: Mais espaço para carcaças, permitindo mais barramentos e escotilhas
 
-## Construction
-The <Color id="GREEN">IWF </Color> has one tiered component. The item pipe casings determine the speed bonus of the machine. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any casing anywhere on the structure. Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure with subchannels "item_pipe" and "glass" to specify the tier of those components. 
-### Requires:
+## Construção
+A <Color id="GREEN">FFI </Color> possui um componente dividido por nível. As carcaças de tubo de item determinam o bônus de velocidade da máquina. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça em qualquer lugar da estrutura. Escotilhas de energia multi-ampere e a laser não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura com os subcanais "item_pipe" e "glass" para especificar o nível desses componentes. 
+### Requer:
 
 - 1 <ItemLink id="gregtech:gt.blockmachines:15511" /> <ItemImage id="gregtech:gt.blockmachines:15511" />
 - 14-35 <ItemLink id="miscutils:miscutils.blockcasings:6" /> <ItemImage id="miscutils:miscutils.blockcasings:6" />
-- 15 Tiered Glass (any)
-- 3 Item Pipe Casing <ItemImage id="gregtech:gt.blockcasings11:5" />
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 15 Vidro por Nível (qualquer)
+- 3 Carcaça de Tubo de Item <ItemImage id="gregtech:gt.blockcasings11:5" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing:
-<Color id="GREEN">IWFs</Color> may wallshare each of their sides to save on casings, glass, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
-## Usage
+### Compartilhamento de Paredes
+As <Color id="GREEN">FFIs</Color> podem compartilhar cada um de seus lados para economizar carcaças, vidro e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
+## Uso
 
-| Tier | Item Pipe Casing | Speed Bonus |
+| Nível | Carcaça de Tubo de Item | Bônus de Velocidade |
 | --------------- | --------------- | --------------- |
-| 1 | Tin | 50% |
-| 2 | Brass | 100% |
-| 3 | Electrum | 150% |
-| 4 | Platinum | 200% |
-| 5 | Osmium | 250% |
-| 6 | Quantium | 300% |
-| 7 | Fluxed Electrum | 350% |
-| 8 | Black Plutonium | 400% |
+| 1 | Estanho | 50% |
+| 2 | Latão | 100% |
+| 3 | Electro | 150% |
+| 4 | Platina | 200% |
+| 5 | Ósmio | 250% |
+| 6 | Quântio | 300% |
+| 7 | Electro Fundido | 350% |
+| 8 | Plutônio Negro | 400% |
 
 ----------
 
@@ -62,5 +62,5 @@ The <Color id="GREEN">IWF </Color> has one tiered component. The item pipe casin
 | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 | 52 | 56 | 60 |
 
 
-### Input Separation
-Input separation should be enabled on the <Color id="GREEN">IWF</Color> to prevent __SOLID__ ingredients in different input buses from being used in the same recipe, including programmed circuits. That means a single <Color id="GREEN">IWF</Color> with many input buses can support many different circuits simultaneously.
+### Separação de Entradas
+A separação de entradas deve ser ativada na <Color id="GREEN">FFI</Color> para evitar que ingredientes __SÓLIDOS__ em diferentes barramentos de entrada sejam usados na mesma receita, incluindo circuitos programados. Isso significa que uma única <Color id="GREEN">FFI</Color> com vários barramentos de entrada pode suportar vários circuitos diferentes simultaneamente.

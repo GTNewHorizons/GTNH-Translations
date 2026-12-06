@@ -1,32 +1,32 @@
 ---
 navigation:
-  title: Vending Machine
+  title: Máquina de Vendas
   parent: qol.md
   icon: gregtech:gt.blockmachines:2741
 categories:
-    - Quality Of Life
-    - New Multiblocks
+- Quality Of Life
+- New Multiblocks
 author: Skorched
 date: 2026-05-16
 ---
 
-# Vending Machine
+# Máquina de Vendas
 <GameScene wrap="square" align="right">
   <ImportStructure src="../assets/qol/vending.snbt"/>
 </GameScene>
 
  
-Are you tired of having chests on chests full of random coins you don't want or need yet? Well look no further! Introducing the <Color id="GREEN">Vending Machine</Color> <ItemImage id="gregtech:gt.blockmachines:2741"/>! 
+Você está cansado de ter baú atrás de baú cheios de moedas aleatórias que você não quer ou ainda não precisa? Pois não procure mais! Apresentamos a <Color id="GREEN">Máquina de Vendas</Color> <ItemImage id="gregtech:gt.blockmachines:2741"/>! 
 
 
-Unlocked after your first GT tools in the Steam Age, the Vending Machine is a new mini multiblock that deals with all of your storage and trading using coins! It has full compatibility with teams and solo play, and is a huge relief off your early game storage. This also means that the quest book page for Coin Tradings is now removed.
+Desbloqueada após suas primeiras ferramentas do GT na Era do Vapor, a Máquina de Vendas é um novo mini multibloco que cuida de todo o seu armazenamento e trocas usando moedas! Ela tem compatibilidade total com equipes e jogo solo, e é um grande alívio para o seu armazenamento no início do jogo. Isso também significa que a página do livro de missões para Trocas de Moedas (Coin Tradings) agora foi removida.
 
-The Vending Machine has effectively infinite storage of coins, and deals with all conversion of different "sizes" of coins internally. Trades can be found either through the categories on the sidebar, or via search for the output item. It also has a small internal inventory buffer for some required non-consumed items used in trades.
+A Máquina de Vendas tem armazenamento efetivamente infinito de moedas e cuida de toda a conversão de diferentes "tamanhos" de moedas internamente. As trocas podem ser encontradas seja pelas categorias na barra lateral, ou buscando pelo item de saída. Ela também tem um pequeno buffer de inventário interno para alguns itens necessários não consumidos usados nas trocas.
 
-## Team Compatibility
-As mentioned earlier, the Vending Machine also fully works with teams! For solo players, the cooldown functionality is inherently the same as the previous quest book page, with cooldowns specific to each quest, and certain unlock "gates" based on quest progress to unlock new trades.
+## Compatibilidade com Equipes
+Como mencionado anteriormente, a Máquina de Vendas também funciona totalmente com equipes! Para jogadores solo, a funcionalidade de tempo de recarga (cooldown) é inerentemente a mesma da página anterior do livro de missões, com recargas específicas para cada missão e certos "portões" de desbloqueio baseados no progresso das missões para desbloquear novas trocas.
 
-For team players, the wallet is inherently linked, and you can toggle to use either the "team wallet", or your "personal wallet". If spending from the team wallet, the cooldown is based on the size of your team. If you have a 3 player team, and the output you want has a 10 minute cooldown, then you can do up to 3 trades every 10 minutes. These no longer are restricted to being done individually by each player in the team, and can now be done "on behalf" of another player
+Para jogadores em equipe, a carteira é inerentemente vinculada, e você pode alternar para usar tanto a "carteira da equipe" quanto a sua "carteira pessoal". Se gastar da carteira da equipe, o tempo de recarga é baseado no tamanho da sua equipe. Se você tiver uma equipe de 3 jogadores e a saída que você quer tiver uma recarga de 10 minutos, então você pode fazer até 3 trocas a cada 10 minutos. Elas não ficam mais restritas a serem feitas individualmente por cada jogador da equipe, e agora podem ser feitas "em nome" de outro jogador
 
-## AE2 Integration
-Trades and coin storage are now also fully integrated with the new <Color id="GREEN">ME Vending Uplink</Color> <ItemImage id="gregtech:gt.blockmachines:2742"/>
+## Integração com AE2
+As trocas e o armazenamento de moedas agora também são totalmente integrados ao novo <Color id="GREEN">ME Vending Uplink</Color> <ItemImage id="gregtech:gt.blockmachines:2742"/>

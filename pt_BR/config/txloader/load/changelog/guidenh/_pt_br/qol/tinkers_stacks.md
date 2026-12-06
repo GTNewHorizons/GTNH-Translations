@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Tinkers' Tool Modifiers
+  title: Modificadores de Ferramentas do Tinker's
   parent: qol.md
   icon: TConstruct:ToolForgeBlock
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-06-05
 ---
 
-# Tinkers' Tool Modifiers
-Are you tired of spending 3 business days adding lapis onto a hammer? Or maybe just sick of adding all of that redstone onto each new tool you make? This one's for you...
+# Modificadores de Ferramentas do Tinker's
+Você está cansado de passar 3 dias úteis adicionando lápis-lazúli a um martelo? Ou talvez apenas farto de adicionar toda aquela redstone em cada nova ferramenta que faz? Este é para você...
 
-You can now add huge amounts of materials at the same time! By using either a crafting station, or a tool forge, you can add modifiers as you normally would except now it will consume <Color id="GREEN">ALL AVAILABLE</Color> items from the stacks to saturate the modifiers. You still obviously need to have those modifier slots available, but now dumping a hammer into a crafting station with 450 lapis will <Color id="GREEN">IMMEDIATELY</Color> give the full fortune effect, rather than doing 8 at a time for minutes on end! This also does not need you to count out the amount. If you put 8 stacks of lapis into the crafting grid (512 total), it will consume 450 and leave the remaining 62 behind!
+Agora você pode adicionar quantidades enormes de materiais ao mesmo tempo! Usando uma estação de criação (crafting station) ou uma forja de ferramentas (tool forge), você pode adicionar modificadores como faria normalmente, exceto que agora ela consumirá <Color id="GREEN">TODOS OS ITENS DISPONÍVEIS</Color> das pilhas para saturar os modificadores. Obviamente, você ainda precisa ter esses espaços de modificador disponíveis, mas agora jogar um martelo em uma estação de criação com 450 lápis-lazúlis concederá <Color id="GREEN">IMEDIATAMENTE</Color> o efeito completo de fortuna, em vez de fazer de 8 em 8 por minutos a fio! Isso também dispensa você de contar a quantidade. Se você colocar 8 pilhas de lápis-lazúli na grade de criação (512 no total), ela consumirá 450 e deixará os 62 restantes para trás!

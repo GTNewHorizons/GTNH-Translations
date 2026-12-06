@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Warp Theory Event Timer
+  title: Temporizador de Eventos do Warp Theory
   parent: magic.md
   icon: WarpTheory:item.warptheory.paper
 categories:
-    - Magic Changes
-    - Quality of Life
+- Magic Changes
+- Quality Of Life
 author: koolkrafter5
 date: 2026-06-10
 ---
 
-<Color id="RED">Warp Theory's</Color> warp events will now respect Thaumcraft's <Color id="BLUE">warp event timer</Color>. This means that they will <Color id="GREEN">gradually reduce</Color> in severity over time and even <Color id="GREEN">eventually cease</Color> occurring after enough time. Events will start again with <Color id="RED">full severity</Color> whenever you gain warp from any source. Armor and equipment with the <Color color="#FFAA00AA">Warping</Color> property <Color id="BLUE">do not reset</Color> this timer.
+Os eventos de distorção do <Color id="RED">Warp Theory</Color> agora respeitarão o <Color id="BLUE">temporizador de eventos de distorção</Color> do Thaumcraft. Isso significa que eles <Color id="GREEN">diminuirão gradualmente</Color> em gravidade com o passar do tempo e até <Color id="GREEN">pararão de ocorrer eventualmente</Color> após tempo suficiente. Os eventos começarão novamente com <Color id="RED">gravidade total</Color> sempre que você ganhar distorção de qualquer fonte. Armaduras e equipamentos com a propriedade <Color color="#FFAA00AA">Warping</Color> <Color id="BLUE">não redefinem</Color> esse temporizador.
 
-The <Color id="YELLOW">Grinning Devil Faceplate</Color> for Thaumium, Void, and Shadow Fortress Helms as well as Primordial Helms will now also <Color id="GREEN">slightly reduce</Color> the severity of <Color id="RED">Warp Theory's</Color> warp events.
+A <Color id="YELLOW">Placa Facial do Demônio Sorridente</Color> para Elmos de Thaumium, do Vazio e da Fortaleza das Sombras, bem como os Elmos Primordiais, agora também <Color id="GREEN">reduzirão levemente</Color> a gravidade dos eventos de distorção do <Color id="RED">Warp Theory</Color>.

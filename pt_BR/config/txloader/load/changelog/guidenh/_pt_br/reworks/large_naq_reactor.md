@@ -1,76 +1,76 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15537
+- gregtech:gt.blockmachines:15537
 navigation:
-  title: Large Naquadah Reactor
+  title: Reator de Naquadah Grande
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15537
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Large Naquadah Reactor
+# Reator de Naquadah Grande
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15537"/>
 </GameScene>
-The <Color id="GREEN">Large Naquadah Reactor (LNR)</Color> is a ZPM tier multiblock for generating power from naquadah based liquid fuels. The <Color id="GREEN">LNR</Color> converts the fuel into EU directly, does not have a warm-up period, and does not use turbines. The only challenge is meeting the input requirements: There can only be ONE type of fuel in the input hatches at any given time and the <Color id="GREEN">LNR</Color> must be supplied with 2,400 L/s of liquid air to output power. Optionally, supply a coolant to increase the efficiency of the machine and/or an excited liquid to increase the overall throughput of the machine. A single <Color id="GREEN">LNR</Color> can generate up to 665B EU/t (with the highest tier liquids) which means it scales very well into the higher voltage tiers. The <Color id="GREEN">LNR</Color> is superseded by the Dyson Swarm Ground Unit <ItemImage id="gregtech:gt.blockmachines:14001"/> or Semi-Stable Antimatter Stabilization Sequencer (SSASS) <ItemImage id="gregtech:gt.blockmachines:32027"/>.
+O <Color id="GREEN">Reator de Naquadah Grande (LNR)</Color> é um multibloco de nível ZPM para gerar energia a partir de combustíveis líquidos à base de naquadah. O <Color id="GREEN">LNR</Color> converte o combustível diretamente em EU, não possui período de aquecimento e não usa turbinas. O único desafio é atender aos requisitos de entrada: só pode haver UM tipo de combustível nas escotilhas de entrada a qualquer momento, e o <Color id="GREEN">LNR</Color> deve ser abastecido com 2.400 L/s de ar líquido para gerar energia. Opcionalmente, forneça um refrigerante para aumentar a eficiência da máquina e/ou um líquido excitado para aumentar a vazão geral da máquina. Um único <Color id="GREEN">LNR</Color> pode gerar até 665B EU/t (com os líquidos de nível mais alto), o que significa que ele escala muito bem nos níveis de voltagem superiores. O <Color id="GREEN">LNR</Color> é substituído pela Unidade Terrestre de Enxame de Dyson <ItemImage id="gregtech:gt.blockmachines:14001"/> ou pelo Sequenciador de Estabilização de Antimatéria Semi-Estável (SSASS) <ItemImage id="gregtech:gt.blockmachines:32027"/>.
 
-The first two tiers of naquadah based liquid fuel (naq fuel) are crafted in the Fusion Reactor and Large Chemical Reactor, respectively. The remaining four tiers are all crafted in the [Naquadah Fuel Refinery](./naq_refinery.md) which uses advanced field restriction coils to unlock new recipes. The Mk-V fuel is also used to craft star fuel and the depleted Mk-V and Mk-VI fuels are used by the SSASS for activation stabilization. The Neutron Activator <ItemImage id="gregtech:gt.blockmachines:32013"/> can significantly accelerate the decay of naq fuel, but does not generate any power.
+Os dois primeiros níveis de combustível líquido à base de naquadah (combustível naq) são fabricados no Reator de Fusão e no Reator Químico Grande, respectivamente. Os quatro níveis restantes são todos fabricados na [Refinaria de Combustível de Naquadah](./naq_refinery.md), que usa bobinas avançadas de restrição de campo para desbloquear novas receitas. O combustível Mk-V também é usado para fabricar combustível estelar, e os combustíveis exauridos Mk-V e Mk-VI são usados pelo SSASS para estabilização de ativação. O Ativador de Nêutrons <ItemImage id="gregtech:gt.blockmachines:32013"/> pode acelerar significativamente o decaimento do combustível naq, mas não gera energia.
 
-[GTNH Power Planner](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
+[Planejador de Energia do GTNH](https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?gid=589078529#gid=589078529)
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure of this multiblock has changed, the mechanics stay the same
+> Apenas a estrutura deste multibloco mudou; as mecânicas permanecem as mesmas
 
-## Construction
-The <Color id="GREEN">LNR</Color> has no tiered components. Buses/hatches may replace any naquadah reactor casing anywhere on the structure. A stocking input hatch is highly recommended to hold the four different input fluids. Multi-amp and laser dynamo hatches are supported for serious power generation, but there cannot be more than one. The <Color id="GREEN">LNR</Color> shuts down if the dynamo hatch cannot support 100% of the current power output so it is practically mandatory to use a high-amp laser dynamo hatch. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure. 
+## Construção
+O <Color id="GREEN">LNR</Color> não possui componentes divididos por nível. Barramentos/escotilhas podem substituir qualquer carcaça de reator de naquadah em qualquer lugar da estrutura. Uma escotilha de entrada de estoque é altamente recomendada para armazenar os quatro fluidos de entrada diferentes. Escotilhas dínamo multi-ampere e a laser são suportadas para geração pesada de energia, mas não pode haver mais de uma. O <Color id="GREEN">LNR</Color> desliga se a escotilha dínamo não puder suportar 100% da saída de energia atual, portanto é praticamente obrigatório usar uma escotilha dínamo a laser de alta amperagem. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15537"/><ItemImage id="gregtech:gt.blockmachines:15537"/>
 - 130-141 <ItemLink id="gregtech:gt.blockcasings13:15"/><ItemImage id="gregtech:gt.blockcasings13:15"/>
 - 81 <ItemLink id="GoodGenerator:MAR_Casing"/><ItemImage id="GoodGenerator:MAR_Casing"/>
 - 32 <ItemLink id="GoodGenerator:radiationProtectionSteelFrame"/><ItemImage id="GoodGenerator:radiationProtectionSteelFrame"/>
-- 1 Dynamo Hatch (any reactor casing) <ItemImage id="gregtech:gt.blockmachines:30"/>
-- 1 Maintenance Hatch (any reactor casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 0+ Input Hatch (any reactor casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0+ Output Hatch (any reactor casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1 Escotilha Dínamo (qualquer carcaça de reator) <ItemImage id="gregtech:gt.blockmachines:30"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de reator) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 0+ Escotilha de Entrada (qualquer carcaça de reator) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0+ Escotilha de Saída (qualquer carcaça de reator) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
+### Compartilhamento de Paredes
 <FloatingImage src="../assets/reworks/lnr_wallshare.png" displayWidth="128" align="right">
   <ImageAnnotation>
-    An example of a dual wallshared reactor
+    Um exemplo de um reator duplo com compartilhamento de paredes
   </ImageAnnotation>
 </FloatingImage>
-<Color id="GREEN">LNR</Color> may wallshare each of their sides or the sphere at the center of the structure to save on casings, frame boxes, and buses/hatches. That includes the laser dynamo hatch if it has enough throughput to support 2-4 machines simultaneously. The image above depicts two machines, but a third could be placed on the remaining axis if preferred (requires a laser mirror). 
+O <Color id="GREEN">LNR</Color> pode compartilhar cada um de seus lados ou a esfera no centro da estrutura para economizar carcaças, caixas de estrutura e barramentos/escotilhas. Isso inclui a escotilha dínamo a laser se ela tiver vazão suficiente para suportar de 2 a 4 máquinas simultaneamente. A imagem acima mostra duas máquinas, mas uma terceira poderia ser colocada no eixo restante, se preferir (requer um espelho a laser). 
 
-## Usage
-Compared to other generator multiblocks, the <Color id="GREEN">LNR</Color> is very simple to use. The <Color id="GREEN">LNR</Color> converts the fuel into EU directly, does not have a warm-up period, and does not use turbines. The only challenge is meeting the following input requirements:
+## Uso
+Comparado a outros multiblocos geradores, o <Color id="GREEN">LNR</Color> é muito simples de usar. O <Color id="GREEN">LNR</Color> converte o combustível diretamente em EU, não possui período de aquecimento e não usa turbinas. O único desafio é atender aos seguintes requisitos de entrada:
 
-- There can only be ONE type of fuel in the input hatches at any given time, or else the machine EXPLODES.
-- The <Color id="GREEN">LNR</Color> must be supplied with 2,400 L/s of liquid air to output power, or else the fuel is voided.
-- The dynamo hatch must be large enough to support 100% of the current power output, or else the machine shuts down.
+- Só pode haver UM tipo de combustível nas escotilhas de entrada a qualquer momento, caso contrário a máquina EXPLODE.
+- O <Color id="GREEN">LNR</Color> deve ser abastecido com 2.400 L/s de ar líquido para gerar energia, caso contrário o combustível é anulado.
+- A escotilha dínamo deve ser grande o suficiente para suportar 100% da saída de energia atual, caso contrário a máquina desliga.
 
-## Coolant
-Optionally, a coolant can be provided to increase the efficiency of the <Color id="GREEN">LNR</Color>. Each of the following fluids multiplies the current EU/t without increasing the fuel consumption rate or reducing the length of the recipe. Coolant is strictly a benefit to the machine. There cannot be more than one type of coolant since they do not stack. 
+## Refrigerante
+Opcionalmente, um refrigerante pode ser fornecido para aumentar a eficiência do <Color id="GREEN">LNR</Color>. Cada um dos fluidos a seguir multiplica o EU/t atual sem aumentar a taxa de consumo de combustível nem reduzir a duração da receita. O refrigerante é estritamente um benefício para a máquina. Não pode haver mais de um tipo de refrigerante, pois eles não acumulam. 
 
-| Coolant | Efficiency | Amount |
+| Refrigerante | Eficiência | Quantidade |
 | --------------- | --------------- | --------------- |
-| IC2 Coolant | 105% | 1,000 L/s |
-| Super Coolant | 150% | 1,000 L/s |
-| Cryotheum | 275% | 1,000 L/s |
-| Tachyon Rich Temporal Fluid | 500% | 20 L/s |
+| Refrigerante IC2 | 105% | 1.000 L/s |
+| Super Refrigerante | 150% | 1.000 L/s |
+| Crioteo | 275% | 1.000 L/s |
+| Fluido Temporal Rico em Táquions | 500% | 20 L/s |
 
-## Booster
-Optionally, a booster can be provided to increase the throughput of the <Color id="GREEN">LNR</Color>. Each of the following fluids multiplies the current EU/t and the amount of fuel consumed, similar to parallels. This does not increase the oxygen or coolant consumption. Boosters strictly save on spamming additional machines. There cannot be more than one type of booster since they do not stack. 
+## Impulsionador
+Opcionalmente, um impulsionador pode ser fornecido para aumentar a vazão do <Color id="GREEN">LNR</Color>. Cada um dos fluidos a seguir multiplica o EU/t atual e a quantidade de combustível consumida, de forma semelhante aos paralelos. Isso não aumenta o consumo de oxigênio ou refrigerante. Impulsionadores economizam estritamente a necessidade de espalhar máquinas adicionais. Não pode haver mais de um tipo de impulsionador, pois eles não acumulam. 
 
-| Booster | Multiplier | Amount |
+| Impulsionador | Multiplicador | Quantidade |
 | --------------- | --------------- | --------------- |
-| Molten Caesium | 2x | 180 L/s |
-| Molten Uranium-235 | 3x | 180 L/s |
-| Molten Naquadah | 4x | 20 L/s |
-| Molten Atomic Separation Catalyst | 16x | 20 L/s |
-| Spatially Enlarged Fluid | 64x | 20 L/s |
+| Césio Fundido | 2x | 180 L/s |
+| Urânio-235 Fundido | 3x | 180 L/s |
+| Naquadah Fundido | 4x | 20 L/s |
+| Catalisador de Separação Atômica Fundido | 16x | 20 L/s |
+| Fluido Espacialmente Ampliado | 64x | 20 L/s |

@@ -1,36 +1,36 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15516
+- gregtech:gt.blockmachines:15516
 navigation:
-  title: Mega Distillation Tower
+  title: Mega Torre de Destilação
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15516
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Mega Distillation Tower
+# Mega Torre de Destilação
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15516"/>
 </GameScene>
-The <Color id="GREEN">Mega Distillation Tower (MDT)</Color> is an LuV tier multiblock for mass distilling fluids into ALL of its constituent fractions simultaneously, or for a single fraction at increased speed. The structure consists of a large central tower, with a pipe alongside it, which can increase in height by adding "slices" into the structure. If on Distillation Tower mode, the order of the outputs follows the NEI preview of the recipe and the number of outputs determines the minimum height of the structure. The <Color id="GREEN">MDT</Color> is a direct upgrade from the Distillation Tower <ItemImage id="gregtech:gt.blockmachines:1126"/>, because it offers up to 256 parallels in Tower mode, and 1024 in distillery mode, supports <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> for serious overclocking, and has unlimited tier skips. 
+A <Color id="GREEN">Mega Torre de Destilação (MDT)</Color> é um multibloco de nível LuV para destilar fluidos em massa em TODAS as suas frações constituintes simultaneamente, ou para uma única fração com velocidade aumentada. A estrutura consiste em uma grande torre central, com um tubo ao lado dela, que pode aumentar de altura adicionando "fatias" à estrutura. Se estiver no modo Torre de Destilação, a ordem das saídas segue a pré-visualização da receita no NEI e o número de saídas determina a altura mínima da estrutura. A <Color id="GREEN">MDT</Color> é uma melhoria direta da Torre de Destilação <ItemImage id="gregtech:gt.blockmachines:1126"/>, porque oferece até 256 paralelos no modo Torre e 1024 no modo destilaria, suporta <Color id="GREEN">Escotilhas de Energia Multi-Ampere e a Laser</Color> para overclocking pesado e possui pulos de nível ilimitados. 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> Supports both Distillery and Distillation Tower modes
-> Distillation Tower Mode: Same parallels (256), 120% speed, 90% EU usage
-> Distillery Mode: $$256 \times (1 + \text{Tower Height} \div 2)$$ parallels, 150% speed, 50% EU usage
-> Gated to LuV by Naquadah processing
-> Has "slices" to add as part of the structure, meaning a variable size
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> Suporta tanto o modo Destilaria quanto o modo Torre de Destilação
+> Modo Torre de Destilação: Mesmos paralelos (256), 120% de velocidade, 90% de uso de EU
+> Modo Destilaria: $$256 \times (1 + \text{Tower Height} \div 2)$$ paralelos, 150% de velocidade, 50% de uso de EU
+> Bloqueada até LuV pelo processamento de Naquadah
+> Possui "fatias" para adicionar como parte da estrutura, o que significa um tamanho variável
 
-## Construction
-The <Color id="GREEN">MDT</Color> has no tiered components. The height ranges between 30-54 blocks tall depending on the number of output slices added. The structure is naturally split into 5 sections, all of which are mandatory. The base of the structure is where the controller is placed, and where any input buses, maintenance hatches, and energy hatches should be placed. On the left side of the structure is a small bronze "output pipe", in which the input hatch should be placed. On the opposite side of the structure is a similar steel pipe, in which the output bus is placed. Above the steel input pipe is the condenser tower, which has slots for output hatches (ranging from 3-11 depending on added slices). Finally, the main cost of the structure is in the tower itself, which has no space for hatches or buses of any type.
+## Construção
+A <Color id="GREEN">MDT</Color> não possui componentes divididos por nível. A altura varia entre 30 e 54 blocos de altura dependendo do número de fatias de saída adicionadas. A estrutura é naturalmente dividida em 5 seções, todas obrigatórias. A base da estrutura é onde o controlador é colocado, e onde quaisquer barramentos de entrada, escotilhas de manutenção e escotilhas de energia devem ser colocados. No lado esquerdo da estrutura há um pequeno "tubo de saída" de bronze, no qual a escotilha de entrada deve ser colocada. No lado oposto da estrutura há um tubo de aço semelhante, no qual o barramento de saída é colocado. Acima do tubo de entrada de aço fica a torre condensadora, que possui espaços para escotilhas de saída (variando de 3 a 11 dependendo das fatias adicionadas). Por fim, o custo principal da estrutura está na própria torre, que não possui espaço para escotilhas ou barramentos de qualquer tipo.
 
-## Basic Requires:
+## Requer (Básico):
 - 1 <ItemLink id="gregtech:gt.blockmachines:15516"/><ItemImage id="gregtech:gt.blockmachines:15516"/>
 - 361 <ItemLink id="gregtech:gt.blockcasings4:1"/><ItemImage id="gregtech:gt.blockcasings4:1"/>
 - 215 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.2"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.2"/>
@@ -40,14 +40,14 @@ The <Color id="GREEN">MDT</Color> has no tiered components. The height ranges be
 - 80-81 <ItemLink id="gregtech:gt.blockcasings2:12"/><ItemImage id="gregtech:gt.blockcasings2:12"/>
 - 43-44 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
 - 41 <ItemLink id="gregtech:gt.blockcasings2"/><ItemImage id="gregtech:gt.blockcasings2"/>
-- 1+ Energy Hatch (any naquadah central casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any central naquadah casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 0+ Input Bus (any central naquadah casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0-1 Input Hatch (replaces bronze pipe casing on left side) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0-1 Output Bus (replaces steel pipe casing on right side) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 3 Output Hatch (replaces bronze pipe casings on right side) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer carcaça central de naquadah) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça central de naquadah) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 0+ Barramento de Entrada (qualquer carcaça central de naquadah) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0-1 Escotilha de Entrada (substitui a carcaça de tubo de bronze no lado esquerdo) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0-1 Barramento de Saída (substitui a carcaça de tubo de aço no lado direito) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 3 Escotilha de Saída (substitui as carcaças de tubo de bronze no lado direito) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-## Per Slice Requires:
+## Requer (Por Fatia):
 - 57 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.2"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.2"/>
 - 48 <ItemLink id="gregtech:gt.blockcasings4:1"/><ItemImage id="gregtech:gt.blockcasings4:1"/>
 - 32 <ItemLink id="gregtech:gt.sheetmetal:324"/><ItemImage id="gregtech:gt.sheetmetal:324"/>
@@ -55,9 +55,9 @@ The <Color id="GREEN">MDT</Color> has no tiered components. The height ranges be
 - 16 <ItemLink id="gregtech:gt.blockcasings14:5"/><ItemImage id="gregtech:gt.blockcasings14:5"/>
 - 16 <ItemLink id="gregtech:gt.blockcasings2:12"/><ItemImage id="gregtech:gt.blockcasings2:12"/>
 - 6 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
-- 1 Output Hatch (replaces bronze pipe casings on right side) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1 Escotilha de Saída (substitui as carcaças de tubo de bronze no lado direito) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-## Max Size Requires:
+## Requer (Tamanho Máximo):
 - 1 <ItemLink id="gregtech:gt.blockmachines:15516"/><ItemImage id="gregtech:gt.blockmachines:15516"/>
 - 553 <ItemLink id="gregtech:gt.blockcasings4:1"/><ItemImage id="gregtech:gt.blockcasings4:1"/>
 - 443 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.2"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.2"/>
@@ -67,23 +67,23 @@ The <Color id="GREEN">MDT</Color> has no tiered components. The height ranges be
 - 135-136 <ItemLink id="gregtech:gt.blockcasings2:12"/><ItemImage id="gregtech:gt.blockcasings2:12"/>
 - 66-67 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
 - 41 <ItemLink id="gregtech:gt.blockcasings2"/><ItemImage id="gregtech:gt.blockcasings2"/>
-- 1+ Energy Hatch (any naquadah central casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any central naquadah casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 0+ Input Bus (any central naquadah casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0-1 Input Hatch (replaces bronze pipe casing on left side) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 0-1 Output Bus (replaces steel pipe casing on right side) <ItemImage id="gregtech:gt.blockmachines:80" />
-- 11 Output Hatch (replaces bronze pipe casings on right side) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1+ Escotilha de Energia (qualquer carcaça central de naquadah) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça central de naquadah) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 0+ Barramento de Entrada (qualquer carcaça central de naquadah) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0-1 Escotilha de Entrada (substitui a carcaça de tubo de bronze no lado esquerdo) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 0-1 Barramento de Saída (substitui a carcaça de tubo de aço no lado direito) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 11 Escotilha de Saída (substitui as carcaças de tubo de bronze no lado direito) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">MDTs</Color> may wallshare each of their sides to save on casings and buses/hatches. The structure however is somewhat awkward to share, and the savings will be minimal unless wallshared vertically, making the overall structure 105 blocks tall.
+### Compartilhamento de Paredes
+As <Color id="GREEN">MDTs</Color> podem compartilhar cada um de seus lados para economizar carcaças e barramentos/escotilhas. A estrutura, porém, é um tanto desajeitada para compartilhar, e a economia será mínima a menos que seja compartilhada verticalmente, fazendo com que a estrutura total tenha 105 blocos de altura.
 
-## Usage
-The <Color id="GREEN">MDT</Color> now comes with two modes, as described below:
+## Uso
+A <Color id="GREEN">MDT</Color> agora vem com dois modos, conforme descrito abaixo:
 
-### Distillation Tower Mode:
-In this mode, the <Color id="GREEN">MDT</Color> distills fluids into all of its constituent fractions simultaneously, similar to the regular Distillation Tower. Each fraction is outputted at a different layer of the structure based on the NEI preview of the recipe. The order is left-to-right and bottom-to-top. For example, the order of outputs when distilling oil is sulfuric heavy fuel, sulfuric light fuel, sulfuric naphtha, and sulfuric gas. In this mode, the machine gets access to 256 parallels, 120% speed compared to a regular Distillation Tower, and 90% of the EU usage.
+### Modo Torre de Destilação:
+Neste modo, a <Color id="GREEN">MDT</Color> destila fluidos em todas as suas frações constituintes simultaneamente, de forma semelhante à Torre de Destilação comum. Cada fração é liberada em uma camada diferente da estrutura com base na pré-visualização da receita no NEI. A ordem é da esquerda para a direita e de baixo para cima. Por exemplo, a ordem das saídas ao destilar petróleo é combustível pesado sulfúrico, combustível leve sulfúrico, nafta sulfúrica e gás sulfúrico. Neste modo, a máquina ganha acesso a 256 paralelos, 120% de velocidade em comparação com uma Torre de Destilação comum e 90% do uso de EU.
 
-### Distillery Mode:
-In this mode, the <Color id="GREEN">MDT</Color> runs regular distillation recipes, with one input and one output. The output of an input is specified by giving a programmed circuit in the controller or input bus for the required outputs. Using this mode gives 150% speed, 50% of the EU usage. Note that even though only the bottom output hatch is used, all hatches must be present for the structure to form at all. The parallels gained by this machine are given as
+### Modo Destilaria:
+Neste modo, a <Color id="GREEN">MDT</Color> executa receitas comuns de destilação, com uma entrada e uma saída. A saída de uma entrada é especificada fornecendo um circuito programado no controlador ou barramento de entrada para as saídas necessárias. Usar este modo concede 150% de velocidade e 50% do uso de EU. Observe que, mesmo que apenas a escotilha de saída inferior seja usada, todas as escotilhas devem estar presentes para que a estrutura se forme. Os paralelos obtidos por esta máquina são dados por
 <Latex formula="256 \times \Biggl( 1+\frac{\text{Tower Height}}{2} \Biggr)"/>
-where "Tower Height" is the amount of slices in the structure (not including the top slice). This gives a range of 512-1024 parallels depending on structure height
+onde "Tower Height" é a quantidade de fatias na estrutura (não incluindo a fatia superior). Isso resulta em uma faixa de 512 a 1024 paralelos dependendo da altura da estrutura

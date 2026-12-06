@@ -1,22 +1,22 @@
 ---
 navigation:
-  title: Non-AE2 Item Logistics
+  title: Logística de Itens Não Baseada em AE2
   parent: qol.md
   icon: gregtech:gt.metaitem.01:32639
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Non-AE2 Item Logistics
-This is a much less "visible" change, but a huge one potentially for lategame players (and beyond!) as it allows easier movement of items without reliance on Applied Energistics.
+# Logística de Itens Não Baseada em AE2
+Esta é uma mudança bem menos "visível", mas potencialmente gigantesca para jogadores do fim do jogo (lategame) (e além!), pois permite mover itens com mais facilidade sem depender do Applied Energistics.
 
-This includes faster pipes, bigger buses, and other useful tools to allow mass movement of items without lag!
+Isso inclui tubos mais rápidos, barramentos maiores e outras ferramentas úteis para permitir a movimentação em massa de itens sem lag!
 
-Many machines can now move more than 1 stack per tick without causing lag. High tiers of conveyors can move hundreds of thousands of items each tick, working fully with both GT and Applied Energistics systems. Some extra parts of this change include:
-- Rebalancing and buffing conveyors significantly
-- Adding AppliedEnergistics integration to conveyors directly
-- Adding new [GregTech buses (called Quantum Bus and Compressed Bus) that can hold more than one stack per slot!](./bigger_buses.md)
-- Buffing GregTech item pipes
-- Huge performance improvements across the board!
+Muitas máquinas agora podem mover mais de 1 pilha por tick sem causar lag. Níveis altos de esteiras (conveyors) podem mover centenas de milhares de itens a cada tick, funcionando totalmente tanto com sistemas do GT quanto do Applied Energistics. Algumas partes extras desta mudança incluem:
+- Rebalanceamento e buff significativo nas esteiras (conveyors)
+- Adição de integração com AppliedEnergistics diretamente nas esteiras
+- Adição de novos [barramentos do GregTech (chamados Barramento Quântico e Barramento Comprimido) que podem armazenar mais de uma pilha por espaço!](./bigger_buses.md)
+- Buff nos tubos de itens do GregTech
+- Enormes melhorias de desempenho de modo geral!

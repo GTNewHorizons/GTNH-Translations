@@ -1,20 +1,20 @@
 ---
 navigation:
-  title: Network Visualisation Tool Changes
+  title: Mudanças na Ferramenta de Visualização de Rede
   parent: ae2.md
   icon: appliedenergistics2:item.ToolNetworkVisualiser
 categories:
-    - Applied Energistics 2
+- Applied Energistics 2
 author: Skorched
 date: 2026-05-27
 ---
 
-# Network Visualisation Tool
-If you've ever been far enough in the game before, you will know that the Network Visualisation Tool <ItemImage id="appliedenergistics2:item.ToolNetworkVisualiser"/> starts to become of a tangled mess of unreadable lines.
+# Ferramenta de Visualização de Rede
+Se você já avançou o suficiente no jogo antes, sabe que a Ferramenta de Visualização de Rede <ItemImage id="appliedenergistics2:item.ToolNetworkVisualiser"/> começa a se tornar um emaranhado confuso de linhas ilegíveis.
 
-To help, the rendering has now been changed! The changes are also completely configurable in `config/ae2stuff.cfg`, or via the in-game config for AE2Stuff!
+Para ajudar, a renderização foi alterada! As mudanças também são totalmente configuráveis em `config/ae2stuff.cfg` ou através da configuração dentro do jogo para o AE2Stuff!
 <FloatingImage src="../assets/ae2/visualization.png" align="left" displayWidth="256">
   <ImageAnnotation>
-    An example of the new rendering
+    Um exemplo da nova renderização
   </ImageAnnotation>
 </FloatingImage>

@@ -1,103 +1,103 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15519
+- gregtech:gt.blockmachines:15519
 navigation:
-  title: XL Turbo Steam Turbine
+  title: Turbina a Vapor Turbo XL
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15519
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# XL Turbo Steam Turbine
+# Turbina a Vapor Turbo XL
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15519"/>
 </GameScene>
-The <Color id="GREEN">XL Turbo Steam Turbine (XLST)</Color> is an EV tier multiblock for generating immense power from steam. The <Color id="GREEN">XLST</Color> is a direct upgrade from the Large Steam Turbine <ItemImage id="gregtech:gt.blockmachines:15524"/> because it has <Color id="RED">16x</Color> the throughput with only 12 turbines, supports <Color id="GREEN">Multi-Amp and Laser Dynamo Hatches</Color>, processes both regular and dense steam, and does not explode if the dynamo hatch is broken while the machine is running. However, the turbines must be identical for the machine to run, there are harsher penalties for exceeding the optimal flow rate, and the machine must be running for at least 50 seconds to fully warm-up. Save on fuel by automatically toggling the <Color id="GREEN">XLST</Color> with an RS latch connected to a Lapotronic Supercapacitor <ItemImage id="gregtech:gt.blockmachines:13106"/>.
+A <Color id="GREEN">Turbina a Vapor Turbo XL (XLST)</Color> é um multibloco de nível EV para gerar imensa energia a partir de vapor. A <Color id="GREEN">XLST</Color> é uma melhoria direta da Turbina a Vapor Grande <ItemImage id="gregtech:gt.blockmachines:15524"/> porque tem <Color id="RED">16x</Color> a vazão com apenas 12 turbinas, suporta <Color id="GREEN">Escotilhas Dínamo Multi-Ampere e a Laser</Color>, processa tanto vapor comum quanto denso e não explode se a escotilha dínamo for quebrada enquanto a máquina estiver funcionando. No entanto, as turbinas devem ser idênticas para a máquina funcionar, há penalidades mais severas por exceder a taxa de fluxo ideal e a máquina deve funcionar por pelo menos 50 segundos para aquecer completamente. Economize combustível alternando automaticamente a <Color id="GREEN">XLST</Color> com um latch RS conectado a um Supercapacitor Lapotrônico <ItemImage id="gregtech:gt.blockmachines:13106"/>.
 
-Dense steam variants come exclusively from using plasma in the Extreme Heat Exchanger <ItemImage id="gregtech:gt.blockmachines:32017"/> and have 1,000x the fuel density as the regular steam variants. That means they generate the same amount of power with only 1/1000th the optimal flow rate. 
+As variantes de vapor denso vêm exclusivamente do uso de plasma no Trocador de Calor Extremo <ItemImage id="gregtech:gt.blockmachines:32017"/> e têm 1.000x a densidade de combustível das variantes de vapor comum. Isso significa que elas geram a mesma quantidade de energia com apenas 1/1000 da taxa de fluxo ideal. 
 
-[GTNH Power Planner](https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?gid=589078529#gid=589078529)
+[Planejador de Energia do GTNH](https://docs.google.com/spreadsheets/d/1FTFdfmY_UWbTbFOyNzARKeI90pbHvPBH6M3JHJmaC-E/edit?gid=589078529#gid=589078529)
 <br clear="all"/>
 
 > [!NOTE]
-> Only the structure of this multiblock has changed, the mechanics stay the same
+> Apenas a estrutura deste multibloco mudou; as mecânicas permanecem as mesmas
 
-## Construction
+## Construção
 
-The <Color id="GREEN">XLST</Color> has no tiered components. The glass can be any tier and has no effect on the operation of the machine. The solenoid coils must be MV specifically and also has no effect on the operation of the machine. Buses/hatches may replace any turbine casing anywhere on the structure. <Color id="GREEN">Multi-Amp and Laser Dynamo Hatches</Color> are supported for serious power generation, and there can be multiple. There is no muffler hatch so do not include one. Insert turbines through an input bus or the GUI of the controller. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+A <Color id="GREEN">XLST</Color> não possui componentes divididos por nível. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. As bobinas solenoides devem ser especificamente de nível MV e também não têm efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de turbina em qualquer lugar da estrutura. <Color id="GREEN">Escotilhas Dínamo Multi-Ampere e a Laser</Color> são suportadas para geração pesada de energia, e pode haver várias. Não há escotilha de silenciador, portanto não inclua uma. Insira turbinas através de um barramento de entrada ou pela interface do controlador. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-### Requires:
-- 1 XL Turbo Steam Turbine Controller (Depends on type)<ItemImage id="gregtech:gt.blockmachines:15519"/>
+### Requer:
+- 1 Controlador de Turbina a Vapor Turbo XL (Depende do tipo)<ItemImage id="gregtech:gt.blockmachines:15519"/>
 - 372-439 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.1:1"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.1:1"/>
-- 100 Pipe Casing (depends on type) <ItemImage id="gregtech:gt.blockcasings2:13"/>
-- 36 Tiered Glass (any)
-- 34 Frame Box (depends on type) <ItemImage id="gregtech:gt.blockframes:305"/>
+- 100 Carcaça de Tubulação (depende do tipo) <ItemImage id="gregtech:gt.blockcasings2:13"/>
+- 36 Vidro por Nível (qualquer)
+- 34 Caixa de Estrutura (depende do tipo) <ItemImage id="gregtech:gt.blockframes:305"/>
 - 20 <ItemLink id="gregtech:gt.blockcasings.cyclotron_coils"/><ItemImage id="gregtech:gt.blockcasings.cyclotron_coils"/>
 - 16 <ItemLink id="miscutils:gtplusplus.blockspecialcasings.1"/><ItemImage id="miscutils:gtplusplus.blockspecialcasings.1"/>
-- 1 Dynamo Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:30"/>
-- 1 Maintenance Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1+ Input Bus (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 1+ Input Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:50" />
-- 1+ Output Hatch (any turbine casing) <ItemImage id="gregtech:gt.blockmachines:60" />
+- 1 Escotilha Dínamo (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:30"/>
+- 1 Escotilha de Manutenção (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1+ Barramento de Entrada (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 1+ Escotilha de Entrada (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:50" />
+- 1+ Escotilha de Saída (qualquer carcaça de turbina) <ItemImage id="gregtech:gt.blockmachines:60" />
 
-### Wallsharing
-<Color id="GREEN">XLSTs</Color> may wallshare each of their sides to save on casings, frame boxes, and buses/hatches. However, do NOT share the input hatch because the fuel is not split evenly between the <Color id="GREEN">XLSTs</Color> -- one consumes everything and the other receives nothing. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">XLSTs</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura e barramentos/escotilhas. No entanto, NÃO compartilhe a escotilha de entrada porque o combustível não é dividido igualmente entre as <Color id="GREEN">XLSTs</Color> — uma consome tudo e a outra não recebe nada. 
 
-## Usage
-The <Color id="GREEN">XLST</Color> has two operating modes, listed below, but see the planner linked at the top for the quantifiable differences between them. The former is better in the early to mid game when steam production is low and the latter is better in the late game when power output is more important than efficiency. Switch modes by using a screwdriver on the controller.
+## Uso
+A <Color id="GREEN">XLST</Color> possui dois modos de operação, listados abaixo, mas consulte o planejador vinculado no topo para ver as diferenças quantificáveis entre eles. O primeiro é melhor no início e meio de jogo, quando a produção de vapor é baixa, e o segundo é melhor no final de jogo, quando a saída de energia é mais importante que a eficiência. Alterne os modos usando uma chave de fenda no controlador.
 
-- Tight Fitting Mode - High efficiency, Low optimal flow rate (power).
-- Loose Fitting Mode - Low efficiency, High optimal flow rate (power).
+- Modo de Encaixe Apertado - Alta eficiência, Baixa taxa de fluxo ideal (energia).
+- Modo de Encaixe Folgado - Baixa eficiência, Alta taxa de fluxo ideal (energia).
 
-The speed of the <Color id="GREEN">XLST</Color> increases linearly up to 100% while active and decreases back to 0% while inactive. Speed is directly proportional to the power output of the machine and takes 50 seconds to reach its maximum value regardless of the turbine size/material. Speed decays extremely fast when the <Color id="GREEN">XLST</Color> is disabled, the turbine is removed, the structure is broken, or fuel runs out. View the current speed of the turbine by using a Portable Scanner <ItemImage id="gregtech:gt.metaitem.01:32762"/> on the controller or looking at the "efficiency" value in WAILA. 
+A velocidade da <Color id="GREEN">XLST</Color> aumenta linearmente até 100% enquanto ativa e diminui de volta para 0% enquanto inativa. A velocidade é diretamente proporcional à saída de energia da máquina e leva 50 segundos para atingir seu valor máximo, independentemente do tamanho/material da turbina. A velocidade decai extremamente rápido quando a <Color id="GREEN">XLST</Color> é desativada, a turbina é removida, a estrutura é quebrada ou o combustível acaba. Veja a velocidade atual da turbina usando um Scanner Portátil <ItemImage id="gregtech:gt.metaitem.01:32762"/> no controlador ou observando o valor de "efficiency" no WAILA. 
 
-## Optimal Flow Rate
-The rate (L/t) at which steam enters the <Color id="GREEN">XLST</Color> is extremely important. Too little steam and only a fraction of the potential power is generated; too much steam and a tremendous amount of fuel is wasted. Ideally, steam enters the <Color id="GREEN">XLST</Color> at the optimal flow rate of the turbine, which changes significantly with size/material and the operating mode of the machine. Although visible in NEI, the optimal flow rate ($$\dot{m}^*$$) in L/t is calculated with the following equations where $$k$$ is a multiplier associated with each material, size is a constant between 1=small and 4=huge, and $$\eta_0$$ is the base efficiency of the turbine. Note that these are exactly 16x the optimal flow rates of the Large Steam Turbine and the rate is divided by 1,000 if the steam is dense.
+## Taxa de Fluxo Ideal
+A taxa (L/t) na qual o vapor entra na <Color id="GREEN">XLST</Color> é extremamente importante. Pouco vapor e apenas uma fração da energia potencial é gerada; vapor demais e uma quantidade tremenda de combustível é desperdiçada. Idealmente, o vapor entra na <Color id="GREEN">XLST</Color> na taxa de fluxo ideal da turbina, que muda significativamente com o tamanho/material e o modo de operação da máquina. Embora visível no NEI, a taxa de fluxo ideal ($$\dot{m}^*$$) em L/t é calculada com as seguintes equações, onde $$k$$ é um multiplicador associado a cada material, tamanho é uma constante entre 1=pequena e 4=enorme, e $$\eta_0$$ é a eficiência base da turbina. Observe que estes valores são exatamente 16x as taxas de fluxo ideais da Turbina a Vapor Grande e a taxa é dividida por 1.000 se o vapor for denso.
 
 <Latex formula="\dot{m}^* (\text{Tight}) = k \times \text{size} \times 800">
-  - $$\dot{m}^*$$: Optimal Flow Rate
-  - $$k$$: Material Multiplier
-  - $$\text{size}$$: Constant in range (1:4) based on turbine size
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
+- $$k$$: Multiplicador de Material
+- $$\text{size}$$: Constante no intervalo (1:4) baseada no tamanho da turbina
 </Latex>
 <Latex formula="\dot{m}^* (\text{Loose}) = k \times \text{size} \times 2,400 \times 1.1^{20(\eta_0 - 0.8)}">
-  - $$\dot{m}^*$$: Optimal Flow Rate
-  - $$k$$: Material Multiplier
-  - $$\text{size}$$: Constant in range (1:4) based on turbine size
-  - $$\eta_0$$: Base Efficiency of Turbine
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
+- $$k$$: Multiplicador de Material
+- $$\text{size}$$: Constante no intervalo (1:4) baseada no tamanho da turbina
+- $$\eta_0$$: Eficiência Base da Turbina
 </Latex>
 
-The optimal flow rates of some turbines are incredibly high because steam has a very low fuel density of 0.5 EU/L, especially if the <Color id="GREEN">XLST</Color> is in loose mode. If not using dense steam, it is practically mandatory to use AE2 fluid P2P tunnels which effectively have no transfer limit and no concern for temperature or heat capacity.
-| Fuel   | EU/L    |
+As taxas de fluxo ideais de algumas turbinas são incrivelmente altas porque o vapor tem uma densidade de combustível muito baixa de 0,5 EU/L, especialmente se a <Color id="GREEN">XLST</Color> estiver no modo folgado. Se não estiver usando vapor denso, é praticamente obrigatório usar túneis P2P de fluido do AE2, que efetivamente não têm limite de transferência nem preocupação com temperatura ou capacidade térmica.
+| Combustível   | EU/L    |
 |--------------- | --------------- |
-| Steam   | 0.5   |
-| Superheated (SH) Steam   | 1.0   |
-| Supercritical (SC) Steam   | 1.0   |
-| Dense Steam   | 500   |
-| Dense Superheated (SH) Steam | 1,000 |
-| Dense Supercritical (SC) Steam | 1,000 |
+| Vapor   | 0,5   |
+| Vapor Superaquecido (SH)   | 1,0   |
+| Vapor Supercrítico (SC)   | 1,0   |
+| Vapor Denso   | 500   |
+| Vapor Superaquecido (SH) Denso | 1.000 |
+| Vapor Supercrítico (SC) Denso | 1.000 |
 
-## Power
-The power generated by the <Color id="GREEN">XLST</Color> depends on the current flow rate ($$\dot{m}$$), the optimal flow rate ($$\dot{m}^*$$), and the efficiency of the turbines ($$\eta$$). Exceeding the optimal flow rate is not only less efficient but it reduces the total amount of power generated. Overflow tier has no effect on the operation of the machine. View the current power output of the machine through WAILA while looking at the controller, or with an industrial information panel.
+## Energia
+A energia gerada pela <Color id="GREEN">XLST</Color> depende da taxa de fluxo atual ($$\dot{m}$$), da taxa de fluxo ideal ($$\dot{m}^*$$) e da eficiência das turbinas ($$\eta$$). Exceder a taxa de fluxo ideal não é apenas menos eficiente, mas também reduz a quantidade total de energia gerada. O nível de transbordamento não tem efeito na operação da máquina. Veja a saída de energia atual da máquina através do WAILA enquanto olha para o controlador, ou com um painel de informações industrial.
 
-Power is extracted from a laser or multi-amp dynamo hatch anywhere on the structure. Exceeding the maximum EU/t or total EU in the dynamo's buffer is perfectly safe; the <Color id="GREEN">XLST</Color> will not explode if an attached battery buffer or Lapotronic Supercapacitor (LSC) is full and there is nowhere for the EU to go. Any additional EU is simply voided. It is highly recommended to automatically toggle the <Color id="GREEN">XLST</Color> with a redstone RS latch to avoid wasting fuel.
+A energia é extraída de uma escotilha dínamo a laser ou multi-ampere em qualquer lugar da estrutura. Exceder o EU/t máximo ou o EU total no buffer do dínamo é perfeitamente seguro; a <Color id="GREEN">XLST</Color> não explodirá se um buffer de bateria conectado ou Supercapacitor Lapotrônico (LSC) estiver cheio e não houver para onde o EU ir. Qualquer EU adicional é simplesmente anulado. É altamente recomendável alternar automaticamente a <Color id="GREEN">XLST</Color> com um latch RS de redstone para evitar desperdício de combustível.
 
-# Turbines
-The 12 turbines must all be the exact same for the machine to run. Turbines come in four different sizes and many different materials each with their own efficiency bonus and optimal flow rate. There are too many different permutations to list them all here, but the planner linked at the top has all the relevant information and even a calculator for determining the power output and lifespan of any turbine with any fuel.
+# Turbinas
+As 12 turbinas devem ser exatamente iguais para a máquina funcionar. As turbinas vêm em quatro tamanhos diferentes e muitos materiais diferentes, cada um com seu próprio bônus de eficiência e taxa de fluxo ideal. Há muitas permutações diferentes para listar todas aqui, mas o planejador vinculado no topo tem todas as informações relevantes e até uma calculadora para determinar a saída de energia e a vida útil de qualquer turbina com qualquer combustível.
 
-- Small turbines are crafted with long magnalium rods (available as early as LV)
-- Normal turbines are crafted with long titanium rods (available at the end of HV after traveling to the moon <ItemImage id="gtneioreplugin:blockDimensionDisplay_Mo"/>)
-- Large turbines are crafted with long tungstensteel rods (available in IV after the tungsten processing line)
-- Huge turbines are crafted with long americium rods (available in ZPM after building a Fusion Reactor Mk-II <ItemImage id="gregtech:gt.blockmachines:32020"/>)
+- Turbinas pequenas são fabricadas com hastes longas de magnálio (disponíveis já em LV)
+- Turbinas normais são fabricadas com hastes longas de titânio (disponíveis no final de HV após viajar para a Lua <ItemImage id="gtneioreplugin:blockDimensionDisplay_Mo"/>)
+- Turbinas grandes são fabricadas com hastes longas de aço de tungstênio (disponíveis em IV após a linha de processamento de tungstênio)
+- Turbinas enormes são fabricadas com hastes longas de amerício (disponíveis em ZPM após construir um Reator de Fusão Mk-II <ItemImage id="gregtech:gt.blockmachines:32020"/>)
 
-## Durability
-The turbines slowly lose durability proportional to the power generated. The total durability of a turbine depends on the material and instantly voids once it reaches 0%. Turbines can be automatically inserted into the controller via the input bus, but they cannot be automatically extracted.
+## Durabilidade
+As turbinas perdem durabilidade lentamente de forma proporcional à energia gerada. A durabilidade total de uma turbina depende do material e é anulada instantaneamente assim que atinge 0%. As turbinas podem ser inseridas automaticamente no controlador através do barramento de entrada, mas não podem ser extraídas automaticamente.
 
-The following equation calculates the lifespan of the turbines (in hours) from the current power output of an <Color id="GREEN">XLST</Color>. Note that loose fitting mode provides a 25% durability boost to compensate for the reduced lifespan of a higher power output and turbines last much longer here than in the Large Steam Turbine. Turbines generally have lifespans of several hundred hours (or more) so they do not need to be replaced very often. 
+A seguinte equação calcula a vida útil das turbinas (em horas) a partir da saída de energia atual de uma <Color id="GREEN">XLST</Color>. Observe que o modo de encaixe folgado fornece um aumento de 25% na durabilidade para compensar a vida útil reduzida de uma maior saída de energia, e as turbinas duram muito mais aqui do que na Turbina a Vapor Grande. As turbinas geralmente têm vida útil de várias centenas de horas (ou mais), portanto não precisam ser substituídas com muita frequência. 
 
 <Latex formula="\text{Lifespan } (h) = \frac{50\times \text{Durability}}{36 \times \text{min}(0.04 \times EU/t,(0.2 \times EU/t)^{0.6})}"/>
 
-- Multiply the lifespan result by 1.25 in loose fitting mode.
+- Multiplique o resultado da vida útil por 1,25 no modo de encaixe folgado.

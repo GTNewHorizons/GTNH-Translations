@@ -1,33 +1,33 @@
 ---
 navigation:
-  title: Matter Manipulator Improvements
+  title: Melhorias no Manipulador de Matéria
   parent: qol.md
   icon: matter-manipulator:itemMatterManipulator3
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Matter Manipulator Improvements
-A few nice changes have been made to how the <Color id="GREEN">Matter Manipulator</Color> <ItemImage id="matter-manipulator:itemMatterManipulator3" /> works! They are outlined below
+# Melhorias no Manipulador de Matéria
+Algumas mudanças bem-vindas foram feitas na forma como o <Color id="GREEN">Manipulador de Matéria (Matter Manipulator)</Color> <ItemImage id="matter-manipulator:itemMatterManipulator3" /> funciona! Elas estão descritas abaixo
 
-# Advanced Copy Options (Smart Copy)
-The Copy/Paste radial menu now comes with an <Color id="BLUE">__Advanced Options__</Color> sub-menu with three new toggles:
-- __Link to External Hubs (MKII+)__: When copying wireless connectors linked to a hub _outside_ of the copied region, pasted connectors will remain linked to that hub!
-- __Auto-P2P Interfaces (MKII+)__: Replaces ME interfaces with P2P ME Interface tunnels. The source will receive an "input-side" tunnel, and the pasted version will get the "output-side" tunnel, with frequencies automatically matches. Patterns will remain at the source, so you can replicate processing set-ups that all route to that single set of patterns! (This also works with Fluid P2P Interface tunnels)
-- __Auto-Proxy CRIBs (MKIII)__: Replaces <Color id="RED">Crafting Input Buses</Color> in the copied structure with <Color id="BLUE">Crafting Input Proxies</Color> linked back to the original bus! Again, the linking is automatic!
+# Opções Avançadas de Cópia (Smart Copy)
+O menu radial de Copiar/Colar agora vem com um submenu de <Color id="BLUE">__Opções Avançadas__</Color> com três novos botões de alternância:
+- __Vincular a Hubs Externos (MKII+)__: Ao copiar conectores sem fio vinculados a um hub _fora_ da região copiada, os conectores colados permanecerão vinculados a esse hub!
+- __Auto-P2P em Interfaces (MKII+)__: Substitui interfaces ME por túneis P2P de Interface ME. A origem receberá um túnel do "lado de entrada", e a versão colada receberá o túnel do "lado de saída", com as frequências combinadas automaticamente. Os padrões permanecerão na origem, para que você possa replicar configurações de processamento que todas direcionam para esse único conjunto de padrões! (Isso também funciona com túneis P2P de Interface de Fluidos)
+- __Auto-Proxy em CRIBs (MKIII)__: Substitui <Color id="RED">Barramentos de Entrada de Criação (Crafting Input Buses)</Color> na estrutura copiada por <Color id="BLUE">Proxies de Entrada de Criação (Crafting Input Proxies)</Color> vinculados de volta ao barramento original! Novamente, a vinculação é automática!
 
 <FloatingImage src="../assets/qol/mm_smart.png" wrap="square" align="left" displayWidth="256">
   <ImageAnnotation>
-    The new Smart Copy menu
+    O novo menu de Smart Copy
   </ImageAnnotation>
 </FloatingImage>
 <br clear="all"/>
-# Decorative Block Support
-For those of you obsessed with you Carpenter's Blocks, Project Red, or Forge Microblocks, the <Color id="GREEN">Matter Manipulator</Color> now fully supports them!
+# Suporte a Blocos Decorativos
+Para aqueles de vocês obcecados pelos seus Carpenter's Blocks, Project Red ou Forge Microblocks, o <Color id="GREEN">Manipulador de Matéria (Matter Manipulator)</Color> agora os suporta totalmente!
 
-Copying and pasting these blocks has historically been impossible to get right, but now they will not only save their orientation, but will preserve decorative covers!
+Copiar e colar esses blocos historicamente foi impossível de acertar direito, mas agora eles não apenas salvarão sua orientação, como também preservarão tampas decorativas!
 
-## OpenComputers Cable Support
-Cable Mode now works with OpenComputers cables. Right click a cable to select, then start drawing lines, just like with GregTech/Applied Energistics cables!
+## Suporte a Cabos do OpenComputers
+O Modo de Cabo (Cable Mode) agora funciona com cabos do OpenComputers. Clique com o botão direito em um cabo para selecionar e, em seguida, comece a desenhar linhas, assim como com cabos do GregTech/Applied Energistics!

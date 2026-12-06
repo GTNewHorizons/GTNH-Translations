@@ -1,59 +1,59 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15554
+- gregtech:gt.blockmachines:15554
 navigation:
-  title: Industrial 3D Copying Machine
+  title: Copiadora 3D Industrial
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15554
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
 
-# Industrial 3D Copying Machine
+# Copiadora 3D Industrial
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15554"/>
 </GameScene>
-The <Color id="GREEN">Industrial 3D Copying Machine</Color> is an EV tier multiblock for chiseling blocks into any of their decorative variants. The <Color id="GREEN">Industrial 3D Copying Machine</Color> is a direct upgrade from the singleblock auto-chisel because it runs at <Color id="RED">300%</Color> speed, only uses <Color id="BLUE">75%</Color> of the EU/t normally required, and offers <Color id="GREEN">16</Color> parallels per voltage tier. The target block is chosen with a programmed circuit in the input bus or controller, or with the block itself if using a chisel bus. 
+A <Color id="GREEN">Copiadora 3D Industrial</Color> é um multibloco de nível EV para cinzelar blocos em quaisquer de suas variantes decorativas. A <Color id="GREEN">Copiadora 3D Industrial</Color> é uma melhoria direta do cinzelador automático de bloco único porque opera a <Color id="RED">300%</Color> de velocidade, usa apenas <Color id="BLUE">75%</Color> do EU/t normalmente exigido e oferece <Color id="GREEN">16</Color> paralelos por nível de voltagem. O bloco de destino é escolhido com um circuito programado no barramento de entrada ou no controlador, ou com o próprio bloco se estiver usando um barramento de cinzel. 
 <br clear="all"/>
 
 > [!NOTE]
-> There are no mechanical changes to this multiblock aside from the new structure
+> Não há alterações mecânicas neste multibloco além da nova estrutura
 
-## Construction
-The <Color id="GREEN">Industrial 3D Copying Machine</Color> has no tiered components. The glass can be any tier and has no effect on the operation of the machine. The heating coil must be cupronickel specifically and also has no effect on the operation of the machine. Buses/hatches may replace any sturdy printer casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches</Color> are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+## Construção
+A <Color id="GREEN">Copiadora 3D Industrial</Color> não possui componentes divididos por nível. O vidro pode ser de qualquer nível e não tem efeito na operação da máquina. A bobina de aquecimento deve ser especificamente de cuproníquel e também não tem efeito na operação da máquina. Barramentos/escotilhas podem substituir qualquer carcaça de impressora resistente em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Ampere e a Laser</Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-Unique to the <Color id="GREEN">Industrial 3D Copying Machine</Color> is the chisel bus which is effectively a large input bus with one additional slot to specify the target block. The target block must be physically placed inside the chisel bus which makes it not a great alternative to just using a programmed circuit in a regular input bus. There are three tiers of chisel buses (LV, MV, HV) with the only difference being their number of slots (32, 48, 64). 
+Exclusivo da <Color id="GREEN">Copiadora 3D Industrial</Color> é o barramento de cinzel, que é essencialmente um grande barramento de entrada com um espaço adicional para especificar o bloco de destino. O bloco de destino deve ser colocado fisicamente dentro do barramento de cinzel, o que o torna não uma ótima alternativa em comparação a apenas usar um circuito programado em um barramento de entrada comum. Existem três níveis de barramentos de cinzel (LV, MV, HV), sendo a única diferença o número de espaços (32, 48, 64). 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15554"/><ItemImage id="gregtech:gt.blockmachines:15554"/>
 - 40-48 <ItemLink id="miscutils:gtplusplus.blockcasings.5:5"/><ItemImage id="miscutils:gtplusplus.blockcasings.5:5"/>
 - 37 <ItemLink id="gregtech:gt.blockframes:305"/><ItemImage id="gregtech:gt.blockframes:305"/>
-- 18 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 18 Vidro por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
 - 12 <ItemLink id="gregtech:gt.blockcasings2:13"/><ItemImage id="gregtech:gt.blockcasings2:13"/>
 - 6 <ItemLink id="gregtech:gt.blockcasings2:3"/><ItemImage id="gregtech:gt.blockcasings2:3"/>
 - 1 <ItemLink id="IC2:blockFenceIron"/><ItemImage id="IC2:blockFenceIron"/>
 - 1 <ItemLink id="gregtech:gt.blockcasings5"/><ItemImage id="gregtech:gt.blockcasings5"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 0+ Chisel Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:31778"/>
-- 0+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 0+ Barramento de Cinzel (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:31778"/>
+- 0+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">Industrial 3D Copying Machines</Color> may wallshare each of their sides to save on casings, frame boxes, glass, and buses/hatches. No recipe uses more than 1A of power so it is possible to share <u>__one__</u> energy hatch between <u>__two__</u> machines. 
+### Compartilhamento de Paredes
+As <Color id="GREEN">Copiadoras 3D Industriais</Color> podem compartilhar cada um de seus lados para economizar carcaças, caixas de estrutura, vidro e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__duas__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">Industrial 3D Copying Machine</Color> is a direct upgrade from the singleblock auto-chisel because it runs at 300% speed, only uses 75% of the EU/t normally required, and offers 16 parallels per voltage tier, as seen in the following table.
+## Uso
+A <Color id="GREEN">Copiadora 3D Industrial</Color> é uma melhoria direta do cinzelador automático de bloco único porque opera a 300% de velocidade, usa apenas 75% do EU/t normalmente exigido e oferece 16 paralelos por nível de voltagem, conforme visto na tabela a seguir.
 
-### Parallels:
+### Paralelos:
 
 | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV | UEV | UIV | UMV | UXV | MAX | MAX+ |
-| -------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |
+| --------------- | --------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |--------------- |
 | 16 | 32 | 48 | 64 | 80 | 96 | 112 | 128 | 144 | 160 | 176 | 192 | 208 | 224 | 240 |
 
 
-Every chisel recipe has a base duration of 1.0s and consumes 16 EU/t (LV) prior to any overclocking or speed bonuses. The <Color id="GREEN">Industrial 3D Copying Machine</Color> uses a programmed circuit to determine the output for recipes, unless using a chisel bus which requires the target block instead. The latter is not recommended because it MUST be crafted and physically placed inside the chisel bus--dragging over from NEI does NOT work. If no target block is specified then the machine defaults to the next available chisel recipe. 
+Toda receita de cinzelamento tem duração base de 1,0s e consome 16 EU/t (LV) antes de quaisquer overclocks ou bônus de velocidade. A <Color id="GREEN">Copiadora 3D Industrial</Color> usa um circuito programado para determinar a saída das receitas, a menos que esteja usando um barramento de cinzel, que exige o bloco de destino em vez disso. Este último não é recomendado porque ele DEVE ser fabricado e colocado fisicamente dentro do barramento de cinzel — arrastar do NEI NÃO funciona. Se nenhum bloco de destino for especificado, a máquina recorre por padrão à próxima receita de cinzelamento disponível.

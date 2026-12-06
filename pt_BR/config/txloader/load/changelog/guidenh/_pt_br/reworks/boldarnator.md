@@ -1,12 +1,12 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15556
+- gregtech:gt.blockmachines:15556
 navigation:
   title: Boldarnator
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15556
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-27
 ---
@@ -15,46 +15,46 @@ date: 2026-05-27
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15556"/>
 </GameScene>
-The <Color id="GREEN">Boldarnator</Color> is an IV tier multiblock for creating and harvesting basic rocks. The <Color id="GREEN">Boldarnator</Color> is a direct upgrade from the singleblock rock breaker because it runs at 300% speed, only uses <Color id="BLUE">75%</Color> of the EU/t normally required, and offers <Color id="RED">8</Color> parallels per voltage tier. The available rocks are cobblestone, stone, obsidian, basalt, deepslate, netherrack, and end stone. The only requirement is a catalyst and/or programmed circuit inside an input bus. The lava, water, and catalyst are NOT consumed during processing so the only cost is 1 redstone dust per obsidian and 1 glowstone dust per netherrack. Everything else is completely free. 
+O <Color id="GREEN">Boldarnator</Color> é um multibloco de nível IV para criar e extrair rochas básicas. O <Color id="GREEN">Boldarnator</Color> é uma melhoria direta em relação ao quebrador de rochas de bloco único porque funciona a 300% de velocidade, usa apenas <Color id="BLUE">75%</Color> do EU/t normalmente necessário e oferece <Color id="RED">8</Color> paralelos por nível de tensão. As rochas disponíveis são pedregulho, pedra, obsidiana, basalto, ardósia profunda, rocha do Nether e pedra do End. O único requisito é um catalisador e/ou circuito programado dentro de um barramento de entrada. A lava, a água e o catalisador NÃO são consumidos durante o processamento, portanto o único custo é 1 pó de redstone por obsidiana e 1 pó de pedra luminosa por rocha do Nether. Todo o resto é completamente gratuito. 
 
 <br clear="all"/>
 
 > [!NOTE]
-> The following changes have been made to the multiblock (aside from the structure):
-> Lava and water are no longer needed to be supplied, as they exist with the structure
+> As seguintes alterações foram feitas no multibloco (além da estrutura):
+> Não é mais necessário fornecer lava e água, pois elas já existem na estrutura
 
-## Construction
-The <Color id="GREEN">Boldarnator</Color> has no tiered components. The glass can be any tier and has no effect on the operation of the machine. Buses/hatches may replace any casing anywhere on the structure. <Color id="RED">Multi-Amp and Laser Energy Hatches</Color> are not supported, but there can be multiple regular energy hatches for overclocking. The lava and water are spawned for free once the structure is formed and therefore does NOT need to be placed manually. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure with subchannel "glass" to specify the tier of the glass. 
+## Construção
+O <Color id="GREEN">Boldarnator</Color> não possui componentes por nível. O vidro pode ser de qualquer nível e não tem efeito sobre o funcionamento da máquina. Barramentos/escotilhas podem substituir qualquer carcaça em qualquer lugar da estrutura. <Color id="RED">Escotilhas de Energia Multi-Amp e a Laser</Color> não são suportadas, mas pode haver várias escotilhas de energia comuns para overclock. A lava e a água são geradas gratuitamente assim que a estrutura é formada e, portanto, NÃO precisam ser colocadas manualmente. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15556"/><ItemImage id="gregtech:gt.blockmachines:15556"/>
 - 50-53 <ItemLink id="miscutils:gtplusplus.blockcasings.2"/><ItemImage id="miscutils:gtplusplus.blockcasings.2"/>
 - 36 <ItemLink id="gregtech:gt.blockframes:81"/><ItemImage id="gregtech:gt.blockframes:81"/>
-- 12 Tiered Glass (any) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
-- 1+ Energy Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:40" />
-- 1 Maintenance Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:90" />
-- 1 Muffler Hatch (any casing) <ItemImage id="gregtech:gt.blockmachines:91" />
-- 0+ Input Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:70" />
-- 1+ Output Bus (any casing) <ItemImage id="gregtech:gt.blockmachines:80" />
+- 12 Vidros por Nível (qualquer) <ItemImage id="bartworks:BW_GlasBlocks:15"/>
+- 1+ Escotilha de Energia (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:40" />
+- 1 Escotilha de Manutenção (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:90" />
+- 1 Escotilha de Silenciador (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:91" />
+- 0+ Barramento de Entrada (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 1+ Barramento de Saída (qualquer carcaça) <ItemImage id="gregtech:gt.blockmachines:80" />
 
-### Wallsharing
-<Color id="GREEN">Boldarnator</Color> may wallshare each of their sides to save on casings, glass, frameboxes, and buses/hatches. That includes the tanks on either side, but the fluids cannot be switched without horizontally flipping one of the controllers first (sneak right-click with a wrench). No recipe uses more than 0.5A of power so it is possible to share <u>__one__</u> energy hatch between <u>__four__</u> machines. 
+### Compartilhamento de Paredes
+O <Color id="GREEN">Boldarnator</Color> pode compartilhar cada um de seus lados para economizar carcaças, vidro, caixas de estrutura e barramentos/escotilhas. Isso inclui os tanques em ambos os lados, mas os fluidos não podem ser trocados sem inverter horizontalmente um dos controladores primeiro (agachar + clique direito com uma chave inglesa). Nenhuma receita usa mais de 0,5A de energia, então é possível compartilhar <u>__uma__</u> escotilha de energia entre <u>__quatro__</u> máquinas. 
 
-## Usage
-The <Color id="GREEN">Boldarnator</Color> is a direct upgrade from the singleblock rock breaker because it runs at 300% speed, only uses 75% of the EU/t normally required, and offers 8 parallels per voltage tier. 
+## Uso
+O <Color id="GREEN">Boldarnator</Color> é uma melhoria direta em relação ao quebrador de rochas de bloco único porque funciona a 300% de velocidade, usa apenas 75% do EU/t normalmente necessário e oferece 8 paralelos por nível de tensão. 
 
-The <Color id="GREEN">Boldarnator</Color> has seven available recipes, listed below by their programmed circuit value. Five of them are completely free and only require specific non-consumable catalysts in the input bus. The other two consume 1 redstone dust per obsidian and 1 glowstone dust per netherrack. Despite appearing as a requirement in NEI, the lava and water is taken directly from the tanks on either side and does not need to be present in an input hatch.
+O <Color id="GREEN">Boldarnator</Color> tem sete receitas disponíveis, listadas abaixo pelo valor de seu circuito programado. Cinco delas são completamente gratuitas e exigem apenas catalisadores específicos não consumíveis no barramento de entrada. As outras duas consomem 1 pó de redstone por obsidiana e 1 pó de pedra luminosa por rocha do Nether. Apesar de aparecerem como um requisito no NEI, a lava e a água são retiradas diretamente dos tanques em ambos os lados e não precisam estar presentes em uma escotilha de entrada.
 
-1. Cobblestone - Free
-2. Stone - Free
-3. Obsidian - Consumes 1 redstone per operation.
-4. Basalt - Free. Requires soul sand and blue ice in the input bus.
-5. Deepslate - Free. Requires soul sand and magma block in the input bus.
-6. Netherrack - Consumes 1 glowstone per operation.
-7. End Stone - Free.
+1. Pedregulho - Grátis
+2. Pedra - Grátis
+3. Obsidiana - Consome 1 redstone por operação.
+4. Basalto - Grátis. Requer areia das almas e gelo azul no barramento de entrada.
+5. Ardósia Profunda - Grátis. Requer areia das almas e bloco de magma no barramento de entrada.
+6. Rocha do Nether - Consome 1 pedra luminosa por operação.
+7. Pedra do End - Grátis.
 
-The <Color id="GREEN">Boldarnator</Color> is particularly useful for a cobblestone to silicon processing line. Crush the cobblestone into gravel and then again into sand. Electrolyze the sand into silicon dioxide dust and react it with magnesium dust to obtain an endless supply of silicon. The magnesia dust can be electrolyzed back into magnesium dust in a closed-loop system with no loss. This also produces some oxygen as a byproduct.
+O <Color id="GREEN">Boldarnator</Color> é particularmente útil para uma linha de processamento de pedregulho para silício. Triture o pedregulho em cascalho e depois novamente em areia. Eletrolise a areia em pó de dióxido de silício e reaja-o com pó de magnésio para obter um suprimento infinito de silício. O pó de magnésia pode ser eletrolisado de volta em pó de magnésio em um sistema de ciclo fechado sem perdas. Isso também produz um pouco de oxigênio como subproduto.
 
-The <Color id="GREEN">Boldarnator</Color> is also useful for producing cobblestone for Thaumcraft saplings which automatically convert the cobblestone into soul sand (nether sapling) or end stone (end sapling). Centrifuge the soul sand for unlimited saltpeter, coal dust, sand, and oil. Centrifuge the end stone dust for unlimited tungstate, platinum metallic powder, sand, and helium. A video tutorial on setting this up can be found [here](https://www.youtube.com/watch?v=-Xvlm86FScA).
+O <Color id="GREEN">Boldarnator</Color> também é útil para produzir pedregulho para mudas do Thaumcraft, que convertem automaticamente o pedregulho em areia das almas (muda do Nether) ou pedra do End (muda do End). Centrifugue a areia das almas para obter salitre, pó de carvão, areia e petróleo ilimitados. Centrifugue o pó de pedra do End para obter tungstato, pó metálico de platina, areia e hélio ilimitados. Um tutorial em vídeo sobre como configurar isso pode ser encontrado [aqui](https://www.youtube.com/watch?v=-Xvlm86FScA).
 
-Other uses for the Boldarnator include producing enough obsidian for the Ender Quarry in LuV and enough cobblestone for bedrockium in UV (26,244 cobblestone per ingot). 
+Outros usos para o Boldarnator incluem produzir obsidiana suficiente para a Pedreira do End em LuV e pedregulho suficiente para bedróquio em UV (26.244 pedregulhos por lingote).

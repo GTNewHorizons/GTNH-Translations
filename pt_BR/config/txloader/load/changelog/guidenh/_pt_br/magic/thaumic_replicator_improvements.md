@@ -1,21 +1,21 @@
 ---
 navigation:
-  title: Thaumic Replicator Improvements
+  title: Melhorias no Replicador Thaumic
   parent: magic.md
   icon: ThaumicExploration:replicator
 categories:
-    - Magic Changes
+- Magic Changes
 author: koolkrafter5
 date: 2026-06-09
 ---
 
-The <ItemLink id="ThaumicExploration:replicator"/> <ItemImage id="ThaumicExploration:replicator"/> has received a large number of improvements:
-- It now <Color id="GREEN">remembers</Color> the jars it is pulling essentia from. It will now only search for new jars when the current one it is pulling that aspect from is <Color id="RED">empty</Color>, resulting in a lot less lag.
-- The glyphs on its sides are now <Color id="GREEN">pixel-accurate</Color> and <Color id="GREEN">glow in the dark</Color>.
-- Some side glyphs will no longer be empty for blocks with fewer than 4 essentia types by rendering the same aspect on multiple sides.
-- It now shows the essentia bubble effect when working, like infusion.
-- An empty hand is now required to clear the template to prevent accidentally voiding crafts.
-- It can now replicate a few <Color id="GREEN">new types of blocks</Color> like stained glass, stained hardened clay, and netherrack.
-- The block above the replicator can now be any block that is <Color id="GREEN">fully transparent</Color> (like glass) if you want to make a fancy display case.
-- It has been given a [new NEI handler](magic_nei/thaumic_replicator_nei.md).
-- Many bugs and crashes have been fixed.
+O <ItemLink id="ThaumicExploration:replicator"/> <ItemImage id="ThaumicExploration:replicator"/> recebeu um grande número de melhorias:
+- Agora ele <Color id="GREEN">lembra</Color> dos frascos dos quais está puxando essentia. Ele só procurará novos frascos quando o atual de onde está puxando aquele aspecto estiver <Color id="RED">vazio</Color>, resultando em muito menos lag.
+- Os glifos em suas laterais agora têm <Color id="GREEN">precisão de pixel</Color> e <Color id="GREEN">brilham no escuro</Color>.
+- Alguns glifos laterais não ficarão mais vazios para blocos com menos de 4 tipos de essentia, renderizando o mesmo aspecto em vários lados.
+- Agora ele mostra o efeito de bolhas de essentia quando está funcionando, como na infusão.
+- Agora é necessária uma mão vazia para limpar o modelo, a fim de evitar anular criações acidentalmente.
+- Agora ele pode replicar alguns <Color id="GREEN">novos tipos de blocos</Color>, como vidro tingido, argila endurecida tingida e netherrack.
+- O bloco acima do replicador agora pode ser qualquer bloco que seja <Color id="GREEN">totalmente transparente</Color> (como vidro), caso você queira fazer uma vitrine elegante.
+- Ele recebeu um [novo manipulador de NEI](magic_nei/thaumic_replicator_nei.md).
+- Muitos bugs e travamentos foram corrigidos.

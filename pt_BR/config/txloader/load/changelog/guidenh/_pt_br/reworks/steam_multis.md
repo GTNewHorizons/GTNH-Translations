@@ -1,31 +1,31 @@
 ---
 navigation:
-  title: Steam Multiblocks
+  title: Multiblocos a Vapor
   parent: reworks.md
   icon: gregtech:gt.blockmachines:31041
 categories:
-    - reworks
+- reworks
 author: Skorched
 date: 2026-05-23
 ---
 
-# Steam Multiblocks
+# Multiblocos a Vapor
 
-Some of the <Color id="RED">Steam Multis</Color> have been redesigned for both balance and aesthetic purposes. The actual mechanics of the machines have not changed __at all__, they just have changed structures, as shown below:
+Alguns dos <Color id="RED">Multiblocos a Vapor</Color> foram redesenhados tanto para fins de balanceamento quanto estéticos. As mecânicas reais das máquinas não mudaram __em nada__, apenas suas estruturas foram alteradas, conforme mostrado abaixo:
 
-### Steam Grinder
+### Triturador a Vapor
 
 <GameScene>
   <ImportStructureLib controller="gregtech:gt.blockmachines:31041"/>
 </GameScene>
 
-### Steam Blender
+### Misturador a Vapor
 
 <GameScene>
   <ImportStructureLib controller="gregtech:gt.blockmachines:31084"/>
 </GameScene>
 
-### Steam Squasher
+### Esmagador a Vapor
 <GameScene>
   <ImportStructureLib controller="gregtech:gt.blockmachines:31078"/>
 </GameScene>

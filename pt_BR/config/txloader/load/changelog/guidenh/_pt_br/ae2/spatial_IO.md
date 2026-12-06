@@ -1,26 +1,26 @@
 ---
 item_ids:
-  - appliedenergistics2:tile.BlockSpatialPylon
+- appliedenergistics2:tile.BlockSpatialPylon
 navigation:
-  title: Spatial IO Changes
+  title: Mudanças no IO Espacial
   parent: ae2.md
   icon: appliedenergistics2:tile.BlockSpatialPylon
 categories:
-    - Applied Energistics 2
+- Applied Energistics 2
 author: Skorched
 date: 2026-05-27
 ---
 
-# Spatial IO Changes
-Spatial IO systems have had some improvements! The changes can be found below:
-- __Spatial Link Chamber__: Allows you to nest Spatial Cells <ItemImage id="appliedenergistics2:item.ItemSpatialStorageCell.16Cubed"/> and connect your ME network to their pocket dimension!
-- __Spatial Network Relay__: When placed in the spatial cell dimension connects to the link chamber that has this specific cell inside it
-- __New Recipes__: Added new recipes for spatial components so that when made in assemblers, they are now cheaper and require no recursive crafting!
-- __Matrix Blocks__: Matrix blocks that make up the borders of the pocket dimension are now touchable, and allow you to exit the pocket dimension as long as the cell is inside a Spatial Link Chamber via right-click!
+# Mudanças no IO Espacial
+Os sistemas de IO Espacial receberam algumas melhorias! As alterações podem ser conferidas abaixo:
+- __Câmara de Vínculo Espacial__: Permite aninhar Células Espaciais <ItemImage id="appliedenergistics2:item.ItemSpatialStorageCell.16Cubed"/> e conectar sua rede ME à dimensão de bolso delas!
+- __Relé de Rede Espacial__: Quando colocado na dimensão da célula espacial, conecta-se à câmara de vínculo que contém essa célula específica
+- __Novas Receitas__: Adicionadas novas receitas para componentes espaciais para que, quando feitos em montadoras, fiquem mais baratos e não exijam fabricação recursiva!
+- __Blocos de Matriz__: Os blocos de matriz que formam as bordas da dimensão de bolso agora são tocáveis e permitem que você saia da dimensão de bolso, desde que a célula esteja dentro de uma Câmara de Vínculo Espacial, clicando com o botão direito!
 
 > [!NOTE]
-> Spatial Link Chambers use 1 channel for it's own purpose, and allows the sending of 31 channels inside the pocket dimension
+> As Câmaras de Vínculo Espacial usam 1 canal para si mesmas e permitem o envio de 31 canais para dentro da dimensão de bolso
 
 
 > [!WARNING]
-> This does __NOT__ fix multidimensional transfer of machines. If you try to move machines or Tile Entities with the spatial system inter-dimensionally, they WILL get corrupted!
+> Isso __NÃO__ corrige a transferência multidimensional de máquinas. Se você tentar mover máquinas ou Tile Entities com o sistema espacial interdimensionalmente, elas SERÃO corrompidas!

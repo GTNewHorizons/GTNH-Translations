@@ -1,67 +1,67 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15568
+- gregtech:gt.blockmachines:15568
 navigation:
-  title: Drone Centre
+  title: Centro de Drones
   parent: reworks.md
   icon: gregtech:gt.blockmachines:15568
 categories:
-    - Structure Reworks
+- Structure Reworks
 author: Skorched
 date: 2026-05-23
 ---
 
-# Drone Centre
+# Centro de Drones
 
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15568"/>
 </GameScene>
-The <Color id="GREEN">Drone Centre</Color> is an IV tier multiblock for automatic maintenance repairs, power control, and monitoring of nearby machines. <Color id="RED">Drones</Color> are inserted through an input bus and service any machines within range that have a <Color id="BLUE">Drone Downlink Module</Color> <ItemImage id="gregtech:gt.blockmachines:9401" /> installed (replaces the maintenance hatch). The <Color id="GREEN">Centre</Color> does not consume any power and the maintenance repairs are free, but there is a slight chance every second that a drone crashes and voids. There are four tiers of drones in total with increasingly larger ranges and longer lifespans. The T4 drone also unlocks the ability to work across dimensions. The drones do not actually fly around or leave the Drone Centre, unfortunately. 
+O <Color id="GREEN">Centro de Drones</Color> é um multibloco de nível IV para reparos de manutenção automáticos, controle de energia e monitoramento de máquinas próximas. <Color id="RED">Drones</Color> são inseridos por meio de um barramento de entrada e atendem a quaisquer máquinas dentro do alcance que tenham um <Color id="BLUE">Módulo de Enlace Descendente de Drone</Color> <ItemImage id="gregtech:gt.blockmachines:9401" /> instalado (substitui a escotilha de manutenção). O <Color id="GREEN">Centro</Color> não consome energia e os reparos de manutenção são gratuitos, mas há uma pequena chance a cada segundo de um drone cair e ser anulado. Existem quatro níveis de drones no total, com alcances progressivamente maiores e vidas úteis mais longas. O drone T4 também desbloqueia a capacidade de operar entre dimensões. Infelizmente, os drones não voam de fato nem saem do Centro de Drones. 
 <br clear="all"/>
 
 > [!NOTE]
-> The following are the main changes in multiblock:
-> - New Sync Logic: Machine control now actually works regardless of line of sight
-> - Custom Machine Grouping: Organize your machines into custom groups for better management
-> - Improved Switch Button: Switch button now turns on/off all machines by group
-> - Cross-Dimension Connections: Use new T4 Drones to activate dimensional connections and infinite range
-> - Connection Keys: Prevent your T4 drones connecting to other player's drilling plants!
-> - Production Recorder: Keep track of what your factory is actually doing!
+> Estas são as principais alterações no multibloco:
+> - Nova Lógica de Sincronização: O controle de máquinas agora realmente funciona independentemente da linha de visão
+> - Agrupamento Personalizado de Máquinas: Organize suas máquinas em grupos personalizados para melhor gerenciamento
+> - Botão de Alternância Aprimorado: O botão de alternância agora liga/desliga todas as máquinas por grupo
+> - Conexões Interdimensionais: Use os novos Drones T4 para ativar conexões dimensionais e alcance infinito
+> - Chaves de Conexão: Evite que seus drones T4 se conectem às plataformas de mineração de outros jogadores!
+> - Gravador de Produção: Acompanhe o que sua fábrica está realmente fazendo!
 
 
-## Construction
-The <Color id="GREEN">Drone Centre</Color> does not have any tiered components or a maintenance hatch, energy hatch, or muffler hatch. The only thing it needs is an input bus for the drones. The hempcrete can be any color and has no effect on the operation of the machine. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> to visualize/build the structure.
+## Construção
+O <Color id="GREEN">Centro de Drones</Color> não possui componentes divididos por nível nem escotilha de manutenção, escotilha de energia ou escotilha de silenciador. A única coisa de que ele precisa é um barramento de entrada para os drones. O cânhamo (hempcrete) pode ser de qualquer cor e não tem efeito na operação da máquina. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" /> <ItemImage id="structurelib:item.structurelib.constructableTrigger" /> para visualizar/construir a estrutura.
 
-Unique to the <Color id="GREEN">Drone Centre</Color> is the <Color id="BLUE">Drone Downlink Module</Color> which replaces the maintenance hatch on OTHER machines to connect them to the network for automatic maintenance repairs, power control, and monitoring. The Drone Downlink Module searches for an active Drone Centre every 10 seconds until it finds one so try not to have too many without an active connection to avoid lag spikes. Right-click the Drone Downlink Module to rename the host machine for easier identification. 
+Exclusivo do <Color id="GREEN">Centro de Drones</Color> é o <Color id="BLUE">Módulo de Enlace Descendente de Drone</Color>, que substitui a escotilha de manutenção em OUTRAS máquinas para conectá-las à rede para reparos de manutenção automáticos, controle de energia e monitoramento. O Módulo de Enlace Descendente de Drone procura por um Centro de Drones ativo a cada 10 segundos até encontrar um, então tente não ter muitos sem uma conexão ativa para evitar picos de lag. Clique com o botão direito no Módulo de Enlace Descendente de Drone para renomear a máquina hospedeira e facilitar a identificação. 
 
-### Requires:
+### Requer:
 - 1 <ItemLink id="gregtech:gt.blockmachines:15568" /> <ItemImage id="gregtech:gt.blockmachines:15568" />
 - 61 <ItemLink id="gregtech:gt.blockcasings2:13" /> <ItemImage id="gregtech:gt.blockcasings2:13" />
 - 47 <ItemLink id="gregtech:gt.blockframes:305" /> <ItemImage id="gregtech:gt.blockframes:305" />
-- 29 <ItemLink id="chisel:hempcrete" /> (any color) <ItemImage id="chisel:hempcrete" /> 
+- 29 <ItemLink id="chisel:hempcrete" /> (qualquer cor) <ItemImage id="chisel:hempcrete" /> 
 - 28 <ItemLink id="gregtech:gt.blockframes:32" /> <ItemImage id="gregtech:gt.blockframes:32" />
 - 20-26 <ItemLink id="gregtech:gt.blockcasings2" /> <ItemImage id="gregtech:gt.blockcasings2" />
-- 1+ Input Bus (any steel machine casing) <ItemImage id="gregtech:gt.blockmachines:70" />
+- 1+ Barramento de Entrada (qualquer carcaça de máquina de aço) <ItemImage id="gregtech:gt.blockmachines:70" />
 
-### Wallsharing
-Machines may wallshare the same <Color id="BLUE">Drone Downlink Module</Color> without any issues; the controllers appear separately under power control and monitoring. 
+### Compartilhamento de Paredes
+As máquinas podem compartilhar o mesmo <Color id="BLUE">Módulo de Enlace Descendente de Drone</Color> sem problemas; os controladores aparecem separadamente no controle de energia e no monitoramento. 
 
-## Usage
-<Color id="RED">Drones</Color> are inserted through an input bus on the structure. On machine start, the controller consumes the highest tier drone available to service all machines within range that have a <Color id="BLUE">Drone Downlink Module</Color> installed. The active drone runs until it "crashes" based on a random chance every second. When that happens, the active drone is voided and the next highest tier drone available assumes responsibility. View the tier of the current drone in the WAILA of the controller and retrieve it by breaking the controller, if necessary. 
+## Uso
+<Color id="RED">Drones</Color> são inseridos através de um barramento de entrada na estrutura. Ao iniciar a máquina, o controlador consome o drone de maior nível disponível para atender a todas as máquinas dentro do alcance que tenham um <Color id="BLUE">Módulo de Enlace Descendente de Drone</Color> instalado. O drone ativo funciona até "cair" com base em uma chance aleatória a cada segundo. Quando isso acontece, o drone ativo é anulado e o próximo drone de maior nível disponível assume a função. Veja o nível do drone atual no WAILA do controlador e recupere-o quebrando o controlador, se necessário. 
 
 ### Drones
-There are four tiers of drones available. They are all functionally the same but higher tiers have larger ranges and longer average lifespans, as seen in the following table. The T3 and T4 drones are even unbreakable, although they are unlocked much later than the auto-taping maintenance hatch. To enable cross-dimension, the downlink module must have the same key with the <Color id="GREEN">Drone Centre</Color> 
+Existem quatro níveis de drones disponíveis. Todos são funcionalmente iguais, mas os níveis mais altos têm alcances maiores e vidas úteis médias mais longas, conforme visto na tabela a seguir. Os drones T3 e T4 são até mesmo inquebráveis, embora sejam desbloqueados muito depois da escotilha de manutenção de fita automática. Para ativar a conexão interdimensional, o módulo de enlace descendente deve ter a mesma chave que o <Color id="GREEN">Centro de Drones</Color> 
 
-| Tier | Range | Probability to Crash | Average Lifespan | Cross-Dimension |
+| Nível | Alcance | Probabilidade de Cair | Vida Útil Média | Interdimensional |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| 1 | 128 | 1 / 28,800 each second | 8 hours | \u274c |
-| 2 | 512 | 1 / 172,800 each second | 48 hours | \u274c|
-| 3 | 4096 | Never | Infinite | \u274c|
-| 4 | 4096 | Never | Infinite | \u2705 |
+| 1 | 128 | 1 / 28.800 a cada segundo | 8 horas | \u274c |
+| 2 | 512 | 1 / 172.800 a cada segundo | 48 horas | \u274c|
+| 3 | 4096 | Nunca | Infinita | \u274c|
+| 4 | 4096 | Nunca | Infinita | \u2705 |
 
-The range is determined by the <Color id="RED">Euclidean Distance</Color> between a <Color id="BLUE">Drone Downlink Module</Color> and the <Color id="GREEN">Drone Centre</Color> controller. Use the following equation to calculate distance from their coordinates:
+O alcance é determinado pela <Color id="RED">Distância Euclidiana</Color> entre um <Color id="BLUE">Módulo de Enlace Descendente de Drone</Color> e o controlador do <Color id="GREEN">Centro de Drones</Color>. Use a seguinte equação para calcular a distância a partir das coordenadas deles:
 
 <Latex formula="\text{Distance} = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}" />
 
-### Power Control
-All machines with a <Color id="BLUE">Drone Downlink Module</Color> installed appear on the machine list within the GUI of the controller. The machines can be renamed, highlighted in the world, and enabled/disabled remotely. There are also buttons in the GUI of the controller to enable/disable ALL machines in the same dimension regardless of distance. The power control is extremely useful when trying to re-enable everything after powerfailing, or preparing to upgrade/move a <ItemLink id="gregtech:gt.blockmachines:13106" /> . 
+### Controle de Energia
+Todas as máquinas com um <Color id="BLUE">Módulo de Enlace Descendente de Drone</Color> instalado aparecem na lista de máquinas dentro da interface do controlador. As máquinas podem ser renomeadas, destacadas no mundo e ativadas/desativadas remotamente. Também há botões na interface do controlador para ativar/desativar TODAS as máquinas na mesma dimensão, independentemente da distância. O controle de energia é extremamente útil ao tentar reativar tudo após uma falta de energia ou ao se preparar para aprimorar/mover um <ItemLink id="gregtech:gt.blockmachines:13106" /> .

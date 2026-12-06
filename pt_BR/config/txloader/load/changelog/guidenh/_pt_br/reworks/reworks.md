@@ -1,13 +1,13 @@
 ---
 navigation:
-  title: Structure Reworks
+  title: Reformulações de Estrutura
   parent: /index.md
   icon: gregtech:gt.blockmachines:15511
 ---
-# Structure Reworks
-As part of 2.9, cuboids are now officially banned!
+# Reformulações de Estrutura
+Como parte da 2.9, cuboides agora estão oficialmente banidos!
 
-Seriously though, most of the multiblocks in the game have been reworked (visually and/or mechanically) to look better and perform better!
+Falando sério, a maioria dos multiblocos do jogo foi reformulada (visualmente e/ou mecanicamente) para ter uma aparência melhor e um desempenho melhor!
 
-# List of Multi Reworks:
+# Lista de Reformulações de Multis:
 <Category name="Structure Reworks" rows="3" />

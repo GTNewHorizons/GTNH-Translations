@@ -1,17 +1,17 @@
 ---
 navigation:
-  title: Alchemic Calcinator Improvements
+  title: Melhorias no Calcinador Alquímico
   parent: magic.md
   icon: AWWayofTime:blockAlchemicCalcinator
 categories:
-    - Magic Changes
-    - Quality Of Life
+- Magic Changes
+- Quality Of Life
 author: koolkrafter5
 date: 2026-06-11
 ---
 
-The <ItemLink id="AWWayofTime:blockAlchemicCalcinator"/> <ItemImage id="AWWayofTime:blockAlchemicCalcinator"/> has received a few usability improvements:
+O <ItemLink id="AWWayofTime:blockAlchemicCalcinator"/> <ItemImage id="AWWayofTime:blockAlchemicCalcinator"/> recebeu algumas melhorias de usabilidade:
 
-* Attempting to place an unbound <Color id="RED">Blood Orb</Color> <ItemImage id="AWWayofTime:weakBloodOrb"/> into the calcinator will <Color id="BLUE">automatically bind</Color> it to you.
-* Automation can now only place <Color id="RED">Blood Orbs</Color> <ItemImage id="AWWayofTime:weakBloodOrb"/> in the <Color id="RED">Blood Orb</Color> slot and <Color id="GREEN">reagents</Color> <ItemImage id="AWWayofTime:bloodMagicBaseAlchemyItems:2"/> in the <Color id="GREEN">reagent</Color> slot.
-* Right-clicking with a stack of <Color id="GREEN">reagents</Color> in hand will now add the <Color id="BLUE">whole stack</Color> rather than only adding one.
+- Tentar colocar um <Color id="RED">Orbe de Sangue</Color> <ItemImage id="AWWayofTime:weakBloodOrb"/> não vinculado no calcinador irá <Color id="BLUE">vinculá-lo automaticamente</Color> a você.
+- A automação agora só pode colocar <Color id="RED">Orbes de Sangue</Color> <ItemImage id="AWWayofTime:weakBloodOrb"/> no slot de <Color id="RED">Orbe de Sangue</Color> e <Color id="GREEN">reagentes</Color> <ItemImage id="AWWayofTime:bloodMagicBaseAlchemyItems:2"/> no slot de <Color id="GREEN">reagente</Color>.
+- Clicar com o botão direito com uma pilha de <Color id="GREEN">reagentes</Color> na mão agora adicionará a <Color id="BLUE">pilha inteira</Color> em vez de adicionar apenas um.

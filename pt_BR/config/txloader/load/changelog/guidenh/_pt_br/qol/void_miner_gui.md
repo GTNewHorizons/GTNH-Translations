@@ -1,30 +1,30 @@
 ---
 navigation:
-  title: Void Miner Filtering
+  title: Filtragem do Minerador de Vazio
   parent: qol.md
   icon: gregtech:gt.blockmachines:12739
 categories:
-    - Quality Of Life
+- Quality Of Life
 author: Skorched
 date: 2026-05-16
 ---
 
-# Void Miner Filtering
+# Filtragem do Minerador de Vazio
 
-Ever found the process of adding specific ores to input buses for filtering your array of <Color id="RED">Void Miners</Color> tedious?
+Já achou tedioso o processo de adicionar minérios específicos aos barramentos de entrada para filtrar o seu conjunto de <Color id="RED">Mineradores de Vazio (Void Miners)</Color>?
 
-Now it is all able to be done through a single UI within the Void Miner itself!
+Agora tudo isso pode ser feito por meio de uma única interface dentro do próprio Minerador de Vazio!
 
-Opening the new interface, you can toggle each ore from the current dimensions drop pool as you require. This change also adds:
-- Toggling between blacklist and whitelist mode without having to use a pesky old screwdriver
-- Copying and loading filter configurations using a <Color id="GREEN">Data Stick</Color>
-- Searching for, and highlighting ores by name
-- Adding or removing __all__ ores via a specific button
+Ao abrir a nova interface, você pode alternar cada minério do conjunto de drops da dimensão atual conforme precisar. Esta mudança também adiciona:
+- Alternar entre o modo lista negra (blacklist) e lista branca (whitelist) sem precisar usar uma velha e chata chave de fenda
+- Copiar e carregar configurações de filtro usando um <Color id="GREEN">Bastão de Dados (Data Stick)</Color>
+- Buscar e destacar minérios pelo nome
+- Adicionar ou remover __todos__ os minérios por meio de um botão específico
 
 > [!NOTE]
-> This new UI is fully compatible with existing setups, any ore in an input bus __OR__ selected in the UI are filtered
+> Esta nova interface é totalmente compatível com configurações existentes; qualquer minério em um barramento de entrada __OU__ selecionado na interface é filtrado
 <FloatingImage src="../assets/qol/void_miner.png" align="left" wrap="square" displayWidth="128">
   <ImageAnnotation>
-    The new <Color id="RED">Void Miner Filtering</Color> panel
+    O novo painel de <Color id="RED">Filtragem do Minerador de Vazio</Color>
   </ImageAnnotation>
 </FloatingImage>
