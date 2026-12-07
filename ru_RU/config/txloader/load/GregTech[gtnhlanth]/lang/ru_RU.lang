@@ -132,18 +132,18 @@ beamline.in_pre=Мультиблочный вход установки для л
 beamline.in_pre.hdr=§lМультиблочный вход установки для литографии: §r
 beamline.particle=Частица
 beamline.particle.fmt=Частица: §6%s (%s)§r
-beamline.nei.energy_range=Energy: %s-%s eV
+beamline.nei.energy_range=Энергия: %s-%s eV
 beamline.energy.eV.fmt=Энергия: §4%s§r eV
 beamline.energy.keV.fmt=Энергия: §4%s§r keV
-beamline.nei.focus=Focus: %s
-beamline.nei.minimum_focus=Focus: >=%s
+beamline.nei.focus=Фокус: %s
+beamline.nei.minimum_focus=Фокус: >=%s
 beamline.focus.fmt=Фокус: §9%s§r
-beamline.nei.amount=Amount: %s
+beamline.nei.amount=Количество: %s
 beamline.amount.fmt=Количество: §d%s§r
-beamline.nei.rate=Rate: %s
-beamline.nei.material_energy=Max Material Energy: %s keV
-beamline.nei.particle_energy=Max Particle Energy: %s keV
-beamline.nei.energy_ratio=Energy Ratio: %s
+beamline.nei.rate=Шанс: %s
+beamline.nei.material_energy=Макс. энергия материала: %s keV
+beamline.nei.particle_energy=Макс. энергия частицы: %s keV
+beamline.nei.energy_ratio=Соотношение энергии: %s
 beamline.temperature=Температура
 beamline.temperature.fmt=Температура: §4%s§r K
 beamline.coolusage=Расходуется хладагента
@@ -187,8 +187,8 @@ particle.alpha=α Альфа
 
 beamcrafting.energy_A=Мин. энергия 1
 beamcrafting.energy_B=Мин. энергия 2
-beamcrafting.nei.amount_A=Amount 1: %s
-beamcrafting.nei.amount_B=Amount 2: %s
+beamcrafting.nei.amount_A=Количество 1: %s
+beamcrafting.nei.amount_B=Количество 2: %s
 
 tooltip.gtnhlanth.particle.rest_mass=Масса покоя: %f MeV
 tooltip.gtnhlanth.particle.charge=Заряд: %s e

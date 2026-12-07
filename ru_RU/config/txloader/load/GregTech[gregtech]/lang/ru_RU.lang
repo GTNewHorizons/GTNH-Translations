@@ -306,7 +306,7 @@ gt.blockmachines.input_bus_debug.desc=§7Хранит предметы внут�
 gt.blockmachines.output_bus.desc=Для вывода предметов из мультиблока\nВместимость: %s стаков\nЛКМ флешкой, чтобы сохранить настройку фильтра\nПКМ флешкой, чтобы загрузить настройку фильтра
 gt.blockmachines.output_bus.singular.desc=Для вывода предметов из мультиблока\nВместимость: %s стаков\nЛКМ флешкой, чтобы сохранить настройку фильтра\nПКМ флешкой, чтобы загрузить настройку фильтра
 gt.blockmachines.output_bus_me.desc=Для вывода предметов из мультиблоков\nПомещает напрямую в МЭ-сеть\nМожет кэшировать до 1600 предметов по умолчанию\nИзменить размер кэша, вставив ячейку хранения\nИзменить поведение соединения с МЭ, щелкнув ПКМ кусачками\nВставьте настроенную ячейку хранения для фильтрации принимаемых выходных предметов\nЩёлкните ПКМ отвёрткой, чтобы переключить режим кэша\nЩёлкните ПКМ отвёрткой с Shift, чтобы переключить режим проверки
-gt.blockmachines.output_bus_steam.desc=Предметный вход для парового мультиблока\nShift+ПКМ отвёрткой переключить автоматическое перетасовывание предметов\nВместимость: 4 стака\nНе работает с непаровыми мультиблоками
+gt.blockmachines.output_bus_steam.desc=Предметный выход для парового мультиблока\nНе выгружает предметы автоматически\nВместимость: 4 стака\nНе работает с непаровыми мультиблоками
 gt.blockmachines.output_bus_void.desc=Уничтожает предметы из мультиблоков\nНеобходимо настроить для работы
 gt.blockmachines.output_bus_super.desc=Для вывода предметов из мультиблока\n%s стак\nЛКМ флешкой, чтобы сохранить настройку фильтра\nПКМ флешкой, чтобы загрузить настройку фильтра
 gt.blockmachines.muffler.desc=Выводит загрязнение (Может что-то вызывать...)\nНЕ ЗАГРАЖДАЙТЕ ВЫХОД!\nУменьшает загрязнение до %s%%
@@ -3816,7 +3816,8 @@ GT5U.gui.text.nac.info.module_basics.body.2=Модули принимают КЭ
 GT5U.gui.text.nac.info.module_basics.body.3=Модули берут энергию из NAC по системе приоритетов. У Сборочной матрицы самый низкий приоритет, она заполняет свой буфер последней, пропуская энергию к остальным модулям. Если модуль показывает "Ожидание энергии", ему нужно зарядить буфер, чтобы вместить весь предстоящий рецепт и не допустить обесточивания.
 GT5U.gui.text.nac.info.module_basics.body.4=У модулей изначально бесконечные параллели, но они могут получать дополнительные бонусы к скорости, затратам EU и стоимости работы за счёт особенностей конкретного модуля и калибровки NAC.
 GT5U.gui.text.nac.info.module_basics.body.5=Модули имеют ограниченный разгон 2/2 (он применяется раньше параллелей) до тира энерговвода NAC. То есть если рецепт рассчитан на вольтаж UEV, а у вас энерговвод UMV, разгон произойдёт не более 2 раз. Рецепты Сборочной матрицы определяют разгон по тиру корпуса, а не по тиру вольтажа. Время рецепта нельзя разогнать ниже 5 секунд.
-GT5U.gui.text.nac.info.module_basics.body.6=After parallels and capped 2/2 overclocks are applied, the module will use any excess power to perform uncapped 2/4 overclocks. The recipe time here can also not be overclocked below 5 seconds.
+GT5U.gui.text.nac.info.module_basics.body.6=Modules have capped 2/2 overclocks (that take precedence over parallels) to the NAC's energy hatch tier. This means that if a recipe is UEV voltage tiered and you have a UMV energy hatch, it will overclock at most 2 times. Assembly Matrix recipes use the casing tier instead of the voltage tier to determine overclocks. The recipe time can not be overclocked below 5 seconds.
+GT5U.gui.text.nac.info.module_basics.body.7=After parallels and capped 2/2 overclocks are applied, the module will use any excess power to perform uncapped 2/4 overclocks. The recipe time here can also not be overclocked below 5 seconds.
 GT5U.gui.text.nac.info.calibration.header=Калибровка
 GT5U.gui.text.nac.info.calibration.body.1=Когда электросхема обрабатывается в Сборочной матрице, NAC исследует её и добавляет в историю электросхем. Калибровка электросхем хранится в 100 партиях по 1 000 электросхем каждая.
 GT5U.gui.text.nac.info.calibration.body.2=Разноцветная полоса примерно показывает количество и долю каждого типа электросхем среди последних 100 000. Прогресс текущей партии отображается на круговом значке прогресса. Когда партия готова, она заменяет данные самой старой партии.
@@ -9045,7 +9046,7 @@ GT5U.gui.multimachine.spinmatron.parallels=Параллелей: %s
 
 GT5U.infodata.pubp.catalyst_history=История добавления катализаторов за этот цикл рецептов
 GT5U.infodata.pubp.catalyst_entry=%s: %s
-GT5U.infodata.pubp.quark_combination=Правильно идентифицированая кварковая комбинация: %s
+GT5U.infodata.pubp.quark_combination=Правильно идентифицированая комбинация кварков: %s
 
 GT5U.infodata.purification_unit_base.linked_at=Данная очистная установка привязана с Водоочистной станцией: %d, %d, %d.
 GT5U.infodata.purification_unit_base.success_chance=Шанс успеха: %s
