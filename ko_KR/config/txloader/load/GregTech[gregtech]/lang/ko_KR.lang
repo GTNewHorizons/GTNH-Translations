@@ -3817,6 +3817,7 @@ GT5U.gui.text.nac.info.module_basics.body.3=모듈은 수동으로 설정한 '�
 GT5U.gui.text.nac.info.module_basics.body.4=모듈은 기본적으로 무한 병렬 처리가 가능하지만, 모듈별 특성과 NAC의 '보정'에 따라 속도, EU 비용, 작동 비용에 추가 보너스를 부여할 수 있습니다.
 GT5U.gui.text.nac.info.module_basics.body.5=모듈은 NAC의 에너지 해치 티어에 따라 오버클럭 횟수가 최대 2/2회로 제한되며, 오버클럭은 병렬 처리보다 우선 적용됩니다. 즉, 레시피의 전압 티어가 UEV이고 UMV 에너지 해치를 갖고 있더라도 최대 2회만 오버클럭됩니다. 조립 매트릭스 레시피는 오버클럭 횟수를 결정할 때 전압 티어 대신 케이싱 티어를 사용합니다. 레시피 시간은 5초 미만으로 오버클럭할 수 없습니다.
 GT5U.gui.text.nac.info.module_basics.body.6=병렬 처리와 상한이 적용된 2/2 오버클럭을 적용한 후, 모듈은 남는 전력을 사용해 상한이 없는 2/4 오버클럭을 수행합니다. 여기서 레시피 시간은 오버클럭으로 5초 미만으로 줄일 수 없습니다.
+GT5U.gui.text.nac.info.module_basics.body.7=After parallels and capped 2/2 overclocks are applied, the module will use any excess power to perform uncapped 2/4 overclocks. The recipe time here can also not be overclocked below 5 seconds.
 GT5U.gui.text.nac.info.calibration.header=교정
 GT5U.gui.text.nac.info.calibration.body.1=회로가 조립 매트릭스에서 처리되면 NAC가 연구하여 회로 기록에 추가합니다. 회로 보정은 1,000개 회로씩 100개의 묶음으로 저장됩니다.
 GT5U.gui.text.nac.info.calibration.body.2=메인프레임은 제작한 회로당 보정 진행도를 1씩 증가시키며, 메인프레임에서 한 단계 내려갈 때마다 이 수치가 절반으로 줄어듭니다.
