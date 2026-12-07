@@ -1,28 +1,28 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:431
-  - gregtech:gt.blockmachines:432
-  - gregtech:gt.blockmachines:433
-  - gregtech:gt.blockmachines:434
-  - gregtech:gt.blockmachines:435
-  - gregtech:gt.blockmachines:11180
-  - gregtech:gt.blockmachines:11181
-  - gregtech:gt.blockmachines:11182
-  - gregtech:gt.blockmachines:11183
-  - gregtech:gt.blockmachines:11184
-  - gregtech:gt.blockmachines:11185
-  - gregtech:gt.blockmachines:11186
+- gregtech:gt.blockmachines:431
+- gregtech:gt.blockmachines:432
+- gregtech:gt.blockmachines:433
+- gregtech:gt.blockmachines:434
+- gregtech:gt.blockmachines:435
+- gregtech:gt.blockmachines:11180
+- gregtech:gt.blockmachines:11181
+- gregtech:gt.blockmachines:11182
+- gregtech:gt.blockmachines:11183
+- gregtech:gt.blockmachines:11184
+- gregtech:gt.blockmachines:11185
+- gregtech:gt.blockmachines:11186
 navigation:
-  title: Merged Canning Machines
+  title: Máquinas Enlatadoras Fundidas
   parent: ../reworks/reworks.md
   icon: gregtech:gt.blockmachines:231
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-26
 ---
 
-# Merging Canning Machines
-Although a relatively minor change, the Fluid Canners (<ItemImage id="gregtech:gt.blockmachines:431" />) have now become officially deprecated. The functionality is now fully merged with the Canning Machines (<ItemImage id="gregtech:gt.blockmachines:231" />)!
+# Fundindo Máquinas Enlatadoras
+Embora seja uma mudança relativamente pequena, as Enlatadoras de Fluidos (<ItemImage id="gregtech:gt.blockmachines:431" />) tornaram-se oficialmente obsoletas. A funcionalidade agora está totalmente fundida com as Máquinas Enlatadoras (<ItemImage id="gregtech:gt.blockmachines:231" />)!
 
-Can't complain at losing extra machines floating around on your LV lines!
+Não dá para reclamar de ter menos máquinas extras espalhadas pelas suas linhas de LV!

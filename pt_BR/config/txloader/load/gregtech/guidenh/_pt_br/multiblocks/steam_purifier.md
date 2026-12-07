@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31082
+- gregtech:gt.blockmachines:31082
 bindings:
-  - {type: "betterquesting", id: "zorY0c3BQuqLJp7ThOLG-g"}
+- {type: "betterquesting", id: "zorY0c3BQuqLJp7ThOLG-g"}
 navigation:
   title: Steam Purifier
   parent: ./multiblocks_index.md
@@ -14,26 +14,26 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:31082" tier={1} />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:31082" showIcon="left" /> is a multiblock ore washing machine available in the Steam age. It uses steam and water to process minerals in batches and can process up to eight copies of the same recipe at once. Its **Ore Washer** and **Simple Washer** modes let you choose between collecting byproducts and washing quickly.
+O <ItemLink id="gregtech:gt.blockmachines:31082" showIcon="left" /> é um multibloco lavador de minérios disponível na Era do Vapor (Steam age). Ele usa vapor e água para processar minerais em lotes e pode processar até oito cópias da mesma receita de uma vez. Seus modos **Ore Washer** e **Simple Washer** permitem escolher entre coletar subprodutos ou lavar rapidamente.
 
-The machine has basic bronze and high pressure steel structures that share the same controller. It makes washing Crushed Ores available in the Steam age, while Simple Washer mode can also quickly wash eligible Impure Dusts and Purified Dusts. Upgrading to the high pressure structure increases throughput, but does not raise the maximum recipe tier.
+A máquina possui estruturas básicas de bronze e de alta pressão de aço que compartilham o mesmo controlador. Ela torna a lavagem de Crushed Ores disponível na Era do Vapor, enquanto o modo Simple Washer também pode lavar rapidamente Impure Dusts e Purified Dusts elegíveis. Atualizar para a estrutura de alta pressão aumenta a vazão, mas não eleva o nível máximo da receita.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | Steam; the controller recipe requires Cast Iron Plates, Tin Rotors, a Tumbaga Frame Box, and other materials |
-| Dimensions | Nine blocks wide, five blocks deep, and six blocks tall; controller at the front center of the small cube's second layer |
-| Power | Exactly one Steam Hatch; no Energy Hatch |
-| Recipe range | Ore Washer or Simple Dust Washer recipes at LV or below, requiring no more than 32 EU/t |
-| Inputs and outputs | Steam Input Buses accept items, Input Hatches accept recipe water, and steam Output Buses output items |
-| Operating modes | Defaults to Ore Washer mode; switch to Simple Washer mode with a screwdriver or the GUI |
-| Parallels | Up to eight copies of the same recipe; the high pressure structure does not raise this limit |
-| Processing duration | Approximately 1.6× the duration shown in NEI for the basic structure, or 0.8× for the high pressure structure |
-| Upgrades and overclocking | The high pressure structure doubles speed and steam consumption rate; no voltage overclocking |
-| Maintenance and pollution | No maintenance, no pollution, and no Muffler Hatch required |
+| Nível de desbloqueio | Steam; a receita do controlador exige Cast Iron Plates, Tin Rotors, uma Tumbaga Frame Box e outros materiais |
+| Dimensões | Nove blocos de largura, cinco blocos de profundidade e seis blocos de altura; controlador no centro frontal da segunda camada do cubo menor |
+| Energia | Exatamente uma Escotilha de Vapor (Steam Hatch); sem Escotilha de Energia (Energy Hatch) |
+| Faixa de receitas | Receitas de Ore Washer ou Simple Dust Washer em LV ou inferior, exigindo no máximo 32 EU/t |
+| Entradas e saídas | Barramentos de Entrada a vapor (Steam Input Buses) aceitam itens, Escotilhas de Entrada (Input Hatches) aceitam a água da receita e Barramentos de Saída a vapor (Steam Output Buses) enviam itens para fora |
+| Modos de operação | Inicia por padrão no modo Ore Washer; alterne para o modo Simple Washer com uma chave de fenda (screwdriver) ou pela interface (GUI) |
+| Paralelos | Até oito cópias da mesma receita; a estrutura de alta pressão não aumenta esse limite |
+| Duração do processamento | Aproximadamente 1,6× a duração exibida no NEI para a estrutura básica, ou 0,8× para a estrutura de alta pressão |
+| Atualizações e overclocking | A estrutura de alta pressão dobra a velocidade e a taxa de consumo de vapor; sem overclocking de tensão |
+| Manutenção e poluição | Sem manutenção, sem poluição e sem necessidade de Escotilha de Silenciador (Muffler Hatch) |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller, basic casing, and Steam Hatch are shown below. Click the items in the table to view recipes for the other components.
+As receitas atuais para o controlador, revestimento básico e Steam Hatch são exibidas abaixo. Clique nos itens da tabela para ver as receitas dos outros componentes.
 
 <RecipesFor id="gregtech:gt.blockmachines:31082" />
 
@@ -41,161 +41,161 @@ The current recipes for the controller, basic casing, and Steam Hatch are shown 
 
 <RecipesFor id="gregtech:gt.blockmachines:31040" />
 
-### Structure Materials
+### Materiais da Estrutura
 
-The following setup uses one Steam Hatch, one Input Bus, one Output Bus, and one Input Hatch. The basic structure uses bronze components, while the high pressure structure uses their steel counterparts. **The casings, Gear Box Casings, and Pipe Casings in one machine must all be of the same tier.**
+A configuração a seguir usa um Steam Hatch, um Input Bus, um Output Bus e um Input Hatch. A estrutura básica usa componentes de bronze, enquanto a estrutura de alta pressão usa seus equivalentes de aço. **Os revestimentos (casings), Gear Box Casings e Pipe Casings em uma mesma máquina devem ser todos do mesmo nível.**
 
-| Component | Basic structure | High pressure structure | Quantity and position |
+| Componente | Estrutura básica | Estrutura de alta pressão | Quantidade e posição |
 | --- | --- | --- | --- |
-| Casing | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 59 in the setup described above; may be replaced with the hatches or buses below, but at least 55 actual casings must remain |
-| Gear Box Casing | <ItemLink id="gregtech:gt.blockcasings2:2" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:3" showIcon="left" /> | Eight, in the tank's base around the central casing |
-| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | 12, forming the pipes inside the tank and the connecting pipes above |
-| Glass | For example, <ItemLink id="minecraft:glass" showIcon="left" /> | Existing glass can be reused | 24, forming two layers of tank walls; use glass blocks accepted by the hologram |
-| Controller | <ItemLink id="gregtech:gt.blockmachines:31082" showIcon="left" /> | Same controller | One, at the front center of the small cube's second layer |
-| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Same hatch | Exactly one, replacing a casing |
-| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Input Hatch | For example, <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> | Same hatch | At least one, replacing a casing, to supply water |
+| Revestimento (Casing) | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 59 na configuração descrita acima; podem ser substituídos pelas escotilhas ou barramentos abaixo, mas pelo menos 55 revestimentos reais devem permanecer |
+| Gear Box Casing | <ItemLink id="gregtech:gt.blockcasings2:2" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:3" showIcon="left" /> | Oito, na base do tanque ao redor do revestimento central |
+| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | 12, formando os canos dentro do tanque e os canos de conexão acima |
+| Vidro (Glass) | Por exemplo, <ItemLink id="minecraft:glass" showIcon="left" /> | O vidro existente pode ser reutilizado | 24, formando duas camadas das paredes do tanque; use blocos de vidro aceitos pelo holograma |
+| Controlador | <ItemLink id="gregtech:gt.blockmachines:31082" showIcon="left" /> | Mesmo controlador | Um, no centro frontal da segunda camada do cubo menor |
+| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Mesma escotilha | Exatamente um, substituindo um revestimento |
+| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Input Hatch | Por exemplo, <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> | Mesma escotilha | Pelo menos um, substituindo um revestimento, para fornecer água |
 
-The structure has 63 positions for casings or hatches. Installing the four interfaces listed above leaves 59 casings. Adding Input Hatches or buses reduces the casing count accordingly, but at least 55 actual casings must remain. Hatches and buses cannot replace Gear Box Casings, Pipe Casings, or glass.
+A estrutura tem 63 posições para revestimentos ou escotilhas. Instalar as quatro interfaces listadas acima deixa 59 revestimentos. Adicionar Input Hatches ou barramentos reduz a contagem de revestimentos de acordo, mas pelo menos 55 revestimentos reais devem permanecer. Escotilhas e barramentos não podem substituir Gear Box Casings, Pipe Casings ou vidro.
 
-Count layers upward from the base. The structure consists of a small cube, a glass tank beside it, and pipes above. The controller is not at the center of the entire structure, which is nine blocks wide. Follow the interactive structure or hologram. The controller can only face horizontally, and the structure cannot be rotated around its front face; empty positions in the hologram do not need to be filled.
+Conte as camadas de baixo para cima a partir da base. A estrutura consiste em um cubo menor, um tanque de vidro ao lado dele e canos acima. O controlador não fica no centro de toda a estrutura, que tem nove blocos de largura. Siga a estrutura interativa ou o holograma. O controlador só pode ficar voltado horizontalmente, e a estrutura não pode ser girada em torno de sua face frontal; posições vazias no holograma não precisam ser preenchidas.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. Master channel tier 1 selects the basic structure, and tier 2 selects the high pressure structure. After assisted construction, install the hatches and check the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. O canal mestre tier 1 seleciona a estrutura básica, e o tier 2 seleciona a estrutura de alta pressão. Após a construção assistida, instale as escotilhas e verifique a estrutura.
 
-### Tank Water and Recipe Water
+### Água do Tanque e Água da Receita
 
-Steam, water in the structure's tank, and recipe water serve different purposes:
+Vapor, água no tanque da estrutura e água da receita têm finalidades diferentes:
 
-| Location | Purpose |
+| Localização | Finalidade |
 | --- | --- |
-| Steam Hatch | Receives steam produced by an external boiler to power the machine |
-| Input Hatch | Receives ordinary Water or the Distilled Water required by the recipe; each recipe consumes its water from here |
-| Structure's tank | Eight water positions around the central Pipe Casing on the second layer; place water sources manually or let the machine fill them |
+| Steam Hatch | Recebe o vapor produzido por uma caldeira externa para alimentar a máquina |
+| Input Hatch | Recebe Water comum ou a Distilled Water exigida pela receita; cada receita consome sua água daqui |
+| Tanque da estrutura | Oito posições de água ao redor do Pipe Casing central na segunda camada; coloque fontes de água manualmente ou deixe a máquina preenchê-las |
 
-Keep the Pipe Casing in the center of the tank. The eight surrounding water positions can initially be left empty. When checking the tank, the machine takes **1,000 L of ordinary Water** at a time from Input Hatches to place one water source block. If all eight positions are empty, the initial fill consumes up to **8,000 L of additional ordinary Water**. This is separate from the current cycle's recipe water, so provide enough buffer before starting.
+Mantenha o Pipe Casing no centro do tanque. As oito posições ao redor podem inicialmente ser deixadas vazias. Ao verificar o tanque, a máquina pega **1.000 L de Water comum** por vez das Input Hatches para posicionar um bloco de fonte de água. Se todas as oito posições estiverem vazias, o preenchimento inicial consome até **8.000 L adicionais de Water comum**. Isso é separado da água da receita do ciclo atual, portanto forneça buffer suficiente antes de iniciar.
 
-You can also use water buckets to fill all eight positions manually. **Water placed in the tank does not replace recipe water in Input Hatches.** Keep supplying the Input Hatches after the tank is filled. Tank water is not consumed by each recipe, but if a source is removed, the machine will attempt to refill it during a later check. The structure check accepts water sources or air; flowing water cannot replace source blocks.
+Você também pode usar baldes de água para preencher todas as oito posições manualmente. **A água colocada no tanque não substitui a água da receita nas Input Hatches.** Continue abastecendo as Input Hatches depois que o tanque estiver preenchido. A água do tanque não é consumida a cada receita, mas se uma fonte for removida, a máquina tentará reabastecê-la durante uma verificação posterior. A verificação da estrutura aceita fontes de água ou ar; água corrente não pode substituir blocos de fonte.
 
-Ore Washer mode includes Distilled Water recipes, but automatic filling of an empty tank only uses **ordinary Water**. Before washing with Distilled Water, fill the tank with buckets or install an extra Input Hatch containing ordinary Water for automatic filling.
+O modo Ore Washer inclui receitas com Distilled Water, mas o preenchimento automático de um tanque vazio usa apenas **Water comum**. Antes de lavar com Distilled Water, preencha o tanque com baldes ou instale uma Input Hatch extra contendo Water comum para o preenchimento automático.
 
-## Machine Uses
+## Usos da Máquina
 
-### Two Washing Modes
+### Dois Modos de Lavagem
 
-<kbd>Right-click</kbd> the controller with a <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" />, or click the mode button in the GUI, to switch between Ore Washer and Simple Washer modes.
+<kbd>Clique com o botão direito</kbd> no controlador com uma <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> ou clique no botão de modo na interface (GUI) para alternar entre os modos Ore Washer e Simple Washer.
 
-| Property | Ore Washer mode | Simple Washer mode |
+| Propriedade | Modo Ore Washer | Modo Simple Washer |
 | --- | --- | --- |
-| Recipe map | Ore Washer recipes in NEI | Simple Dust Washer recipes in NEI |
-| Common inputs | Crushed Ores and other eligible mineral intermediates | Eligible Crushed Ores, Impure Dusts, and Purified Dusts |
-| Common main outputs | Crushed Ores become Purified Crushed Ores | Crushed Ores become Purified Crushed Ores; Impure Dusts and Purified Dusts become ordinary dusts |
-| Byproducts | Collects Stone Dust and mineral byproducts listed in the recipe; some outputs are chance-based | Only produces the cleaned main product, without ore washing or centrifuging byproducts |
-| Typical water per recipe | 1,000 L of ordinary Water or 200 L of Distilled Water; check the corresponding NEI recipe | 100 L of ordinary Water |
-| Typical duration shown in NEI | 25 seconds with ordinary Water or 15 seconds with Distilled Water; individual recipes may differ | Five ticks, or 0.25 seconds at the normal 20 TPS |
+| Mapa de receitas | Receitas de Ore Washer no NEI | Receitas de Simple Dust Washer no NEI |
+| Entradas comuns | Crushed Ores e outros intermediários minerais elegíveis | Crushed Ores, Impure Dusts e Purified Dusts elegíveis |
+| Saídas principais comuns | Crushed Ores tornam-se Purified Crushed Ores | Crushed Ores tornam-se Purified Crushed Ores; Impure Dusts e Purified Dusts tornam-se dusts comuns |
+| Subprodutos | Coleta Stone Dust e subprodutos minerais listados na receita; algumas saídas dependem de chance | Produz apenas o produto principal limpo, sem subprodutos de lavagem de minério ou centrifugação |
+| Água típica por receita | 1.000 L de Water comum ou 200 L de Distilled Water; confira a receita correspondente no NEI | 100 L de Water comum |
+| Duração típica exibida no NEI | 25 segundos com Water comum ou 15 segundos com Distilled Water; receitas individuais podem variar | Cinco ticks, ou 0,25 segundos a 20 TPS normais |
 
-Choose Ore Washer mode when you need mineral byproducts, and leave output space for every product. Choose Simple Washer mode when you only need the main product quickly. Simple washing is fast and uses little water, making it suitable for bulk processing materials whose byproducts you have decided to skip.
+Escolha o modo Ore Washer quando precisar de subprodutos minerais e deixe espaço de saída para cada produto. Escolha o modo Simple Washer quando precisar apenas do produto principal rapidamente. A lavagem simples é rápida e usa pouca água, tornando-a adequada para processar em massa materiais cujos subprodutos você decidiu ignorar.
 
-For Impure Dusts and Purified Dusts, also check [Steam Separator](./steam_seperator.md) recipes. Centrifuging can often recover corresponding byproducts while producing ordinary dust, whereas simple washing skips those byproducts. Choose the processing route using the specific mineral's NEI recipes.
+Para Impure Dusts e Purified Dusts, confira também as receitas do [Steam Separator](./steam_seperator.md). A centrifugação frequentemente consegue recuperar subprodutos correspondentes enquanto produz dust comum, enquanto a lavagem simples ignora esses subprodutos. Escolha a rota de processamento usando as receitas do mineral específico no NEI.
 
 > [!WARNING]
-> Simple Washer mode does not produce the byproducts from normal ore washing or centrifuging. Switching back to Ore Washer mode cannot recover those byproducts from items already processed in Simple Washer mode. Check the current mode before processing minerals whose byproducts you need.
+> O modo Simple Washer não produz os subprodutos da lavagem normal de minérios ou da centrifugação. Voltar para o modo Ore Washer não recupera esses subprodutos de itens já processados no modo Simple Washer. Verifique o modo atual antes de processar minerais cujos subprodutos você precisa.
 
-### Mineral Processing Routes
+### Rotas de Processamento de Minerais
 
-Washing Crushed Ore usually produces **Purified Crushed Ore**, rather than ordinary dust ready for every crafting recipe. Choose subsequent grinding, centrifuging, or other processing steps in NEI, and route items by their name and form.
+Lavar Crushed Ore geralmente produz **Purified Crushed Ore**, em vez de dust comum pronto para toda receita de fabricação. Escolha as etapas seguintes de moagem, centrifugação ou outro processamento no NEI e roteie os itens pelo nome e pela forma.
 
-- **Keep byproducts:** Send Crushed Ore into Ore Washer mode, collect Purified Crushed Ore, Stone Dust, and mineral byproducts separately, then arrange subsequent processing.
-- **Wash quickly:** Send eligible Crushed Ore into Simple Washer mode and collect only Purified Crushed Ore.
-- **Quickly purify ore dusts:** Send eligible Impure Dust or Purified Dust into Simple Washer mode to obtain ordinary dust. Use centrifuging instead if you need its corresponding byproducts.
+- **Manter subprodutos:** Envie Crushed Ore para o modo Ore Washer, colete Purified Crushed Ore, Stone Dust e subprodutos minerais separadamente e então organize o processamento seguinte.
+- **Lavar rapidamente:** Envie Crushed Ore elegível para o modo Simple Washer e colete apenas Purified Crushed Ore.
+- **Purificar rapidamente dusts de minério:** Envie Impure Dust ou Purified Dust elegível para o modo Simple Washer para obter dust comum. Use centrifugação em vez disso se precisar dos subprodutos correspondentes.
 
-Not every material or mineral form has a Simple Dust Washer recipe. Purified Crushed Ore and Purified Dust are different items. An item having "Purified" in its name does not mean it can be processed again in Simple Washer mode.
+Not every material or mineral form has a Simple Dust Washer recipe. Purified Crushed Ore and Purified Dust are different items. An item having "Purified" in its name não significa que ele possa ser processado novamente no modo Simple Washer.
 
-### First Startup
+### Primeira Inicialização
 
-1. Check the structure and confirm that the Steam Hatch, steam Input Bus, steam Output Bus, and Input Hatch are installed.
-2. Use separate lines to supply steam to the Steam Hatch and water to the Input Hatch. If the tank is empty, first buffer enough ordinary Water for automatic filling.
-3. Select the desired mode and check the corresponding recipe map, input form, water type, and all outputs in NEI.
-4. Leave space for every output, then start with a small amount of material and observe the tank, outputs, steam buffer, and Input Hatch contents.
-5. Increase input quantities and parallels after confirming continuous steam and water supplies and output collection.
+1. Verifique a estrutura e confirme que o Steam Hatch, o Steam Input Bus, o Steam Output Bus e a Input Hatch estão instalados.
+2. Use linhas separadas para fornecer vapor ao Steam Hatch e água à Input Hatch. Se o tanque estiver vazio, forneça primeiro Water comum suficiente para o preenchimento automático.
+3. Selecione o modo desejado e confira o mapa de receitas correspondente, a forma de entrada, o tipo de água e todas as saídas no NEI.
+4. Deixe espaço para cada saída, comece com uma pequena quantidade de material e observe o tanque, as saídas, o buffer de vapor e o conteúdo da Input Hatch.
+5. Aumente as quantidades de entrada e os paralelos após confirmar o fornecimento contínuo de vapor e água e a coleta das saídas.
 
 > [!NOTE]
-> In the current version, the machine may briefly show "No Water" during its first startup or a periodic tank check. After the check, it will try again at the next recipe check. Confirm water in the Input Hatch and source blocks in the tank, then wait and observe. If it still cannot run, use the troubleshooting section below.
+> Na versão atual, a máquina pode exibir brevemente "No Water" durante sua primeira inicialização ou em uma verificação periódica do tanque. Após a verificação, ela tentará novamente na próxima checagem de receita. Confirme a água na Input Hatch e os blocos de fonte no tanque, depois aguarde e observe. Se ainda não conseguir funcionar, use a seção de solução de problemas abaixo.
 
-## Steam Supply, Water Supply, and Throughput
+## Fornecimento de Vapor, Fornecimento de Água e Vazão
 
-The Steam Purifier can process up to eight copies of **the same recipe** at once. This does not mean it can process eight different minerals in one cycle. Actual parallels also depend on input quantities, recipe water, output space, and the parallel limit set in the GUI.
+O Steam Purifier pode processar até oito cópias de **uma mesma receita** de uma vez. Isso não significa que ele possa processar oito minerais diferentes em um ciclo. Os paralelos reais também dependem das quantidades de entrada, da água da receita, do espaço de saída e do limite de paralelos definido na interface (GUI).
 
-The basic structure takes approximately 1.6× the recipe duration shown in NEI, while the high pressure structure takes approximately 0.8×. A typical ordinary Water washing recipe shown as 25 seconds takes roughly 40 seconds in the basic structure or 20 seconds in the high pressure structure. A Simple Dust Washer recipe shown as five ticks takes roughly eight ticks in the basic structure or four ticks in the high pressure structure. Actual continuous throughput also depends on recipe checks, input supply, and output handling.
+A estrutura básica leva aproximadamente 1,6× a duração da receita exibida no NEI, enquanto a estrutura de alta pressão leva aproximadamente 0,8×. Uma receita típica de lavagem com Water comum exibida como 25 segundos leva cerca de 40 segundos na estrutura básica ou 20 segundos na estrutura de alta pressão. Uma receita de Simple Dust Washer exibida como cinco ticks leva cerca de oito ticks na estrutura básica ou quatro ticks na estrutura de alta pressão. A vazão contínua real também depende das checagens de receita, do fornecimento de entrada e do tratamento das saídas.
 
-| Property | Basic structure | High pressure structure |
+| Propriedade | Estrutura básica | Estrutura de alta pressão |
 | --- | --- | --- |
-| Accepted recipe tiers | LV and below | LV and below |
-| Maximum parallels | 8 | 8 |
-| Processing duration relative to NEI | Approximately 1.6× | Approximately 0.8× |
-| Steam consumption rate for the same recipe and parallel count | 1× | 2× |
-| Total steam consumption per recipe | Baseline | Approximately the same as the basic structure |
-| Water per recipe | As specified by the NEI recipe | Same as the basic structure |
+| Níveis de receita aceitos | LV e inferiores | LV e inferiores |
+| Máximo de paralelos | 8 | 8 |
+| Duração do processamento em relação ao NEI | Aproximadamente 1,6× | Aproximadamente 0,8× |
+| Taxa de consumo de vapor para a mesma receita e contagem de paralelos | 1× | 2× |
+| Consumo total de vapor por receita | Base | Aproximadamente o mesmo da estrutura básica |
+| Água por receita | Conforme especificado na receita do NEI | Igual à estrutura básica |
 
-Parallels increase the number of recipes processed in a cycle without dividing the cycle's duration by the parallel count. At eight parallels, a typical ordinary Water washing cycle requires **8,000 L of Water**, a Distilled Water cycle requires **1,600 L of Distilled Water**, and a simple washing cycle requires **800 L of Water**. If the tank still needs automatic filling at startup, provide additional ordinary Water for that separately.
+Os paralelos aumentam o número de receitas processadas em um ciclo sem dividir a duração do ciclo pela contagem de paralelos. Em oito paralelos, um ciclo típico de lavagem com Water comum exige **8.000 L de Water**, um ciclo com Distilled Water exige **1.600 L de Distilled Water** e um ciclo de lavagem simples exige **800 L de Water**. Se o tanque ainda precisar de preenchimento automático na inicialização, forneça Water comum adicional separadamente para isso.
 
-Simple Washer mode uses little water per recipe, but processes quickly, so the Input Hatch buffer and water pipes can still become bottlenecks. The high pressure upgrade does not reduce water per recipe. With processing speed doubled, continuous production also requires a higher water supply rate.
+O modo Simple Washer usa pouca água por receita, mas processa rápido, então o buffer da Input Hatch e os canos de água ainda podem se tornar gargalos. A atualização para alta pressão não reduz a água por receita. Com a velocidade dobrada, a produção contínua também exige uma taxa maior de fornecimento de água.
 
-The Steam Hatch buffers 64,000 L of steam, but this only covers temporary shortfalls and cannot replace continuous boiler production. Size boilers and pipes for the **steam consumption rate while processing**, and also watch whether the Input Hatch's water supply keeps up.
+O Steam Hatch armazena em buffer 64.000 L de vapor, mas isso cobre apenas faltas temporárias e não substitui a produção contínua das caldeiras. Dimensione as caldeiras e os canos para a **taxa de consumo de vapor durante o processamento** e observe também se o fornecimento de água da Input Hatch acompanha.
 
-Use Waila to check the operating steam consumption rate and watch whether the buffer keeps falling during continuous processing. If a value is shown in L/t, multiply by 20 to get L/s at the normal 20 TPS. Use matching units when comparing pipe throughput. If steam or water supply is insufficient, lower the parallel limit in the GUI, then increase boiler production or improve the piping.
+Use o Waila para verificar a taxa de consumo de vapor em operação e observe se o buffer continua caindo durante o processamento contínuo. Se um valor for exibido em L/t, multiplique por 20 para obter L/s a 20 TPS normais. Use unidades compatíveis ao comparar a vazão dos canos. Se o fornecimento de vapor ou água for insuficiente, reduza o limite de paralelos na interface (GUI) e depois aumente a produção das caldeiras ou melhore a tubulação.
 
 > [!WARNING]
-> Running out of steam during processing aborts the current operation, and materials already consumed are not returned. Check steam production and pipe throughput before upgrading to high pressure or increasing the parallel limit.
+> Ficar sem vapor durante o processamento aborta a operação atual, e os materiais já consumidos não são devolvidos. Verifique a produção de vapor e a vazão dos canos antes de atualizar para alta pressão ou aumentar o limite de paralelos.
 
-## Upgrading to High Pressure
+## Atualizando para Alta Pressão
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31082" tier={2} />
 </GameScene>
 
-The high pressure structure keeps the same dimensions, hatch positions, and controller. Replace **all** Bronze Plated Bricks, Bronze Gear Box Casings, and Bronze Pipe Casings with the Solid Steel Machine Casings, Steel Gear Box Casings, and Steel Pipe Casings listed in the table. Glass does not participate in the bronze versus steel tier check, so the existing ordinary glass can be reused.
+A estrutura de alta pressão mantém as mesmas dimensões, posições de escotilha e controlador. Substitua **todos** os Bronze Plated Bricks, Bronze Gear Box Casings e Bronze Pipe Casings pelos Solid Steel Machine Casings, Steel Gear Box Casings e Steel Pipe Casings listados na tabela. O vidro não participa da verificação de nível entre bronze e aço, então o vidro comum existente pode ser reutilizado.
 
-Stop processing and material input before upgrading. After replacing the components, check the structure again and confirm the machine displays the high pressure tier before restoring steam, water, and production.
+Interrompa o processamento e a entrada de materiais antes de atualizar. Após substituir os componentes, verifique a estrutura novamente e confirme se a máquina exibe o nível de alta pressão antes de restaurar o vapor, a água e a produção.
 
-High pressure is the machine's structure tier. It still uses ordinary steam, and the existing Steam Hatch, steam buses, and Input Hatches can be reused. The upgrade doubles speed and steam consumption rate, but the maximum remains eight parallels, and MV or higher-tier recipes remain unavailable.
+Alta pressão é o nível estrutural da máquina. Ela ainda usa vapor comum, e o Steam Hatch, os barramentos a vapor e as Input Hatches existentes podem ser reutilizados. A atualização dobra a velocidade e a taxa de consumo de vapor, mas o máximo continua sendo oito paralelos, e receitas de nível MV ou superior continuam indisponíveis.
 
-## Automation and Output Routing
+## Automação e Roteamento de Saídas
 
-Steam Input and Output Buses each have four item slots. They do not automatically pull from adjacent chests or push products into them; placing a chest next to a bus is not enough for automation.
+Os Steam Input e Output Buses possuem quatro slots de itens cada. Eles não puxam automaticamente de baús adjacentes nem empurram produtos para eles; colocar um baú ao lado de um barramento não é suficiente para automação.
 
-- **Input:** Use hoppers, GT item pipes, conveyors, or item conduits to send minerals into the front face of the Input Bus. Filter by forms such as Crushed Ore, Impure Dust, and Purified Dust.
-- **Output:** Actively extract from the front face of the Output Bus with pipes, conduits, or conveyors, then route products to main output storage, byproduct storage, or the next machine.
-- **Steam and water:** Use separate lines, connecting steam to the Steam Hatch and water to Input Hatches. Arrange separate buffers and interfaces for washing with Distilled Water and filling the tank with ordinary Water.
-- **Byproducts:** In Ore Washer mode, handle Stone Dust and mineral byproducts as well as the main output. Filtering only the main output will leave other items accumulating in the bus.
-- **Mode changes:** Stop material input and wait for the current operation to finish. Check the mode and remaining inputs before resuming transfer, so subsequent materials are not processed through the other route unintentionally.
+- **Entrada:** Use funis (hoppers), canos de itens do GT, esteiras (conveyors) ou conduítes de itens para enviar minerais para a face frontal do Input Bus. Filtre por formas como Crushed Ore, Impure Dust e Purified Dust.
+- **Saída:** Extraia ativamente da face frontal do Output Bus com canos, conduítes ou esteiras e então roteie os produtos para o armazenamento principal, armazenamento de subprodutos ou próxima máquina.
+- **Vapor e água:** Use linhas separadas, conectando vapor ao Steam Hatch e água às Input Hatches. Arrange separate buffers and interfaces for washing with Distilled Water and filling the tank with ordinary Water.
+- **Subprodutos:** No modo Ore Washer, handle Stone Dust and mineral byproducts as well as the main output. Filtering only the main output will leave other items accumulating in the bus.
+- **Trocas de modo:** Stop material input and wait for the current operation to finish. Check the mode and remaining inputs before resuming transfer, so subsequent materials are not processed through the other route unintentionally.
 
-Ore washing recipes can produce several different items at once. A single Output Bus with four slots may not hold all products during continuous processing. Additional Output Buses expand output space, but do not raise the parallel limit. Keep at least 55 actual casings when adding hatches or buses, and do not install a second Steam Hatch.
+Receitas de lavagem de minério podem produzir vários itens diferentes ao mesmo tempo. Um único Output Bus com quatro slots may not hold all products during continuous processing. Additional Output Buses expand output space, but do not raise the parallel limit. Keep at least 55 actual casings when adding hatches or buses, and do not install a second Steam Hatch.
 
 > [!WARNING]
-> To collect all byproducts, set the GUI's voiding mode to "Do Not Void" and provide space for every output. If item voiding is enabled, main products or byproducts may be discarded when the output is blocked.
+> Para coletar todos os subprodutos, set the GUI's voiding mode to "Do Not Void" and provide space for every output. If item voiding is enabled, main products or byproducts may be discarded when the output is blocked.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Incomplete structure | Is the structure nine blocks wide, five deep, and six tall? Is the controller at the front center of the small cube's second layer? Are pipes, Gear Box Casings, glass, and water positions arranged as shown in the hologram? |
-| Structure tier mismatch | Are the casings, Gear Box Casings, and Pipe Casings all of the same tier? Were only some bronze components replaced? |
-| Missing hatch or bus | Is there exactly one Steam Hatch and at least one steam Input Bus, steam Output Bus, and Input Hatch? Were ordinary electric machine item buses used by mistake? |
-| Structure fails after adding hatches | Are at least 55 actual casings left? Were glass, Gear Box Casings, or Pipe Casings replaced with hatches? |
-| Tank does not fill automatically | Is there ordinary Water in the Input Hatch? Each empty water position requires 1,000 L. Distilled Water alone cannot fill the tank automatically; you can also place source blocks with buckets. |
-| Tank has water but processing does not start | Does the Input Hatch still contain the water required by the recipe? Tank water cannot replace recipe water. Are there only flowing water blocks instead of sources? |
-| Brief "No Water" message | The machine may be performing its first or periodic tank check. Confirm water quantities and wait for the next recipe check. If it still cannot run, check the mode, recipe, and structure. |
-| Minerals present but no recipe found | Is the correct Ore Washer or Simple Washer mode selected? Does a corresponding recipe exist? Were Purified Crushed Ore and Purified Dust confused? Is the input water type correct? |
-| Recipe tier too high | Does the recipe shown in NEI exceed LV? The high pressure structure also cannot process MV or higher-tier recipes. |
-| No Stone Dust or mineral byproducts | Is Simple Washer mode selected? Are the byproducts chance-based? Is item voiding enabled? Have pipes already extracted them? |
-| Insufficient output space | Is there room for every output? Is one four-slot Output Bus insufficient? Are Stone Dust or byproducts left in the bus? |
-| Only low parallels or frequent waiting | Are input quantities, Input Hatch water, and output space sufficient? Can water supply keep up with Simple Washer mode? Is the GUI parallel limit set too low? |
-| Machine stops despite steam in the hatch | Can the continuous supply keep up? Are pipes restricted or sharing steam with other machines? Do the current parallel count and high pressure tier exceed boiler capacity? |
-| Chest next to a bus does not transfer items | Steam buses do not automatically pull or push items. Check the active transfer equipment, connection face, direction, and filters. |
+| Estrutura incompleta | A estrutura tem nove blocos de largura, cinco de profundidade e seis de altura? O controlador está no centro frontal da segunda camada do cubo menor? Os canos, Gear Box Casings, vidro e posições de água estão dispostos como no holograma? |
+| Incompatibilidade de nível da estrutura | Os revestimentos, Gear Box Casings e Pipe Casings são todos do mesmo nível? Apenas alguns componentes de bronze foram substituídos? |
+| Escotilha ou barramento ausente | Há exatamente um Steam Hatch e pelo menos um Steam Input Bus, Steam Output Bus e Input Hatch? Barramentos de itens de máquinas elétricas comuns foram usados por engano? |
+| A estrutura falha após adicionar escotilhas | Restam pelo menos 55 revestimentos reais? Vidro, Gear Box Casings ou Pipe Casings foram substituídos por escotilhas? |
+| O tanque não preenche automaticamente | Há Water comum na Input Hatch? Cada posição de água vazia exige 1.000 L. Distilled Water sozinha não preenche o tanque automaticamente; você também pode posicionar blocos de fonte com baldes. |
+| O tanque tem água, mas o processamento não inicia | A Input Hatch ainda contém a água exigida pela receita? A água do tanque não substitui a água da receita. Existem apenas blocos de água corrente em vez de fontes? |
+| Mensagem breve de "No Water" | A máquina may be performing its first or periodic tank check. Confirm water quantities and wait for the next recipe check. If it still cannot run, check the mode, recipe, and structure. |
+| Minerais presentes, mas nenhuma receita encontrada | O modo Ore Washer ou Simple Washer correto está selecionado? Existe uma receita correspondente? Purified Crushed Ore e Purified Dust foram confundidos? O tipo de água de entrada está correto? |
+| Nível de receita alto demais | A receita exibida no NEI ultrapassa LV? A estrutura de alta pressão também não consegue processar receitas de nível MV ou superior. |
+| Sem Stone Dust ou subprodutos minerais | O modo Simple Washer está selecionado? Os subprodutos dependem de chance? O descarte de itens (item voiding) está ativado? Os canos já os extraíram? |
+| Espaço de saída insuficiente | Há espaço para cada saída? Um único Output Bus de quatro slots é insuficiente? Stone Dust ou subprodutos ficaram no barramento? |
+| Apenas paralelos baixos ou esperas frequentes | As quantidades de entrada, a água da Input Hatch e o espaço de saída são suficientes? O fornecimento de água acompanha o modo Simple Washer? O limite de paralelos na GUI está baixo demais? |
+| A máquina para apesar de haver vapor na escotilha | O fornecimento contínuo acompanha? Os canos estão restritos ou dividindo vapor com outras máquinas? A contagem atual de paralelos e o nível de alta pressão excedem a capacidade da caldeira? |
+| Baú ao lado de um barramento não transfere itens | Barramentos a vapor não puxam nem empurram itens automaticamente. Verifique o equipamento de transferência ativo, a face de conexão, a direção e os filtros. |
 
 For general structure checks and tool use, see [Multiblock Machines](./multiblocks_index.md).
 
-## Related Pages
+## Páginas Relacionadas
 
-- [GTNH Wiki: Steam Purifier](https://wiki.gtnewhorizons.com/wiki/Steam_Purifier)
+- [Wiki Chinesa do GTNH: Steam Purifier](https://gtnh.huijiwiki.com/wiki/大型蒸汽洗矿厂)

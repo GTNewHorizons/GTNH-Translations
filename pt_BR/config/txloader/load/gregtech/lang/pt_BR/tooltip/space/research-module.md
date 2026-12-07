@@ -1,4 +1,4 @@
-Module that allows you to research stellar objects
-{light_purple:{bold:Don't look directly into the sun}}
+Módulo que permite pesquisar objetos estelares
+{light_purple:{bold:Não olhe diretamente para o sol}}
 {lang:gt.blockmachines.multimachine.project.ig.desc2}
 {lang:gt.blockmachines.multimachine.project.ig.motorT2}

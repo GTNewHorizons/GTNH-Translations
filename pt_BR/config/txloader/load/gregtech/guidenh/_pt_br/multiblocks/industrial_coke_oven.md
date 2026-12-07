@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15543
+- gregtech:gt.blockmachines:15543
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMOQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMOQ=="}
 navigation:
   title: Industrial Coke Oven
   parent: ./multiblocks_index.md

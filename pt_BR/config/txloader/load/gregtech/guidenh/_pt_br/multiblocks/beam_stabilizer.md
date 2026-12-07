@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:3018
+- gregtech:gt.blockmachines:3018
 bindings:
-  - {type: "betterquesting", id: "RLJR8nFySzSaZLeCRsabDg=="}
+- {type: "betterquesting", id: "RLJR8nFySzSaZLeCRsabDg=="}
 navigation:
   title: Beam Stabilizer
   parent: ./large_hadron_collider.md
@@ -14,52 +14,52 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:3018" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" /> is a UV tier multiblock that temporarily buffers particle beams and re-releases them at a custom rate. The Beam Stabilizer does not require any power or maintenance to run, and particle beams passing through also do not suffer any penalties or lose any energy/focus. Only the rate is reduced to the value set in the GUI of the controller, but nothing is ever lost. 
+O <ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" /> é um multibloco de Nível UV que armazena temporariamente feixes de partículas em buffer e os libera novamente a uma taxa personalizada. O Beam Stabilizer não exige energia nem manutenção para funcionar, e os feixes de partículas que passam por ele também não sofrem penalidades nem perdem energia ou foco. Apenas a taxa (rate) é reduzida para o valor definido na interface (GUI) do controlador, mas nada é perdido.
 
-The Beam Stabilizer is completely optional, but may assist with the [Beam Line](./beam_line.md) and/or the [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md). Also try the [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" />](./beam_mirror.md) and [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) before processing recipes in the [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
+O Beam Stabilizer é totalmente opcional, mas pode auxiliar na [Beam Line](./beam_line.md) e/ou no [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md). Experimente também o [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" />](./beam_mirror.md) e o [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) antes de processar receitas no [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UV |
-| Structure Size (LxWxH) | 11x7x7 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UV |
+| Tamanho da Estrutura (CxLxA) | 11x7x7 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:3018" handlerBlacklist="gt.recipe.researchStation" />
 
 <RecipesFor id="gregtech:gt.blockcasings3:10" />
 
 <RecipesFor id="gtnhlanth:casing.shielded_accelerator" handlerBlacklist="bq_quest" />
 
-### Structure
+### Estrutura
 
-The Beam Stabilizer has no tiered components. The glass can be any tier and has no effect on the operation of the machine. 
+O Beam Stabilizer não possui componentes escalonados por nível. O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-The Beam Stabilizer can be rotated or flipped.
+O Beam Stabilizer pode ser girado ou espelhado.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" /> | 1, Front center, 3rd layer |
+| <ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" /> | 1, Centro frontal, 3ª camada |
 | <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> | 95 |
 | <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 15 |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 9 |
-| <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Above controller |
-| <ItemLink id="gregtech:gt.blockmachines:10504" showIcon="left" /> | 1, Center of opposite side of the controller |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 9 |
+| <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Acima do controlador |
+| <ItemLink id="gregtech:gt.blockmachines:10504" showIcon="left" /> | 1, Centro do lado oposto ao controlador |
 
-### Wallsharing
-Beam Stabilizers may wallshare each of their sides to save on casings. However, it is not possible to share the beam input hatch or beam output hatch due to the restrictions on their locations.
+### Compartilhamento de Paredes (Wallsharing)
+Beam Stabilizers podem compartilhar paredes em cada um de seus lados para economizar revestimentos. No entanto, não é possível compartilhar a escotilha de entrada de feixe nem a escotilha de saída de feixe devido às restrições em suas localizações.
 
-## Usage
-The Beam Stabilizer temporarily buffers particle beams and re-releases them at a custom rate. It does not require any power or maintenance to run and never shuts down unless manually disabled. Particle beams also do not suffer any penalties or lose any energy/focus when passing through the machine. Only the rate is reduced to the value set in the GUI of the controller, but nothing is ever lost.  
-For example, if an electron beam with a rate of 100 enters a Beam Stabilizer with a target beam rate of 40, then the machine first outputs two beams with a rate of 40 and then a beam with a rate of 20.
+## Uso
+O Beam Stabilizer armazena temporariamente feixes de partículas em buffer e os libera novamente a uma taxa personalizada. Ele não exige energia nem manutenção para funcionar e nunca desliga, a menos que seja desativado manualmente. Os feixes de partículas também não sofrem penalidades nem perdem energia ou foco ao passar pela máquina. Apenas a taxa é reduzida para o valor definido na interface (GUI) do controlador, mas nada é perdido.  
+Por exemplo, se um feixe de elétrons com taxa de 100 entrar em um Beam Stabilizer com taxa de feixe alvo de 40, a máquina primeiro emitirá dois feixes com taxa de 40 e depois um feixe com taxa de 20.
 
-The buffer has a maximum capacity of 100k particles and ignores any particle beams that do not have the same particle type, energy, or focus. The only stat that could be different is the input beam rate which means the Beam Stabilizer could use the [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) to filter particle beams prior to them entering the machine. Particles are not added to the buffer or removed from the buffer while the machine is disabled.
+O buffer tem capacidade máxima de 100k partículas e ignora quaisquer feixes de partículas que não tenham o mesmo tipo de partícula, energia ou foco. A única estatística que pode ser diferente é a taxa do feixe de entrada, o que significa que o Beam Stabilizer pode usar o [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) para filtrar feixes de partículas antes que entrem na máquina. Partículas não são adicionadas ao buffer nem removidas dele enquanto a máquina estiver desativada.
 
-## References
-- [GTNH Wiki : Beam Stabilizer](https://wiki.gtnewhorizons.com/wiki/Beam_Stabilizer)
+## Referências
+- [Wiki do GTNH : Beam Stabilizer](https://wiki.gtnewhorizons.com/wiki/Beam_Stabilizer)

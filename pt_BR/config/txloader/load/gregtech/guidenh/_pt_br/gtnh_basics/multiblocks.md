@@ -1,280 +1,278 @@
 ---
 navigation:
-  title: Multiblock Machines
+  title: Máquinas Multibloco
   icon: structurelib:item.structurelib.constructableTrigger
   parent: ./gtnh_basics_index.md
 ---
 
-# Multiblock Machines
+# Máquinas Multibloco
 
 > [!NOTE]
-> Some links are broken due to their pages not being available at this time. Help support GTNH's development by [contributing to the guide](https://github.com/GTNewHorizons/GTNH-Guide-Pack)!
+> Alguns links estão quebrados devido às suas páginas não estarem disponíveis no momento. Ajude a apoiar o desenvolvimento do GTNH [contribuindo com o guia](https://github.com/GTNewHorizons/GTNH-Guide-Pack)!
 
-A **Multiblock** is a machine built from two or more blocks. Sizes range from small Thermal Refineries to massive superstructures like the Forge of the Gods. They typically serve a very specific purpose and are always better than their singleblock equivalent (ie. runs faster, better recipes), if one exists. Most multiblocks have their own unique casings and structure, but the input/output (I/O) of items, fluids, and energy is nearly universal. Items are transferred via buses, fluids are transferred via hatches, and power is transferred via energy/dynamo hatches. There is also the maintenance hatch for repairing the machine and the muffler hatch for releasing pollution. Use the tooltip and/or the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to see which buses/hatches are necessary and where they fit into the overall structure.
+Um **Multibloco** é uma máquina construída a partir de dois ou mais blocos. Os tamanhos variam desde pequenas Refinarias Térmicas até superestruturas massivas como a Forja dos Deuses. Eles geralmente servem a um propósito muito específico e são sempre melhores do que seu equivalente de bloco único (ou seja, rodam mais rápido, receitas melhores), caso exista um. A maioria dos multiblocos tem seus próprios revestimentos e estrutura exclusivos, mas a entrada/saída (E/S) de itens, fluidos e energia é quase universal. Itens são transferidos via barramentos, fluidos são transferidos via escotilhas, e energia é transferida via escotilhas de energia/dínamo. Há também a escotilha de manutenção para consertar a máquina e a escotilha de silenciador para liberar poluição. Use a dica de ferramenta e/ou o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para ver quais barramentos/escotilhas são necessários e onde eles se encaixam na estrutura geral.
 
 > [!IMPORTANT]
-> Not all multiblocks in GTNH are from GregTech. There are a select few from other mods (ie. Railcraft Boilers and Smelteries) that do not follow any of the information on this page. Visit their individual pages for more details.
+> Nem todos os multiblocos no GTNH são do GregTech. Existem alguns poucos de outros mods (ex.: Caldeiras do Railcraft e Fundições) que não seguem nenhuma das informações desta página. Visite suas páginas individuais para mais detalhes.
 
 ---
 
-# Construction
+# Construção
 
-Although multiblocks come in a variety of shapes, sizes, and casings, there are many common components for the I/O of items, fluids, and energy. The following subsections describe the purpose and function of each one. Note that multiblocks rarely require ALL of these to form and that there may be restrictions on their amounts and locations. Always check the tooltip and <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> for detailed information about a multiblock's construction requirements.
+Embora os multiblocos venham em uma variedade de formas, tamanhos e revestimentos, existem muitos componentes comuns para a E/S de itens, fluidos e energia. As subseções a seguir descrevem o propósito e a função de cada um. Observe que os multiblocos raramente exigem TODOS eles para se formarem e que pode haver restrições quanto às suas quantidades e localizações. Sempre verifique a dica de ferramenta e o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para informações detalhadas sobre os requisitos de construção de um multibloco.
 
-## Controller
+## Controlador
 
-The controller is the heart of the multiblock. It determines the placement and orientation of the entire structure as well as the operational settings of the machine. Right-click the controller to open the GUI which contains (1) the name of the machine at the top, (2) the status of the machine, (3) a sound toggle, (4) a few configurable parameters, (5) the power panel, and (6) any manual overrides. A short description of each of the configurable parameters and manual overrides are provided below.
+O controlador é o coração do multibloco. Ele determina o posicionamento e a orientação de toda a estrutura, bem como as configurações operacionais da máquina. Clique com o botão direito no controlador para abrir a interface que contém (1) o nome da máquina no topo, (2) o status da máquina, (3) um alternador de som, (4) alguns parâmetros configuráveis, (5) o painel de energia e (6) quaisquer substituições manuais. Uma breve descrição de cada um dos parâmetros configuráveis e substituições manuais é fornecida abaixo.
 
-- **Void Mode** - Determines the behavior of the multiblock when there is no room in the output bus and/or output hatch. Choose to void only items, only fluids, or both. Void nothing means temporarily pause the machine until there is enough room for all products.
-- **Input Separation** - Prevents SOLID ingredients in different input buses from being used in the same recipe, including any programmed circuits. This is particularly useful for multiblocks with a high potential for recipe conflicts.
-- **Batch Mode** - Run multiples of the same recipe as one large recipe. This does NOT provide any sort of time discount or increase the throughput of the machine. The purpose is to reduce lag and improve TPS by lowering the number of recipe checks.
-- **Lock Recipe** - Prevent the multiblock from running other recipes. This can be set while a multiblock is currently running, or prior to the desired recipe.
-- **Update Structure** - Force a structure check. Multiblocks already do periodic structure checks, but this can save a few seconds (or minutes) of waiting.
-- **Power Switch** - Enable or disable the multiblock. This does NOT interrupt active recipes.
+- **Modo de Descarte (Void Mode)** - Determina o comportamento do multibloco quando não há espaço no barramento de saída e/ou na escotilha de saída. Escolha descartar apenas itens, apenas fluidos ou ambos. Não descartar nada significa pausar temporariamente a máquina até que haja espaço suficiente para todos os produtos.
+- **Separação de Entrada** - Impede que ingredientes SÓLIDOS em diferentes barramentos de entrada sejam usados na mesma receita, incluindo quaisquer circuitos programados. Isso é particularmente útil para multiblocos com alto potencial para conflitos de receitas.
+- **Modo em Lote (Batch Mode)** - Executa múltiplos da mesma receita como uma única receita grande. Isso NÃO fornece nenhum tipo de desconto de tempo nem aumenta a vazão da máquina. O objetivo é reduzir o lag e melhorar o TPS diminuindo o número de verificações de receitas.
+- **Travar Receita** - Impede que o multibloco execute outras receitas. Isso pode ser definido enquanto um multibloco está em execução no momento ou antes da receita desejada.
+- **Atualizar Estrutura** - Força uma verificação da estrutura. Os multiblocos já fazem verificações periódicas da estrutura, mas isso pode economizar alguns segundos (ou minutos) de espera.
+- **Interruptor de Energia** - Ativa ou desativa o multibloco. Isso NÃO interrompe receitas ativas.
 
-There are two options inside the power panel. The first is setting the maximum number of parallels which defaults to the maximum available. There is not much reason to ever lower it or manually set the value, unless there is a very specific scenario that requires absolute precision over energy efficiency. The second option toggles powerfail events which includes the message in chat and the blinking powerfail icon that appears when looking at the controller from a distance. In multiplayer, use the first command to invite other players to the same SpaceProject team and share powerfail information. Use the second command to immediately clear all powerfail icons from the world.
+Existem duas opções dentro do painel de energia. A primeira é definir o número máximo de paralelos, que por padrão é o máximo disponível. Não há muito motivo para reduzi-lo ou definir manualmente o valor, a menos que haja um cenário muito específico que exija precisão absoluta sobre a eficiência energética. A segunda opção alterna os eventos de falha de energia, o que inclui a mensagem no chat e o ícone piscante de falha de energia que aparece ao olhar para o controlador à distância. No multijogador, use o primeiro comando para convidar outros jogadores para a mesma equipe do SpaceProject e compartilhar informações de falha de energia. Use o segundo comando para limpar imediatamente todos os ícones de falha de energia do mundo.
 
-```
-/sp invite <name>
+/sp invite 
 /powerfails clear
-```
 
-There are also a few unique interactions and shortcuts to changing the operational settings of the machine without having to enter the GUI. All of these involve right-clicking the controller with some sort of GregTech tool in hand. This reduces the durability of the tool, but it works very well with the Ring of Loki to quickly configure many machines at the same time.
 
-- **Wrench** - Rotate the controller and therefore the entire structure. Sneak right-click to flip the controller horizontally.
-- **Screwdriver** - Enable/disable input separation. Also used to change the mode of certain multiblocks.
-- **Wire Cutters** - Enable/disable batch mode.
-- **Soft Mallet** - Enable/disable the machine.
-- **Hammer** - Enable/disable sound muffling.
-- **Soldering Iron** - Set the strength (strong/weak) of the redstone signal from covers. This is not exclusive to controllers.
+Existem também algumas interações e atalhos exclusivos para alterar as configurações operacionais da máquina sem ter que entrar na interface. Todos eles envolvem clicar com o botão direito no controlador com algum tipo de ferramenta do GregTech na mão. Isso reduz a durabilidade da ferramenta, mas funciona muito bem com o Anel de Loki para configurar rapidamente várias máquinas ao mesmo tempo.
 
-## Buses
+- **Chave Inglesa** - Gira o controlador e, portanto, toda a estrutura. Agache e clique com o botão direito para inverter o controlador horizontalmente.
+- **Chave de Fenda** - Ativa/desativa a separação de entrada. Também usada para alterar o modo de certos multiblocos.
+- **Alicate de Corte** - Ativa/desativa o modo em lote.
+- **Martelo de Borracha** - Ativa/desativa a máquina.
+- **Martelo** - Ativa/desativa o abafamento de som.
+- **Ferro de Solda** - Define a intensidade (forte/fraca) do sinal de redstone das tampas. Isso não é exclusivo para controladores.
 
-<ItemImage id="minecraft:chest" /> **Input Bus** / <ItemImage id="minecraft:chest" /> **Output Bus**
+## Barramentos
 
-Input and output buses are for inserting and extracting SOLID ingredients, respectively. Fluids and gases cannot be supplied via cells, buckets, or similar containers. Input buses do not automatically pull from adjacent inventories, but output buses automatically push to adjacent inventories, if one exists. The tier of the bus determines the available capacity or total number of item slots:
+<ItemImage id="minecraft:chest" /> **Barramento de Entrada** / <ItemImage id="minecraft:chest" /> **Barramento de Saída**
 
-| Tier | ULV | LV | MV | HV+ |
+Barramentos de entrada e saída servem para inserir e extrair ingredientes SÓLIDOS, respectivamente. Fluidos e gases não podem ser fornecidos por meio de células, baldes ou recipientes semelhantes. Os barramentos de entrada não puxam automaticamente de inventários adjacentes, mas os barramentos de saída empurram automaticamente para inventários adjacentes, caso exista um. O nível do barramento determina a capacidade disponível ou o número total de espaços de itens:
+
+| Nível | ULV | LV | MV | HV+ |
 |------|-----|----|----|-----|
-| Slots | 1 | 4 | 9 | 16 |
+| Espaços | 1 | 4 | 9 | 16 |
 
-Right-click an input bus with a screwdriver to enable/disable the filter which prevents any ingredients without a use in the multiblock from entering the bus. Sneak right-click the input bus with a screwdriver to enable/disable sorting and limiting mode. Sorting mode constantly pushes items to the top-most slots while limiting mode prevents more than one stack of an item from entering the bus. There is also a filter in the GUI of output buses to lock them to specific items (drag from NEI).
+Clique com o botão direito em um barramento de entrada com uma chave de fenda para ativar/desativar o filtro que impede que quaisquer ingredientes sem uso no multibloco entrem no barramento. Agache e clique com o botão direito no barramento de entrada com uma chave de fenda para ativar/desativar o modo de ordenação e limitação. O modo de ordenação empurra constantemente os itens para os espaços mais altos, enquanto o modo de limitação impede que mais de um pack de um item entre no barramento. Há também um filtro na interface dos barramentos de saída para travá-los em itens específicos (arraste do NEI).
 
-- **Super Buses** - An upgrade from regular input/output buses although the only difference is their slot capacity. Regular buses are capped at 16 slots while super buses range from 32-160 slots. The problem, however, is that they are much more expensive and require a Tier+3 regular input bus to craft. The LV super bus, for example, is crafted from five LV conveyor modules, two LV motors, and an EV input bus.
+- **Super Barramentos** - Uma melhoria em relação aos barramentos de entrada/saída comuns, embora a única diferença seja sua capacidade de espaços. Os barramentos comuns são limitados a 16 espaços, enquanto os super barramentos variam de 32 a 160 espaços. O problema, no entanto, é que são muito mais caros e exigem um barramento de entrada comum de Nível+3 para serem fabricados. O super barramento LV, por exemplo, é fabricado a partir de cinco módulos transportadores LV, dois motores LV e um barramento de entrada EV.
 
-- **Stocking Input Bus (ME)** and **Output Bus (ME)** - An even better upgrade from regular input/output buses because they connect directly to an AE2 network for seamless I/O of items. Right-click with wire cutters to allow ME channels to connect to any side, including other buses/hatches. The advanced version even supports auto-pull which allows it to stock itself with any item in the network.
+- **Barramento de Entrada com Estoque (ME)** e **Barramento de Saída (ME)** - Uma melhoria ainda melhor em relação aos barramentos de entrada/saída comuns porque se conectam diretamente a uma rede AE2 para E/S contínua de itens. Clique com o botão direito com um alicate de corte para permitir que canais ME se conectem a qualquer lado, incluindo outros barramentos/escotilhas. A versão avançada suporta até mesmo puxada automática (auto-pull), permitindo que ele se abasteça com qualquer item na rede.
 
-## Hatches
+## Escotilhas
 
-<ItemImage id="minecraft:cauldron" /> **Input Hatch** / <ItemImage id="minecraft:cauldron" /> **Output Hatch**
+<ItemImage id="minecraft:cauldron" /> **Escotilha de Entrada** / <ItemImage id="minecraft:cauldron" /> **Escotilha de Saída**
 
-Input and output hatches are for inserting and extracting FLUID ingredients, respectively. Input hatches do not automatically pull from adjacent inventories, but output hatches automatically push to adjacent inventories, if one exists. The tier of the hatch determines the available capacity. Input hatches can technically "hold" much more than these amounts by placing a stack of large fluid cells into their inventory.
+Escotilhas de entrada e saída servem para inserir e extrair ingredientes FLUIDOS, respectivamente. As escotilhas de entrada não puxam automaticamente de inventários adjacentes, mas as escotilhas de saída empurram automaticamente para inventários adjacentes, caso exista um. O nível da escotilha determina a capacidade disponível. As escotilhas de entrada podem tecnicamente "armazenar" muito mais do que essas quantidades colocando um pack de células grandes de fluido em seu inventário.
 
-| Tier | ULV | LV | MV | HV | EV | IV | ... |
+| Nível | ULV | LV | MV | HV | EV | IV | ... |
 |------|-----|----|----|----|----|----|-----|
-| Capacity | 8,000 L | 16,000 L | 32,000 L | 64,000 L | 128,000 L | 256,000 L | ... |
+| Capacidade | 8.000 L | 16.000 L | 32.000 L | 64.000 L | 128.000 L | 256.000 L | ... |
 
-Right-click an output hatch with a screwdriver to change whether to output steam and/or other fluids. Alternatively, set the filter in the GUI of the output hatch to lock it to a specific fluid (drag from NEI).
+Clique com o botão direito em uma escotilha de saída com uma chave de fenda para alterar se deve sair vapor e/ou outros fluidos. Alternativamente, defina o filtro na interface da escotilha de saída para travá-la em um fluido específico (arraste do NEI).
 
-- **Quadruple Input Hatches** - An upgrade from regular input hatches that can hold up to four different fluids simultaneously at 1/4th the capacity of a regular input hatch of the same tier. These pair nicely with quadruple fluid pipes for transporting multiple fluids around.
+- **Escotilhas de Entrada Quádruplas** - Uma melhoria em relação às escotilhas de entrada comuns que podem armazenar até quatro fluidos diferentes simultaneamente com 1/4 da capacidade de uma escotilha de entrada comum do mesmo nível. Elas combinam muito bem com tubos de fluido quádruplos para transportar múltiplos fluidos.
 
-- **Stocking Input Hatch (ME)** and **Output Hatch (ME)** - An even better upgrade from regular input/output hatches because they connect directly to an AE2 network for seamless I/O of fluids. Right-click with wire cutters to allow ME channels to connect to any side, including other buses/hatches. The advanced version even supports auto-pull which allows it to stock itself with any fluid in the network.
+- **Escotilha de Entrada com Estoque (ME)** e **Escotilha de Saída (ME)** - Uma melhoria ainda melhor em relação às escotilhas de entrada/saída comuns porque se conectam diretamente a uma rede AE2 para E/S contínua de fluidos. Clique com o botão direito com um alicate de corte para permitir que canais ME se conectem a qualquer lado, incluindo outros barramentos/escotilhas. A versão avançada suporta até mesmo puxada automática (auto-pull), permitindo que ela se abasteça com qualquer fluido na rede.
 
-## Energy & Dynamo Hatches
+## Escotilhas de Energia e Dínamo
 
-<ItemImage id="minecraft:redstone_block" /> **Energy Hatch** / <ItemImage id="minecraft:redstone_block" /> **Dynamo Hatch**
+<ItemImage id="minecraft:redstone_block" /> **Escotilha de Energia** / <ItemImage id="minecraft:redstone_block" /> **Escotilha de Dínamo**
 
-These are for inserting and extracting power at a specific voltage tier. More specifically, a standard energy hatch can supply up to 2A of power to a multiblock and a standard dynamo hatch can extract up to 1A of power from a multiblock. Be very careful to use the correct voltage and amperage with these hatches otherwise cables could burn, ingredients could void, and machines could explode.
+Elas servem para inserir e extrair energia em um nível de tensão específico. Mais especificamente, uma escotilha de energia padrão pode fornecer até 2A de energia a um multibloco e uma escotilha de dínamo padrão pode extrair até 1A de energia de um multibloco. Tenha muito cuidado para usar a tensão e a amperagem corretas com essas escotilhas, caso contrário, os cabos podem queimar, os ingredientes podem ser perdidos (voided) e as máquinas podem explodir.
 
-- **Buffered Dynamo Hatches** - A small upgrade from standard dynamo hatches and can extract up to 4A of power from a multiblock. These also have a slightly larger internal buffer for storing power when there is nowhere for it to go. *(Deprecated as of 2.9 - instead, use a 4A Multi-Amp hatch.)*
+- **Escotilhas de Dínamo com Buffer** - Uma pequena melhoria em relação às escotilhas de dínamo padrão e podem extrair até 4A de energia de um multibloco. Elas também têm um buffer interno um pouco maior para armazenar energia quando não há para onde ela ir. *(Obsoleto a partir da 2.9 - em vez disso, use uma escotilha Multi-Amp de 4A.)*
 
-- **Multi-Amp Hatches** - An upgrade from standard energy/dynamo hatches and can transfer up to 64A of power to/from a multiblock. Whether these are allowed or not highly depends on the multiblock.
+- **Escotilhas Multi-Amp** - Uma melhoria em relação às escotilhas de energia/dínamo padrão e podem transferir até 64A de energia para/de um multibloco. Se elas são permitidas ou não depende muito do multibloco.
 
-- **Laser Hatches** - Unlocked much later on and can transfer millions of amps to/from a multiblock via laser vacuum pipes. Again, whether these are allowed or not highly depends on the multiblock.
+- **Escotilhas a Laser** - Desbloqueadas muito mais tarde e podem transferir milhões de amperes para/de um multibloco por meio de tubos a vácuo a laser. Novamente, se elas são permitidas ou não depende muito do multibloco.
 
-## Maintenance Hatch
+## Escotilha de Manutenção
 
-<ItemImage id="minecraft:iron_door" /> **Maintenance Hatch**
+<ItemImage id="minecraft:iron_door" /> **Escotilha de Manutenção**
 
-This hatch is for repairing any maintenance issues -- random occurrences that increase the power consumption of the multiblock by 10% each. There are six different maintenance issues in total and having all of them simultaneously is enough to shut the multiblock down. Each one generates a very specific message in the controller and corresponds to a very specific GregTech tool. WAILA also displays **HAS PROBLEMS** in red text while looking at the controller.
+Esta escotilha serve para consertar quaisquer problemas de manutenção -- ocorrências aleatórias que aumentam o consumo de energia do multibloco em 10% cada. Existem seis problemas de manutenção diferentes no total e ter todos eles simultaneamente é o suficiente para desligar o multibloco. Cada um gera uma mensagem muito específica no controlador e corresponde a uma ferramenta muito específica do GregTech. O WAILA também exibe **HAS PROBLEMS** em texto vermelho ao olhar para o controlador.
 
-Repair maintenance issues by opening the maintenance hatch, picking up the necessary tool, and left-clicking the center button. This consumes a small amount of durability and/or charge with every use.
+Conserte problemas de manutenção abrindo a escotilha de manutenção, pegando a ferramenta necessária e clicando com o botão esquerdo no botão central. Isso consome uma pequena quantidade de durabilidade e/ou carga a cada uso.
 
-| Maintenance Issue | Tool to Fix |
+| Problema de Manutenção | Ferramenta para Consertar |
 |-------------------|-------------|
-| "Pipe is loose" | Wrench |
-| "Screws are loose" | Screwdriver |
-| "Something is stuck" | Soft Mallet |
-| "Platings are dented" | Hammer |
-| "Circuitry burned out" | Soldering Iron |
-| "That doesn't belong there" | Crowbar |
+| "Pipe is loose" | Chave Inglesa |
+| "Screws are loose" | Chave de Fenda |
+| "Something is stuck" | Martelo de Borracha |
+| "Platings are dented" | Martelo |
+| "Circuitry burned out" | Ferro de Solda |
+| "That doesn't belong there" | Pé de Cabra |
 
-There is a 1 in 6,000 chance every 50 seconds of runtime for a new maintenance issue to appear. That is an average of 300,000 seconds or 83.3 hours of runtime between maintenance issues. Disabled or idle multiblocks do not increase runtime and therefore do not generate any maintenance issues or increase the likelihood thereof. Multiblocks without maintenance hatches ignore the mechanic entirely.
+Há uma chance de 1 em 6.000 a cada 50 segundos de tempo de execução para que um novo problema de manutenção apareça. Isso dá uma média de 300.000 segundos ou 83,3 horas de execução entre problemas de manutenção. Multiblocos desativados ou ociosos não aumentam o tempo de execução e, portanto, não geram problemas de manutenção nem aumentam a probabilidade deles. Multiblocos sem escotilhas de manutenção ignoram completamente essa mecânica.
 
-There are a few different types of maintenance hatches and methods to repair them, listed below. Maintenance hatches may be wallshared between machines, although repairs must still be made for each one individually.
+Existem alguns tipos diferentes de escotilhas de manutenção e métodos para consertá-las, listados abaixo. As escotilhas de manutenção podem compartilhar paredes (wallshared) entre máquinas, embora os reparos ainda devam ser feitos para cada uma individualmente.
 
-- **Tool Box (LV)** - Holds up to nine tools and applies all of them simultaneously when a maintenance hatch is right-clicked from OUTSIDE its internal GUI. This consumes durability and/or charge of all tools inside regardless of the issue(s) present. Soldering material for the soldering iron may also be stored in and used from the Tool Box. Can be automated with a Dynamism Tablet and needs a maintenance cover.
+- **Caixa de Ferramentas (LV)** - Comporta até nove ferramentas e aplica todas elas simultaneamente quando uma escotilha de manutenção recebe um clique com o botão direito do lado de FORA de sua interface interna. Isso consome durabilidade e/ou carga de todas as ferramentas internas, independentemente do(s) problema(s) presente(s). Material de solda para o ferro de solda também pode ser armazenado e usado a partir da Caixa de Ferramentas. Pode ser automatizada com uma Tábua do Dinamismo e precisa de uma tampa de manutenção.
 
-- **BrainTech Aerospace Advanced Reinforced Duct Tape (MV)** - A single use item that solves all maintenance issues simultaneously. The tape visually appears around the maintenance hatch but that does not prevent future maintenance issues or reduce the chances of them occurring.
+- **Fita Adesiva Reforçada Avançada da BrainTech Aerospace (MV)** - Um item de uso único que resolve todos os problemas de manutenção simultaneamente. A fita aparece visualmente ao redor da escotilha de manutenção, mas isso não impede futuros problemas de manutenção nem reduz as chances de ocorrerem.
 
-- **Wand Focus: Maintenance (HV)** - A reusable Thaumcraft wand focus from Electromagic Tools that solves all maintenance issues simultaneously at the cost of 25 ignis, 25 terra, and 25 ordo. Vis discounts and the frugal focus upgrade can reduce the cost of these repairs.
+- **Foco de Varinha: Manutenção (HV)** - Um foco de varinha reutilizável do Thaumcraft (do Electromagic Tools) que resolve todos os problemas de manutenção simultaneamente ao custo de 25 ignis, 25 terra e 25 ordo. Descontos de Vis e o aprimoramento de foco frugal podem reduzir o custo desses reparos.
 
-- **Drone Downlink Module (IV)** - Automatically repairs any maintenance issues if there is an active Drone Centre within range of the hatch. Tier 1 and Tier 2 drones have a chance to crash and be destroyed every second, but fixing maintenance issues is completely free. It also allows remote control over connected multiblocks which is very useful after a widespread power outage.
+- **Módulo de Downlink de Drone (IV)** - Conserta automaticamente quaisquer problemas de manutenção se houver um Centro de Drones ativo dentro do alcance da escotilha. Drones de Nível 1 e Nível 2 têm chance de cair e serem destruídos a cada segundo, mas consertar problemas de manutenção é totalmente gratuito. Ele também permite o controle remoto sobre multiblocos conectados, o que é muito útil após uma queda de energia generalizada.
 
-- **Auto Maintenance Hatch (LuV)** - Automatically repairs any maintenance issue at the cost of 4 duct tape, 2 lubricant cells, 4 steel screws, and 2 HV circuits. The internal inventory has four total slots, or one for each type of item.
+- **Escotilha de Manutenção Automática (LuV)** - Conserta automaticamente qualquer problema de manutenção ao custo de 4 fitas adesivas, 2 células de lubrificante, 4 parafusos de aço e 2 circuitos HV. O inventário interno possui quatro espaços no total, ou um para cada tipo de item.
 
-- **Auto-Taping Maintenance Hatch (UV)** - Automatically repairs any maintenance issue at no cost. The permanent solution to maintenance.
+- **Escotilha de Manutenção com Fita Automática (UV)** - Conserta automaticamente qualquer problema de manutenção sem custo algum. A solução permanente para manutenção.
 
-## Muffler Hatch
+## Escotilha de Silenciador
 
-<ItemImage id="minecraft:dispenser" /> **Muffler Hatch**
+<ItemImage id="minecraft:dispenser" /> **Escotilha de Silenciador**
 
-This hatch releases pollution from the machine. There must be at least one block of air in front of the muffler hatch in order for the multiblock to function. Even pipes and wires are considered an obstruction. The amount of pollution generated depends on the multiblock and the tier of the muffler hatch:
+Esta escotilha libera a poluição da máquina. Deve haver pelo menos um bloco de ar na frente da escotilha de silenciador para que o multibloco funcione. Até mesmo tubos e fios são considerados uma obstrução. A quantidade de poluição gerada depende do multibloco e do nível da escotilha de silenciador:
 
-| Tier | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV |
+| Nível | LV | MV | HV | EV | IV | LuV | ZPM | UV | UHV |
 |------|----|----|----|----|----|-----|-----|----|-----|
-| Pollution | 100% | 87% | 75% | 62% | 50% | 37% | 25% | 12% | 0% |
+| Poluição | 100% | 87% | 75% | 62% | 50% | 37% | 25% | 12% | 0% |
 
-If pollution is disabled, muffler hatches are still required, but their tier is no longer relevant.
+Se a poluição estiver desativada, as escotilhas de silenciador ainda são necessárias, mas seu nível não é mais relevante.
 
-## Wallsharing
+## Compartilhamento de Paredes (Wallsharing)
 
-A unique property of GregTech multiblocks is their ability to wallshare parts of their structure to save on casings, glass, coils, buses/hatches, and more. Simply overlap structures to allow multiple machines to use the same block(s) simultaneously. There are *very* few exceptions where that is not beneficial to the player and is therefore extremely useful throughout the entire game, whether building a second [Electric Blast Furnace](../multiblocks/lv/electric_blast_furnace.md) or a second Eye of Harmony.
+Uma propriedade única dos multiblocos do GregTech é a capacidade de compartilhar paredes de partes de sua estrutura para economizar em revestimentos, vidros, bobinas, barramentos/escotilhas e muito mais. Basta sobrepor estruturas para permitir que várias máquinas usem o(s) mesmo(s) bloco(s) simultaneamente. Existem *pouquíssimas* exceções em que isso não é benéfico para o jogador e, portanto, é extremamente útil durante todo o jogo, seja construindo um segundo [Alto-Forno Elétrico](../multiblocks/lv/electric_blast_furnace.md) ou um segundo Olho da Harmonia.
 
-Maintenance and muffler hatches are always safe to share, but be careful when sharing energy hatches because they can only pull up to 2A of power. Ensure that the recipes for a multiblock do not exceed 1A of power and repair maintenance issues as soon as possible, or else the additional power cost could cause both machines to powerfail.
+Escotilhas de manutenção e de silenciador são sempre seguras para compartilhar, mas tenha cuidado ao compartilhar escotilhas de energia, pois elas só podem puxar até 2A de energia. Certifique-se de que as receitas de um multibloco não excedam 1A de energia e conserte problemas de manutenção o mais rápido possível, caso contrário, o custo adicional de energia pode fazer com que ambas as máquinas sofram falha de energia.
 
 ---
 
-# Usage
+# Uso
 
-Although multiblocks operate very similarly to [singleblock machines](../singleblock/singleblock_index.md), there are a few distinct differences. First and foremost is that multiblocks **void** ingredients when they power fail. There is no restarting the recipe like in singleblocks; the ingredients just disappear, permanently. The multiblock also shuts down and has to be manually restarted. Periodically check your energy storage to prevent this from happening and turn off multiblocks or stop using them when energy levels are low. Also ensure that the entire multiblock is chunkloaded to avoid the controller loading in before the energy hatches.
+Embora os multiblocos operem de forma muito semelhante às [máquinas de bloco único](../singleblock/singleblock_index.md), existem algumas diferenças distintas. Em primeiro lugar, os multiblocos **destroem (void)** os ingredientes quando sofrem falha de energia. Não há reinício da receita como nos blocos únicos; os ingredientes simplesmente desaparecem permanentemente. O multibloco também desliga e precisa ser reiniciado manualmente. Verifique periodicamente seu armazenamento de energia para evitar que isso aconteça e desligue os multiblocos ou pare de usá-los quando os níveis de energia estiverem baixos. Certifique-se também de que todo o multibloco esteja com chunks carregados (chunkloaded) para evitar que o controlador carregue antes das escotilhas de energia.
 
 ## Overclocking
 
-An overclock occurs when the supplied power is at least 1 voltage tier higher than required by the recipe. Singleblocks can only achieve this with higher tier machines, but multiblocks can use higher tier and/or multiple energy hatches. The player first encounters overclocking when using the [Electric Blast Furnace](../multiblocks/lv/electric_blast_furnace.md); two energy hatches are needed to supply 4A of LV power, simulating 1A of MV power. There are two different types of overclocks and the one used depends on the multiblock itself. Those under "mixed" can use both in the same recipe or depends on an upgrade. Those under "unique" follow their own special rules and do not fit into either category.
+Um overclock ocorre quando a energia fornecida é pelo menos 1 nível de tensão acima do exigido pela receita. Blocos únicos só conseguem isso com máquinas de nível superior, mas multiblocos podem usar escotilhas de energia de nível superior e/ou múltiplas escotilhas de energia. O jogador encontra o overclocking pela primeira vez ao usar o [Alto-Forno Elétrico](../multiblocks/lv/electric_blast_furnace.md); são necessárias duas escotilhas de energia para fornecer 4A de energia LV, simulando 1A de energia MV. Existem dois tipos diferentes de overclocks e o tipo utilizado depende do próprio multibloco. Aqueles classificados como "mistos" podem usar ambos na mesma receita ou dependem de um aprimoramento. Aqueles classificados como "únicos" seguem suas próprias regras especiais e não se encaixam em nenhuma das categorias.
 
-- **Imperfect Overclocks** - Consume 4x the power for 2x the speed (4/2). This is the standard behavior of most multiblocks. For example, consider a recipe that normally takes 128 EU/t and 60s to run for a total of 153,600 EU. An imperfect overclock changes that to 512 EU/t and 30s to run for a total of 307,200 EU. Notice that the total energy is doubled which means the extra speed may not always be worth the additional power cost. Alternatively, build more of the same multiblock at the same voltage tier to provide the same effect for half the power.
+- **Overclocks Imperfeitos** - Consomem 4x mais energia para 2x mais velocidade (4/2). Este é o comportamento padrão da maioria dos multiblocos. Por exemplo, considere uma receita que normalmente leva 128 EU/t e 60s para rodar, totalizando 153.600 EU. Um overclock imperfeito muda isso para 512 EU/t e 30s para rodar, totalizando 307.200 EU. Observe que a energia total é dobrada, o que significa que a velocidade extra nem sempre vale o custo adicional de energia. Alternativamente, construa mais do mesmo multibloco no mesmo nível de tensão para obter o mesmo efeito pela metade da energia.
 
-- **Perfect Overclocks** - Consume 4x the power for 4x the speed (4/4). The total energy remains the same so there is no downside to increasing the supplied voltage/amperage. The only reason to build multiple of the same multiblock with perfect overclocks is when there is not enough room for additional energy hatches. Very few multiblocks allow perfect overclocks.
+- **Overclocks Perfeitos** - Consomem 4x mais energia para 4x mais velocidade (4/4). A energia total permanece a mesma, então não há desvantagem em aumentar a tensão/amperagem fornecida. O único motivo para construir vários do mesmo multibloco com overclocks perfeitos é quando não há espaço suficiente para escotilhas de energia adicionais. Pouquíssimos multiblocos permitem overclocks perfeitos.
 
-Overclocking is only possible down to 1 tick because that is the smallest unit of time in Minecraft, but nearly every multiblock in GTNH is capable of subticking or increasing its number of parallels by a corresponding amount to simulate additional overclocks. The only exception is the Advanced Assembly Line which is capped at 1 tick per slice.
+O overclocking só é possível até 1 tick, pois essa é a menor unidade de tempo no Minecraft, mas quase todos os multiblocos no GTNH são capazes de fazer subticking ou aumentar seu número de paralelos em uma quantidade correspondente para simular overclocks adicionais. A única exceção é a Linha de Montagem Avançada, que é limitada a 1 tick por fatia.
 
-## Parallels
+## Paralelos
 
-A parallel is a multiple of a recipe that runs concurrently with the original. Parallels increase the throughput and power consumption of a multiblock without increasing the overall length of the recipe. Two parallels, for example, doubles the EU/t to process twice the number of inputs simultaneously. The total EU remains the same, as with perfect overclocks, which means parallels are perfectly energy efficient and very powerful. Note that adding parallels is NOT the same as increasing the batch size -- the latter is only for saving TPS and does not increase the throughput of the multiblock.
+Um paralelo é um múltiplo de uma receita que é executado simultaneamente com a original. Os paralelos aumentam a vazão e o consumo de energia de um multibloco sem aumentar a duração geral da receita. Dois paralelos, por exemplo, dobram o EU/t para processar o dobro da quantidade de entradas simultaneamente. O EU total permanece o mesmo, assim como nos overclocks perfeitos, o que significa que os paralelos são perfeitamente eficientes em termos de energia e muito poderosos. Observe que adicionar paralelos NÃO é o mesmo que aumentar o tamanho do lote -- o último serve apenas para economizar TPS e não aumenta a vazão do multibloco.
 
-- **Batch Size** - More recipes per iteration, same EU/t, longer duration.
-- **Parallels** - More recipes per iteration, higher EU/t, same duration.
+- **Tamanho do Lote (Batch Size)** - Mais receitas por iteração, mesmo EU/t, maior duração.
+- **Paralelos** - Mais receitas por iteração, maior EU/t, mesma duração.
 
-Parallels are calculated AFTER energy discounts and BEFORE overclocks. Consider a recipe that consumes 2,000 EU/t over 16 seconds in the Volcanus which offers 8 parallels and only uses 90% of the EU/t normally required. The energy discount first reduces the base recipe to 1,800 EU/t over 16 seconds. If there is enough power for the maximum number of parallels then the multiblock consumes 8 x 1,800 = 14,400 EU/t over 16 seconds. If there is still enough power and high enough coils to grant a perfect overclock then the multiblock consumes 4 x 14,400 = 57,600 EU/t over 4 seconds. Lastly, one imperfect overclock increases the power consumption to 4 x 57,600 = 230,400 EU/t over 2 seconds.
+Os paralelos são calculados DEPOIS dos descontos de energia e ANTES dos overclocks. Considere uma receita que consome 2.000 EU/t durante 16 segundos no Volcanus, que oferece 8 paralelos e usa apenas 90% do EU/t normalmente exigido. O desconto de energia primeiro reduz a receita base para 1.800 EU/t durante 16 segundos. Se houver energia suficiente para o número máximo de paralelos, o multibloco consome 8 x 1.800 = 14.400 EU/t durante 16 segundos. Se ainda houver energia suficiente e bobinas altas o bastante para conceder um overclock perfeito, o multibloco consome 4 x 14.400 = 57.600 EU/t durante 4 segundos. Por fim, um overclock imperfeito aumenta o consumo de energia para 4 x 57.600 = 230.400 EU/t durante 2 segundos.
 
-```
 EU/t = Base EU/t x EU Usage x Parallels x 4^Overclocks
-```
 
-## Troubleshooting
 
-If a multiblock is not working, the first thing to do is open the controller for a clue on what is wrong. The following are some common error messages and what they could mean. If all else fails, reread the tooltip and the construction requirements on the wiki before rebuilding the entire multiblock with the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" />.
+## Solução de Problemas
+
+Se um multibloco não estiver funcionando, a primeira coisa a fazer é abrir o controlador para obter uma pista sobre o que está errado. A seguir estão algumas mensagens de erro comuns e o que elas podem significar. Se tudo mais falhar, releia a dica de ferramenta e os requisitos de construção na wiki antes de reconstruir todo o multibloco com o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" />.
 
 ### \*\* HAS PROBLEMS \*\*
 
-- Needs Maintenance
-  - Use tools inside Maintenance Hatch GUI, **OR**
-  - Right-click with Tool Box on Maintenance Hatch
-    - Must have full complement of tools
-    - Soldering Iron must be charged
-    - Needs soldering material (consumable)
-- Volcanus with no Pyrotheum - causes voiding & maintenance issues
-- Cryogenic Freezer with no Cryotheum - causes voiding & maintenance issues
+- Precisa de Manutenção
+  - Use ferramentas dentro da interface da Escotilha de Manutenção, **OU**
+  - Clique com o botão direito com a Caixa de Ferramentas na Escotilha de Manutenção
+    - Deve ter o conjunto completo de ferramentas
+    - O Ferro de Solda deve estar carregado
+    - Precisa de material de solda (consumível)
+- Volcanus sem Pyrotheum - causa perda de itens (voiding) e problemas de manutenção
+- Freezer Criogênico sem Cryotheum - causa perda de itens (voiding) e problemas de manutenção
 
 ### \*\* INCOMPLETE STRUCTURE \*\*
 
-- Multiblock built incorrectly
-  - Missing parts - left-Shift over controller in NEI
-  - Parts are in the wrong position
-  - Exceeds maximums or does not meet minimums
-  - Wrong casings - some blocks are visually similar
-  - Energy Hatch is insufficient tier
-  - Mixed coils or casing types
-  - Controller is facing the interior of the multiblock
-  - Something inside a multi that should be hollow
-- Structure not recognized
-  - Not built in one chunk or fully chunkloaded
-  - Break and replace Controller
+- Multibloco construído incorretamente
+  - Peças faltando - segure Shift esquerdo sobre o controlador no NEI
+  - Peças na posição errada
+  - Excede os máximos ou não atinge os mínimos
+  - Revestimentos errados - alguns blocos são visualmente semelhantes
+  - Escotilha de Energia de nível insuficiente
+  - Bobinas ou tipos de revestimento misturados
+  - Controlador virado para o interior do multibloco
+  - Algo dentro de um multibloco que deveria ser oco
+- Estrutura não reconhecida
+  - Não construído em um único chunk ou sem chunkload completo
+  - Quebre e recoloque o Controlador
 
-### Does Not Turn On
+### Não Liga
 
-- No power
-  - Power line has breaks / not connected
-  - A cover is blocking power transmission somewhere
-  - Transformers are not oriented properly
-  - Energy Hatch input isn't facing power
-  - Generator(s) aren't turned on and connected
-  - Generator(s) out of fuel
-  - Battery Buffer has no batteries
-  - Batteries are not charged
-  - Battery and Buffer tier don't match
-- Incorrect recipe
-  - Liquids aren't in Input Hatch
-  - Items aren't in Input Bus
-  - Programmed Circuit not set in Input Bus / Controller
-  - Wrong ingredients, verify by metadata
-  - Coils/Casings/Energy Hatch insufficient tier for recipe
-  - Blocked by unusable recipe items in buses/hatches
-- Disabled
-  - Hit with Soft Mallet
-  - Press power button in controller
-- No Energy Hatch - add at least one Energy Hatch to accept power
-- Structure insufficient - multiblock configuration doesn't meet recipe's needs; gas/liquid needs an output in a different location
+- Sem energia
+  - Linha de energia com interrupções / não conectada
+  - Uma tampa está bloqueando a transmissão de energia em algum lugar
+  - Transformadores não estão orientados corretamente
+  - A entrada da Escotilha de Energia não está virada para a fonte de energia
+  - Gerador(es) não estão ligados e conectados
+  - Gerador(es) sem combustível
+  - Buffer de Baterias sem baterias
+  - Baterias não estão carregadas
+  - Nível da bateria e do Buffer não coincidem
+- Receita incorreta
+  - Líquidos não estão na Escotilha de Entrada
+  - Itens não estão no Barramento de Entrada
+  - Circuito Programado não definido no Barramento de Entrada / Controlador
+  - Ingredientes errados, verifique pelos metadados
+  - Bobinas/Revestimentos/Escotilha de Energia de nível insuficiente para a receita
+  - Bloqueado por itens de receita inutilizáveis nos barramentos/escotilhas
+- Desativado
+  - Atingido com Martelo de Borracha
+  - Pressione o botão de ligar no controlador
+- Sem Escotilha de Energia - adicione pelo menos uma Escotilha de Energia para aceitar energia
+- Estrutura insuficiente - a configuração do multibloco não atende às necessidades da receita; gás/líquido precisa de uma saída em um local diferente
 
-### Turns On then Voids / Shuts Down
+### Liga e depois Descarta (Voids) / Desliga
 
-- Insufficient power
-  - Not enough power generation - check recipe
-  - Too much power being used by other machines
-  - Not enough power delivered due to cable loss
-  - Over-limited by diode or transformer
-  - Battery Buffers only output 1A per battery
-  - Recipe is overclocking, consuming more power than expected
-  - Not all Energy Hatches are connected to power
-  - Not enough Energy Hatches to accept power (2A max each)
-- Muffler Hatch blocked
-  - Muffler is not pointing out
-  - Muffler does not have an air block above it
-  - Advanced Muffler Hatches need air filters
-- Missing Consumables
-  - Turbine item for Air Filters and Turbines
-  - Cryotheum for Cryogenic Freezer
-  - Pyrotheum for Volcanus
+- Energia insuficiente
+  - Geração de energia insuficiente - verifique a receita
+  - Muita energia sendo usada por outras máquinas
+  - Energia entregue insuficiente devido à perda nos cabos
+  - Limitado em excesso por diodo ou transformador
+  - Buffers de Baterias fornecem apenas 1A por bateria
+  - A receita está fazendo overclock, consumindo mais energia do que o esperado
+  - Nem todas as Escotilhas de Energia estão conectadas à energia
+  - Escotilhas de Energia insuficientes para aceitar energia (máx. 2A cada)
+- Escotilha de Silenciador bloqueada
+  - O silenciador não está apontando para fora
+  - O silenciador não tem um bloco de ar acima/na frente dele
+  - Escotilhas de Silenciador Avançadas precisam de filtros de ar
+- Consumíveis Ausentes
+  - Item de turbina para Filtros de Ar e Turbinas
+  - Cryotheum para Freezer Criogênico
+  - Pyrotheum para Volcanus
 
-### Wrong Output
+### Saída Errada
 
-- Incorrect circuit set
-- Input separation not enabled on a multi-bus setup
-- Water/Lava conditions not met for the Rock Breaker
+- Circuito incorreto definido
+- Separação de entrada não ativada em uma configuração com múltiplos barramentos
+- Condições de Água/Lava não atendidas para o Quebrador de Rochas
 
-### Voids at Random / Runs Intermittently
+### Descarta (Voids) Aleatoriamente / Funciona de Forma Intermitente
 
-- Power loss - another machine is competing for amps, or power production is inconsistent
-- Job Done - no ingredients left to process, or no pollution in chunks for Air Filter
+- Perda de energia - outra máquina está competindo por amperes ou a produção de energia é inconsistente
+- Trabalho Concluído - não restam ingredientes para processar ou não há poluição nos chunks para o Filtro de Ar
 
-### Needs More Power
+### Precisa de Mais Energia
 
-- Insufficient Energy Hatch tier
-- Insufficient casing/hull tier for recipe
+- Nível insuficiente da Escotilha de Energia
+- Nível insuficiente do revestimento/casco para a receita
 
-### Overflowed
+### Transbordou (Overflowed)
 
-- Coil / heat casings mismatch
+- Incompatibilidade de bobinas / revestimentos térmicos
 
-### Not Enough Output Space
+### Espaço de Saída Insuficiente
 
-- Output doesn't have enough slots for the recipe
-- Output is full/missing
-- Missing an output for directional products
-  - EBF needs a hatch on top for gas and a hatch on bottom for fluids
+- A saída não tem espaços suficientes para a receita
+- A saída está cheia/ausente
+- Faltando uma saída para produtos direcionais
+  - O EBF precisa de uma escotilha no topo para gás e uma escotilha na parte inferior para fluidos
 
-### No Valid Recipe Found
+### Nenhuma Receita Válida Encontrada
 
-- No combination of valid items / wrong item
-- Missing input hatch/bus
+- Nenhuma combinação de itens válidos / item errado
+- Escotilha/barramento de entrada ausente

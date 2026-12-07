@@ -1,10 +1,10 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31023
+- gregtech:gt.blockmachines:31023
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKxw=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKxw=="}
 navigation:
-  title: Zyngen 
+  title: Zyngen
   parent: ./multiblocks_index.md
   icon: gregtech:gt.blockmachines:31023
   position: -5001

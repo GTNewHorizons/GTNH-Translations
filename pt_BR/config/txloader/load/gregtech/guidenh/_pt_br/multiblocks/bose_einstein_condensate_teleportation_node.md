@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15757
+- gregtech:gt.blockmachines:15757
 bindings:
-  - {type: "betterquesting", id: "52NvoXdXSuCp2hCvV_otBA=="}
+- {type: "betterquesting", id: "52NvoXdXSuCp2hCvV_otBA=="}
 navigation:
   title: Bose-Einstein Condensate Teleportation Node
   parent: ./bose_einstein_condensate_line.md
@@ -15,30 +15,30 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15757" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Bose-Einstein Condensate Teleportation Node (IO Node)</ItemLink> is a UIV tier multiblock for inserting and extracting items in the [BEC Line](./bose_einstein_condensate_line.md)--similar to an input/output bus. However, in practice the items never actually leave the IO Node and recipes are processed locally instead of in the [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md); the IO Node is technically the assembler and the Observation Array is really just a large router for power, condensate, and nanites. 
+O <ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Bose-Einstein Condensate Teleportation Node (IO Node)</ItemLink> é um multibloco de Nível UIV para inserir e extrair itens na [Linha BEC](./bose_einstein_condensate_line.md)--semelhante a um barramento de entrada/saída (input/output bus). No entanto, na prática os itens nunca saem de fato do IO Node e as receitas são processadas localmente em vez de no [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md); o IO Node é tecnicamente o montador (assembler) e o Observation Array é, na verdade, apenas um grande roteador de energia, condensado e nanites. 
 
-Up to 16 IO Nodes may connect to the same Observation Array via line-of-sight connector hatches, but it is not recommended to run different recipes at the same time because that could introduce penalties and potentially void outputs. 
+Até 16 IO Nodes podem se conectar ao mesmo Observation Array por meio de escotilhas conectoras em linha de visão, mas não é recomendado executar receitas diferentes ao mesmo tempo, pois isso pode introduzir penalidades e potencialmente descartar (void) as saídas. 
 
-Optionally, use a <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> to read the tier of the current required nanite or <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> to pause the machine.
+Opcionalmente, use uma <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> para ler o nível do nanite exigido no momento ou uma <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> para pausar a máquina.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UIV |
-| Structure Size (LxWxH) | 13x7x23 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UIV |
+| Tamanho da Estrutura (CxLxA) | 13x7x23 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
 > [!NOTE]
-> IO Nodes work with Observation Array, so most of the mechanic explanation is written in there.
+> Os IO Nodes trabalham em conjunto com o Observation Array, portanto a maior parte da explicação das mecânicas está escrita lá.
 > 
-> This guide only informs you about IO Node's structure, construction, hatches for automation, and OpenComputers integration.
+> Este guia informa apenas sobre a estrutura do IO Node, construção, escotilhas para automação e integração com OpenComputers.
 >
-> Please check [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) and [BEC Line](./bose_einstein_condensate_line.md) guide for overall mechanics and detailed recipes.
+> Consulte o guia do [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) e da [Linha BEC](./bose_einstein_condensate_line.md) para as mecânicas gerais e receitas detalhadas.
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 
 <RecipesFor id="gregtech:gt.blockmachines:15757" handlerBlacklist="gt.recipe.researchStation" />
 
@@ -58,19 +58,19 @@ Optionally, use a <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left"
 
 <RecipesFor id="gregtech:gt.blockcasings.bec:6" handlerBlacklist="gt.recipe.researchStation" />
 
-### Structure
+### Estrutura
 
-The IO Node has no tiered components, and can be rotated or flipped.
+O IO Node não possui componentes escalonados por nível e pode ser girado ou espelhado.
 
-The <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> must face directly into one on the [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) for them to link, but there is no cabling inbetween and they can be up to 128 blocks apart if necessary. Just make sure there are no opaque blocks in between.
+A <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> deve ficar voltada diretamente para uma no [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) para que eles se conectem, mas não há cabeamento entre eles e eles podem ficar a até 128 blocos de distância, se necessário. Apenas certifique-se de que não haja blocos opacos no caminho.
 
-There is no maintenance hatch or even an energy hatch because the IO Node receives all its power from the Observation Array. 
+Não há escotilha de manutenção nem mesmo escotilha de energia, pois o IO Node recebe toda a sua energia do Observation Array. 
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left" /> | 1, Front center, 12th layer |
+| <ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left" /> | 1, Centro frontal, 12ª camada |
 | <ItemLink id="gregtech:gt.blockcasings.bec" showIcon="left" /> | 94 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:3" showIcon="left" /> | 88 |
 | <ItemLink id="gregtech:gt.blockglass1:9" showIcon="left" /> | 56 |
@@ -79,62 +79,62 @@ Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showI
 | <ItemLink id="gregtech:gt.blockcasings.bec:5" showIcon="left" /> | 44 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:4" showIcon="left" /> | 32 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:6" showIcon="left" /> | 20 |
-| <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> | 1, Back center casing |
-| <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> | 0+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
-| <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> | 0+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> | 1, Revestimento central traseiro |
+| <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> | 0+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> | 0+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Bose-Einstein Condensate Teleportation Node can wallshare, although it is useless since multiple IO Nodes' positions are usually gapped by [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) and its hatch position.
+O Bose-Einstein Condensate Teleportation Node pode compartilhar paredes, embora isso seja inútil, já que as posições de múltiplos IO Nodes normalmente ficam espaçadas pelo [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) e pela posição de suas escotilhas.
 
-## Usage
+## Uso
 
-The IO Node has 2 specialized hatches that can help automation: <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> and <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" />.
+O IO Node possui 2 escotilhas especializadas que podem ajudar na automação: <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" />.
 
-<!-- This contents are from BEC line guide - should update both if there are any changes -->
-- <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> : emits a redstone signal if the set condition inside its GUI is true.  
-  There is a comparison operator and a threshold value for the tier of the current requested nanite.
-- <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> : can pause the machine either immediately or upon transitioning to a new input step/nanite when it receives a redstone signal.  
-  Pausing the machine halts all recipe progress and prevents condensate from being inserted, but the IO Node can still read the nanite(s) in the Observation Array, still updates any nanite detector hatches, and still consumes power.
+<!-- Este conteúdo vem do guia da linha BEC - deve atualizar ambos se houver alterações -->
+- <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> : emite um sinal de redstone se a condição definida dentro de sua interface (GUI) for verdadeira.  
+  Há um operador de comparação e um valor limite para o nível do nanite solicitado no momento.
+- <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> : pode pausar a máquina imediatamente ou ao transitar para uma nova etapa de entrada/nanite quando recebe um sinal de redstone.  
+  Pausar a máquina interrompe todo o progresso da receita e impede que o condensado seja inserido, mas o IO Node ainda consegue ler o(s) nanite(s) no Observation Array, continua atualizando quaisquer escotilhas detectoras de nanites e continua consumindo energia.
 
-### OpenComputers Integration
-The IO Node is automatable with OpenComputers and has a few additional functions/methods compared to standard GregTech multiblocks, as seen below. These can be used to dynamically change the speed divisor and gather information about the nanites, condensates, and current recipe.
+### Integração com OpenComputers
+O IO Node é automatizável com OpenComputers e possui algumas funções/métodos adicionais em comparação aos multiblocos padrão do GregTech, conforme visto abaixo. Eles podem ser usados para alterar dinamicamente o divisor de velocidade e coletar informações sobre os nanites, condensados e a receita atual.
 ```lua
--- List all available methods for the IO Node
+-- Lista todos os métodos disponíveis para o IO Node
 local component = require('component')
 local bec_io_node = component.bec_io_node
 
 for k,v in pairs(bec_io_node) do print(k,v) end
 
--- Returns the requested nanite tier as a table {name, tier}
+-- Retorna o nível de nanite solicitado como uma tabela {name, tier}
 bec_io_node.getRequiredTier()
 
--- Returns the provided nanite tier as a table {name, tier}
+-- Retorna o nível de nanite fornecido como uma tabela {name, tier}
 bec_io_node.getProvidedTier()
 
--- Returns the provided nanite amount as a number
+-- Retorna a quantidade de nanites fornecida como um número
 bec_io_node.getAvailableNanites()
 
--- Returns the current types and amounts of condensate required as a table
+-- Retorna os tipos e quantidades atuais de condensado exigidos como uma tabela
 bec_io_node.getRequiredCondensate()
 
--- Returns the current types and amounts of condensate consumed as a table
+-- Retorna os tipos e quantidades atuais de condensado consumidos como uma tabela
 bec_io_node.getConsumedCondensate()
 
--- Returns all recipe steps as a table. Each step has a nanite (table), start tick (number), end tick (number), and index (number)
+-- Retorna todas as etapas da receita como uma tabela. Cada etapa tem um nanite (tabela), tick inicial (número), tick final (número) e índice (número)
 bec_io_node.getRecipeSteps()
 
--- Returns the amount of slowdowns currently applied as a number
+-- Retorna a quantidade de desacelerações aplicadas atualmente como um número
 bec_io_node.getSlowdowns()
 
--- Returns the speed divisor of the IO Node as a number
+-- Retorna o divisor de velocidade do IO Node como um número
 bec_io_node.getManualSlowdown()
 
--- Sets the speed divisor of the IO Node from a number
+-- Define o divisor de velocidade do IO Node a partir de um número
 bec_io_node.setSpeedDivisor(divisor)
 ```
 
-## References
-- [GTNH Wiki: Bose-Einstein Condensate Teleportation Node](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Teleportation_Node)
+## Referências
+- [Wiki do GTNH: Bose-Einstein Condensate Teleportation Node](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Teleportation_Node)

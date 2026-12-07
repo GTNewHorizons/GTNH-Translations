@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Instantly Connecting Pipes
+  title: Conexão Instantânea de Canos
   parent: misc.md
   icon: gregtech:gt.blockmachines:5760
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Instantly Connecting Pipes
-As of 2.9, all GregTech fluid pipes, item pipes, and cables will now connect with no delay, right as they are placed!
+# Conexão Instantânea de Canos
+A partir da 2.9, todos os canos de fluidos, canos de itens e cabos do GregTech agora se conectam sem atraso, assim que são colocados!
 
-Pipes and cables will still only connect to blocks that you explicitly connect them to by placing directly on them. They __will not__ instantly connect to all nearby pipes or cables
+Canos e cabos ainda só se conectarão a blocos aos quais você os conectar explicitamente colocando-os diretamente sobre eles. Eles __não__ se conectarão instantaneamente a todos os canos ou cabos próximos

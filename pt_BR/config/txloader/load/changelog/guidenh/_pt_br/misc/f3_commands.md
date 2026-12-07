@@ -1,19 +1,19 @@
 ---
 navigation:
-  title: F3 Commands
+  title: Comandos F3
   parent: misc.md
   icon: gregtech:gt.metaitem.01:32761
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# F3 Commands
-As part of 2.9, almost all F3 commands now have translatable debug messages. F3+Q and F3+D have also been backported which shows the list of commands, or clears chat respectively.
+# Comandos F3
+Como parte da 2.9, quase todos os comandos F3 agora possuem mensagens de depuração traduzíveis. F3+Q e F3+D também foram portados retroativamente, exibindo a lista de comandos ou limpando o chat, respectivamente.
 
 <FloatingImage src="../assets/misc/f3.png" displayWidth="384">
   <ImageAnnotation>
-    The list of key bindings for debug commands
+    A lista de atalhos de teclado para comandos de depuração
   </ImageAnnotation>
 </FloatingImage>

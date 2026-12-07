@@ -1,9 +1,9 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15546
+- gregtech:gt.blockmachines:15546
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADDQ=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMIA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADDQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMIA=="}
 navigation:
   title: Pyrolyse Oven
   parent: ./multiblocks_index.md

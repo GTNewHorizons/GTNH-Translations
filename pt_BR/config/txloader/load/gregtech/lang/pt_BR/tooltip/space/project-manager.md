@@ -1,4 +1,4 @@
-Module that allows you to manage your space projects
-{light_purple:{bold:The start of something big}}
+Módulo que permite gerenciar seus projetos espaciais
+{light_purple:{bold:O começo de algo grande}}
 {lang:gt.blockmachines.multimachine.project.ig.desc2}
 {lang:gt.blockmachines.multimachine.project.ig.motorT1}

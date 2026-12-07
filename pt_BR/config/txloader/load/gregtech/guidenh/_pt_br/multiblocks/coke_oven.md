@@ -1,10 +1,10 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:236
-  - gregtech:gt.blockmachines:237
+- gregtech:gt.blockmachines:236
+- gregtech:gt.blockmachines:237
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAAGA=="}
-  - {type: "betterquesting", id: "XABK1llCToa6KKcF5Z69GA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAAGA=="}
+- {type: "betterquesting", id: "XABK1llCToa6KKcF5Z69GA=="}
 navigation:
   title: Coke Oven
   parent: ./multiblocks_index.md
@@ -16,83 +16,83 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:236" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" /> is a Stone tier multiblock substituting fuel for a more efficient fuel like Log to Charcoal or Coal to Coal Coke, while producing Creosote Oil as a byproduct, which is also useful for fuel or lubricant sources.
+O <ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" /> é um multibloco de Nível Stone que converte combustíveis em versões mais eficientes, como Tronco (Log) em Carvão Vegetal (Charcoal) ou Carvão (Coal) em Coque de Carvão (Coal Coke), enquanto produz Óleo de Creosoto (Creosote Oil) como subproduto, que também é útil como combustível ou fonte de lubrificante.
 
-The Coke Oven is superseded by the [<ItemLink id="gregtech:gt.blockmachines:15546" showIcon="left" />](./pyrolyse_oven.md) and [<ItemLink id="Railcraft:machine.alpha:12" showIcon="left">Advanced Coke Oven</ItemLink>](./advanced_coke_oven.md) in MV.
+O Coke Oven é substituído pelo [<ItemLink id="gregtech:gt.blockmachines:15546" showIcon="left" />](./pyrolyse_oven.md) e pelo [<ItemLink id="Railcraft:machine.alpha:12" showIcon="left">Advanced Coke Oven</ItemLink>](./advanced_coke_oven.md) em MV.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | Stone |
-| Structure Size (LxWxH) | 3x3x3 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces 10 gibbl/s pollution |
+| Nível de Desbloqueio | Stone |
+| Tamanho da Estrutura (CxLxA) | 3x3x3 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Produz 10 gibbl/s de poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:236" />
 
 <RecipesFor id="gregtech:gt.blockcasings12" />
 
-Optional: If you want automation, you can use <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" />.
+Opcional: se você quiser automação, pode usar <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" />.
 
 <RecipesFor id="gregtech:gt.blockmachines:237" handlerBlacklist="bq_quest" />
 
-A Coke Oven with three Coke Oven Hatches requires 114 <ItemLink id="dreamcraft:CokeOvenBrick" showIcon="left" />, 54 iron, and 18 bronze to build. The bricks cost 190 sand, 114 clay, and 38 uses of the <ItemLink id="dreamcraft:WoodenBrickForm" showIcon="left" />.  
-If you plan to build multiple Coke Ovens (and most players do, to meet the initial fuel demand), it will help to stockpile plenty of these materials.
+Um Coke Oven com três Coke Oven Hatches exige 114 <ItemLink id="dreamcraft:CokeOvenBrick" showIcon="left" />, 54 de ferro e 18 de bronze para ser construído. Os tijolos custam 190 de areia, 114 de argila e 38 usos de <ItemLink id="dreamcraft:WoodenBrickForm" showIcon="left" />.  
+Se você planeja construir vários Coke Ovens (e a maioria dos jogadores faz isso para atender à demanda inicial de combustível), ajudará estocar bastante desses materiais.
 
-### Structure
+### Estrutura
 
-The coke oven can be rotated or flipped.
+O Coke Oven pode ser girado ou espelhado.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" /> | 1, Front center, 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings12" showIcon="left" /> | 0-25, Empty center 3x3x3 cube shape |
-| <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> | 0+, Can replace any <ItemLink id="gregtech:gt.blockcasings12" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" /> | 1, Centro frontal, 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings12" showIcon="left" /> | 0-25, Formato de cubo 3x3x3 com centro oco |
+| <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> | 0+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings12" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
 <GameScene interactive={true} wrap="square" align="right" width="220" height="200">
   <ImportStructure src="/assets/structures/coke_oven_wallshare.snbt" />
 </GameScene>
 
-Coke Ovens may wallshare each of their sides to save on coke oven bricks and coke oven hatches.  
-Wallsharing them saves a significant amount of resources and reduces the number of hatches required - which can be a significant early boost.
+Coke Ovens podem compartilhar paredes em cada um de seus lados para economizar coke oven bricks e coke oven hatches.  
+Compartilhar paredes economiza uma quantidade significativa de recursos e reduz o número de escotilhas necessárias - o que pode dar um ótimo impulso inicial.
 
-The example on the right shows 6 Coke Ovens wallsharing each other, with sharing <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> to reduce costs for crafting Hatches, and ease of automation.
+O exemplo à direita mostra 6 Coke Ovens compartilhando paredes entre si, compartilhando <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> para reduzir os custos de fabricação das escotilhas e facilitar a automação.
 
-## Usage
+## Uso
 
-The Coke Oven is primarily used to burn logs into charcoal, but can also be used to refine coal into coal coke which has twice the burn time and can smelt iron into steel 33% faster in the [<ItemLink id="gregtech:gt.blockmachines:140" showIcon="left" />](./bricked_blast_furnace.md).  
-Cactus coke and sugar coke are very similar renewable alternatives but they are not nearly as energy dense.  
-Check NEI to see all recipes that the Coke Oven processes.
+O Coke Oven é usado principalmente para queimar troncos em carvão vegetal, mas também pode ser usado para refinar carvão em coal coke, que tem o dobro do tempo de queima e consegue fundir ferro em aço 33% mais rápido no [<ItemLink id="gregtech:gt.blockmachines:140" showIcon="left" />](./bricked_blast_furnace.md).  
+Cactus coke e sugar coke são alternativas renováveis bem semelhantes, mas nem de longe tão densas em energia.  
+Confira no NEI todas as receitas que o Coke Oven processa.
 
-### Creosote Oil
-<ItemLink id="NotEnoughItems:neiFluidDisplay:68" showIcon="left" /> is a byproduct of nearly all Coke Oven recipes.  
-Extract creosote oil manually with buckets, fluid cells, seared tanks, and super tanks or automatically with fluid pipes attached to a <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" />.
+### Óleo de Creosoto (Creosote Oil)
+<ItemLink id="NotEnoughItems:neiFluidDisplay:68" showIcon="left" /> é um subproduto de quase todas as receitas do Coke Oven.  
+Extraia o creosote oil manualmente com baldes, células de fluido, seared tanks e super tanks, ou automaticamente com canos de fluido conectados a uma <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" />.
 
-Creosote oil can be used as fuel in a variety of places including vanilla furnaces, the [<ItemLink id="Railcraft:machine.beta:5" showIcon="left" >Railcraft Boiler</ItemLink>](./railcraft_boiler.md), and the [<ItemLink id="gregtech:gt.blockmachines:15529" showIcon="left">Large Boiler</ItemLink>](./large_boiler.md).  
-It can also be used to craft torches very efficiently and make lubricant in a distillery, brewery, or [<ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" />](./distillation_tower.md).
+O creosote oil pode ser usado como combustível em diversos lugares, incluindo fornalhas vanilla, a [<ItemLink id="Railcraft:machine.beta:5" showIcon="left" >Railcraft Boiler</ItemLink>](./railcraft_boiler.md) e a [<ItemLink id="gregtech:gt.blockmachines:15529" showIcon="left">Large Boiler</ItemLink>](./large_boiler.md).  
+Ele também pode ser usado para fabricar tochas de forma muito eficiente e produzir lubrificante em uma distillery, brewery ou [<ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" />](./distillation_tower.md).
 
-The Coke Oven automatically stops processing when there is no more room for creosote oil or charcoal/coke. Therefore, it needs to be emptied every so often to continue working. This can be done manually or automatically--see the following section for a guide on the latter. Creosote oil can also be immediately voided by breaking and replacing the controller.
+O Coke Oven para de processar automaticamente quando não há mais espaço para creosote oil ou carvão vegetal/coque. Portanto, ele precisa ser esvaziado de tempos em tempos para continuar funcionando. Isso pode ser feito manual ou automaticamente--veja a seção a seguir para um guia sobre a segunda opção. O creosote oil também pode ser descartado (voided) imediatamente quebrando e recolocando o controlador.
 
 ### Coke Oven Hatch
-The <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> is required for automating the Coke Oven. The coke oven hatch does not have its own internal inventory and therefore does not drop items or void fluids when broken--only the controller does that.
+A <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> é necessária para automatizar o Coke Oven. A coke oven hatch não possui inventário interno próprio e, portanto, não dropa itens nem descarta fluidos quando quebrada--apenas o controlador faz isso.
 
-The Coke Oven Hatch functions in one of three available modes: input, output (items), and output (fluids). Switch modes by right-clicking the hatch with a screwdriver and rotate the hatch by right-clicking it with a wrench.
+A Coke Oven Hatch funciona em um de três modos disponíveis: entrada (input), saída de itens (output items) e saída de fluidos (output fluids). Alterne os modos clicando com o botão direito na escotilha com uma chave de fenda (screwdriver) e gire a escotilha clicando com o botão direito com uma chave inglesa (wrench).
 
-Coke oven hatches cannot auto-pull from adjacent inventories but they can auto-push, which means a hopper or [conveyor module](/misc/covers.md#conveyor-module) is all that is really required.
+Coke oven hatches não conseguem puxar automaticamente (auto-pull) de inventários adjacentes, mas conseguem empurrar automaticamente (auto-push), o que significa que um funil (hopper) ou [conveyor module](/misc/covers.md#conveyor-module) é tudo o que realmente é necessário.
 
-### Troubleshooting
-1. **Multiblock does not form.** The structure is not built correctly, most likely because a block is occupying the mandatory air at the very center of the structure. The Coke Oven must be hollow to form.
+### Solução de Problemas
+1. **O multibloco não se forma.** A estrutura não está construída corretamente, muito provavelmente porque há um bloco ocupando o espaço de ar obrigatório bem no centro da estrutura. O Coke Oven precisa ser oco para se formar.
 
-1. **Does not run, or stops suddenly.** The outputs are full or inputs are missing. The Coke Oven automatically stops processing if there is nowhere for the outputs to go.
+1. **Não funciona ou para de repente.** As saídas estão cheias ou faltam entradas. O Coke Oven para de processar automaticamente se não houver para onde as saídas irem.
 
-1. **The conveyor module is not pulling any logs into the Coke Ovens.** The conveyor module is likely on an item pipe and therefore needs to be set to IMPORT because it is not attached to the chest or barrel that the logs are probably stored in.
+1. **O conveyor module não está puxando troncos para os Coke Ovens.** O conveyor module provavelmente está em um cano de itens e, portanto, precisa ser configurado para IMPORT, pois não está anexado ao baú ou barril onde os troncos provavelmente estão armazenados.
 
-## References
-- [GTNH Wiki : Coke Oven](https://wiki.gtnewhorizons.com/wiki/Coke_Oven)
+## Referências
+- [Wiki do GTNH : Coke Oven](https://wiki.gtnewhorizons.com/wiki/Coke_Oven)

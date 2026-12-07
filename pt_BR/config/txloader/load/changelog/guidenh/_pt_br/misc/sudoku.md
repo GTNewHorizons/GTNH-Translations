@@ -1,22 +1,22 @@
 ---
 navigation:
-  title: Sudoku Lootgames
+  title: Lootgames de Sudoku
   parent: misc.md
   icon: lootgames:sdk_activator
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-20
 ---
 
-# Sudoku Lootgames
+# Lootgames de Sudoku
 <FloatingImage src="../assets/misc/sudoku.png" displayWidth="180" wrap="square">
   <ImageAnnotation>
-    Example sudoku layouts
+    Exemplos de layouts de sudoku
   </ImageAnnotation>
 </FloatingImage>
-For all of you bored of smashing minesweepers, or "remembering" flashing colours (we can see your paper...), now we have <Color id="GREEN">Sudoku!</Color>. It follows the classic game, and allows you to "quit" the game at any time! The chance of finding one in a lootgame is the same weight of the other 2 pre-existing lootgames, and can be increased through configs if you really enjoy it!
+Para todos vocês que estão cansados de esmagar campos minados ou de "lembrar" cores piscando (nós conseguimos ver o seu papel...), agora temos <Color id="GREEN">Sudoku!</Color>. Ele segue o jogo clássico e permite que você "saia" do jogo a qualquer momento! A chance de encontrar um em um lootgame tem o mesmo peso dos outros 2 lootgames pré-existentes, e pode ser aumentada pelas configurações se você gostar muito!
 
-The starting level starts with 35 blanks, right up to the hardest level with 64 blank spaces to fill! This game does not explode, and as mentioned previously, double left-click will end the game at any time and allow the claiming of any rewards!
+O nível inicial começa com 35 espaços em branco, indo até o nível mais difícil com 64 espaços em branco para preencher! Este jogo não explode e, como mencionado anteriormente, clicar duas vezes com o botão esquerdo encerrará o jogo a qualquer momento e permitirá resgatar quaisquer recompensas!
 
-The controls are super simple. On any blank space, left click to increase the number, right click to decrease!
+Os controles são supersimples. Em qualquer espaço em branco, clique com o botão esquerdo para aumentar o número e com o botão direito para diminuir!

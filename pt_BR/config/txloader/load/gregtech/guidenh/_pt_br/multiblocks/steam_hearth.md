@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31087
+- gregtech:gt.blockmachines:31087
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADZg=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADZg=="}
 navigation:
   title: Steam Hearth
   parent: ./multiblocks_index.md
@@ -14,24 +14,24 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:31087" tier={1} />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:31087" showIcon="left" /> is a multiblock furnace available in the Steam age. It uses steam to smelt items in batches, processing up to eight copies of the same recipe at once. Blasting and Smoking modes can further speed up eligible metal and food recipes, respectively.
+O <ItemLink id="gregtech:gt.blockmachines:31087" showIcon="left" /> é uma fornalha multibloco disponível na Era do Vapor (Steam age). Ele usa vapor para fundir itens em lotes, processando até oito cópias da mesma receita de uma vez. Os modos Blasting e Smoking podem acelerar ainda mais receitas elegíveis de metais e alimentos, respectivamente.
 
-The Steam Hearth has basic bronze and high pressure steel structures that share the same controller. It does not consume electric power, but the boiler must provide a continuous steam supply.
+O Steam Hearth possui estruturas básicas de bronze e de alta pressão de aço que compartilham o mesmo controlador. Ele não consome energia elétrica, mas a caldeira deve fornecer um suprimento contínuo de vapor.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | Steam; the controller recipe requires a High Pressure Steam Furnace and other materials |
-| Dimensions | 3×3×3, with the controller at the front center of the second layer |
-| Power | Exactly one Steam Hatch; no Energy Hatch |
-| Processing modes | Furnace, Blasting, and Smoking; accepted items depend on the selected recipe map |
-| Parallels | Up to eight copies of the same recipe; the high pressure structure does not raise this limit |
-| Processing bonuses | In Furnace mode, the basic structure runs at 125% of a singleblock bronze Steam Furnace's speed and 62.5% of its steam consumption rate per parallel |
-| Upgrades and overclocking | The high pressure structure doubles speed and steam consumption rate; no voltage overclocking |
-| Maintenance and pollution | No maintenance, no pollution, and no Muffler Hatch required |
+| Nível de desbloqueio | Steam; a receita do controlador exige uma High Pressure Steam Furnace e outros materiais |
+| Dimensões | 3×3×3, com o controlador no centro frontal da segunda camada |
+| Energia | Exatamente uma Escotilha de Vapor (Steam Hatch); sem Escotilha de Energia (Energy Hatch) |
+| Modos de processamento | Furnace, Blasting e Smoking; os itens aceitos dependem do mapa de receitas selecionado |
+| Paralelos | Até oito cópias da mesma receita; a estrutura de alta pressão não aumenta esse limite |
+| Bônus de processamento | No modo Furnace, a estrutura básica funciona a 125% da velocidade de uma Steam Furnace monobloco de bronze e a 62,5% de sua taxa de consumo de vapor por paralelo |
+| Atualizações e overclocking | A estrutura de alta pressão dobra a velocidade e a taxa de consumo de vapor; sem overclocking de tensão |
+| Manutenção e poluição | Sem manutenção, sem poluição e sem necessidade de Escotilha de Silenciador (Muffler Hatch) |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller, basic casing, and Steam Hatch are shown below. Click the items in the table to view recipes for the other components.
+As receitas atuais para o controlador, revestimento básico e Steam Hatch são exibidas abaixo. Clique nos itens da tabela para ver as receitas dos outros componentes.
 
 <RecipesFor id="gregtech:gt.blockmachines:31087" />
 
@@ -39,119 +39,119 @@ The current recipes for the controller, basic casing, and Steam Hatch are shown 
 
 <RecipesFor id="gregtech:gt.blockmachines:31040" />
 
-### Structure Materials
+### Materiais da Estrutura
 
-The following quantities assume one Steam Hatch, one Input Bus, and one Output Bus. The basic structure uses bronze components, while the high pressure structure uses their steel counterparts. **All four types of structure component must be of the same tier.**
+As quantidades a seguir pressupõem um Steam Hatch, um Input Bus e um Output Bus. A estrutura básica usa componentes de bronze, enquanto a estrutura de alta pressão usa seus equivalentes de aço. **Todos os quatro tipos de componentes estruturais devem ser do mesmo nível.**
 
-| Component | Basic structure | High pressure structure | Quantity and position |
+| Componente | Estrutura básica | Estrutura de alta pressão | Quantidade e posição |
 | --- | --- | --- | --- |
-| Casing | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | Six in the basic setup; casing positions on the bottom and middle layers may be replaced with the hatches or buses below, but at least two actual casings must remain |
-| Gear Box | <ItemLink id="gregtech:gt.blockcasings2:2" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:3" showIcon="left" /> | Four, at the center of each edge of the top layer |
-| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Four, at the center of each edge of the bottom layer |
-| Firebox | <ItemLink id="gregtech:gt.blockcasings3:13" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings3:14" showIcon="left" /> | Three, at the center of the left, right, and rear sides of the middle layer |
-| Controller | <ItemLink id="gregtech:gt.blockmachines:31087" showIcon="left" /> | Same controller | One, at the front center of the second layer |
-| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Same hatch | Exactly one, replacing a casing |
-| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Same bus | At least one, replacing a casing |
+| Revestimento (Casing) | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | Seis na configuração básica; posições de revestimento nas camadas inferior e intermediária podem ser substituídas pelas escotilhas ou barramentos abaixo, mas pelo menos dois revestimentos reais devem permanecer |
+| Gear Box | <ItemLink id="gregtech:gt.blockcasings2:2" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:3" showIcon="left" /> | Quatro, no centro de cada borda da camada superior |
+| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Quatro, no centro de cada borda da camada inferior |
+| Firebox | <ItemLink id="gregtech:gt.blockcasings3:13" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings3:14" showIcon="left" /> | Três, no centro dos lados esquerdo, direito e traseiro da camada intermediária |
+| Controlador | <ItemLink id="gregtech:gt.blockmachines:31087" showIcon="left" /> | Mesmo controlador | Um, no centro frontal da segunda camada |
+| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Mesma escotilha | Exatamente um, substituindo um revestimento |
+| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
 
-There are nine positions for casings or hatches. Installing the three required interfaces leaves six casings. Each additional bus replaces another casing. Hatches cannot replace Gear Boxes, Pipe Casings, or Fireboxes.
+Há nove posições para revestimentos ou escotilhas. Instalar as três interfaces exigidas deixa seis revestimentos. Cada barramento adicional substitui outro revestimento. Escotilhas não podem substituir Gear Boxes, Pipe Casings ou Fireboxes.
 
-### Building by Layer
+### Construção por Camada
 
-Build the bottom layer first, then the middle layer containing the controller, and finally the four Gear Boxes on top. Empty positions in the preview do not need to be filled with casings. The structure requires neither glass nor Heating Coils.
+Construa primeiro a camada inferior, depois a camada intermediária contendo o controlador e, por fim, as quatro Gear Boxes no topo. Posições vazias na pré-visualização não precisam ser preenchidas com revestimentos. A estrutura não exige vidro nem Heating Coils.
 
-Place the Steam Hatch and steam Input and Output Buses in suitable casing positions for convenient pipe connections. Ordinary electric machine Input and Output Buses cannot replace the steam versions. Maintenance and Muffler Hatches are not required.
+Posicione o Steam Hatch e os Steam Input e Output Buses em posições adequadas de revestimento para facilitar as conexões de canos. Barramentos de Entrada e Saída de máquinas elétricas comuns não podem substituir as versões a vapor. Escotilhas de Manutenção e de Silenciador não são necessárias.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. Master channel tier 1 selects the basic structure, and tier 2 selects the high pressure structure. After assisted construction, install the hatches and check the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. O canal mestre tier 1 seleciona a estrutura básica, e o tier 2 seleciona a estrutura de alta pressão. Após a construção assistida, instale as escotilhas e verifique a estrutura.
 
-## Uses and Processing Modes
+## Usos e Modos de Processamento
 
-The Steam Hearth can process furnace recipes in bulk, producing items such as stone, glass, directly smelted materials, and cooked food. Different inputs may yield different products. Check NEI before smelting, especially before using intermediate products from an ore processing chain.
+O Steam Hearth pode processar receitas de fornalha em massa, produzindo itens como pedra, vidro, materiais fundidos diretamente e alimentos cozidos. Entradas diferentes podem gerar produtos diferentes. Verifique o NEI antes de fundir, especialmente antes de usar produtos intermediários de uma cadeia de processamento de minérios.
 
-Right-click the controller with a <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> to cycle through **Furnace → Blasting → Smoking → Furnace**. You can also use the mode button in the GUI. Waila and the controller interface show the current mode.
+Clique com o botão direito no controlador com uma <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> para alternar entre **Furnace → Blasting → Smoking → Furnace**. Você também pode usar o botão de modo na interface (GUI). O Waila e a interface do controlador exibem o modo atual.
 
-| Mode | Accepted recipes | Change relative to Furnace mode at the same structure tier |
+| Modo | Receitas aceitas | Alteração em relação ao modo Furnace no mesmo nível estrutural |
 | --- | --- | --- |
-| Furnace | Ordinary furnace recipes | Base speed and steam consumption rate |
-| Blasting | Metal recipes accepted by the Et Futurum Blast Furnace | Double speed and steam consumption rate |
-| Smoking | Food recipes accepted by the Et Futurum Smoker | Double speed and steam consumption rate |
+| Furnace | Receitas comuns de fornalha | Velocidade e taxa de consumo de vapor base |
+| Blasting | Receitas de metais aceitas pela Blast Furnace do Et Futurum | Dobra a velocidade e a taxa de consumo de vapor |
+| Smoking | Receitas de alimentos aceitas pelo Smoker do Et Futurum | Dobra a velocidade e a taxa de consumo de vapor |
 
-Blasting and Smoking only process items in their respective recipe maps; they do not automatically fall back to Furnace mode. If an item with a furnace recipe does not process, check the selected mode first. Being a metal or food item alone does not guarantee a recipe in the specialized mode.
+Blasting e Smoking processam apenas itens em seus respectivos mapas de receitas; eles não retornam automaticamente ao modo Furnace. Se um item com receita de fornalha não for processado, verifique primeiro o modo selecionado. Ser um item de metal ou alimento por si só não garante uma receita no modo especializado.
 
 > [!NOTE]
-> Blasting here corresponds to the Blast Furnace processing introduced in Minecraft 1.14+. It cannot replace an [Electric Blast Furnace](./electric_blast_furnace.md) or Bricked Blast Furnace. It has no heat or Heating Coil mechanic, and selecting Blasting does not enable Electric Blast Furnace recipes.
+> Blasting aqui corresponde ao processamento da Blast Furnace introduzido no Minecraft 1.14+. Ele não pode substituir uma [Electric Blast Furnace](./electric_blast_furnace.md) ou Bricked Blast Furnace. Ele não possui mecânica de calor ou Heating Coil, e selecionar Blasting não habilita receitas da Electric Blast Furnace.
 
-### First Startup
+### Primeira Inicialização
 
-1. Check the structure and confirm that the Steam Hatch, steam Input Bus, and steam Output Bus are installed.
-2. Connect the steam pipe to the Steam Hatch and confirm that steam actually enters it.
-3. Select the appropriate mode for the input and leave space in the Output Bus.
-4. Enable the machine and supply a small amount of ingredients. Watch the products and stored steam.
-5. Confirm a continuous steam supply before increasing ingredient input and parallel count.
+1. Verifique a estrutura e confirme que o Steam Hatch, o Steam Input Bus e o Steam Output Bus estão instalados.
+2. Conecte o cano de vapor ao Steam Hatch e confirme que o vapor realmente entra nele.
+3. Selecione o modo apropriado para a entrada e deixe espaço no Output Bus.
+4. Ative a máquina e forneça uma pequena quantidade de ingredientes. Observe os produtos e o vapor armazenado.
+5. Confirme um fornecimento contínuo de vapor antes de aumentar a entrada de ingredientes e a contagem de paralelos.
 
-## Steam Supply and Throughput
+## Fornecimento de Vapor e Vazão
 
-The Steam Hearth processes up to eight copies of **the same recipe** at once. It does not process eight different items together in one cycle. Actual parallels also depend on ingredient quantities, output space, and the parallel limit set in the GUI.
+O Steam Hearth processa até oito cópias de **uma mesma receita** de uma vez. Ele não processa oito itens diferentes juntos em um ciclo. Os paralelos reais também dependem das quantidades de ingredientes, do espaço de saída e do limite de paralelos definido na interface (GUI).
 
-In Furnace mode, the basic structure runs at 125% of a singleblock bronze Steam Furnace's speed, taking approximately 80% of its time. Its steam consumption rate per parallel is 62.5% of that furnace's rate. Combining these bonuses gives approximately 50% of the total steam consumption for the same item. Running multiple parallels still increases the machine's instantaneous steam demand.
+No modo Furnace, a estrutura básica funciona a 125% da velocidade de uma Steam Furnace monobloco de bronze, levando aproximadamente 80% do seu tempo. Sua taxa de consumo de vapor por paralelo é de 62,5% da taxa dessa fornalha. Combinar esses bônus resulta em aproximadamente 50% do consumo total de vapor para o mesmo item. Executar múltiplos paralelos ainda aumenta a demanda instantânea de vapor da máquina.
 
-The following comparison uses **the basic structure in Furnace mode, with the same parallel count**, as the baseline:
+A comparação a seguir usa **a estrutura básica no modo Furnace, com a mesma contagem de paralelos**, como referência base:
 
-| Structure and mode | Processing speed | Steam consumption rate |
+| Estrutura e modo | Velocidade de processamento | Taxa de consumo de vapor |
 | --- | --- | --- |
-| Basic structure, Furnace | 1× | 1× |
-| Basic structure, Blasting or Smoking | 2× | 2× |
-| High pressure structure, Furnace | 2× | 2× |
-| High pressure structure, Blasting or Smoking | 4× | 4× |
+| Estrutura básica, Furnace | 1× | 1× |
+| Estrutura básica, Blasting ou Smoking | 2× | 2× |
+| Estrutura de alta pressão, Furnace | 2× | 2× |
+| Estrutura de alta pressão, Blasting ou Smoking | 4× | 4× |
 
-The mode and high pressure bonuses stack. Both increase speed and steam consumption rate together, mainly improving throughput. They do not halve the total steam consumed per item again. Actual time and consumption are also affected by tick and integer rounding.
+Os bônus de modo e de alta pressão se acumulam. Ambos aumentam a velocidade e a taxa de consumo de vapor em conjunto, melhorando principalmente a vazão. Eles não reduzem novamente pela metade o vapor total consumido por item. O tempo real e o consumo também são afetados pelo arredondamento de ticks e números inteiros.
 
-Size boilers and pipes for **the steam consumption rate during operation**, rather than relying only on the Steam Hatch's 64,000 L capacity.
+Dimensione as caldeiras e os canos para a **taxa de consumo de vapor durante a operação**, em vez de depender apenas da capacidade de 64.000 L do Steam Hatch.
 
-Use Waila to check the operating steam consumption rate and watch whether stored steam keeps falling during continuous processing. If an interface uses L/t, multiply by 20 to obtain L/s at normal 20 TPS. Use matching units when comparing pipe throughput. If supply is insufficient, lower the parallel limit in the GUI, then expand boiler production or improve the pipes.
+Use o Waila para verificar a taxa de consumo de vapor em operação e observe se o vapor armazenado continua caindo durante o processamento contínuo. Se uma interface usar L/t, multiplique por 20 para obter L/s a 20 TPS normais. Use unidades compatíveis ao comparar a vazão dos canos. Se o fornecimento for insuficiente, reduza o limite de paralelos na interface (GUI) e depois expanda a produção da caldeira ou melhore os canos.
 
 > [!WARNING]
-> Running out of steam during processing aborts the current operation without returning consumed ingredients. Before upgrading to high pressure or selecting a faster mode, check steam production and pipe throughput.
+> Ficar sem vapor durante o processamento aborta a operação atual sem devolver os ingredientes consumidos. Antes de atualizar para alta pressão ou selecionar um modo mais rápido, verifique a produção de vapor e a vazão dos canos.
 
-## Upgrading to High Pressure
+## Atualizando para Alta Pressão
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31087" tier={2} />
 </GameScene>
 
-The high pressure structure keeps the same dimensions, hatch positions, and controller. However, **all Bronze Plated Bricks, Bronze Gear Boxes, Bronze Pipe Casings, and Bronze Fireboxes must be replaced with their steel counterparts in the table**. Replacing only the casings or Fireboxes, or mixing components from both tiers, fails the tier check.
+A estrutura de alta pressão mantém as mesmas dimensões, posições de escotilha e controlador. No entanto, **todos os Bronze Plated Bricks, Bronze Gear Boxes, Bronze Pipe Casings e Bronze Fireboxes devem ser substituídos por seus equivalentes de aço na tabela**. Substituir apenas os revestimentos ou Fireboxes, ou misturar componentes de ambos os níveis, faz a verificação de nível falhar.
 
-Stop processing and ingredient input before upgrading. After replacing the components, check the structure again and confirm that the machine reports the high pressure tier before restoring steam and production.
+Interrompa o processamento e a entrada de ingredientes antes de atualizar. Após substituir os componentes, verifique a estrutura novamente e confirme se a máquina relata o nível de alta pressão antes de restaurar o vapor e a produção.
 
-High pressure is a structure tier, not a separate steam fluid. The machine still uses ordinary steam, and the existing Steam Hatch and steam buses can be reused. No electric Energy Hatch is needed. The upgrade doubles speed and steam consumption rate, while the maximum remains eight parallels.
+Alta pressão é um nível estrutural, e não um fluido de vapor separado. A máquina ainda usa vapor comum, e o Steam Hatch e os barramentos a vapor existentes podem ser reutilizados. Nenhuma Escotilha de Energia elétrica é necessária. A atualização dobra a velocidade e a taxa de consumo de vapor, enquanto o máximo continua sendo oito paralelos.
 
-## Automation and Sorting
+## Automação e Classificação
 
-Steam Input and Output Buses each have four item slots. They do not automatically pull ingredients from adjacent chests or push products into them. Simply placing a chest next to a bus does not automate transport.
+Os Steam Input e Output Buses possuem quatro slots de itens cada. Eles não puxam automaticamente ingredientes de baús adjacentes nem empurram produtos para eles. Simplesmente colocar um baú ao lado de um barramento não automatiza o transporte.
 
-- **Input:** Use hoppers, GT Item Pipes, Conveyor Modules, Item Conduits, or similar equipment to insert items through the Input Bus's front face.
-- **Output:** Actively extract from the Output Bus's front face with pipes, conduits, or Conveyor Modules, then send the products to storage or the next machine.
-- **Steam:** Use fluid pipes to deliver boiler output to the Steam Hatch. Item buses cannot receive steam.
-- **Sorting:** Filter the transport equipment for the intended ingredients so items that the current mode cannot process do not fill the input slots.
+- **Entrada:** Use funis (hoppers), GT Item Pipes, Conveyor Modules, Item Conduits ou equipamentos semelhantes para inserir itens pela face frontal do Input Bus.
+- **Saída:** Extraia ativamente da face frontal do Output Bus com canos, conduítes ou Conveyor Modules e depois envie os produtos para o armazenamento ou próxima máquina.
+- **Vapor:** Use canos de fluidos para levar a produção da caldeira ao Steam Hatch. Barramentos de itens não podem receber vapor.
+- **Classificação:** Filtre o equipamento de transporte para os ingredientes pretendidos, de modo que itens que o modo atual não possa processar não preencham os slots de entrada.
 
-If you frequently need to process metals, food, and other materials at the same time, use separate machines or switch modes when changing ingredients. More Input Buses increase the item buffer but do not raise the parallel limit. More Output Buses can reduce output blockages.
+Se você precisar frequentemente processar metais, alimentos e outros materiais ao mesmo tempo, use máquinas separadas ou alterne os modos ao trocar os ingredientes. Mais Input Buses aumentam o buffer de itens, mas não elevam o limite de paralelos. Mais Output Buses podem reduzir bloqueios na saída.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Incomplete structure | Controller at the front center of the second layer; correct positions for four Gear Boxes, four Pipe Casings, and three Fireboxes |
-| Structure tier mismatch | Casings, Gear Boxes, Pipe Casings, and Fireboxes must all be of the same tier; check for bronze components left after upgrading |
-| Missing Steam Hatch or bus | Exactly one Steam Hatch and at least one steam Input and Output Bus; check for incorrect hatch types |
-| Structure fails after adding buses | At least two actual casings must remain; buses cannot replace Gear Boxes, Pipe Casings, or Fireboxes |
-| Ingredients present but no recipe found | Correct mode, a valid recipe for the item in that mode, and enough output space |
-| Stops after starting despite stored steam | Sufficient sustained supply, pipe restrictions or shared supply, and whether the parallel count, high pressure tier, or faster mode exceeds boiler capacity |
-| Chest beside a bus does not transfer items | Steam buses do not automatically pull or push items; check active transport equipment, connection faces, directions, and filters |
-| Fewer than eight recipes processed | Enough ingredients for the same recipe, the GUI parallel limit, and output space for all products |
-| Steam consumption increases after upgrading | High pressure doubles consumption rate, and Blasting or Smoking can double it again; increase the steam supply accordingly |
+| Estrutura incompleta | Controlador no centro frontal da segunda camada; posições corretas para quatro Gear Boxes, quatro Pipe Casings e três Fireboxes |
+| Incompatibilidade de nível da estrutura | Revestimentos, Gear Boxes, Pipe Casings e Fireboxes devem ser todos do mesmo nível; verifique se sobraram componentes de bronze após a atualização |
+| Steam Hatch ou barramento ausente | Exatamente um Steam Hatch e pelo menos um Steam Input e Output Bus; verifique se há tipos incorretos de escotilha |
+| A estrutura falha após adicionar barramentos | Pelo menos dois revestimentos reais devem permanecer; barramentos não podem substituir Gear Boxes, Pipe Casings ou Fireboxes |
+| Ingredientes presentes, mas nenhuma receita encontrada | Modo correto, uma receita válida para o item nesse modo e espaço de saída suficiente |
+| Para após iniciar apesar do vapor armazenado | Suprimento sustentado suficiente, restrições nos canos ou fornecimento compartilhado e se a contagem de paralelos, nível de alta pressão ou modo mais rápido excede a capacidade da caldeira |
+| Baú ao lado de um barramento não transfere itens | Barramentos a vapor não puxam nem empurram itens automaticamente; verifique o equipamento de transporte ativo, faces de conexão, direções e filtros |
+| Menos de oito receitas processadas | Ingredientes suficientes para a mesma receita, o limite de paralelos na GUI e espaço de saída para todos os produtos |
+| O consumo de vapor aumenta após atualizar | A alta pressão dobra a taxa de consumo, e Blasting ou Smoking pode dobrá-la novamente; aumente o fornecimento de vapor de acordo |
 
-See [Multiblock Machines](./multiblocks_index.md) for general structure checks and tool controls.
+Veja [Máquinas Multibloco](./multiblocks_index.md) para verificações gerais de estrutura e controles de ferramentas.
 
-## References
+## Referências
 
-- [GTNH Wiki: Steam Hearth](https://wiki.gtnewhorizons.com/wiki/Steam_Hearth)
+- [Wiki do GTNH: Steam Hearth](https://wiki.gtnewhorizons.com/wiki/Steam_Hearth)

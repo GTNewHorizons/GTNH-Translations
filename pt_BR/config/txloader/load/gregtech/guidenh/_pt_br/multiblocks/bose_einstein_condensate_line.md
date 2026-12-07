@@ -10,72 +10,72 @@ navigation:
   <ImportStructure src="/assets/structures/bec_line.snbt" />
 </GameScene>
 
-The **Bose-Einstein Condensate** (BEC) Line is a series of four(+1 as optional) UIV tier multiblocks for assembling exotic machine parts from entangled condensate. 
+A Linha de **Condensado de Bose-Einstein** (BEC) é uma série de quatro (+1 opcional) multiblocos de Nível UIV para montar peças exóticas de máquinas a partir de condensado emaranhado.
 
-The line begins with converting regular fluids into condensate at the cost of power in the [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md). The condensate is automatically pushed to any [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) on the network for storage whether or not there is enough space available. Optionally, a [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">Maxwell Gate</ItemLink>](./bose_einstein_condensate_maxwell_gate.md) can control the flow of entangled condensate with a one-directional filter. Items are supplied directly to one of the [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) which immediately begins processing the recipe regardless of current condensate levels. The [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) then transfers the requested condensate from the Containment Field(s) to the IO Node(s) while covering their power cost and holding the requested nanites for recipes. The nanites in the Observation Array must be rapidly swapped out to perfectly match the requested nanite at all times and maximize the processing speed of the IO Node(s).
+A linha começa convertendo fluidos comuns em condensado ao custo de energia no [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md). O condensado é enviado automaticamente para quaisquer [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) na rede para armazenamento, havendo ou não espaço suficiente disponível. Opcionalmente, um [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">Maxwell Gate</ItemLink>](./bose_einstein_condensate_maxwell_gate.md) pode controlar o fluxo do condensado emaranhado com um filtro unidirecional. Os itens são fornecidos diretamente a um dos [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md), que começa imediatamente a processar a receita independentemente dos níveis atuais de condensado. O [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) então transfere o condensado solicitado do(s) Containment Field(s) para o(s) IO Node(s) enquanto cobre seu custo de energia e mantém os nanites solicitados para as receitas. Os nanites no Observation Array devem ser trocados rapidamente para corresponder perfeitamente ao nanite solicitado o tempo todo e maximizar a velocidade de processamento do(s) IO Node(s).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UIV |
-| Structure Size (LxWxH) | Varies |
-| Power | Varies |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UIV |
+| Tamanho da Estrutura (CxLxA) | Varia |
+| Energia | Varia |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-You can check each multiblock's documents to see how to craft and construct the BEC multiblocks.
+## Fabricação e Construção
+Você pode consultar os documentos de cada multibloco para ver como fabricar e construir os multiblocos da BEC.
 - [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left" />](./bose_einstein_condensate_entanglement_apparatus.md)
 - [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left" />](./bose_einstein_condensate_containment_field.md)
 - [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left" />](./bose_einstein_condensate_observation_array.md) 
 - [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left" />](./bose_einstein_condensate_teleportation_node.md)
-- [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left" />](./bose_einstein_condensate_maxwell_gate.md)(Optional)
+- [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left" />](./bose_einstein_condensate_maxwell_gate.md)(Opcional)
 
 
-### Structure
-BEC Line requires <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> connected by <ItemLink id="gregtech:gt.blockmachines:15475" showIcon="left" /> or <ItemLink id="gregtech:gt.blockmachines:15477" showIcon="left" /> to transport condensate between multiblocks, and Condensate conduit can bend, split or merge freely, and do not need to be colored to connect.
+### Estrutura
+A Linha BEC exige <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> conectados por <ItemLink id="gregtech:gt.blockmachines:15475" showIcon="left" /> ou <ItemLink id="gregtech:gt.blockmachines:15477" showIcon="left" /> para transportar condensado entre os multiblocos, e o conduíte de condensado pode fazer curvas, dividir-se ou unir-se livremente, sem precisar ser colorido para conectar.
 
 > [!TIP]
-> Kissing two Condensate Hatch without conduit is also considered as connection.
+> Encostar duas Condensate Hatch diretamente sem conduíte também é considerado uma conexão.
 
-<ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> is also required for linking [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) up to 16 [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Node(s)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) around it.  
-Each pair must face each other and form a perfectly straight line along one of the axes (no bends or diagonals), but there is no cabling inbetween and they can be up to 128 blocks apart if necessary.  
-A valid line-of-sight connection creates a beacon-like animation between the hatches to signal that it is operational.
+<ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> também é exigido para vincular o [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) a até 16 [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Node(s)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) ao redor dele.  
+Cada par deve ficar de frente um para o outro e formar uma linha perfeitamente reta ao longo de um dos eixos (sem curvas ou diagonais), mas não há cabeamento entre eles e podem ficar a até 128 blocos de distância, se necessário.  
+Uma conexão válida com linha de visão cria uma animação semelhante a um farol entre as escotilhas para indicar que está operacional.
 
-Optionally, use the following hatches to assist with the automation of the BEC Line. OpenComputers can also help gather information about the machines and dynamically change their variables and filters.
+Opcionalmente, use as escotilhas a seguir para auxiliar na automação da Linha BEC. O OpenComputers também pode ajudar a coletar informações sobre as máquinas e alterar dinamicamente suas variáveis e filtros.
 
-- The <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" /> on the [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) emits a redstone signal if the set condition inside its GUI is true.  
-  There is a filter for specifying a particular type of condensate, a comparison operator, and a threshold value. Leave the filter blank to sum all stored condensates together.
-- The <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> on the [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) emits a redstone signal if the set condition inside its GUI is true.  
-  There is a comparison operator and a threshold value for the tier of the current requested nanite.
-- The <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> on the [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) can pause the machine either immediately or upon transitioning to a new input step/nanite when it receives a redstone signal.  
-  Pausing the machine halts all recipe progress and prevents condensate from being inserted, but the IO Node can still read the nanite(s) in the Observation Array, still updates any nanite detector hatches, and still consumes power.
+- O <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" /> nos [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) emite um sinal de redstone se a condição definida em sua interface for verdadeira.  
+  Há um filtro para especificar um tipo específico de condensado, um operador de comparação e um valor limite. Deixe o filtro em branco para somar todos os condensados armazenados.
+- O <ItemLink id="gregtech:gt.blockmachines:15758" showIcon="left" /> no [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) emite um sinal de redstone se a condição definida em sua interface for verdadeira.  
+  Há um operador de comparação e um valor limite para o nível do nanite solicitado no momento.
+- O <ItemLink id="gregtech:gt.blockmachines:15759" showIcon="left" /> no [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) pode pausar a máquina imediatamente ou ao fazer a transição para uma nova etapa de entrada/nanite quando recebe um sinal de redstone.  
+  Pausar a máquina interrompe todo o progresso da receita e impede que condensado seja inserido, mas o IO Node ainda consegue ler o(s) nanite(s) no Observation Array, ainda atualiza quaisquer escotilhas detectoras de nanite e ainda consome energia.
 
-## Usage
+## Uso
 
-The BEC Line is effectively a large assembler for exotic machine parts. It is required for [<ItemLink id="gregtech:gt.blockmachines:15410" showIcon="left" />](./eye_of_harmony.md) field generators, the T3 chassis for the [<ItemLink id="gregtech:gt.blockmachines:14050" showIcon="left" />](./exo_foundry.md), all [<ItemLink id="SGCraft:stargateBase" showIcon="left">Stargate</ItemLink>](./stargate.md) components, and more. 
+A Linha BEC é, na prática, uma grande montadora para peças exóticas de máquinas. Ela é exigida para geradores de campo do [<ItemLink id="gregtech:gt.blockmachines:15410" showIcon="left" />](./eye_of_harmony.md), o chassi T3 da [<ItemLink id="gregtech:gt.blockmachines:14050" showIcon="left" />](./exo_foundry.md), todos os componentes do [<ItemLink id="SGCraft:stargateBase" showIcon="left">Stargate</ItemLink>](./stargate.md) e muito mais.
 
-BEC recipes appear as Assembly Line recipes in NEI but there is no strict item or condensate order to follow. Instead, they have a certain number of equal-length steps equivalent to their number of solid inputs. The steps are not exactly hard stops but each one requests a specific nanite tier or better to run. The general workflow for processing BEC recipes is listed below and explained in much more intricate detail in the each multiblock's guides.
+As receitas da BEC aparecem como receitas de Assembly Line no NEI, mas não há uma ordem estrita de itens ou condensados a seguir. Em vez disso, elas têm um certo número de etapas de igual duração equivalente ao número de entradas sólidas. As etapas não são exatamente paradas rígidas, mas cada uma solicita um nível específico de nanite ou superior para rodar. O fluxo de trabalho geral para processar receitas da BEC está listado abaixo e explicado com muito mais detalhes nos guias de cada multibloco.
 
-1. Insert fluid into the [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) to convert it into condensate at the cost of power.
-1. The condensate is pushed to any [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) on the network for storage, whether or not there is enough space available.
-1. Optionally, a [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">Maxwell Gate</ItemLink>](./bose_einstein_condensate_maxwell_gate.md) can control the flow of condensate's direction, and which condensate can pass the machine, which can make user stock condensates while keep crafting network clean.
-1. Items are supplied directly to one of the [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) which immediately begins processing the recipe regardless of current condensate levels.
-1. The [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) receive requests from IO Node(s) and provide condensates from connected network, while covering their power cost and holding the requested nanites for recipes.
-1. The nanites in the [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) must be rapidly swapped out to perfectly match the requested nanite at all times and maximize the processing speed of the IO Node(s).
+1. Insira fluido no [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) para convertê-lo em condensado ao custo de energia.
+1. O condensado é enviado para quaisquer [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) na rede para armazenamento, havendo ou não espaço suficiente disponível.
+1. Opcionalmente, um [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">Maxwell Gate</ItemLink>](./bose_einstein_condensate_maxwell_gate.md) pode controlar a direção do fluxo do condensado e qual condensado pode passar pela máquina, o que permite ao usuário estocar condensados enquanto mantém a rede de fabricação limpa.
+1. Os itens são fornecidos diretamente a um dos [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md), que começa imediatamente a processar a receita independentemente dos níveis atuais de condensado.
+1. O [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) recebe solicitações do(s) IO Node(s) e fornece condensados da rede conectada, enquanto cobre seu custo de energia e mantém os nanites solicitados para as receitas.
+1. Os nanites no [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) devem ser trocados rapidamente para corresponder perfeitamente ao nanite solicitado o tempo todo e maximizar a velocidade de processamento do(s) IO Node(s).
 
-There are also a few additional challenges that could potentially inflict penalties or void outputs if not careful.
+Há também alguns desafios adicionais que podem infligir penalidades ou descartar (void) saídas se não houver cuidado.
 
-- When [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md)'s capacity exceeds, multiblock will void 11% of all condensates until it falls back below the maximum capacity. This penalty applies evenly to all stored condensates and never prioritizes any one over the others.
-- [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) will slow down when there are unrequested condensates exists on the network while processing, and will halt the operation and void all inputs received when network contains more than three unrequested condensates.
-- [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) will slow down drastically when [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) provides higher tier of nanites than current step requires.
+- Quando a capacidade dos [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) é excedida, o multibloco descartará 11% de todos os condensados até voltar abaixo da capacidade máxima. Essa penalidade se aplica igualmente a todos os condensados armazenados e nunca prioriza um sobre os outros.
+- Os [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) ficarão mais lentos quando houver condensados não solicitados na rede durante o processamento, e interromperão a operação e descartarão todas as entradas recebidas quando a rede contiver mais de três condensados não solicitados.
+- Os [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">Teleportation Nodes (IO Nodes)</ItemLink>](./bose_einstein_condensate_teleportation_node.md) ficarão drasticamente mais lentos quando o [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) fornecer um nível de nanites maior do que a etapa atual exige.
 
-### Recipes
+### Receitas
 
 <details>
-  <summary>UEV Recipes</summary>
+  <summary>Receitas UEV</summary>
 
-  | Recipes | Duration | Required Condensate | Requested Nanite Tiers by Step ||||
+  | Receitas | Duração | Condensado Exigido | Níveis de Nanite Solicitados por Etapa ||||
   | --- | --- | --- | --- | --- | --- | --- |
   | <ItemLink id="gregtech:gt.metaitem.03:32319" showIcon="left" /> | 300 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:944" /><ItemImage id="NotEnoughItems:neiFluidDisplay:946" /><ItemImage id="NotEnoughItems:neiFluidDisplay:948" /> | &b4 | 1 | 2 | 1 |
   | <ItemLink id="gregtech:gt.metaitem.03:32323" showIcon="left" /> | 300 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:944" /><ItemImage id="NotEnoughItems:neiFluidDisplay:946" /><ItemImage id="NotEnoughItems:neiFluidDisplay:948" /> | &b4 | 1 | 2 | 1 |
@@ -86,9 +86,9 @@ There are also a few additional challenges that could potentially inflict penalt
 </details>
 
 <details>
-  <summary>UIV Recipes</summary>
+  <summary>Receitas UIV</summary>
 
-  | Recipes | Duration | Required Condensate | Requested Nanite Tiers by Step |||||||||||||
+  | Receitas | Duração | Condensado Exigido | Níveis de Nanite Solicitados por Etapa |||||||||||||
   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
   | <ItemLink id="gregtech:gt.blockcasings.bec:6" showIcon="left" /> | 150 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:944" /><ItemImage id="NotEnoughItems:neiFluidDisplay:946" /><ItemImage id="NotEnoughItems:neiFluidDisplay:945" /> | 3 | 1 | 1 | 1 | &b4 | 2 | 1 | 1 |
   | <ItemLink id="gregtech:gt.blockglass1:9" showIcon="left" /> | 240 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:944" /><ItemImage id="NotEnoughItems:neiFluidDisplay:946" /><ItemImage id="NotEnoughItems:neiFluidDisplay:945" /> | 3 | &b4 | 1 | 1 |
@@ -114,9 +114,9 @@ There are also a few additional challenges that could potentially inflict penalt
 </details>
 
 <details>
-  <summary>UMV Recipes</summary>
+  <summary>Receitas UMV</summary>
 
-  | Recipes | Duration | Required Condensate | Requested Nanite Tiers by Step ||||||||||||||||
+  | Receitas | Duração | Condensado Exigido | Níveis de Nanite Solicitados por Etapa ||||||||||||||||
   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
   | <ItemLink id="tectech:gt.blockcasingsBA0:10" showIcon="left" /> | 40,000 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:941" /><ItemImage id="NotEnoughItems:neiFluidDisplay:942" /><ItemImage id="NotEnoughItems:neiFluidDisplay:943" /><ItemImage id="NotEnoughItems:neiFluidDisplay:953" /> | &b4 | 1 | 1 | 2 | 1 | 1 | 4 | 1 | 1 | 1 | 1 | 2 |  |  |  |  |
   | <ItemLink id="tectech:gt.blockcasingsBA0:11" showIcon="left" /> | 40,000 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:941" /><ItemImage id="NotEnoughItems:neiFluidDisplay:942" /><ItemImage id="NotEnoughItems:neiFluidDisplay:943" /><ItemImage id="NotEnoughItems:neiFluidDisplay:954" /> | &b4 | 1 | 1 | 2 | 1 | 1 | 4 | 1 | 1 | 1 | 1 | 2 |  |  |  |  |
@@ -153,9 +153,9 @@ There are also a few additional challenges that could potentially inflict penalt
 </details>
   
 <details>
-  <summary>UXV Recipes</summary>
+  <summary>Receitas UXV</summary>
 
-  | Recipes | Duration | Required Condensate | Requested Nanite Tiers by Step ||||||||||||||||
+  | Receitas | Duração | Condensado Exigido | Níveis de Nanite Solicitados por Etapa ||||||||||||||||
   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
   | <ItemLink id="gregtech:gt.metaitem.03:32322" showIcon="left" /> | 300 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:944" /><ItemImage id="NotEnoughItems:neiFluidDisplay:946" /><ItemImage id="NotEnoughItems:neiFluidDisplay:955" /> | &b7 | 4 | 5 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |
   | <ItemLink id="gregtech:gt.metaitem.03:32326" showIcon="left" /> | 300 s | <ItemImage id="NotEnoughItems:neiFluidDisplay:944" /><ItemImage id="NotEnoughItems:neiFluidDisplay:946" /><ItemImage id="NotEnoughItems:neiFluidDisplay:955" /> | &b7 | 4 | 5 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -208,5 +208,5 @@ There are also a few additional challenges that could potentially inflict penalt
 
 </details>
 
-## References
-- [GTNH Wiki : Bose-Einstein Condensate Line](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Line)
+## Referências
+- [Wiki do GTNH : Bose-Einstein Condensate Line](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Line)

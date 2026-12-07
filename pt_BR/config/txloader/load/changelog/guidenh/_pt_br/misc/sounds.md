@@ -1,22 +1,22 @@
 ---
 navigation:
-  title: Sound Changes
+  title: Mudanças de Som
   parent: misc.md
   icon: gregtech:gt.WirelessHeadphones
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Sound Changes
-There have been quite a few sound changes coming to 2.9. These are explained briefly below:
+# Mudanças de Som
+Houve várias mudanças de som chegando na 2.9. Elas são explicadas brevemente abaixo:
 
-## Structure Rework Sounds:
-Lots of the new [Structure Reworks](../reworks/reworks.md) come with brand new sounds! They won't all be listed here, but see how many you can find!
+## Sons das Reformulações de Estruturas:
+Muitas das novas [Reformulações de Estruturas](../reworks/reworks.md) vêm com sons novinhos em folha! Nem todos serão listados aqui, mas veja quantos você consegue encontrar!
 
-## Sound Center Location:
-Multiblock sounds will now emit from the center of the structure, instead of the previous emission from the controller.
+## Localização do Centro do Som:
+Os sons dos multiblocos agora serão emitidos a partir do centro da estrutura, em vez da emissão anterior a partir do controlador.
 
-## Howler Alarm:
-The Howler Alarm <ItemImage id="IC2NuclearControl:blockNuclearControlMain:2"/> now comes with a new sound setting, the <Color id="GREEN">Factorio Rocket Silo</Color>!
+## Alarme Sonoro:
+O Alarme Sonoro <ItemImage id="IC2NuclearControl:blockNuclearControlMain:2"/> agora vem com uma nova configuração de som, o <Color id="GREEN">Silo de Foguetes do Factorio</Color>!

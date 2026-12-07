@@ -1,10 +1,10 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:9403
-  - gregtech:gt.metaitem.01:30554
-  - NotEnoughItems:neiFluidDisplay:390
+- gregtech:gt.blockmachines:9403
+- gregtech:gt.metaitem.01:30554
+- NotEnoughItems:neiFluidDisplay:390
 bindings:
-  - {type: "betterquesting", id: "mMCFuGqxQTuuLnJgEldztA=="}
+- {type: "betterquesting", id: "mMCFuGqxQTuuLnJgEldztA=="}
 navigation:
   title: Clarifier Purification Unit
   parent: ./water_line.md
@@ -16,22 +16,22 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:9403" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:9403" showIcon="left" /> (CPU) is an LuV tier multiblock used for the first step of the [Water Line](./water_line.md).
+O <ItemLink id="gregtech:gt.blockmachines:9403" showIcon="left" /> (CPU) é um multibloco de Nível LuV usado na primeira etapa da [Linha de Água (Water Line)](./water_line.md).
 
-The CPU processes ordinary water into Grade 1 Water. It requires no Energy/Maintenance Hatches to run because it receives power directly from the [<ItemLink id="gregtech:gt.blockmachines:9402" showIcon="left" />](./water_purification_plant.md) once linked with a data stick, and it can be managed by the Purification Plant, like the rest of the Water Line multiblocks. 
+O CPU processa água comum em Água de Grau 1 (Grade 1 Water). Ele não exige Escotilhas de Energia ou Manutenção (Energy/Maintenance Hatches) para funcionar, pois recebe energia diretamente da [<ItemLink id="gregtech:gt.blockmachines:9402" showIcon="left" />](./water_purification_plant.md) assim que vinculado com um data stick, e pode ser gerenciado pela Purification Plant, assim como o restante dos multiblocos da Water Line. 
 
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | LuV |
-| Structure Size (LxWxH) | 11x11x4 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | LuV |
+| Tamanho da Estrutura (CxLxA) | 11x11x4 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:9403" handlerId="gt.recipe.fakeAssemblylineProcess" />
 
 <RecipesFor id="gregtech:gt.blockcasings9:5" />
@@ -44,43 +44,43 @@ The CPU processes ordinary water into Grade 1 Water. It requires no Energy/Maint
 
 <RecipesFor id="gregtech:gt.blockcasings8:1" />
 
-### Structure
-The CPU cannot be rotated or flipped.
+### Estrutura
+O CPU não pode ser girado ou espelhado.
 
-The water is spawned for free once formed and therefore does NOT need to be placed manually. 
+A água é gerada gratuitamente assim que a estrutura é formada e, portanto, NÃO precisa ser colocada manualmente. 
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:9403" showIcon="left" /> | 1, Front center, 2nd layer |
+| <ItemLink id="gregtech:gt.blockmachines:9403" showIcon="left" /> | 1, Centro frontal, 2ª camada |
 | <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> | 123-128 |
 | <ItemLink id="gregtech:gt.blockcasings3:11" showIcon="left" /> | 21 |
 | <ItemLink id="gregtech:gt.blockframes:84" showIcon="left" /> | 12 |
 | <ItemLink id="gregtech:gt.blockframes:335" showIcon="left" /> | 12 |
-| <ItemLink id="gregtech:gt.blockcasings8:1" showIcon="left" /> | 3, Center of 2nd-4th layer |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Can replace 2nd layer <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> except edges or center of side |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 1+, Can replace 2nd layer <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> except edges or center of side |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 0+, Can replace 2nd layer <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> except edges or center of side |
-| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Output Hatch | 1+, Can replace 2nd layer <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> except edges or center of side |
+| <ItemLink id="gregtech:gt.blockcasings8:1" showIcon="left" /> | 3, Centro das 2ª a 4ª camadas |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Pode substituir <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> da 2ª camada, exceto bordas ou o centro da lateral |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 1+, Pode substituir <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> da 2ª camada, exceto bordas ou o centro da lateral |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 0+, Pode substituir <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> da 2ª camada, exceto bordas ou o centro da lateral |
+| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Output Hatch | 1+, Pode substituir <ItemLink id="gregtech:gt.blockcasings9:5" showIcon="left" /> da 2ª camada, exceto bordas ou o centro da lateral |
 
-### Wallshare
+### Compartilhamento de Paredes (Wallshare)
 
-There is no need to wallshare the CPU, since it can run an almost infinite number of parallels if sufficient power is supplied.
+Não há necessidade de compartilhar paredes no CPU, já que ele pode executar um número quase infinito de paralelos se energia suficiente for fornecida.
 
-## Usage
+## Uso
 <RecipeFor id="NotEnoughItems:neiFluidDisplay:390" wrap="square" align="right" />
 
-The CPU is the first step of [Water Line](./water_line.md) processing. As you can see in the recipe next to it, the CPU filters normal water into Grade 1 Water, with a fixed success chance of 70%. 
+O CPU é a primeira etapa do processamento da [Water Line](./water_line.md). Como você pode ver na receita ao lado, o CPU filtra água normal em Grade 1 Water, com uma chance fixa de sucesso de 70%. 
 
-You can increase the success chance to 85% by feeding Grade 1 Water back into it, as the [Water Line Guide](./water_line.md#shared-mechanics) describes. This is the only way to increase the success rate.
+Você pode aumentar a chance de sucesso para 85% realimentando Grade 1 Water nele, conforme descrito no [Guia da Water Line](./water_line.md#shared-mechanics). Esta é a única forma de aumentar a taxa de sucesso.
 
-The CPU also requires an <ItemLink id="gregtech:gt.metaitem.03:32233" showIcon="left" /> to run, and has a 20% chance of consuming that filter on each cycle, so you need to passively produce filters to run the CPU continuously.
+O CPU também exige um <ItemLink id="gregtech:gt.metaitem.03:32233" showIcon="left" /> para funcionar e tem 20% de chance de consumir esse filtro em cada ciclo, então você precisa produzir filtros passivamente para operar o CPU de forma contínua.
 
-Like other Water Line multiblocks, the CPU can process recipes in parallel without any structural upgrades. Set how many parallels the CPU should run by clicking the "Open parallel configuration window"<FloatingImage src="gregtech:textures/gui/overlay_button/batch_mode_on.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={3.0} scaleY={3.0} /> button. The filter's consumption probability is not affected by parallel.
+Assim como outros multiblocos da Water Line, o CPU pode processar receitas em paralelo sem nenhuma melhoria estrutural. Defina quantos paralelos o CPU deve executar clicando no botão "Open parallel configuration window"<FloatingImage src="gregtech:textures/gui/overlay_button/batch_mode_on.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={3.0} scaleY={3.0} />. A probabilidade de consumo do filtro não é afetada pelos paralelos.
 
 > [!WARNING]
-> The CPU cannot change its void mode, and **all excess items and fluids will be voided**. Make sure the CPU's maximum output doesn't exceed the output hatch's capacity. 
+> O CPU não pode alterar seu modo de descarte (void mode), e **todos os itens e fluidos em excesso serão descartados (voided)**. Certifique-se de que a saída máxima do CPU não exceda a capacidade da escotilha de saída (output hatch). 
 
-## References
-- [GTNH Wiki : Clarifier Purification Unit](https://wiki.gtnewhorizons.com/wiki/Clarifier_Purification_Unit)
+## Referências
+- [Wiki do GTNH : Clarifier Purification Unit](https://wiki.gtnewhorizons.com/wiki/Clarifier_Purification_Unit)

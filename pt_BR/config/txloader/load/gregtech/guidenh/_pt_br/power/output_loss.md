@@ -1,32 +1,32 @@
 ---
 navigation:
-  title: "Transmission Internal Resistance"
+  title: "Resistência Interna de Transmissão"
   icon: gregtech:gt.blockmachines:21
   parent: power_index.md
   position: -6
 ---
 
-# Transmission Internal Resistance
+# Resistência Interna de Transmissão
 
-All [transmitter blocks](enet.md) - including generators, [battery buffers](distribution.md#battery-buffers), [transformers](distribution.md#transformers), and similar blocks - have **internal resistance loss** when outputting EU. This loss is deducted directly from the internal EU buffer and does not affect output voltage or current.
+Todos os [blocos transmissores](enet.md) — incluindo geradores, [battery buffers](distribution.md#battery-buffers), [transformadores](distribution.md#transformers) e blocos semelhantes — têm **perda por resistência interna** ao emitir EU. Essa perda é deduzida diretamente do buffer interno de EU e não afeta a tensão nem a corrente de saída.
 
 > [!IMPORTANT]
-> Internal resistance loss is not the same thing as a generator's fuel efficiency. It is a separate multiplicative loss on top of fuel efficiency.
+> A perda por resistência interna não é a mesma coisa que a eficiência de combustível de um gerador. Ela é uma perda multiplicativa separada, somada à eficiência de combustível.
 
-# Mechanism
+# Mecanismo
 
-Any transmitter block always consumes $$8 \times 4^{\text{tier index}} \text{ V} + 2^{\text{tier index} - 1} \text{ EU}$$ from its internal EU buffer in order to produce one standard-voltage energy packet containing $$8 \times 4^{\text{tier index}} \text{ EU}$$.
+Qualquer bloco transmissor sempre consome $$8 \times 4^{\text{índice de nível}} \text{ V} + 2^{\text{índice de nível} - 1} \text{ EU}$$ de seu buffer interno de EU para produzir um pacote de energia de tensão padrão contendo $$8 \times 4^{\text{índice de nível}} \text{ EU}$$.
 
-This means any block transmitting at LV standard voltage only has a real efficiency of $$\frac{32}{33}$$, multiplicatively. For every voltage tier above that, the absolute efficiency loss is halved.
+Isso significa que qualquer bloco transmitindo na tensão padrão LV tem uma eficiência real de apenas $$\frac{32}{33}$$, de forma multiplicativa. Para cada nível de tensão acima disso, a perda absoluta de eficiência cai pela metade.
 
-| Output Voltage | Output Packet | Internal Buffer Cost | Lost Energy | Actual Efficiency |
-|----------------|---------------|----------------------|-------------|-------------------|
-| LV (32 V) | 32 EU | 33 EU | 1 EU | 96.97% |
-| MV (128 V) | 128 EU | 130 EU | 2 EU | 98.48% |
-| HV (512 V) | 512 EU | 516 EU | 4 EU | 99.24% |
-| EV (2,048 V) | 2,048 EU | 2,056 EU | 8 EU | 99.62% |
-| IV (8,192 V) | 8,192 EU | 8,208 EU | 16 EU | 99.81% |
+| Tensão de Saída | Pacote de Saída | Custo do Buffer Interno | Energia Perdida | Eficiência Real |
+|-----------------|-----------------|-------------------------|-----------------|-----------------|
+| LV (32 V) | 32 EU | 33 EU | 1 EU | 96,97% |
+| MV (128 V) | 128 EU | 130 EU | 2 EU | 98,48% |
+| HV (512 V) | 512 EU | 516 EU | 4 EU | 99,24% |
+| EV (2.048 V) | 2.048 EU | 2.056 EU | 8 EU | 99,62% |
+| IV (8.192 V) | 8.192 EU | 8.208 EU | 16 EU | 99,81% |
 
-Because the loss is small and does not change output voltage, you usually do not need to care about it at high voltage.
+Como a perda é pequena e não altera a tensão de saída, você geralmente não precisa se preocupar com ela em altas tensões.
 
-Example: when a Basic Steam Turbine outputs 32 EU/t, its internal resistance loss is 1 EU/t, so its real steam cost should be calculated against 33 EU/t. When an Advanced Steam Turbine outputs 32 EU/t, the internal resistance loss is 0.5 EU/t, so it is more efficient.
+Exemplo: quando uma Basic Steam Turbine gera 32 EU/t, sua perda por resistência interna é de 1 EU/t, então seu custo real de vapor deve ser calculado com base em 33 EU/t. Quando uma Advanced Steam Turbine gera 32 EU/t, a perda por resistência interna é de 0,5 EU/t, portanto ela é mais eficiente.

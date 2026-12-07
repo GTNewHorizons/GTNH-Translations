@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Improved Dispenser Functionality
+  title: Funcionalidade Melhorada do Ejetor
   parent: misc.md
   icon: minecraft:dispenser
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: koolkrafter5
 date: 2026-06-10
 ---
 
-The following items can now be shot out of a <ItemLink id="minecraft:dispenser"/> <ItemImage id="minecraft:dispenser"/>:
+Os seguintes itens agora podem ser disparados de um <ItemLink id="minecraft:dispenser"/> <ItemImage id="minecraft:dispenser"/>:
 
 - <ItemImage id="ThaumicHorizons:alchemite"/>
 - <ItemImage id="ThaumicHorizons:boatGreatwood"/>

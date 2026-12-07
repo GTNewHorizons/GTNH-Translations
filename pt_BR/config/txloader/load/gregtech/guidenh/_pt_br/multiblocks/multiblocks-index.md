@@ -1,235 +1,235 @@
 ---
 navigation:
-  title: "Multiblock Machines"
+  title: "Máquinas Multibloco"
   icon: structurelib:item.structurelib.constructableTrigger
   parent: /index.md
   position: 9
 categories:
-  - Machines
+- Machines
 ---
 
-# Multiblock Machines
+# Máquinas Multibloco
 
-**Multiblock machines** are machines built from multiple blocks. Their size ranges from compact <ItemLink id="gregtech:gt.blockmachines:1169" showIcon="left" />s to enormous <ItemLink id="gregtech:gt.blockmachines:15411" showIcon="left" />s. GregTech multiblocks always have a **controller block**, usually serve a specific purpose, and are always faster or more efficient than the corresponding [singleblock machine](../singleblock/singleblock-index.md), if one exists. Unlike [singleblock machines](../singleblock/singleblock-index.md), which can only [overclock](../tierskipping-overcloking-parallels/overclocking.md), multiblocks can also use **[tier skipping](../tierskipping-overcloking-parallels/tierskipping.md)** and **[parallels](../tierskipping-overcloking-parallels/parallels.md)**.
+**Máquinas multibloco** são máquinas construídas a partir de múltiplos blocos. Seu tamanho varia desde <ItemLink id="gregtech:gt.blockmachines:1169" showIcon="left" />s compactos até enormes <ItemLink id="gregtech:gt.blockmachines:15411" showIcon="left" />s. Multiblocos do GregTech sempre possuem um **bloco controlador**, geralmente servem a um propósito específico e são sempre mais rápidos ou mais eficientes do que a [máquina monobloco](../singleblock/singleblock-index.md) correspondente, caso exista uma. Diferente das [máquinas monobloco](../singleblock/singleblock-index.md), que só podem fazer [overclock](../tierskipping-overcloking-parallels/overclocking.md), os multiblocos também podem usar **[tier skipping](../tierskipping-overcloking-parallels/tierskipping.md)** e **[paralelos](../tierskipping-overcloking-parallels/parallels.md)**.
 
-Although most multiblocks have unique casings and structures, their item, fluid, and power I/O is almost universal through **functional hatches**. You can use <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and quickly build multiblock structures.
+Embora a maioria dos multiblocos tenha revestimentos (casings) e estruturas exclusivas, sua entrada e saída (I/O) de itens, fluidos e energia é quase universal por meio de **escotilhas funcionais**. Você pode usar o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e construir estruturas multibloco rapidamente.
 
-# Categories
+# Categorias
 
-## Steam Machines
+## Máquinas a Vapor
 
-There are only seven steam multiblocks:
+Existem apenas sete multiblocos a vapor:
 <ItemLink id="gregtech:gt.blockmachines:31041" showIcon="left" />,
 <ItemLink id="gregtech:gt.blockmachines:31078" showIcon="left" />,
 <ItemLink id="gregtech:gt.blockmachines:31080" showIcon="left" />,
 <ItemLink id="gregtech:gt.blockmachines:31082" showIcon="left" />,
 <ItemLink id="gregtech:gt.blockmachines:31083" showIcon="left" />,
-<ItemLink id="gregtech:gt.blockmachines:31084" showIcon="left" />, and
+<ItemLink id="gregtech:gt.blockmachines:31084" showIcon="left" /> e
 <ItemLink id="gregtech:gt.blockmachines:31086" showIcon="left" />.
-They can run Centrifuge, Mixer, and Ore Washing Plant recipes that steam singleblocks cannot.
+Eles podem executar receitas de Centrifuge, Mixer e Ore Washing Plant que os monoblocos a vapor não conseguem.
 
-- Use **Steam Hatches** to accept steam, with 64,000 L of buffer per hatch.
-- Do not require maintenance.
-- Run steam recipes at a fixed 125% speed and 62.5% steam cost.
-- Have a fixed maximum of 8 parallels.
+- Usam **Steam Hatches** para aceitar vapor, com 64.000 L de buffer por escotilha.
+- Não exigem manutenção.
+- Executam receitas a vapor a uma velocidade fixa de 125% e 62,5% do custo de vapor.
+- Possuem um máximo fixo de 8 paralelos.
 
-## Electric Machines
+## Máquinas Elétricas
 
-Electric multiblocks come in many forms and use **Energy Hatches** to receive power. They require maintenance, but you can upgrade them by replacing their Energy Hatches with higher-tier ones.
+Multiblocos elétricos existem em muitas formas e usam **Energy Hatches** para receber energia. Eles exigem manutenção, mas você pode atualizá-los substituindo suas Energy Hatches por versões de nível mais alto.
 
-# Structure
+# Estrutura
 
-## Controller Block
+## Bloco Controlador
 
-GregTech multiblocks always have a controller block, and the front face of the controller determines the orientation of the whole structure.
+Multiblocos do GregTech sempre possuem um bloco controlador, e a face frontal do controlador determina a orientação de toda a estrutura.
 
-- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /><kbd>Right-click</kbd> the front face -> rotate the structure.
-- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /><kbd>Right-click</kbd> another face (using the GT 3x3 wrench rules) -> change the controller facing.
-- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /> <kbd>Shift</kbd> + <kbd>Right-click</kbd> -> mirror the structure.
+- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /><kbd>Clique direito</kbd> na face frontal -> gira a estrutura.
+- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /><kbd>Clique direito</kbd> em outra face (usando as regras de chave 3x3 do GT) -> muda a orientação do controlador.
+- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /> <kbd>Shift</kbd> + <kbd>Clique direito</kbd> -> espelha a estrutura.
 
-Some controllers can face up or down. A few machines, such as <ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" />, can only face horizontally.
+Alguns controladores podem ficar voltados para cima ou para baixo. Poucas máquinas, como o <ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" />, só podem ficar voltadas na horizontal.
 
-## Previewing and Building
+## Pré-visualização e Construção
 
-Use <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" />:
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" />:
 
-- <kbd>Right-click</kbd> the controller -> preview the hologram.
-- <kbd>Shift</kbd> + hold <kbd>Right-click</kbd> on the controller -> automatically place matching blocks from your inventory.
-- <kbd>Right-click</kbd> in the air -> configure the subchannel.
+- <kbd>Clique direito</kbd> no controlador -> pré-visualiza o holograma.
+- <kbd>Shift</kbd> + segurar <kbd>Clique direito</kbd> no controlador -> posiciona automaticamente os blocos correspondentes do seu inventário.
+- <kbd>Clique direito</kbd> no ar -> configura o subcanal.
 
-## Hatches
+## Escotilhas (Hatches)
 
-Most multiblocks use common functional hatches for I/O. Hatches come in tiers (ULV to UHV+), and each tier provides different capacity or throughput.
+A maioria dos multiblocos usa escotilhas funcionais comuns para entrada e saída (I/O). As escotilhas vêm em níveis (de ULV a UHV+), e cada nível oferece capacidade ou vazão diferente.
 
-| Hatch Type | Purpose |
+| Tipo de Escotilha | Finalidade |
 |------------|---------|
-| Input Bus / Output Bus | Items |
-| Input Hatch / Output Hatch | Fluids |
-| Energy Hatch / Dynamo Hatch | Power |
-| Steam Hatch | Steam (steam multiblocks only) |
-| Maintenance Hatch | Fix maintenance problems |
-| Muffler Hatch | Vent pollution |
+| Input Bus / Output Bus | Itens |
+| Input Hatch / Output Hatch | Fluidos |
+| Energy Hatch / Dynamo Hatch | Energia |
+| Steam Hatch | Vapor (apenas multiblocos a vapor) |
+| Maintenance Hatch | Corrigir problemas de manutenção |
+| Muffler Hatch | Liberar poluição |
 
-As long as the structure still meets its minimum casing count, you can usually place as many hatches as you want, though Maintenance Hatches are usually limited to one. Cheap hatches can often replace expensive structure blocks.
+Desde que a estrutura ainda atenda à contagem mínima de revestimentos (casings), você geralmente pode colocar quantas escotilhas quiser, embora Maintenance Hatches sejam normalmente limitadas a uma. Escotilhas baratas muitas vezes podem substituir blocos estruturais caros.
 
-## Sharing
+## Compartilhamento
 
-GregTech multiblocks generally allow **wallsharing**: two machines can share structure blocks and hatches on the same wall.
+Multiblocos do GregTech geralmente permitem **compartilhamento de paredes (wallsharing)**: duas máquinas podem compartilhar blocos estruturais e escotilhas na mesma parede.
 
-- **Maintenance Hatches**, **Input Buses**, **Input Hatches**, and **Muffler Hatches** can be shared.
-- Be careful when sharing **Output Buses** or **Output Hatches**, because overflow can void outputs.
-- Be careful when sharing **Energy Hatches** as well: usually one Energy Hatch should not be shared by more than two machines, and Energy Hatches used for dual-hatch tier skipping should not be shared.
+- **Maintenance Hatches**, **Input Buses**, **Input Hatches** e **Muffler Hatches** podem ser compartilhadas.
+- Tenha cuidado ao compartilhar **Output Buses** ou **Output Hatches**, pois o transbordamento pode descartar (void) as saídas.
+- Tenha cuidado ao compartilhar **Energy Hatches** também: normalmente uma Energy Hatch não deve ser compartilhada por mais de duas máquinas, e Energy Hatches usadas para tier skipping com duas escotilhas não devem ser compartilhadas.
 
-## Structure Checks
+## Verificações de Estrutura
 
-Multiblocks do not continuously re-check whether their structure is complete:
+Multiblocos não verificam continuamente se sua estrutura está completa:
 
-- When the controller is first placed -> the structure is checked after 100 ticks.
-- When a nearby block updates -> a 50-tick countdown starts, and each new update resets that countdown.
-- When you press the "Update Structure Check" button in the GUI -> the structure is checked after 1 tick.
+- Quando o controlador é colocado pela primeira vez -> a estrutura é verificada após 100 ticks.
+- Quando um bloco próximo é atualizado -> inicia-se uma contagem regressiva de 50 ticks, e cada nova atualização reinicia essa contagem.
+- Quando você pressiona o botão "Update Structure Check" na interface (GUI) -> a estrutura é verificada após 1 tick.
 
-Breaking and restoring the structure inside that delay window enables **hot-swapping**. A Matter Manipulator (MK I or above) can finish such hot-swaps within 1 tick.
+Quebrar e restaurar a estrutura dentro dessa janela de atraso permite **troca a quente (hot-swapping)**. Um Matter Manipulator (MK I ou superior) consegue concluir essas trocas a quente em 1 tick.
 
-# Graphical User Interface
+# Interface Gráfica do Usuário (GUI)
 
-<kbd>Right-click</kbd> the controller block to open the GUI. Most machines use the standard GregTech GUI. Some late-game machines from ZPM onward use the TecTech-style GUI.
+Dê <kbd>Clique direito</kbd> no bloco controlador para abrir a GUI. A maioria das máquinas usa a GUI padrão do GregTech. Algumas máquinas de fim de jogo, de ZPM em diante, usam a GUI no estilo TecTech.
 
-## GregTech-Style GUI
+## GUI no Estilo GregTech
 
-The right-side buttons provide the core toggles:
+Os botões do lado direito fornecem as alternâncias principais:
 
-| Button | Function |
+| Botão | Função |
 |--------|----------|
-| Power panel | Opens parallel configuration and powerfail event settings |
-| Update structure check | Forces a structure check |
-| Power switch | Turns the machine on or off; if turned off, the current recipe is allowed to finish |
+| Painel de energia (Power panel) | Abre a configuração de paralelos e as opções de evento de falha de energia (powerfail) |
+| Atualizar verificação de estrutura (Update structure check) | Força uma verificação de estrutura |
+| Interruptor de energia (Power switch) | Liga ou desliga a máquina; se desligada, a receita atual pode terminar |
 
-The middle-left area provides at least four configuration toggles, though not every machine allows all of them:
+A área centro-esquerda fornece pelo menos quatro opções de configuração, embora nem toda máquina permita todas elas:
 
-- **Void Mode**: void nothing / items only / fluids only / both.
-- **Input Separation**: prevents items from different Input Buses from being used in the same recipe.
-- **Batch Mode**: combines repeated copies of the same recipe to reduce recipe checks and TPS cost.
-- **Lock Recipe**: prevents the machine from running other recipes.
+- **Modo de Descarte (Void Mode)**: não descartar nada / apenas itens / apenas fluidos / ambos.
+- **Separação de Entrada (Input Separation)**: impede que itens de diferentes Input Buses sejam usados na mesma receita.
+- **Modo em Lote (Batch Mode)**: combina cópias repetidas da mesma receita para reduzir verificações de receita e o custo de TPS.
+- **Travar Receita (Lock Recipe)**: impede que a máquina execute outras receitas.
 
-Tool shortcuts (<kbd>Right-click</kbd> the controller, consumes durability):
+Atalhos de ferramentas (<kbd>Clique direito</kbd> no controlador, consome durabilidade):
 
-- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /> -> rotate the structure.
-- <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> -> toggle input separation / switch some machine modes.
-- <ItemLink id="gregtech:gt.metatool.01:26" showIcon="left" /> -> toggle batch mode.
-- <ItemLink id="gregtech:gt.metatool.01:14" showIcon="left" /> -> power on/off.
-- <ItemLink id="gregtech:gt.metatool.01:12" showIcon="left" /> -> mute/unmute.
+- <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" /> -> gira a estrutura.
+- <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> -> alterna a separação de entrada / muda alguns modos de máquina.
+- <ItemLink id="gregtech:gt.metatool.01:26" showIcon="left" /> -> alterna o modo em lote (batch mode).
+- <ItemLink id="gregtech:gt.metatool.01:14" showIcon="left" /> -> liga/desliga a energia.
+- <ItemLink id="gregtech:gt.metatool.01:12" showIcon="left" /> -> silencia/reativa o som.
 
-## TecTech-Style GUI
+## GUI no Estilo TecTech
 
-Only a few ZPM-and-later machines use it, such as <ItemLink id="gregtech:gt.blockmachines:15300" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15311" showIcon="left" />, and <ItemLink id="gregtech:gt.blockmachines:14003" showIcon="left" />.
+Apenas algumas máquinas de ZPM em diante a utilizam, como <ItemLink id="gregtech:gt.blockmachines:15300" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15311" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:14003" showIcon="left" />.
 
-Its defining feature is the indicator light system:
-- Flashing blue: parameter too low.
-- Green: normal.
-- Flashing orange: parameter too high.
-- The light for a key parameter can usually be left-clicked to change the setting.
+Sua característica marcante é o sistema de luzes indicadoras:
+- Azul piscando: parâmetro baixo demais.
+- Verde: normal.
+- Laranja piscando: parâmetro alto demais.
+- Geralmente é possível clicar com o botão esquerdo na luz de um parâmetro-chave para alterar a configuração.
 
-TecTech machines **always void on overflow**, so the safe-void button has no practical effect. Parameter storage cards can copy the settings from one TecTech machine to another.
+Máquinas TecTech **sempre descartam ao transbordar (void on overflow)**, portanto o botão de descarte seguro não tem efeito prático. Cartões de armazenamento de parâmetros (Parameter storage cards) podem copiar as configurações de uma máquina TecTech para outra.
 
-# Maintenance
+# Manutenção
 
-## Maintenance Problems
+## Problemas de Manutenção
 
-Only multiblocks whose structure requires <ItemLink id="gregtech:gt.blockmachines:90" showIcon="left" /> need maintenance. When the controller is placed, all six maintenance problems are present by default and must be fixed before the machine can run.
+Apenas multiblocos cuja estrutura exige uma <ItemLink id="gregtech:gt.blockmachines:90" showIcon="left" /> precisam de manutenção. Quando o controlador é posicionado, todos os seis problemas de manutenção estão presentes por padrão e devem ser corrigidos antes que a máquina possa funcionar.
 
-| Problem | Tool |
+| Problema | Ferramenta |
 |---------|------|
 | "A pipe is loose." | Wrench |
 | "Some screws are loose." | Screwdriver |
 | "Something is stuck." | Soft Mallet |
 | "Plates are bent." | Hard Hammer |
 | "Something does not belong here." | Crowbar |
-| "The circuit has shorted." | Soldering Iron (costs 10k EU + 1 soldering material) |
+| "The circuit has shorted." | Soldering Iron (custa 10k EU + 1 material de solda) |
 
-**How they appear**: every 1000 ticks of continuous runtime, there is a 1/6000 chance to generate one random maintenance problem. On average, that is about one problem every 83.3 hours.
+**Como aparecem**: a cada 1000 ticks de funcionamento contínuo, há uma chance de 1/6000 de gerar um problema aleatório de manutenção. Em média, isso dá cerca de um problema a cada 83,3 horas.
 
-**Penalty**: each maintenance problem increases power usage by 10%. If all six are present, the machine shuts down. Some machines have special penalties, such as <ItemLink id="gregtech:gt.blockmachines:32013" showIcon="left" />, which immediately drops its kinetic energy to zero when a maintenance problem appears.
+**Penalidade**: cada problema de manutenção aumenta o consumo de energia em 10%. Se todos os seis estiverem presentes, a máquina desliga. Algumas máquinas têm penalidades especiais, como a <ItemLink id="gregtech:gt.blockmachines:32013" showIcon="left" />, que zera imediatamente sua energia cinética quando surge um problema de manutenção.
 
-## Repair Methods
+## Métodos de Reparo
 
-| Stage | Method |
+| Estágio | Método |
 |-------|--------|
-| LV | <kbd>Right-click</kbd> the Maintenance Hatch with a Toolbox containing all required tools and solder |
-| MV | Repair it with FAL-84 Reinforced Duct Tape |
-| HV | Wand Focus: Maintenance (consumes vis) |
-| IV | Drone Downlink Module plus Drone Centre for bulk management |
-| LuV | Auto Maintenance Hatch (consumes materials) |
-| UV | Debug Maintenance Hatch (free automatic maintenance) |
+| LV | <kbd>Clique direito</kbd> na Maintenance Hatch com uma Toolbox contendo todas as ferramentas exigidas e solda |
+| MV | Repare com FAL-84 Reinforced Duct Tape |
+| HV | Wand Focus: Maintenance (consome vis) |
+| IV | Drone Downlink Module mais Drone Centre para gerenciamento em massa |
+| LuV | Auto Maintenance Hatch (consome materiais) |
+| UV | Debug Maintenance Hatch (manutenção automática gratuita) |
 
-You can pre-maintain a Maintenance Hatch once. After the machine reads that state, it clears the hatch's active maintenance state and then stores one extra buffered maintenance state. Later, when a maintenance problem appears, the hatch automatically consumes one buffered maintenance state to fix it.
+Você pode fazer pré-manutenção em uma Maintenance Hatch uma vez. Depois que a máquina lê esse estado, ela limpa o estado de manutenção ativo da escotilha e armazena um estado de manutenção extra em buffer. Mais tarde, quando surge um problema de manutenção, a escotilha consome automaticamente um estado de manutenção em buffer para corrigi-lo.
 
-# Recipe Detection
+# Detecção de Receitas
 
-When a multiblock is powered on, it scans all of its hatches to look for a matching recipe. The key concept here is the **input group**: materials that are not in the same input group will never be combined into one recipe.
+Quando um multibloco é ligado, ele escaneia todas as suas escotilhas em busca de uma receita compatível. O conceito-chave aqui é o **grupo de entrada (input group)**: materiais que não estão no mesmo grupo de entrada nunca serão combinados em uma mesma receita.
 
-## Input Separation
+## Separação de Entrada
 
-When input separation is enabled, each Input Bus together with all Input Hatches and the controller's inventory slots forms an independent input group. This is very useful for preventing materials in different buses from accidentally mixing into an unintended recipe.
+Quando a separação de entrada está ativada, cada Input Bus junto com todas as Input Hatches e os slots de inventário do controlador forma um grupo de entrada independente. Isso é muito útil para evitar que materiais em barramentos diferentes se misturem acidentalmente em uma receita indesejada.
 
-## Recipe Priority
+## Prioridade de Receitas
 
-Recipe checks across different input groups follow a controllable priority order.
-1. **Pattern input hatches/buses** (<ItemLink id="gregtech:gt.blockmachines:2715" showIcon="left" /> and <ItemLink id="gregtech:gt.blockmachines:2714" showIcon="left" />) take priority over normal hatches.
-2. Normal input hatches and buses that have been **painted**. Following the order shown in the <ItemLink id="gregtech:gt.metaitem.01:32468" showIcon="left" /> GUI, priority decreases from black to white.
-3. Input Buses take priority over Input Hatches.
-4. Physical position: front to back, top to bottom, left to right.
+As verificações de receita entre diferentes grupos de entrada seguem uma ordem de prioridade controlável.
+1. **Escotilhas/barramentos de entrada de padrão (Pattern input hatches/buses)** (<ItemLink id="gregtech:gt.blockmachines:2715" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:2714" showIcon="left" />) têm prioridade sobre escotilhas normais.
+2. Escotilhas e barramentos de entrada normais que foram **pintados**. Seguindo a ordem exibida na GUI do <ItemLink id="gregtech:gt.metaitem.01:32468" showIcon="left" />, a prioridade diminui do preto para o branco.
+3. Input Buses têm prioridade sobre Input Hatches.
+4. Posição física: da frente para trás, de cima para baixo, da esquerda para a direita.
 
 > [!TIP]
-> Painting hatches is one way to control recipe execution order.
+> Pintar escotilhas é uma forma de controlar a ordem de execução das receitas.
 
-# Recipe Execution
+# Execução de Receitas
 
 ## Tier Skipping
 
-See **[Tier Skipping](../tierskipping-overcloking-parallels/tierskipping.md)**.
+Veja **[Tier Skipping](../tierskipping-overcloking-parallels/tierskipping.md)**.
 
-Using two Energy Hatches of the same tier to provide 4A lets the machine reach the nominal power expected by its voltage tier and run recipes one tier higher. This is called **dual-hatch tier skipping**. The first time you will likely use it is with <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" />.
+Usar duas Energy Hatches do mesmo nível para fornecer 4A permite que a máquina atinja a potência nominal esperada para o seu nível de tensão e execute receitas de um nível acima. Isso é chamado de **tier skipping com duas escotilhas (dual-hatch tier skipping)**. A primeira vez que você provavelmente usará isso será com o <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" />.
 
-From IV onward, some machines can no longer tier skip, such as <ItemLink id="gregtech:gt.blockmachines:810" showIcon="left" />.
+A partir de IV, algumas máquinas não conseguem mais fazer tier skip, como o <ItemLink id="gregtech:gt.blockmachines:810" showIcon="left" />.
 
-## Parallels
+## Paralelos
 
-See **[Parallels](../tierskipping-overcloking-parallels/parallels.md)**.
+Veja **[Parallels](../tierskipping-overcloking-parallels/parallels.md)**.
 
-Parallels are the machine's ability to process multiple copies of the same recipe during the same time interval. [Singleblock machines](../singleblock/singleblock-index.md) cannot do this.
+Paralelos são a capacidade da máquina de processar múltiplas cópias da mesma receita durante o mesmo intervalo de tempo. [Máquinas monobloco](../singleblock/singleblock-index.md) não conseguem fazer isso.
 
-In general, every $$4^n$$ of maximum parallels is roughly equivalent to $$n$$ perfect overclocks in practice. Parallels only apply to the same recipe.
+Em geral, cada $$4^n$$ de paralelos máximos equivale aproximadamente a $$n$$ overclocks perfeitos na prática. Paralelos aplicam-se apenas à mesma receita.
 
 ## Overclocking
 
-See **[Overclocking](../tierskipping-overcloking-parallels/overclocking.md)**.
+Veja **[Overclocking](../tierskipping-overcloking-parallels/overclocking.md)**.
 
-Besides standard 4/2 imperfect overclocks, some multiblocks also support 4/4 perfect overclocks, and some use special overclock rules. Multiblocks can also overclock past 1 tick (1tOC).
+Além dos overclocks imperfeitos padrão 4/2, alguns multiblocos também suportam overclocks perfeitos 4/4, e alguns usam regras especiais de overclock. Multiblocos também podem fazer overclock além de 1 tick (1tOC).
 
-Calculation order: parallels first, then overclocks (perfect first, imperfect second).
+Ordem de cálculo: paralelos primeiro, depois overclocks (perfeitos primeiro, imperfeitos em segundo).
 
-## Batch Mode
+## Modo em Lote (Batch Mode)
 
-Batch mode combines repeated copies of the same recipe into one large recipe. It **does not provide a time discount and does not add parallels**. Its only purpose is to reduce recipe-check frequency and lower TPS cost.
+O modo em lote combina cópias repetidas da mesma receita em uma única receita grande. Ele **não oferece desconto de tempo e não adiciona paralelos**. Seu único propósito é reduzir a frequência de verificações de receita e diminuir o custo de TPS.
 
-When batch mode is enabled, the machine tries to stretch recipe duration to 128 ticks. This does not change output per unit time. Steam multiblocks cannot use batch mode.
+Quando o modo em lote está ativado, a máquina tenta estender a duração da receita para 128 ticks. Isso não altera a produção por unidade de tempo. Multiblocos a vapor não podem usar o modo em lote.
 
-# Failures
+# Falhas
 
-Unlike [singleblock machines](../singleblock/singleblock-index.md), when a multiblock fails it **fully aborts the recipe and does not return the inputs**.
+Diferente das [máquinas monobloco](../singleblock/singleblock-index.md), quando um multibloco falha, ele **aborta completamente a receita e não devolve as entradas**.
 
-| Failure | Fix |
+| Falha | Solução |
 |---------|-----|
-| "Structure is incomplete." | Check for missing structure blocks |
-| "Missing Muffler Hatch, Maintenance Hatch, or similar." | Add the required hatch |
-| "Shut down due to machine damage." | Fix all maintenance problems |
-| "Recipe requires more power." | Check the number of Energy Hatches and available amperage |
-| "Recipe requires higher voltage to start." | Check whether the voltage tier is high enough |
-| "Not enough room for item/fluid output." | Add more Output Buses or Output Hatches |
-| "Shut down due to lack of energy." | Check the power supply |
+| "Structure is incomplete." | Verifique se há blocos estruturais faltando |
+| "Missing Muffler Hatch, Maintenance Hatch, or similar." | Adicione a escotilha exigida |
+| "Shut down due to machine damage." | Corrija todos os problemas de manutenção |
+| "Recipe requires more power." | Verifique o número de Energy Hatches e a amperagem disponível |
+| "Recipe requires higher voltage to start." | Verifique se o nível de tensão é alto o suficiente |
+| "Not enough room for item/fluid output." | Adicione mais Output Buses ou Output Hatches |
+| "Shut down due to lack of energy." | Verifique o fornecimento de energia |
 
-When a failure happens, you can use `/powerfails clear` to remove powerfail warning icons in the dimension, or `/sp invite <playerID>` to share powerfail information.
+Quando ocorre uma falha, você pode usar `/powerfails clear` para remover os ícones de aviso de falha de energia na dimensão, ou `/sp invite <playerID>` para compartilhar informações de falha de energia.
 
-# Explosions
+# Explosões
 
-As with [singleblock machines](../singleblock/singleblock-index.md#explosions), any **energized hatch with an internal EU buffer** on a multiblock can explode in rain or snow. Controller blocks, structure blocks, and hatches that do not buffer power will not explode in rain or snow. Overvolting an Energy Hatch can also cause an explosion.
+Assim como nas [máquinas monobloco](../singleblock/singleblock-index.md#explosions), qualquer **escotilha energizada com buffer interno de EU** em um multibloco pode explodir na chuva ou na neve. Blocos controladores, blocos estruturais e escotilhas que não armazenam energia em buffer não explodem na chuva ou na neve. Aplicar sobretensão em uma Energy Hatch também pode causar uma explosão.

@@ -1,39 +1,39 @@
 ---
 navigation:
-  title: "Power"
+  title: "Energia"
   icon: gregtech:gt.metaitem.01:32518
   parent: /index.md
   position: 8
 ---
 
-# Power
+# Energia
 
-The GregTech power system uses EU (Energy Units). Its core is the [local power network](enet.md) (GT-Enet), around which power generation, transport, storage, consumption, and conversion are built.
+O sistema de energia do GregTech usa EU (Unidades de Energia). Seu núcleo é a [rede elétrica local](enet.md) (GT-Enet), em torno da qual são construídos a geração, o transporte, o armazenamento, o consumo e a conversão de energia.
 
-- For power generation methods, see the generation overview.
-- For network layout and transport advice, see power storage and transport.
-- For machine tier skipping, overclocking, and parallels, see **[Tier Skipping, Overclocking, and Parallels](../tierskipping-overcloking-parallels/T_O_P_index.md)**.
+- Para métodos de geração de energia, veja a visão geral de geração.
+- Para dicas de layout de rede e transporte, veja armazenamento e transporte de energia.
+- Para pular níveis de máquina, overclock e paralelos, veja **[Pular Níveis, Overclock e Paralelos](../tierskipping-overcloking-parallels/T_O_P_index.md)**.
 
-# Voltage and Current
+# Tensão e Corrente
 
-EU is transmitted as energy packets. The number of energy packets is always an integer.
+EU é transmitido como pacotes de energia. O número de pacotes de energia é sempre um número inteiro.
 
-## Voltage
+## Tensão
 
-Voltage describes how much EU each packet carries, measured in volts (V). $$1\text{ V} = 1\text{ EU}/\text{packet}$$.
+A tensão descreve quanto EU cada pacote carrega, medida em volts (V). $$1\text{ V} = 1\text{ EU}/\text{pacote}$$.
 
-Voltage describes the size of a single energy packet and determines generator and machine progression (see [voltage tiers](voltage-tiers.md)).
+A tensão descreve o tamanho de um único pacote de energia e determina a progressão de geradores e máquinas (veja [níveis de tensão](voltage-tiers.md)).
 
-## Current
+## Corrente
 
-Current describes how many energy packets are transferred per unit time, measured in amperes (A). $$1\text{ A} = 1\text{ packet}/\text{tick}$$.
+A corrente descreve quantos pacotes de energia são transferidos por unidade de tempo, medida em ampères (A). $$1\text{ A} = 1\text{ pacote}/\text{tick}$$.
 
-Because the number of energy packets transferred in a single tick is always an integer, instantaneous current is also always an integer. Average current is the average of instantaneous current, so it is often fractional.
+Como o número de pacotes de energia transferidos em um único tick é sempre um número inteiro, a corrente instantânea também é sempre um número inteiro. A corrente média é a média da corrente instantânea, portanto, geralmente é fracionária.
 
-## Power
+## Potência
 
-Power is the product of voltage and current: $$P = UI$$. It describes how much energy is produced, transmitted, or consumed per unit time, measured in EU/t. $$1\text{ EU/t} = 1\text{ V} \times 1\text{ A}$$.
+A potência é o produto da tensão pela corrente: $$P = UI$$. Ela descreve quanta energia é produzida, transmitida ou consumida por unidade de tempo, medida em EU/t. $$1\text{ EU/t} = 1\text{ V} \times 1\text{ A}$$.
 
-Energy is power multiplied by time (ticks), measured in EU.
+Energia é a potência multiplicada pelo tempo (ticks), medida em EU.
 
-The GT power system is close to real-world electrical behavior. Once you account for [cable loss](cable_loss.md) and [transmission internal resistance](output_loss.md), conservation of energy still holds.
+O sistema de energia do GT é próximo ao comportamento elétrico do mundo real. Quando você considera a [perda de cabo](cable_loss.md) e a [resistência interna de transmissão](output_loss.md), a conservação de energia ainda se mantém.

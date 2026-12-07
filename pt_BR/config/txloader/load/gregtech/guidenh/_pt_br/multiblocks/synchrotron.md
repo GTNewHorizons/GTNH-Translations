@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:10507
+- gregtech:gt.blockmachines:10507
 bindings:
-  - {type: "betterquesting", id: "QfQHCy0PRn-rABmKuvwQfw=="}
+- {type: "betterquesting", id: "QfQHCy0PRn-rABmKuvwQfw=="}
 navigation:
   title: Synchrotron
   parent: ./beam_line.md

@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Resource Pack Update Notifier
+  title: Notificador de Atualização de Pacotes de Recursos
   parent: misc.md
   icon: minecraft:painting
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-20
 ---
 
-# Resource Pack Update Notifier
-We know you play with resource packs, so now you have a handy in-game notifier for updating! No more broken textures that are fixed somewhere else!
+# Notificador de Atualização de Pacotes de Recursos
+Sabemos que você joga com pacotes de recursos, então agora você tem um prático notificador dentro do jogo para atualizações! Chega de texturas quebradas que já foram corrigidas em outro lugar!
 
-The <Color id="GREEN">Resource Pack Update Checker</Color> looks at your enable resource packs, and checks GitHub releases for newer compatible versions. This does require the resource pack creator to opt-in, but if an update is found, you will receive an in-game chat message with a clickable link to the newest compatible release!
+O <Color id="GREEN">Verificador de Atualização de Pacotes de Recursos</Color> analisa os seus pacotes de recursos ativados e verifica nos lançamentos do GitHub se há versões compatíveis mais recentes. Isso exige que o criador do pacote de recursos ative a opção, mas, se uma atualização for encontrada, você receberá uma mensagem no chat do jogo com um link clicável para o lançamento compatível mais recente!

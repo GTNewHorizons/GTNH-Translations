@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:12712
+- gregtech:gt.blockmachines:12712
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKAQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKAQ=="}
 navigation:
   title: Bacterial Vat
   parent: ./multiblocks_index.md
@@ -15,159 +15,159 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:12712" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:12712" showIcon="left" /> (BV) is an HV tier multiblock for mass fermenting fluids.
+A <ItemLink id="gregtech:gt.blockmachines:12712" showIcon="left" /> (BV) é um multibloco de Nível HV para fermentar fluidos em massa.
 
-Bacteria contained within the vat break down organic compounds into something new, such as Saccharomyces Escherichia turning grape juice into wine. The species of bacteria, and therefore the recipe, is determined by placing a petri dish with a culture inside the controller block of the machine.
+As bactérias contidas dentro da cuba decompõem compostos orgânicos em algo novo, como a *Saccharomyces Escherichia* transformando suco de uva em vinho. A espécie de bactéria e, portanto, a receita, é determinada colocando uma placa de Petri com uma cultura dentro do bloco controlador da máquina.
 
-The fermenting process itself is closely tied to the carrying capacity of the environment, meaning the output hatch should stay as close as possible to 50% capacity for maximum growth and productivity.
+O processo de fermentação em si está intimamente ligado à capacidade de suporte (carrying capacity) do ambiente, o que significa que a escotilha de saída deve permanecer o mais próximo possível de 50% da capacidade para máximo crescimento e produtividade.
 
-Although the BV is mandatory for progression in UV, the player can later craft all the necessary fluids in the [<ItemLink id="gregtech:gt.blockmachines:31151" showIcon="left" />](./quantum_force_transformer.md).
+Embora a BV seja obrigatória para a progressão em UV, o jogador pode posteriormente fabricar todos os fluidos necessários no [<ItemLink id="gregtech:gt.blockmachines:31151" showIcon="left" />](./quantum_force_transformer.md).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | HV |
-| Structure Size (LxWxH) | 5x5x4 |
-| Power | Regular |
-| Overclocks | Imperfect |
-| Maintenance | Need Maintenance |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | HV |
+| Tamanho da Estrutura (CxLxA) | 5x5x4 |
+| Energia | Regular |
+| Overclocks | Imperfeitos |
+| Manutenção | Exige Manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:12712" />
 
 <RecipesFor id="gregtech:gt.blockcasings4:1" />
 
-<ItemLink id="gregtech:gt.blockmachines:12713" showIcon="left" /> is skippable and only needed for recipes that require radiation.
+A <ItemLink id="gregtech:gt.blockmachines:12713" showIcon="left" /> é dispensável e só é necessária para receitas que exigem radiação.
 
 <RecipesFor id="gregtech:gt.blockmachines:12713" />
 
-### Structure
+### Estrutura
 
-The BV has one tiered component. The glass determines the **maximum recipe tier, but not the maximum energy hatch tier**.
+A BV possui um componente escalonado por nível. O vidro determina o **nível máximo da receita, mas não o nível máximo da escotilha de energia**.
 
-BV can be rotated or flipped.
+A BV pode ser girada ou espelhada.
 
-Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking.
+Escotilhas de energia multi-amp e a laser não são suportadas, mas pode haver múltiplas escotilhas de energia regulares para overclocking.
 
-Only one output hatch and one radio hatch are allowed.
+Apenas uma escotilha de saída e uma escotilha de rádio (radio hatch) são permitidas.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:12712" showIcon="left" /> | 1, Front bottom center |
-| <ItemLink id="gregtech:gt.blockcasings4:1" showIcon="left" /> | 19-45, Whole 1st and 4th layer |
-| <ItemImage id="bartworks:BW_TieredGlass" /><Color id="blue">Tiered</Color> Glass | 32, 2nd and 3rd layer with a hollow center |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Only Regular Hatches allowed</Tooltip> | 1+, Can replace any casing |
-| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Maintenance Hatch | 1+, Can replace any casing |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 0+, Can replace any casing |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 1+, Can replace any casing |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 0+, Can replace any casing |
-| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Output Hatch | 1, Can replace any casing |
-| <ItemLink id="gregtech:gt.blockmachines:12713" showIcon="left" /> | 0-1, Can replace any casing |
+| <ItemLink id="gregtech:gt.blockmachines:12712" showIcon="left" /> | 1, Centro inferior frontal |
+| <ItemLink id="gregtech:gt.blockcasings4:1" showIcon="left" /> | 19-45, 1ª e 4ª camadas inteiras |
+| <ItemImage id="bartworks:BW_TieredGlass" /><Color id="blue">Vidro</Color> Escalonado | 32, 2ª e 3ª camadas com centro oco |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Apenas Escotilhas Regulares permitidas</Tooltip> | 1+, Pode substituir qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Escotilha de Manutenção | 1+, Pode substituir qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 0+, Pode substituir qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilha de Entrada | 1+, Pode substituir qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 0+, Pode substituir qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Escotilha de Saída | 1, Pode substituir qualquer revestimento |
+| <ItemLink id="gregtech:gt.blockmachines:12713" showIcon="left" /> | 0-1, Pode substituir qualquer revestimento |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-BVs may wallshare each of their sides to save on glass, casings, and buses/hatches. That includes both the output hatch and the radio hatch which helps simplify automation setups and save on radioactive materials. If sharing between four machines, one hatch can go on top and the other can go on bottom.
+BVs podem compartilhar paredes em cada um de seus lados para economizar vidro, revestimentos e barramentos/escotilhas. Isso inclui tanto a escotilha de saída quanto a escotilha de rádio, o que ajuda a simplificar configurações de automação e economizar materiais radioativos. Se compartilhar entre quatro máquinas, uma escotilha pode ir em cima e a outra embaixo.
 
-No recipe uses more than 1A of power so it is possible to share one energy hatch between two machines.
+Nenhuma receita usa mais de 1A de energia, então é possível compartilhar uma escotilha de energia entre duas máquinas.
 
-## Usage
-BV recipes have 4 Requirements to operate: Glass Tier, Voltage, Culture and Radioactive.
+## Uso
+As receitas da BV têm 4 Requisitos para funcionar: Nível do Vidro, Tensão, Cultura e Radioatividade.
 
-You can check these requirements on NEI. For example, the recipe below requires:
-- EV+ Glass Tier
-- HV+ Voltage
-- Need at least 83 sievert
-- Requires <ItemImage id="bartworks:BioLabParts" nbt='tag:{Name:"Binni Bacteria"}' label="right" />
+Você pode verificar esses requisitos no NEI. Por exemplo, a receita abaixo exige:
+- Nível de Vidro EV+
+- Tensão HV+
+- Exige pelo menos 83 sievert
+- Exige <ItemImage id="bartworks:BioLabParts" nbt='tag:{Name:"Binni Bacteria"}' label="right" />
 
 <RecipeFor id="NotEnoughItems:neiFluidDisplay:94" />
 
-Note that this is an HV recipe, although it requires at least EV tiered glass to operate.
+Observe que esta é uma receita HV, embora exija vidro de nível pelo menos EV para funcionar.
 
-### Culture
-All BV recipes require a specific petri dish with a culture inside the controller block. Petri dishes are acquired from the [<ItemImage id="gregtech:gt.blockmachines:12699" noTooltip />Bio Lab](/singleblock/bio_lab.md), an HV+ singleblock machine for all biotechnology related recipes.
+### Cultura
+Todas as receitas da BV exigem uma placa de Petri específica com uma cultura dentro do bloco controlador. Placas de Petri são obtidas no [<ItemImage id="gregtech:gt.blockmachines:12699" noTooltip />Bio Lab](/singleblock/bio_lab.md), uma máquina de bloco único de Nível HV+ para todas as receitas relacionadas à biotecnologia.
 
-You can check [<ItemImage id="gregtech:gt.blockmachines:12699" noTooltip />Bio Lab](/singleblock/bio_lab.md) guide for more information about how to produce a petri dish with a culture.
+Você pode consultar o guia do [<ItemImage id="gregtech:gt.blockmachines:12699" noTooltip />Bio Lab](/singleblock/bio_lab.md) para mais informações sobre como produzir uma placa de Petri com uma cultura.
 
-### Radio Hatch
-A few exotic and alien species of bacteria require radiation to survive which is supplied through a radio hatch containing rods or long rods of radioactive materials.
+### Escotilha de Rádio
+Algumas espécies exóticas e alienígenas de bactérias exigem radiação para sobreviver, que é fornecida por meio de uma escotilha de rádio contendo hastes ou hastes longas de materiais radioativos.
 
-A <ItemLink id="gregtech:gt.blockmachines:12713" showIcon="left" /> is similar to an input bus except it continuously consumes items regardless if a recipe is running or not. Fortunately, the radio hatch can be disabled at any time with a machine controller cover.
+Uma <ItemLink id="gregtech:gt.blockmachines:12713" showIcon="left" /> é semelhante a um barramento de entrada, exceto que consome itens continuamente, independentemente de uma receita estar rodando ou não. Felizmente, a escotilha de rádio pode ser desativada a qualquer momento com uma tampa de controlador de máquina.
 
-The radioactive material inside the radio hatch determines the strength of the radiation in sieverts (sv), but the built in radiation shutter can reduce that by a custom amount. There is no benefit to reducing the sieverts other than needing to have an exact amount for a specific recipe, since material with high sieverts usually has shorter lifespans.
+O material radioativo dentro da escotilha de rádio determina a intensidade da radiação em sieverts (sv), mas o obturador de radiação integrado pode reduzir isso em uma quantidade personalizada. Não há benefício em reduzir os sieverts além de precisar ter uma quantidade exata para uma receita específica, já que materiais com sieverts altos geralmente têm vida útil mais curta.
 
-You can control radiation shutter by clicking the screwdriver button<FloatingImage src="gregtech:textures/gui/overlay_button/screwdriver.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={4.0} scaleY={4.0} /> on top left of the radio hatch GUI.
+Você pode controlar o obturador de radiação clicando no botão de chave de fenda<FloatingImage src="gregtech:textures/gui/overlay_button/screwdriver.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={4.0} scaleY={4.0} /> no canto superior esquerdo da interface da escotilha de rádio.
 
-Different materials also have different lifespans, but most are quite short. The following table lists a few of the many radioactive materials by their strength, lifespan, and mass.
+Materiais diferentes também têm vidas úteis diferentes, mas a maioria é bem curta. A tabela a seguir lista alguns dos muitos materiais radioativos por sua intensidade, vida útil e massa.
 
 <Column width="380">
-  | Material | Strength | Lifespan | Mass |
+  | Material | Intensidade | Vida Útil | Massa |
   |----------|----------|-----------|------|
-  | <ItemLink id="gregtech:gt.metaitem.01:23090" showIcon="left" /> | 83 sv | 198.80 s | 1 kg |
-  | <ItemLink id="gregtech:gt.metaitem.02:22090" showIcon="left" /> | ^^ | 397.60 s | 2 kg |
-  | <ItemLink id="gregtech:gt.metaitem.01:23096" showIcon="left" /> | 90 sv | 98.75 s | 1 kg |
-  | <ItemLink id="gregtech:gt.metaitem.02:22096" showIcon="left" /> | ^^ | 197.50 s | 2 kg |
-  | <ItemLink id="gregtech:gt.metaitem.01:23097" showIcon="left" /> | 92 sv | 80.850 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23090" showIcon="left" /> | 83 sv | 198,80 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22090" showIcon="left" /> | ^^ | 397,60 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23096" showIcon="left" /> | 90 sv | 98,75 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22096" showIcon="left" /> | ^^ | 197,50 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23097" showIcon="left" /> | 92 sv | 80,850 s | 1 kg |
   | <ItemLink id="gregtech:gt.metaitem.01:23098" showIcon="left" /> | ^^ | ^^ | ^^ |
-  | <ItemLink id="gregtech:gt.metaitem.02:22097" showIcon="left" /> | ^^ | 161.70 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22097" showIcon="left" /> | ^^ | 161,70 s | 2 kg |
   | <ItemLink id="gregtech:gt.metaitem.02:22098" showIcon="left" /> | ^^ | ^^ | ^^ |
-  | <ItemLink id="gregtech:gt.metaitem.01:23100" showIcon="left" /> | 94 sv | 66.20 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23100" showIcon="left" /> | 94 sv | 66,20 s | 1 kg |
   | <ItemLink id="gregtech:gt.metaitem.01:23101" showIcon="left" /> | ^^ | ^^ | ^^ |
-  | <ItemLink id="gregtech:gt.metaitem.02:22100" showIcon="left" /> | ^^ | 132.40 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22100" showIcon="left" /> | ^^ | 132,40 s | 2 kg |
   | <ItemLink id="gregtech:gt.metaitem.02:22101" showIcon="left" /> | ^^ | ^^ | ^^ |
-  | <ItemLink id="gregtech:gt.metaitem.01:23103" showIcon="left" /> | 95 sv | 59.90 s | 1 kg |
-  | <ItemLink id="gregtech:gt.metaitem.02:22103" showIcon="left" /> | ^^ | 119.80 s | 2 kg |
-  | <ItemLink id="gregtech:gt.metaitem.01:23324" showIcon="left" /> | 130 sv | 14.40 s | 1 kg |
-  | <ItemLink id="gregtech:gt.metaitem.02:22324" showIcon="left" /> | ^^ | 28.80 s | 2 kg |
-  | <ItemLink id="gregtech:gt.metaitem.01:23326" showIcon="left" /> | 140 sv | 10.65 s | 1 kg |
-  | <ItemLink id="gregtech:gt.metaitem.02:22326" showIcon="left" /> | ^^ | 21.70 s | 2 kg |
-  | <ItemLink id="gregtech:gt.metaitem.01:23327" showIcon="left" /> | 150 sv | 7.85 s | 1 kg |
-  | <ItemLink id="gregtech:gt.metaitem.02:22327" showIcon="left" /> | ^^ | 15.70 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23103" showIcon="left" /> | 95 sv | 59,90 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22103" showIcon="left" /> | ^^ | 119,80 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23324" showIcon="left" /> | 130 sv | 14,40 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22324" showIcon="left" /> | ^^ | 28,80 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23326" showIcon="left" /> | 140 sv | 10,65 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22326" showIcon="left" /> | ^^ | 21,70 s | 2 kg |
+  | <ItemLink id="gregtech:gt.metaitem.01:23327" showIcon="left" /> | 150 sv | 7,85 s | 1 kg |
+  | <ItemLink id="gregtech:gt.metaitem.02:22327" showIcon="left" /> | ^^ | 15,70 s | 2 kg |
   {: widths="200, 60, 60, 60"}
 </Column>
 
-You can enable sound muffling by clicking the sound button in hatch GUI or right-clicking the radio hatch with a hammer.
+Você pode ativar o abafamento de som clicando no botão de som na interface da escotilha ou clicando com o botão direito na escotilha de rádio com um martelo.
 
-### Output rate
+### Taxa de Saída
 
-The BV is a closed system with a limited carrying capacity (K) for bacteria to grow. All closed systems follow a sigmoidal population curve meaning the growth rate is initially slow due to a small starting population, increases in rate as the population grows, and then slows down again as the finite resources in the environment become a limiting factor. **Maximum growth in a closed system occurs at K/2**.
+A BV é um sistema fechado com uma capacidade de suporte (K) limitada para o crescimento das bactérias. Todos os sistemas fechados seguem uma curva populacional sigmoide, o que significa que a taxa de crescimento é inicialmente lenta devido a uma população inicial pequena, aumenta conforme a população cresce e depois diminui novamente à medida que os recursos finitos no ambiente se tornam um fator limitante. **O crescimento máximo em um sistema fechado ocorre em K/2**.
 
-The size of the output hatch on the BV is equivalent to the carrying capacity (K) of the bacterial culture. Very little growth occurs when the output hatch is empty or when the output hatch is close to full. Ideally, the output hatch stays as close as possible to 50% capacity for maximum growth and productivity. More specifically, both the input AND output fluids are multiplied by up to x1,001 based on how close the output hatch is to K/2 or half-full. The solid ingredients and culture are not affected. The multiplier (m) is calculated with the following equation where Fill% is the current fluid level out of the maximum capacity.
+O tamanho da escotilha de saída na BV é equivalente à capacidade de suporte (K) da cultura bacteriana. Muito pouco crescimento ocorre quando a escotilha de saída está vazia ou quando a escotilha de saída está perto de encher. Idealmente, a escotilha de saída permanece o mais próximo possível de 50% da capacidade para máximo crescimento e produtividade. Mais especificamente, tanto os fluidos de entrada QUANTO os de saída são multiplicados em até x1.001 com base na proximidade da escotilha de saída em relação a K/2 ou metade da capacidade. Os ingredientes sólidos e a cultura não são afetados. O multiplicador (m) é calculado com a equação a seguir, onde Fill% é o nível atual de fluido em relação à capacidade máxima.
 
 <Latex formula="m=\lceil -4,000\times(\text{Fill}\% - 0.5)^2\rceil + 1,001" />
 
-This equation is quadratic to reflect the derivative of the sigmoidal population curve. The ceiling operator, however, adds a small buffer around K/2 that rounds up values close to the maximum multiplier, which means the output hatch does not have to be perfectly 50% capacity to achieve the x1,001 gain. Larger output hatches have a larger buffer, but initially require more fluid to reach K/2. It is recommended to start with a very small output hatch and work up to larger sizes as more output fluid is obtained. The following table lists all the different output hatches and their thresholds for earning the maximum x1,001 multiplier (m). The graph visually depicts the general relationship based on the percentage fill level.
+Esta equação é quadrática para refletir a derivada da curva populacional sigmoide. O operador de teto (ceiling), no entanto, adiciona uma pequena margem ao redor de K/2 que arredonda para cima valores próximos ao multiplicador máximo, o que significa que a escotilha de saída não precisa estar perfeitamente a 50% da capacidade para atingir o ganho de x1.001. Escotilhas de saída maiores têm uma margem maior, mas inicialmente exigem mais fluido para atingir K/2. Recomenda-se começar com uma escotilha de saída bem pequena e avançar para tamanhos maiores conforme mais fluido de saída for obtido. A tabela a seguir lista as diferentes escotilhas de saída e seus limites para obter o multiplicador máximo (m) de x1.001. O gráfico representa visualmente a relação geral com base no percentual de preenchimento.
 
 <Row>
   <Column width="310">
-| Hatch | Minimum | K/2 | Maximum | Range |
+| Escotilha | Mínimo | K/2 | Máximo | Faixa |
 | --- | --- | --- | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:60" showIcon="left" scale="0.8"> ULV</ItemLink> | 3,874 L | 4,000 L | 4,126 L | 252 L |
-| <ItemLink id="gregtech:gt.blockmachines:61" showIcon="left" scale="0.8"> LV</ItemLink> | 7,748 L | 8,000 L | 8,252 L | 504 L |
-| <ItemLink id="gregtech:gt.blockmachines:62" showIcon="left" scale="0.8"> MV</ItemLink> | 15,495 L | 16,000 L | 16,505 L | 1,010 L |
-| <ItemLink id="gregtech:gt.blockmachines:63" showIcon="left" scale="0.8"> HV</ItemLink> | 30,989 L | 32,000 L | 33,011 L | 2,022 L |
-| <ItemLink id="gregtech:gt.blockmachines:64" showIcon="left" scale="0.8"> EV</ItemLink> | 61,977 L | 64,000 L | 66,023 L | 4,046 L |
-| <ItemLink id="gregtech:gt.blockmachines:65" showIcon="left" scale="0.8"> IV</ItemLink> | 123,953 L | 128,000 L | 132,047 L | 8,094 L |
-| <ItemLink id="gregtech:gt.blockmachines:66" showIcon="left" scale="0.8"> LuV</ItemLink> | 247,905 L | 256,000 L | 264,095 L | 16,190 L |
-| <ItemLink id="gregtech:gt.blockmachines:67" showIcon="left" scale="0.8"> ZPM</ItemLink> | 495,810 L | 512,000 L | 528,190 L | 32,380 L |
-| <ItemLink id="gregtech:gt.blockmachines:68" showIcon="left" scale="0.8"> UV</ItemLink> | 991,619 L | 1,024,000 L | 1,056,381 L | 64,762 L |
-| <ItemLink id="gregtech:gt.blockmachines:69" showIcon="left" scale="0.8"> UHV</ItemLink> | 1,983,237 L | 2,048,000 L | 2,112,763 L | 129,526 L |
-| <ItemLink id="gregtech:gt.blockmachines:12103" showIcon="left" scale="0.8"> UEV</ItemLink> | 3,966,474 L | 4,096,000 L | 4,225,526 L | 259,052 L |
-| <ItemLink id="gregtech:gt.blockmachines:12104" showIcon="left" scale="0.8"> UIV</ItemLink> | 7,932,947 L | 8,192,000 L | 8,451,053 L | 518,106 L |
-| <ItemLink id="gregtech:gt.blockmachines:12105" showIcon="left" scale="0.8"> UMV</ItemLink> | 15,865,893 L | 16,384,000 L | 16,902,107 L | 1,036,214 L |
-| <ItemLink id="gregtech:gt.blockmachines:12106" showIcon="left" scale="0.8"> UXV</ItemLink> | 31,731,785 L | 32,768,000 L | 33,804,215 L | 2,072,430 L |
-| <ItemLink id="gregtech:gt.blockmachines:12737" showIcon="left" scale="0.8"> Giant</ItemLink> | 48,418,862 L | 50,000,000 L | 51,581,138 L | 3,162,276 L |
+| <ItemLink id="gregtech:gt.blockmachines:60" showIcon="left" scale="0.8"> ULV</ItemLink> | 3.874 L | 4.000 L | 4.126 L | 252 L |
+| <ItemLink id="gregtech:gt.blockmachines:61" showIcon="left" scale="0.8"> LV</ItemLink> | 7.748 L | 8.000 L | 8.252 L | 504 L |
+| <ItemLink id="gregtech:gt.blockmachines:62" showIcon="left" scale="0.8"> MV</ItemLink> | 15.495 L | 16.000 L | 16.505 L | 1.010 L |
+| <ItemLink id="gregtech:gt.blockmachines:63" showIcon="left" scale="0.8"> HV</ItemLink> | 30.989 L | 32.000 L | 33.011 L | 2.022 L |
+| <ItemLink id="gregtech:gt.blockmachines:64" showIcon="left" scale="0.8"> EV</ItemLink> | 61.977 L | 64.000 L | 66.023 L | 4.046 L |
+| <ItemLink id="gregtech:gt.blockmachines:65" showIcon="left" scale="0.8"> IV</ItemLink> | 123.953 L | 128.000 L | 132.047 L | 8.094 L |
+| <ItemLink id="gregtech:gt.blockmachines:66" showIcon="left" scale="0.8"> LuV</ItemLink> | 247.905 L | 256.000 L | 264.095 L | 16.190 L |
+| <ItemLink id="gregtech:gt.blockmachines:67" showIcon="left" scale="0.8"> ZPM</ItemLink> | 495.810 L | 512.000 L | 528.190 L | 32.380 L |
+| <ItemLink id="gregtech:gt.blockmachines:68" showIcon="left" scale="0.8"> UV</ItemLink> | 991.619 L | 1.024.000 L | 1.056.381 L | 64.762 L |
+| <ItemLink id="gregtech:gt.blockmachines:69" showIcon="left" scale="0.8"> UHV</ItemLink> | 1.983.237 L | 2.048.000 L | 2.112.763 L | 129.526 L |
+| <ItemLink id="gregtech:gt.blockmachines:12103" showIcon="left" scale="0.8"> UEV</ItemLink> | 3.966.474 L | 4.096.000 L | 4.225.526 L | 259.052 L |
+| <ItemLink id="gregtech:gt.blockmachines:12104" showIcon="left" scale="0.8"> UIV</ItemLink> | 7.932.947 L | 8.192.000 L | 8.451.053 L | 518.106 L |
+| <ItemLink id="gregtech:gt.blockmachines:12105" showIcon="left" scale="0.8"> UMV</ItemLink> | 15.865.893 L | 16.384.000 L | 16.902.107 L | 1.036.214 L |
+| <ItemLink id="gregtech:gt.blockmachines:12106" showIcon="left" scale="0.8"> UXV</ItemLink> | 31.731.785 L | 32.768.000 L | 33.804.215 L | 2.072.430 L |
+| <ItemLink id="gregtech:gt.blockmachines:12737" showIcon="left" scale="0.8"> Giant</ItemLink> | 48.418.862 L | 50.000.000 L | 51.581.138 L | 3.162.276 L |
 {: widths="55, 85, 85, 85, 75"}
 </Column>
-<FunctionGraph xRange="0..100" xLabel="Fill %" yLabel="Multiplier" width="220">
+<FunctionGraph xRange="0..100" xLabel="Preenchimento %" yLabel="Multiplicador" width="220">
   <Plot expr="(-4000 * (x/100 - 0.5)^2) + 1001" />
 </FunctionGraph>
 </Row>
 
-Note that the multiplier (m) is calculated at the very start of a recipe. This is important when the BV is running continuously because the output from the previous recipe factors into the calculation of the multiplier (m) for the next one. Ideally, the range of optimal production should be greater than the amount of output fluid to guarantee the maximum multiplier.
+Observe que o multiplicador (m) é calculado bem no início de uma receita. Isso é importante quando a BV está rodando continuamente, pois a saída da receita anterior entra no cálculo do multiplicador (m) da próxima. Idealmente, a faixa de produção ideal deve ser maior do que a quantidade de fluido de saída para garantir o multiplicador máximo.
 
-## References
-- [GTNH Wiki - Bacterial Vat](https://wiki.gtnewhorizons.com/wiki/Bacterial_Vat)
+## Referências
+- [Wiki do GTNH - Bacterial Vat](https://wiki.gtnewhorizons.com/wiki/Bacterial_Vat)

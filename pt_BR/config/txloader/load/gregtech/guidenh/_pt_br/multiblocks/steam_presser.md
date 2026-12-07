@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31083
+- gregtech:gt.blockmachines:31083
 bindings:
-  - {type: "betterquesting", id: "s6AEHSKiQe2XveT_oDZbZg"}
+- {type: "betterquesting", id: "s6AEHSKiQe2XveT_oDZbZg"}
 navigation:
   title: Steam Presser
   parent: ./multiblocks_index.md
@@ -14,24 +14,24 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:31083" tier={1} />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:31083" showIcon="left" /> is a multiblock Forge Hammer available in the Steam age. It uses steam to process ores and materials in batches, replacing a singleblock Steam Forge Hammer for tasks such as making plates and Long Rods. It can process up to eight copies of the same recipe at once.
+O <ItemLink id="gregtech:gt.blockmachines:31083" showIcon="left" /> é um Forge Hammer multibloco disponível na Era do Vapor (Steam age). Ele usa vapor para processar minérios e materiais em lotes, substituindo um Steam Forge Hammer monobloco para tarefas como fabricar placas (plates) e Long Rods. Ele pode processar até oito cópias da mesma receita de uma vez.
 
-The machine has basic bronze and high pressure steel structures that share the same controller. Upgrading to the high pressure structure increases throughput, but does not raise the maximum recipe tier.
+A máquina possui estruturas básicas de bronze e de alta pressão de aço que compartilham o mesmo controlador. Atualizar para a estrutura de alta pressão aumenta a vazão, mas não eleva o nível máximo da receita.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | Steam; the controller recipe requires Cast Iron Plates, an Anvil, a Tumbaga Frame Box, and other materials |
-| Dimensions | 5×5 footprint, seven blocks tall; controller at the front center of the second layer |
-| Power | Exactly one Steam Hatch; no Energy Hatch |
-| Recipe range | Forge Hammer recipes at LV or below, requiring no more than 32 EU/t |
-| Parallels | Up to eight copies of the same recipe; the high pressure structure does not raise this limit |
-| Processing bonuses | The basic structure runs at 125% of a singleblock bronze Steam Forge Hammer's speed and 62.5% of its steam consumption rate per parallel |
-| Upgrades and overclocking | The high pressure structure doubles speed and steam consumption rate; no voltage overclocking |
-| Maintenance and pollution | No maintenance, no pollution, and no Muffler Hatch required |
+| Nível de desbloqueio | Steam; a receita do controlador exige Cast Iron Plates, um Anvil, uma Tumbaga Frame Box e outros materiais |
+| Dimensões | Base de 5×5, sete blocos de altura; controlador no centro frontal da segunda camada |
+| Energia | Exatamente uma Escotilha de Vapor (Steam Hatch); sem Escotilha de Energia (Energy Hatch) |
+| Faixa de receitas | Receitas de Forge Hammer em LV ou inferior, exigindo no máximo 32 EU/t |
+| Paralelos | Até oito cópias da mesma receita; a estrutura de alta pressão não aumenta esse limite |
+| Bônus de processamento | A estrutura básica funciona a 125% da velocidade de um Steam Forge Hammer monobloco de bronze e a 62,5% de sua taxa de consumo de vapor por paralelo |
+| Atualizações e overclocking | A estrutura de alta pressão dobra a velocidade e a taxa de consumo de vapor; sem overclocking de tensão |
+| Manutenção e poluição | Sem manutenção, sem poluição e sem necessidade de Escotilha de Silenciador (Muffler Hatch) |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller, basic casing, and Steam Hatch are shown below. Click the items in the table to view recipes for the other components.
+As receitas atuais para o controlador, revestimento básico e Steam Hatch são exibidas abaixo. Clique nos itens da tabela para ver as receitas dos outros componentes.
 
 <RecipesFor id="gregtech:gt.blockmachines:31083" />
 
@@ -39,139 +39,139 @@ The current recipes for the controller, basic casing, and Steam Hatch are shown 
 
 <RecipesFor id="gregtech:gt.blockmachines:31040" />
 
-### Structure Materials
+### Materiais da Estrutura
 
-The following quantities assume one Steam Hatch, one Input Bus, and one Output Bus. The basic structure uses Bronze Plated Bricks, Bronze Pipe Casings, and Iron Blocks, while the high pressure structure uses their steel counterparts. **All three types of structure component must be of the same tier.**
+As quantidades a seguir pressupõem um Steam Hatch, um Input Bus e um Output Bus. A estrutura básica usa Bronze Plated Bricks, Bronze Pipe Casings e Iron Blocks, enquanto a estrutura de alta pressão usa seus equivalentes de aço. **Todos os três tipos de componentes estruturais devem ser do mesmo nível.**
 
-| Component | Basic structure | High pressure structure | Quantity and position |
+| Componente | Estrutura básica | Estrutura de alta pressão | Quantidade e posição |
 | --- | --- | --- | --- |
-| Casing | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 39 in the basic setup; may be replaced with hatches or buses, but at least 35 actual casings must remain |
-| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Two, at the center of the sixth and seventh layers |
-| Metal block | <ItemLink id="minecraft:iron_block" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmetal6:13" showIcon="left" /> | Two, at the center of the fourth and fifth layers |
-| Controller | <ItemLink id="gregtech:gt.blockmachines:31083" showIcon="left" /> | Same controller | One, at the front center of the second layer |
-| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Same hatch | Exactly one, replacing a casing |
-| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Fluid Input Hatch | For example, <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> | Same hatch | Optional, replacing a casing; supplies recipe fluids, such as acids used to process mineral crop products |
+| Revestimento (Casing) | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 39 na configuração básica; podem ser substituídos pelas escotilhas ou barramentos abaixo, mas pelo menos 35 revestimentos reais devem permanecer |
+| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Dois, no centro da sexta e da sétima camadas |
+| Bloco de metal | <ItemLink id="minecraft:iron_block" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmetal6:13" showIcon="left" /> | Dois, no centro da quarta e da quinta camadas |
+| Controlador | <ItemLink id="gregtech:gt.blockmachines:31083" showIcon="left" /> | Mesmo controlador | Um, no centro frontal da segunda camada |
+| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Mesma escotilha | Exatamente um, substituindo um revestimento |
+| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Fluid Input Hatch | Por exemplo, <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> | Mesma escotilha | Opcional, substituindo um revestimento; fornece fluidos da receita, como ácidos usados para processar produtos de plantações minerais |
 
-There are 42 positions for casings or hatches. Installing the three required interfaces leaves 39 casings; adding one Fluid Input Hatch leaves 38. At least 35 actual casings must remain when adding hatches or buses. Hatches and buses cannot replace Pipe Casings or metal blocks.
+Há 42 posições para revestimentos ou escotilhas. Instalar as três interfaces exigidas deixa 39 revestimentos; adicionar uma Fluid Input Hatch deixa 38. Pelo menos 35 revestimentos reais devem permanecer ao adicionar escotilhas ou barramentos. Escotilhas e barramentos não podem substituir Pipe Casings ou blocos de metal.
 
-### Building by Layer
+### Construção por Camada
 
-Count layers upward from the base. Choose the controller facing first, then follow the interactive structure or hologram layer by layer. **The front of the base extends one block ahead of the controller**, so do not place the controller on the frontmost edge of the base.
+Conte as camadas de baixo para cima a partir da base. Escolha primeiro a orientação do controlador e então siga a estrutura interativa ou o holograma camada por camada. **A frente da base se estende um bloco à frente do controlador**, portanto não coloque o controlador na borda mais frontal da base.
 
-| Layer | What to place |
+| Camada | O que posicionar |
 | --- | --- |
-| First | A 5×5 base with the four corners omitted, giving 21 casing positions |
-| Second | The controller and the nine surrounding casing positions shown in the hologram |
-| Third | One casing position on each side to start the left and right pillars |
-| Fourth and fifth | Continue both pillars and place one Iron Block at the center of each layer; use Steel Blocks for the high pressure structure |
-| Sixth | Six casing positions as shown in the hologram, with the first Pipe Casing at the center |
-| Seventh | The second Pipe Casing directly above the first |
+| Primeira | Uma base 5×5 com os quatro cantos omitidos, totalizando 21 posições de revestimento |
+| Segunda | O controlador e as nove posições de revestimento ao redor mostradas no holograma |
+| Terceira | Uma posição de revestimento em cada lado para iniciar os pilares esquerdo e direito |
+| Quarta e quinta | Continue ambos os pilares e posicione um Iron Block no centro de cada camada; use Steel Blocks para a estrutura de alta pressão |
+| Sexta | Seis posições de revestimento conforme mostrado no holograma, com o primeiro Pipe Casing no centro |
+| Sétima | O segundo Pipe Casing diretamente acima do primeiro |
 
-Empty positions in the preview do not need to be filled with casings. Place the Steam Hatch and steam Input and Output Buses in lower casing positions for convenient pipe connections. Ordinary electric machine item buses cannot replace the steam versions.
+Posições vazias na pré-visualização não precisam ser preenchidas com revestimentos. Posicione o Steam Hatch e os Steam Input e Output Buses em posições inferiores de revestimento para facilitar as conexões de canos. Barramentos de itens de máquinas elétricas comuns não podem substituir as versões a vapor.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. Master channel tier 1 selects the basic structure, and tier 2 selects the high pressure structure. After assisted construction, install the hatches and check the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. O canal mestre tier 1 seleciona a estrutura básica, e o tier 2 seleciona a estrutura de alta pressão. Após a construção assistida, instale as escotilhas e verifique a estrutura.
 
-## Machine Uses
+## Usos da Máquina
 
-The Steam Presser uses the Forge Hammer recipe map. When checking NEI, first confirm that the item has a Forge Hammer recipe, then check its tier, input quantity, and outputs.
+O Steam Presser usa o mapa de receitas de Forge Hammer. Ao verificar o NEI, primeiro confirme se o item tem uma receita de Forge Hammer e, em seguida, verifique seu nível, quantidade de entrada e saídas.
 
-| Use | Common recipes and considerations |
+| Uso | Receitas comuns e considerações |
 | --- | --- |
-| Making metal plates | Many early metals use three ingots to make two plates; parallels increase the number of recipes processed at once without changing the material ratio |
-| Making Long Rods | Eligible materials use two Rods to make one Long Rod; check NEI for the material and recipe tier |
-| Crushing ores | Processes ores with matching recipes into Crushed Ore or gems; outputs vary by ore rather than always producing the same kind of intermediate item |
-| Finishing ore processing | Processes eligible Centrifuged Ore into dust; the macerator route may provide additional byproducts, so compare the complete output lists in NEI first |
-| Processing mineral crops | Uses a Fluid Input Hatch to process CropsNH harvest products with Forge Hammer recipes at LV or below, producing Purified Crushed Ore or Impure Dust |
+| Fabricação de placas de metal | Muitos metais iniciais usam três barras (ingots) para fazer duas placas; os paralelos aumentam o número de receitas processadas de uma vez sem alterar a proporção de materiais |
+| Fabricação de Long Rods | Materiais elegíveis usam duas Rods para fazer uma Long Rod; verifique o NEI para o material e o nível da receita |
+| Britagem de minérios | Processa minérios com receitas correspondentes em Crushed Ore ou gemas; as saídas variam conforme o minério em vez de sempre produzirem o mesmo tipo de item intermediário |
+| Finalização do processamento de minérios | Processa Centrifuged Ore elegível em dust; a rota do macerator pode fornecer subprodutos adicionais, então compare primeiro as listas completas de saídas no NEI |
+| Processamento de plantações minerais | Usa uma Fluid Input Hatch para processar produtos de colheita do CropsNH com receitas de Forge Hammer em LV ou inferior, produzindo Purified Crushed Ore ou Impure Dust |
 
-The machine only performs the Forge Hammer step. It does not automatically wash, centrifuge, or smelt the outputs. Route items according to their actual products when building an ore processing line, so intermediates that need further processing are not sent straight to a furnace.
+A máquina executa apenas a etapa de Forge Hammer. Ela não lava, centrifuga nem funde automaticamente as saídas. Roteie os itens de acordo com seus produtos reais ao montar uma linha de processamento de minérios, para que intermediários que precisem de processamento adicional não sejam enviados direto para uma fornalha.
 
 > [!NOTE]
-> The machine's unlock tier and its maximum recipe tier are separate limits. It always runs on steam. Upgrading to the high pressure steel structure does not enable MV or higher-tier Forge Hammer recipes.
+> O nível de desbloqueio da máquina e seu nível máximo de receita são limites separados. Ela sempre funciona a vapor. Atualizar para a estrutura de alta pressão de aço não habilita receitas de Forge Hammer de nível MV ou superior.
 
-### Mineral Crop Products
+### Produtos de Plantações Minerais
 
-Installing a Fluid Input Hatch allows the machine to process CropsNH mineral crop harvests. For example, Coppon Fiber, Tine Twig, and Ferrofern Leaf have LV Forge Hammer recipes that require Sulfuric Acid, providing a continuous source of their corresponding minerals. Other crops may require different fluids or recipe tiers; check each recipe in NEI.
+Instalar uma Fluid Input Hatch permite que a máquina processe colheitas de plantações minerais do CropsNH. Por exemplo, Coppon Fiber, Tine Twig e Ferrofern Leaf têm receitas de Forge Hammer em LV que exigem Sulfuric Acid, fornecendo uma fonte contínua de seus respectivos minerais. Outras plantações podem exigir fluidos ou níveis de receita diferentes; verifique cada receita no NEI.
 
-These common recipes use a Programmed Circuit to select the output: configuration 1 produces Purified Crushed Ore, while configuration 2 produces Impure Dust. Send the harvest products to a steam Input Bus, set the circuit as shown in NEI, and supply enough recipe fluid through an ordinary Fluid Input Hatch.
+Essas receitas comuns usam um Circuito Programado (Programmed Circuit) para selecionar a saída: a configuração 1 produz Purified Crushed Ore, enquanto a configuração 2 produz Impure Dust. Envie os produtos da colheita para um Steam Input Bus, configure o circuito conforme mostrado no NEI e forneça fluido de receita suficiente através de uma Fluid Input Hatch comum.
 
-Steam still enters through the Steam Hatch to power the machine. Acids and other recipe fluids enter through a separate Fluid Input Hatch. Both hatches are needed; an Input Hatch cannot replace the Steam Hatch. Crop and recipe fluid requirements increase with the number of parallels.
+O vapor continua entrando pelo Steam Hatch para alimentar a máquina. Ácidos e outros fluidos de receita entram por uma Fluid Input Hatch separada. Ambas as escotilhas são necessárias; uma Input Hatch não pode substituir o Steam Hatch. As exigências de colheita e de fluido de receita aumentam conforme o número de paralelos.
 
-### First Startup
+### Primeira Inicialização
 
-1. Check the structure and confirm that the Steam Hatch, steam Input Bus, and steam Output Bus are installed.
-2. Connect the steam pipe to the Steam Hatch and confirm that steam actually enters it.
-3. Leave space in the Output Bus and insert a small amount of material, enough for at least one recipe. Also supply any required fluids and circuit configuration.
-4. Start the machine and observe the output route and steam buffer.
-5. Increase input quantities and parallels after confirming a continuous steam supply.
+1. Verifique a estrutura e confirme que o Steam Hatch, o Steam Input Bus e o Steam Output Bus estão instalados.
+2. Conecte o cano de vapor ao Steam Hatch e confirme que o vapor realmente entra nele.
+3. Deixe espaço no Output Bus e insira uma pequena quantidade de material, suficiente para pelo menos uma receita. Forneça também quaisquer fluidos exigidos e a configuração de circuito.
+4. Inicie a máquina e observe a rota de saída e o buffer de vapor.
+5. Aumente as quantidades de entrada e os paralelos após confirmar um fornecimento contínuo de vapor.
 
-## Steam Supply and Throughput
+## Fornecimento de Vapor e Vazão
 
-The Steam Presser can process up to eight copies of **the same recipe** at once. This does not mean it can process eight different items in one cycle. Actual parallels also depend on input quantities, output space, and the parallel limit set in the GUI.
+O Steam Presser pode processar até oito cópias de **uma mesma receita** de uma vez. Isso não significa que ele possa processar oito itens diferentes em um ciclo. Os paralelos reais também dependem das quantidades de entrada, do espaço de saída e do limite de paralelos definido na interface (GUI).
 
-For example, if one plate recipe uses three ingots to make two plates, eight parallels require 24 ingots and produce 16 plates in one cycle. Inserting only eight ingots is not enough for eight parallels.
+Por exemplo, se uma receita de placa usa três barras para fazer duas placas, oito paralelos exigem 24 barras e produzem 16 placas em um ciclo. Inserir apenas oito barras não é suficiente para oito paralelos.
 
-The basic structure runs at 125% of a singleblock bronze Steam Forge Hammer's speed, taking roughly 80% as long. Its steam consumption rate per parallel is 62.5% of the singleblock machine's rate. Combining both bonuses gives roughly 50% of the total steam consumption for the same amount of material. However, running more parallels still increases the whole machine's instantaneous steam demand.
+A estrutura básica funciona a 125% da velocidade de um Steam Forge Hammer monobloco de bronze, levando cerca de 80% do tempo. Sua taxa de consumo de vapor por paralelo é de 62,5% da taxa da máquina monobloco. Combinar ambos os bônus resulta em cerca de 50% do consumo total de vapor para a mesma quantidade de material. No entanto, executar mais paralelos ainda aumenta a demanda instantânea de vapor de toda a máquina.
 
-| Property | Basic structure | High pressure structure |
+| Propriedade | Estrutura básica | Estrutura de alta pressão |
 | --- | --- | --- |
-| Accepted recipe tiers | LV and below | LV and below |
-| Maximum parallels | 8 | 8 |
-| Speed relative to the basic structure | 1× | 2× |
-| Steam consumption rate for the same recipe and parallel count | 1× | 2× |
-| Total steam consumption per recipe | Baseline | Approximately the same as the basic structure |
+| Níveis de receita aceitos | LV e inferiores | LV e inferiores |
+| Máximo de paralelos | 8 | 8 |
+| Velocidade em relação à estrutura básica | 1× | 2× |
+| Taxa de consumo de vapor para a mesma receita e contagem de paralelos | 1× | 2× |
+| Consumo total de vapor por receita | Base | Aproximadamente o mesmo da estrutura básica |
 
-The high pressure upgrade increases speed and steam consumption rate together. It mainly improves throughput, without halving the total steam cost per item again. Actual duration and steam consumption are also affected by tick and integer rounding.
+A atualização para alta pressão aumenta a velocidade e a taxa de consumo de vapor em conjunto. Ela melhora principalmente a vazão, sem reduzir novamente pela metade o custo total de vapor por item. A duração real e o consumo de vapor também são afetados pelo arredondamento de ticks e números inteiros.
 
-The Steam Hatch buffers 64,000 L of steam, but this only covers temporary shortfalls and cannot replace continuous boiler production. Size boilers and pipes for the **steam consumption rate while processing**.
+O Steam Hatch armazena em buffer 64.000 L de vapor, mas isso cobre apenas faltas temporárias e não substitui a produção contínua das caldeiras. Dimensione as caldeiras e os canos para a **taxa de consumo de vapor durante o processamento**.
 
-Use Waila to check the operating steam consumption rate and watch whether the buffer keeps falling during continuous processing. If a value is shown in L/t, multiply by 20 to get L/s at the normal 20 TPS. Use matching units when comparing pipe throughput. If steam supply is insufficient, lower the parallel limit in the GUI, then increase boiler production or improve the piping.
+Use o Waila para verificar a taxa de consumo de vapor em operação e observe se o buffer continua caindo durante o processamento contínuo. Se um valor for exibido em L/t, multiplique por 20 para obter L/s a 20 TPS normais. Use unidades compatíveis ao comparar a vazão dos canos. Se o fornecimento de vapor for insuficiente, reduza o limite de paralelos na interface (GUI) e depois aumente a produção das caldeiras ou melhore a tubulação.
 
 > [!WARNING]
-> Running out of steam during processing aborts the current operation, and materials already consumed are not returned. Check steam production and pipe throughput before upgrading to high pressure or increasing the parallel limit.
+> Ficar sem vapor durante o processamento aborta a operação atual, e os materiais já consumidos não são devolvidos. Verifique a produção de vapor e a vazão dos canos antes de atualizar para alta pressão ou aumentar o limite de paralelos.
 
-## Upgrading to High Pressure
+## Atualizando para Alta Pressão
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31083" tier={2} />
 </GameScene>
 
-The high pressure structure keeps the same dimensions, hatch positions, and controller. Replace **all** Bronze Plated Bricks, Bronze Pipe Casings, and Iron Blocks with the Solid Steel Machine Casings, Steel Pipe Casings, and Steel Blocks listed in the table. Replacing only the casings, or leaving even one Iron Block, fails the tier check.
+A estrutura de alta pressão mantém as mesmas dimensões, posições de escotilha e controlador. Substitua **todos** os Bronze Plated Bricks, Bronze Pipe Casings e Iron Blocks pelos Solid Steel Machine Casings, Steel Pipe Casings e Steel Blocks listados na tabela. Substituir apenas os revestimentos ou deixar sequer um Iron Block faz a verificação de nível falhar.
 
-Stop processing and material input before upgrading. After replacing the components, check the structure again and confirm the machine displays the high pressure tier before restoring steam and production.
+Interrompa o processamento e a entrada de materiais antes de atualizar. Após substituir os componentes, verifique a estrutura novamente e confirme se a máquina exibe o nível de alta pressão antes de restaurar o vapor e a produção.
 
-High pressure is a structure tier, not a separate steam fluid. The machine still uses ordinary steam, and the existing Steam Hatch and steam buses can be reused. No Energy Hatch is needed. The upgrade doubles speed and steam consumption rate, but the maximum remains eight parallels and the recipe tier limit remains LV.
+Alta pressão é um nível estrutural, e não um fluido de vapor separado. A máquina ainda usa vapor comum, e o Steam Hatch e os barramentos a vapor existentes podem ser reutilizados. Nenhuma Escotilha de Energia (Energy Hatch) é necessária. A atualização dobra a velocidade e a taxa de consumo de vapor, mas o máximo continua sendo oito paralelos e o limite de nível de receita continua sendo LV.
 
-## Automation and Item Routing
+## Automação e Roteamento de Itens
 
-Steam Input and Output Buses each have four item slots. They do not automatically pull from adjacent chests or push products into them; placing a chest next to a bus is not enough for automation.
+Os Steam Input e Output Buses possuem quatro slots de itens cada. Eles não puxam automaticamente de baús adjacentes nem empurram produtos para eles; colocar um baú ao lado de um barramento não é suficiente para automação.
 
-- **Input:** Use hoppers, GT item pipes, conveyors, or item conduits to send items into the front face of the Input Bus.
-- **Output:** Actively extract from the front face of the Output Bus with pipes, conduits, or conveyors, then route products to storage or the next machine.
-- **Steam:** Connect fluid pipes from the boiler to the Steam Hatch. Item buses cannot receive steam.
-- **Recipe fluids:** When processing mineral crops or other recipes with fluid inputs, connect a separate fluid pipe to an ordinary Input Hatch to supply the acids or other fluids required by NEI.
-- **Routing:** Set input filters for plate production, Long Rod production, and ore processing as needed, so different materials do not fill all four input slots. Route mineral products to later machines according to their actual item types.
+- **Entrada:** Use funis (hoppers), canos de itens do GT, esteiras (conveyors) ou conduítes de itens para enviar itens para a face frontal do Input Bus.
+- **Saída:** Extraia ativamente da face frontal do Output Bus com canos, conduítes ou esteiras e então roteie os produtos para o armazenamento ou próxima máquina.
+- **Vapor:** Conecte canos de fluidos da caldeira ao Steam Hatch. Barramentos de itens não podem receber vapor.
+- **Fluidos da receita:** Ao processar plantações minerais ou outras receitas com entradas de fluidos, conecte um cano de fluido separado a uma Input Hatch comum para fornecer os ácidos ou outros fluidos exigidos pelo NEI.
+- **Roteamento:** Defina filtros de entrada para produção de placas, produção de Long Rods e processamento de minérios conforme necessário, para que diferentes materiais não preencham todos os quatro slots de entrada. Roteie os produtos minerais para máquinas posteriores de acordo com seus tipos reais de item.
 
-Additional Input Buses expand item buffering, while additional Output Buses help prevent output congestion. Neither raises the eight-parallel limit. Keep at least 35 actual casings when adding Fluid Input Hatches or buses, and do not install a second Steam Hatch.
+Input Buses adicionais ampliam o buffer de itens, enquanto Output Buses adicionais ajudam a evitar o congestionamento da saída. Nenhum dos dois aumenta o limite de oito paralelos. Mantenha pelo menos 35 revestimentos reais ao adicionar Fluid Input Hatches ou barramentos e não instale um segundo Steam Hatch.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Incomplete structure | Is the footprint 5×5 and the height seven blocks? Is the controller on the second layer, one block behind the frontmost edge of the base? Are the two upper Pipe Casings and two central metal blocks correctly positioned? |
-| Structure tier mismatch | Are the casings, Pipe Casings, and metal blocks all of the same tier? Are any Iron Blocks or bronze components left after upgrading? |
-| Missing Steam Hatch or buses | Is there exactly one Steam Hatch and at least one steam Input Bus and Output Bus? Were ordinary electric machine item buses used by mistake? |
-| Structure fails after adding buses | Are at least 35 actual casings left? Were any Pipe Casings or metal blocks replaced with buses? |
-| Inputs present but no recipe found | Does the item have a Forge Hammer recipe? Are there enough inputs for one recipe? Are the required fluids and circuit configuration supplied? Is there enough output space? |
-| Mineral crop products do not process | Is an ordinary Fluid Input Hatch installed and supplied with the required acid or other fluid? Is the circuit configuration correct? Is the recipe at LV or below? |
-| Recipe tier too high | Does the recipe shown in NEI exceed LV? The high pressure structure also cannot process MV or higher-tier recipes. |
-| Machine stops despite steam in the hatch | Can the continuous supply keep up? Are pipes restricted or sharing steam with other machines? Do the current parallel count and high pressure tier exceed boiler capacity? |
-| Chest next to a bus does not transfer items | Steam buses do not automatically pull or push items. Check the active transfer equipment, connection face, direction, and filters. |
-| Fewer than eight recipes processed at once | Are there enough materials for copies of the same recipe? Is the parallel limit set lower? Can the output slots hold all products? |
+| Estrutura incompleta | A base tem 5×5 e a altura é de sete blocos? O controlador está na segunda camada, um bloco atrás da borda mais frontal da base? Os dois Pipe Casings superiores e os dois blocos de metal centrais estão posicionados corretamente? |
+| Incompatibilidade de nível da estrutura | Os revestimentos, Pipe Casings e blocos de metal são todos do mesmo nível? Sobrou algum Iron Block ou componente de bronze após a atualização? |
+| Steam Hatch ou barramentos ausentes | Há exatamente um Steam Hatch e pelo menos um Steam Input Bus e um Steam Output Bus? Barramentos de itens de máquinas elétricas comuns foram usados por engano? |
+| A estrutura falha após adicionar barramentos | Restam pelo menos 35 revestimentos reais? Algum Pipe Casing ou bloco de metal foi substituído por barramentos? |
+| Entradas presentes, mas nenhuma receita encontrada | O item tem uma receita de Forge Hammer? Há entradas suficientes para uma receita? Os fluidos exigidos e a configuração de circuito estão fornecidos? Há espaço de saída suficiente? |
+| Produtos de plantações minerais não processam | Há uma Fluid Input Hatch comum instalada e abastecida com o ácido ou outro fluido exigido? A configuração de circuito está correta? A receita está em LV ou inferior? |
+| Nível de receita alto demais | A receita exibida no NEI ultrapassa LV? A estrutura de alta pressão também não consegue processar receitas de nível MV ou superior. |
+| A máquina para apesar de haver vapor na escotilha | O fornecimento contínuo acompanha? Os canos estão restritos ou dividindo vapor com outras máquinas? A contagem atual de paralelos e o nível de alta pressão excedem a capacidade da caldeira? |
+| Baú ao lado de um barramento não transfere itens | Barramentos a vapor não puxam nem empurram itens automaticamente. Verifique o equipamento de transferência ativo, a face de conexão, a direção e os filtros. |
+| Menos de oito receitas processadas de uma vez | Há materiais suficientes para cópias da mesma receita? O limite de paralelos está definido mais baixo? Os slots de saída comportam todos os produtos? |
 
-For general structure checks and tool use, see [Multiblock Machines](./multiblocks_index.md).
+Para verificações gerais de estrutura e uso de ferramentas, veja [Máquinas Multibloco](./multiblocks_index.md).
 
-## References
+## Referências
 
-- [GTNH Wiki: Steam Presser](https://wiki.gtnewhorizons.com/wiki/Steam_Presser)
+- [Wiki do GTNH: Steam Presser](https://wiki.gtnewhorizons.com/wiki/Steam_Presser)

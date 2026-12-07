@@ -1,17 +1,17 @@
 ---
 navigation:
-  title: Main Menu Backgrounds
+  title: Planos de Fundo do Menu Principal
   parent: misc.md
   icon: gregtech:gt.metaitem.01:32418
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Main Menu Backgrounds
-You may have already noticed by loading this world, but coming to 2.9 is the addition of 23 new background images, sourced directly from NASA/ESA! This includes photography from the Hubble Space Telescope, James Webb Space Telescope, and the most recent Artemis II Crewed Moon Flyby Mission!
+# Planos de Fundo do Menu Principal
+Você já deve ter notado ao carregar este mundo, mas uma novidade da 2.9 é a adição de 23 novas imagens de plano de fundo, obtidas diretamente da NASA/ESA! Isso inclui fotografias do Telescópio Espacial Hubble, do Telescópio Espacial James Webb e da mais recente Missão Tripulada de Sobrevoo Lunar Artemis II!
 
-We have removed the illustrative / stock backgrounds with this change in favor of actual space photography, minus the iconic GTNH menu background that has been a part of this pack for 10 years now.
+Removemos os planos de fundo ilustrativos / genéricos com essa mudança em favor de fotografias espaciais reais, exceto pelo icônico plano de fundo do menu do GTNH que faz parte deste pacote há 10 anos.
 
-Separately, the main menu itself has gotten a small visual overhaul for improved clarity!
+Separadamente, o próprio menu principal recebeu uma pequena reformulação visual para maior clareza!

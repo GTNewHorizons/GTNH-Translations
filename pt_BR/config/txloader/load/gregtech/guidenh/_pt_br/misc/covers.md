@@ -1,9 +1,9 @@
 ---
 navigation:
-  title: Covers
+  title: Tampas
   icon: minecraft:grass
   parent: ./misc_index.md
 ---
-# Covers
+# Tampas
 
-## Conveyor Module
+## Módulo Transportador

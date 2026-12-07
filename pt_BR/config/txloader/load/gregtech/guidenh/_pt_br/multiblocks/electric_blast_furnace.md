@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:1000
+- gregtech:gt.blockmachines:1000
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAATQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAATQ=="}
 navigation:
   title: Electric Blast Furnace
   parent: ./multiblocks_index.md
@@ -14,44 +14,44 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:1000" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" /> (Electric Blast Furnace, abbreviated EBF) is a processing multiblock available in LV. Electricity and Heating Coils let it reach temperatures that a Bricked Blast Furnace cannot. Its first major use is usually producing aluminium; later, it handles many metals and other materials that require high-temperature processing.
+O <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" /> (Electric Blast Furnace, abreviado como EBF) é um multibloco de processamento disponível em LV. Eletricidade e Heating Coils permitem que ele atinja temperaturas que uma Bricked Blast Furnace não consegue. Seu primeiro grande uso costuma ser a produção de alumínio; depois, ele lida com vários metais e outros materiais que exigem processamento em alta temperatura.
 
-The EBF is usually a new player's first **GT electric multiblock**, and an important step toward MV materials. Building it brings together structure requirements, item and fluid interfaces, maintenance, and continuous power. The experience of getting your first EBF running reliably carries over to many later multiblocks.
+O EBF costuma ser o primeiro **multibloco elétrico do GT** de um novo jogador e um passo importante rumo aos materiais de MV. Construí-lo reúne requisitos de estrutura, interfaces de itens e fluidos, manutenção e energia contínua. A experiência de fazer o primeiro EBF funcionar de forma confiável se aplica a muitos multiblocos posteriores.
 
-The tier at which you obtain the controller is separate from the power required by its recipes. Although your first Energy Hatches are LV, common aluminium recipes need MV power. Two LV Energy Hatches and a sufficient power supply allow an early EBF to run these recipes.
+O nível em que você obtém o controlador é separado da energia exigida por suas receitas. Embora suas primeiras Energy Hatches sejam LV, receitas comuns de alumínio exigem energia MV. Duas LV Energy Hatches e uma fonte de energia suficiente permitem que um EBF inicial execute essas receitas.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | LV; two LV Energy Hatches commonly provide the power for early MV recipes |
-| Structure size | 3×3×4; the center of each of the two middle layers is air |
-| Power | Supports multiple normal Energy Hatches; does not support Multi-Amp Energy Hatches or Laser Target Hatches |
-| Overclocking and parallels | Normally uses regular overclocks; sufficient excess heat converts some into perfect overclocks; no additional parallel bonus |
-| Processing bonuses | Every 900 K above the recipe requirement multiplies power use by 95%; every 1800 K allows one perfect overclock |
-| Maintenance and pollution | Requires maintenance and a Muffler Hatch; base pollution is 400 gibbl/s, with actual emissions reduced by the Muffler Hatch tier |
+| Nível de desbloqueio | LV; duas LV Energy Hatches costumam fornecer a energia para receitas iniciais de MV |
+| Tamanho da estrutura | 3×3×4; o centro de cada uma das duas camadas intermediárias é ar |
+| Energia | Suporta múltiplas Energy Hatches normais; não suporta Multi-Amp Energy Hatches nem Laser Target Hatches |
+| Overclocking e paralelos | Normalmente usa overclocks comuns; calor excedente suficiente converte alguns em overclocks perfeitos; sem bônus adicional de paralelo |
+| Bônus de processamento | A cada 900 K acima do requisito da receita, multiplica o consumo de energia por 95%; a cada 1800 K, permite um overclock perfeito |
+| Manutenção e poluição | Exige manutenção e uma Muffler Hatch; a poluição base é 400 gibbl/s, com emissões reais reduzidas pelo nível da Muffler Hatch |
 
-For a first build, start with **Cupronickel Coils, two LV Energy Hatches, short cables, and a small batch of aluminium ingredients**. Forming the structure is only the first step: the recipe, temperature, output space, and continuous power supply must all be suitable before processing can finish successfully.
+Para uma primeira construção, comece com **Cupronickel Coils, duas LV Energy Hatches, cabos curtos e um pequeno lote de ingredientes de alumínio**. Formar a estrutura é apenas o primeiro passo: receita, temperatura, espaço de saída e fornecimento contínuo de energia precisam estar adequados antes que o processamento possa terminar com sucesso.
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Understanding the Controller and Interfaces
+### Entendendo o Controlador e as Interfaces
 
-The controller displays machine status, checks the structure, and provides controls. Items, fluids, and power enter through the components below. Buses and hatches only become part of the EBF when installed in valid structure positions.
+O controlador exibe o status da máquina, verifica a estrutura e fornece controles. Itens, fluidos e energia entram pelos componentes abaixo. Barramentos (buses) e escotilhas (hatches) só passam a fazer parte do EBF quando instalados em posições válidas da estrutura.
 
-| Component | Purpose |
+| Componente | Finalidade |
 | --- | --- |
-| Input Bus | Holds item ingredients such as dusts and Programmed Circuits |
-| Output Bus | Receives item products such as ingots and hot ingots |
-| Input Hatch | Supplies fluids required by the recipe, such as nitrogen |
-| Output Hatch | Receives fluid products listed in the recipe |
-| Energy Hatch | Receives EU from the external power network and powers the multiblock |
-| Maintenance Hatch | Allows tools to repair maintenance issues |
-| Muffler Hatch | Vents pollution; its vent face must remain clear |
+| Input Bus | Armazena ingredientes de itens, como poeiras (dusts) e Programmed Circuits |
+| Output Bus | Recebe produtos de itens, como lingotes (ingots) e lingotes quentes (hot ingots) |
+| Input Hatch | Fornece fluidos exigidos pela receita, como nitrogênio |
+| Output Hatch | Recebe produtos fluidos listados na receita |
+| Energy Hatch | Recebe EU da rede externa de energia e alimenta o multibloco |
+| Maintenance Hatch | Permite que ferramentas reparem problemas de manutenção |
+| Muffler Hatch | Libera poluição; sua face de exaustão deve permanecer livre |
 
-An Input Bus and an Input Hatch serve different purposes. Putting dust in the controller's slot, or connecting a fluid pipe to an Input Bus, does not replace the required interfaces.
+Um Input Bus e uma Input Hatch têm finalidades diferentes. Colocar poeira no slot do controlador ou conectar um cano de fluido a um Input Bus não substitui as interfaces exigidas.
 
-### Preparing the Components
+### Preparando os Componentes
 
-Current recipes for the controller and Heat Proof Machine Casings are shown below. Heating Coils come in several tiers; check NEI for their materials and recipes before crafting them.
+As receitas atuais para o controlador e para os Heat Proof Machine Casings são exibidas abaixo. Heating Coils existem em vários níveis; confira o NEI para ver seus materiais e receitas antes de fabricá-las.
 
 <RecipesFor id="gregtech:gt.blockmachines:1000" />
 
@@ -59,51 +59,51 @@ Current recipes for the controller and Heat Proof Machine Casings are shown belo
 
 <RecipesFor id="gregtech:gt.blockcasings5:0" />
 
-The bottom layer holds the controller and most interfaces. Each of the two middle layers is a ring of eight Heating Coils of the same tier, with air in the center. The top center must contain the Muffler Hatch. Fill the remaining bottom and top-ring positions with Heat Proof Machine Casings, or with interfaces allowed in those positions.
+A camada inferior abriga o controlador e a maioria das interfaces. Cada uma das duas camadas intermediárias é um anel de oito Heating Coils do mesmo nível, com ar no centro. O centro superior deve conter a Muffler Hatch. Preencha as posições restantes da camada inferior e do anel superior com Heat Proof Machine Casings ou com interfaces permitidas nessas posições.
 
-| Component | Quantity and position |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" /> | One, at the front center of the bottom layer |
-| <ItemLink id="gregtech:gt.blockcasings5:0" showIcon="left" /> or other Heating Coils | Sixteen, in the two middle layers; all must be the same tier |
-| <ItemLink id="gregtech:gt.blockcasings:11" showIcon="left" /> | 0–12, filling unused positions in the bottom layer and top ring |
-| Normal Energy Hatch | At least one, in the bottom layer; two <ItemLink id="gregtech:gt.blockmachines:41" showIcon="left" />s are commonly used for early MV recipes |
-| <ItemLink id="gregtech:gt.blockmachines:90" showIcon="left" /> | One, in the bottom layer |
-| <ItemLink id="gregtech:gt.blockmachines:91" showIcon="left" /> | One, at the top center; keep its vent face unobstructed |
-| Input Bus or Input Hatch | At least one input interface, in the bottom layer; provide item and fluid inputs as required by the recipe |
-| Output Bus or Output Hatch | At least one output interface; Output Buses go in the bottom layer, while Output Hatches can also occupy the top ring |
+| <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" /> | Um, no centro frontal da camada inferior |
+| <ItemLink id="gregtech:gt.blockcasings5:0" showIcon="left" /> ou outras Heating Coils | Dezesseis, nas duas camadas intermediárias; todas devem ser do mesmo nível |
+| <ItemLink id="gregtech:gt.blockcasings:11" showIcon="left" /> | 0–12, preenchendo posições não utilizadas na camada inferior e no anel superior |
+| Normal Energy Hatch | Pelo menos uma, na camada inferior; duas <ItemLink id="gregtech:gt.blockmachines:41" showIcon="left" />s são comumente usadas para receitas iniciais de MV |
+| <ItemLink id="gregtech:gt.blockmachines:90" showIcon="left" /> | Uma, na camada inferior |
+| <ItemLink id="gregtech:gt.blockmachines:91" showIcon="left" /> | Uma, no centro superior; mantenha sua face de exaustão desobstruída |
+| Input Bus ou Input Hatch | Pelo menos uma interface de entrada, na camada inferior; forneça entradas de itens e fluidos conforme exigido pela receita |
+| Output Bus ou Output Hatch | Pelo menos uma interface de saída; Output Buses vão na camada inferior, enquanto Output Hatches também podem ocupar o anel superior |
 
-At least one input and one output interface are required. With only two LV Energy Hatches, one Maintenance Hatch, one Input Bus, and one Output Bus, you need **11 Heat Proof Machine Casings** for the remaining positions. Additional fluid hatches or buses can replace casings in allowed positions; they cannot replace coils or the Muffler Hatch.
+São exigidas pelo menos uma interface de entrada e uma de saída. Com apenas duas LV Energy Hatches, uma Maintenance Hatch, um Input Bus e um Output Bus, você precisa de **11 Heat Proof Machine Casings** para as posições restantes. Escotilhas de fluido ou barramentos adicionais podem substituir revestimentos em posições permitidas; eles não podem substituir coils nem a Muffler Hatch.
 
-The animation below also includes an <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> for recipes that use gas, so it uses **10 Heat Proof Machine Casings**. If your first recipe has no fluid input, you can initially leave a casing there and replace it with an Input Hatch later.
+A animação abaixo também inclui uma <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> para receitas que usam gás, por isso usa **10 Heat Proof Machine Casings**. Se sua primeira receita não tiver entrada de fluido, você pode inicialmente deixar um revestimento ali e substituí-lo por uma Input Hatch depois.
 
-### Building Layer by Layer
+### Construindo Camada por Camada
 
-Press play to see the construction sequence, or drag the timeline to revisit a step. The animation starts with the controller, then adds the bottom-layer interfaces, both coil rings, the top layer, and a roof for rain protection.
+Pressione play para ver a sequência de construção ou arraste a linha do tempo para rever uma etapa. A animação começa com o controlador e, em seguida, adiciona as interfaces da camada inferior, os dois anéis de coils, a camada superior e um telhado para proteção contra chuva.
 
 <GameScene interactive={true} width="480" height="340">
   <ImportStructure src="/assets/structures/ebf_ponder.snbt" />
   <ImportPonder src="/assets/ponders/ebf_build.json" />
 </GameScene>
 
-1. **Choose the front and place the controller.** Reserve a 3×3 base and place the controller at its front center, facing outward. Leave access to maintenance, item and fluid interfaces, and cable connections.
-2. **Complete the base.** The other eight bottom-layer positions accept Energy Hatches, a Maintenance Hatch, and input/output interfaces. Fill unused positions with Heat Proof Machine Casings. The bottom center is also part of the structure and must not be left empty.
-3. **Place the first coil ring.** Build a 3×3 ring of eight Cupronickel Coils above the base, leaving air in the center.
-4. **Place the second coil ring.** Add another ring of the same coils, for sixteen in total. All coils must be the same tier; do not mix Cupronickel and Kanthal layers.
-5. **Finish the top and install the Muffler Hatch.** Put the Muffler Hatch in the center of the fourth layer, normally venting upward. Fill the outer eight positions with casings, or substitute fluid Output Hatches where needed.
-6. **Check the structure.** Keep both middle-layer center blocks clear of torches, cables, pipes, and other blocks. If the EBF does not form, recheck the structure in the controller GUI and look for missing or incorrectly placed components.
+1. **Escolha a frente e posicione o controlador.** Reserve uma base 3×3 e coloque o controlador no centro frontal dela, voltado para fora. Deixe acesso para manutenção, interfaces de itens e fluidos e conexões de cabos.
+2. **Complete a base.** As outras oito posições da camada inferior aceitam Energy Hatches, uma Maintenance Hatch e interfaces de entrada/saída. Preencha as posições não utilizadas com Heat Proof Machine Casings. O centro inferior também faz parte da estrutura e não deve ficar vazio.
+3. **Posicione o primeiro anel de coils.** Construa um anel 3×3 de oito Cupronickel Coils acima da base, deixando ar no centro.
+4. **Posicione o segundo anel de coils.** Adicione outro anel das mesmas coils, totalizando dezesseis. Todas as coils devem ser do mesmo nível; não misture camadas de Cupronickel e Kanthal.
+5. **Finalize o topo e instale a Muffler Hatch.** Coloque a Muffler Hatch no centro da quarta camada, normalmente ventilando para cima. Preencha as oito posições externas com revestimentos ou substitua por fluid Output Hatches onde necessário.
+6. **Verifique a estrutura.** Mantenha os blocos centrais das duas camadas intermediárias livres de tochas, cabos, canos e outros blocos. Se o EBF não se formar, verifique novamente a estrutura na interface (GUI) do controlador e procure componentes faltando ou mal posicionados.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. The `coil` subchannel selects the coil tier. After construction, check the structure at the controller and repair maintenance issues at the Maintenance Hatch.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. O subcanal `coil` seleciona o nível das coils. Após a construção, verifique a estrutura no controlador e repare os problemas de manutenção na Maintenance Hatch.
 
 > [!WARNING]
-> Protect Energy Hatches, generators, and Battery Buffers from rain. Leave at least one air block in front of the Muffler Hatch's vent and build the roof higher up. Do not place a roof directly on an upward-facing Muffler Hatch or block its vent with cables or pipes.
+> Proteja Energy Hatches, geradores e Battery Buffers da chuva. Deixe pelo menos um bloco de ar na frente da exaustão da Muffler Hatch e construa o telhado mais acima. Não coloque um telhado diretamente sobre uma Muffler Hatch voltada para cima nem bloqueie sua exaustão com cabos ou canos.
 
-Older guides may require gas Output Hatches in the top ring to recover exhaust gases. That special exhaust recovery system has been removed in the current version. If a recipe produces fluids, provide Output Hatches for the outputs shown in NEI; bottom-layer Output Hatches can receive gases too. The top ring remains a valid location for Output Hatches.
+Guias antigos podem exigir gas Output Hatches no anel superior para recuperar gases de exaustão. Esse sistema especial de recuperação de exaustão foi removido na versão atual. Se uma receita produzir fluidos, forneça Output Hatches para as saídas mostradas no NEI; Output Hatches na camada inferior também podem receber gases. O anel superior continua sendo um local válido para Output Hatches.
 
-### Completing Maintenance
+### Concluindo a Manutenção
 
-A newly placed EBF usually has maintenance issues. Open the Maintenance Hatch, hold the relevant GT tool on your cursor, and click its maintenance button to repair the issue. The Soldering Iron also needs charge and solder. Return to the controller afterward and confirm that every issue has been repaired.
+Um EBF recém-posicionado geralmente tem problemas de manutenção. Abra a Maintenance Hatch, segure a ferramenta GT correspondente no cursor e clique no botão de manutenção para reparar o problema. O Soldering Iron também precisa de carga e solda. Volte ao controlador depois e confirme que cada problema foi reparado.
 
-| Controller message | Tool |
+| Mensagem do controlador | Ferramenta |
 | --- | --- |
 | Pipe is loose | Wrench |
 | Screws are loose | Screwdriver |
@@ -112,64 +112,64 @@ A newly placed EBF usually has maintenance issues. Open the Maintenance Hatch, h
 | Circuitry is burned out | Soldering Iron |
 | Something does not belong here | Crowbar |
 
-In LV, you can also put the tools in a Toolbox and right-click the Maintenance Hatch with it to repair several issues at once. Maintenance issues can occasionally recur while the machine runs, so keep the hatch accessible after automation.
+Em LV, você também pode colocar as ferramentas em uma Toolbox e clicar com o botão direito na Maintenance Hatch com ela para reparar vários problemas de uma vez. Problemas de manutenção podem voltar a ocorrer ocasionalmente enquanto a máquina funciona, então mantenha a escotilha acessível após a automação.
 
-Maintenance affects actual power use. One issue reduces EBF efficiency to 90%, raising a 120 EU/t recipe to about **133 EU/t**. This exceeds the nominal 128 EU/t output of four LV generators. Completing all maintenance is especially important for an early EBF powered through two LV Energy Hatches.
+A manutenção afeta o consumo real de energia. Um problema reduz a eficiência do EBF para 90%, elevando uma receita de 120 EU/t para cerca de **133 EU/t**. Isso excede a saída nominal de 128 EU/t de quatro geradores LV. Concluir toda a manutenção é especialmente importante para um EBF inicial alimentado por duas LV Energy Hatches.
 
-## Capabilities
+## Capacidades
 
-The EBF runs recipes listed under Electric Blast Furnace in NEI. Common uses include aluminium, steel, high-temperature alloys, and dusts that require a specified temperature. Some recipes also require a Programmed Circuit or a gas input. A material may have several gas-assisted recipes with different times and costs.
+O EBF executa receitas listadas em Electric Blast Furnace no NEI. Os usos comuns incluem alumínio, aço, ligas de alta temperatura e poeiras (dusts) que exigem uma temperatura específica. Algumas receitas também exigem um Programmed Circuit ou uma entrada de gás. Um material pode ter várias receitas assistidas por gás com tempos e custos diferentes.
 
-When designing a production line, check the recipe's items, fluids, EU/t, temperature, and output type. Some recipes produce **hot ingots**, which need a [Vacuum Freezer](./vacuum_freezer.md) before further processing. Regular ingots do not need freezing.
+Ao projetar uma linha de produção, verifique itens, fluidos, EU/t, temperatura e tipo de saída da receita. Algumas receitas produzem **lingotes quentes (hot ingots)**, que precisam de uma [Vacuum Freezer](./vacuum_freezer.md) antes de passarem por processamento adicional. Lingotes comuns não precisam de resfriamento.
 
-Input Buses hold dusts and Programmed Circuits; Input Hatches supply the gases or other fluids required by the recipe. Output Buses collect items, and Output Hatches collect fluids. You can install multiple input interfaces, but do not assume that every blast furnace recipe needs gas.
+Input Buses armazenam poeiras e Programmed Circuits; Input Hatches fornecem os gases ou outros fluidos exigidos pela receita. Output Buses coletam itens, e Output Hatches coletam fluidos. Você pode instalar múltiplas interfaces de entrada, mas não presuma que toda receita de alto-forno precise de gás.
 
-### Producing Your First Aluminium
+### Produzindo Seu Primeiro Alumínio
 
-Check the Electric Blast Furnace recipes for <ItemLink id="gregtech:gt.metaitem.01:11019" showIcon="left" /> in NEI. Choose one for which you can obtain all ingredients, fluids, and circuits. Different aluminium sources and gas options can have different processing times; do not apply one recipe's requirements to every aluminium recipe.
+Confira as receitas de Electric Blast Furnace para <ItemLink id="gregtech:gt.metaitem.01:11019" showIcon="left" /> no NEI. Escolha uma para a qual você consiga obter todos os ingredientes, fluidos e circuitos. Diferentes fontes de alumínio e opções de gás podem ter tempos de processamento diferentes; não aplique os requisitos de uma receita a todas as receitas de alumínio.
 
-For your first trial, work through this checklist:
+Para seu primeiro teste, siga este checklist:
 
-1. **Read the recipe requirements.** Check the ingredients, circuit setting, fluid quantity, EU/t, and temperature. An early build normally uses a 120 EU/t recipe that two LV Energy Hatches can support.
-2. **Check structure and maintenance.** The controller should report no structure or maintenance issues, the Muffler Hatch should be able to vent, and the machine should be enabled.
-3. **Prepare the outputs.** Leave enough space in the appropriate Output Bus and Output Hatch. Keep output protection enabled during your first trials so useful products are not voided as overflow.
-4. **Prepare power first.** Let the boiler and generators stabilize, or charge the batteries beforehand. Make sure both Energy Hatches receive power continuously.
-5. **Insert only a small batch.** Put dusts and the required circuit in an Input Bus and supply fluids to an Input Hatch. Watch one complete recipe finish.
-6. **Add automation afterward.** Confirm that products reach the correct output interfaces and stored energy does not continually decrease before increasing the input quantity.
+1. **Leia os requisitos da receita.** Verifique os ingredientes, a configuração do circuito, a quantidade de fluido, o EU/t e a temperatura. Uma construção inicial normalmente usa uma receita de 120 EU/t que duas LV Energy Hatches conseguem suportar.
+2. **Verifique estrutura e manutenção.** O controlador deve indicar que não há problemas de estrutura ou manutenção, a Muffler Hatch deve conseguir ventilar e a máquina deve estar ativada.
+3. **Prepare as saídas.** Deixe espaço suficiente no Output Bus e na Output Hatch adequados. Mantenha a proteção de saída ativada durante os primeiros testes para que produtos úteis não sejam descartados (voided) por transbordamento.
+4. **Prepare a energia primeiro.** Deixe a caldeira e os geradores estabilizarem ou carregue as baterias antes. Certifique-se de que ambas as Energy Hatches recebam energia continuamente.
+5. **Insira apenas um pequeno lote.** Coloque as poeiras e o circuito exigido em um Input Bus e forneça fluidos a uma Input Hatch. Acompanhe uma receita completa terminar.
+6. **Adicione a automação depois.** Confirme que os produtos chegam às interfaces de saída corretas e que a energia armazenada não diminui continuamente antes de aumentar a quantidade de entrada.
 
-If the machine loses power during the trial, investigate the supply first. Repeatedly inserting more ingredients will not fix it. Steel is another important early use for the EBF; compare different ingredients and gas options before moving some steel production away from the Bricked Blast Furnace.
+Se a máquina perder energia durante o teste, investigue a fonte de alimentação primeiro. Inserir mais ingredientes repetidamente não vai resolver. O aço é outro uso inicial importante para o EBF; compare diferentes ingredientes e opções de gás antes de transferir parte da produção de aço para longe da Bricked Blast Furnace.
 
-## Power and Overclocking
+## Energia e Overclocking
 
-### Why Use Two LV Energy Hatches?
+### Por Que Usar Duas LV Energy Hatches?
 
-The EBF uses normal Energy Hatches. With only one normal Energy Hatch, recipe calculations use 1 A of available power. With two hatches of the same tier, their combined amperage can support recipes one tier higher. Each LV Energy Hatch accepts at most 2 A LV, giving a combined maximum of **4 A × 32 EU = 128 EU/t**. This supports common 120 EU/t MV recipes.
+O EBF usa Energy Hatches normais. Com apenas uma Energy Hatch normal, os cálculos da receita usam 1 A de energia disponível. Com duas escotilhas do mesmo nível, a amperagem combinada delas pode suportar receitas de um nível acima. Cada LV Energy Hatch aceita no máximo 2 A LV, dando um máximo combinado de **4 A × 32 EU = 128 EU/t**. Isso suporta receitas comuns de 120 EU/t de MV.
 
-This form of tier skipping describes the higher-tier recipes the machine can run. **The external cables still carry 32 V LV power.** Supply more LV amperage; do not feed MV voltage directly into LV Energy Hatches. Cable capacity, generator count, and hatch count must all meet the power requirement.
+Essa forma de tier skipping descreve as receitas de nível mais alto que a máquina consegue executar. **Os cabos externos ainda transportam energia LV de 32 V.** Forneça mais amperagem LV; não envie tensão MV diretamente para LV Energy Hatches. Capacidade dos cabos, quantidade de geradores e quantidade de escotilhas precisam atender ao requisito de energia.
 
-| Configuration | Available power and use |
+| Configuração | Energia disponível e uso |
 | --- | --- |
-| One LV Energy Hatch | Recipe calculations use 1 A LV, or 32 EU/t; cannot start common 120 EU/t recipes |
-| Two LV Energy Hatches | Accept up to 4 A LV combined, nominally 128 EU/t; suitable for early MV recipes |
-| One MV Energy Hatch | Recipe calculations use 1 A MV, or 128 EU/t; requires a suitable MV supply and cables |
+| Uma LV Energy Hatch | Os cálculos da receita usam 1 A LV, ou 32 EU/t; não consegue iniciar receitas comuns de 120 EU/t |
+| Duas LV Energy Hatches | Aceitam até 4 A LV combinados, nominalmente 128 EU/t; adequadas para receitas iniciais de MV |
+| Uma MV Energy Hatch | Os cálculos da receita usam 1 A MV, ou 128 EU/t; exige fonte de energia e cabos MV adequados |
 
-There is only **8 EU/t of headroom** between 128 EU/t and a 120 EU/t recipe. The following calculation assumes all four LV packets travel paths with the same loss and no other loads:
+Há apenas **8 EU/t de margem** entre 128 EU/t e uma receita de 120 EU/t. O cálculo a seguir pressupõe que todos os quatro pacotes LV percorram caminhos com a mesma perda e sem outras cargas:
 
-| Loss per packet before reaching a hatch | Maximum power received by the EBF | Headroom for a 120 EU/t recipe |
+| Perda por pacote antes de chegar a uma escotilha | Energia máxima recebida pelo EBF | Margem para uma receita de 120 EU/t |
 | --- | --- | --- |
 | 0 EU | 4 × 32 = 128 EU/t | 8 EU/t |
 | 1 EU | 4 × 31 = 124 EU/t | 4 EU/t |
 | 2 EU | 4 × 30 = 120 EU/t | 0 EU/t |
-| 3 EU | 4 × 29 = 116 EU/t | Insufficient power |
+| 3 EU | 4 × 29 = 116 EU/t | Energia insuficiente |
 
-Real paths can have different cable lengths and losses, so calculate each separately. Energy Hatch buffers can temporarily sustain the machine, but a continually falling buffer means average input is insufficient. Starting successfully does not guarantee that the complete recipe will finish. See [Local Energy Networks](/power/enet.md) and [Cable Loss](/power/cable_loss.md) for details.
+Caminhos reais podem ter comprimentos de cabo e perdas diferentes, então calcule cada um separadamente. Os buffers das Energy Hatches podem sustentar a máquina temporariamente, mas um buffer caindo continuamente significa que a entrada média é insuficiente. Iniciar com sucesso não garante que a receita completa vá terminar. Veja [Local Energy Networks](/power/enet.md) e [Cable Loss](/power/cable_loss.md) para detalhes.
 
 > [!WARNING]
-> Losing power during processing aborts the current recipe and can destroy ingredients already consumed. Confirm sufficient continuous power before your first batch. Include cable losses instead of relying only on the generators' nominal output.
+> Perder energia durante o processamento aborta a receita atual e pode destruir ingredientes já consumidos. Confirme energia contínua suficiente antes do seu primeiro lote. Inclua as perdas nos cabos em vez de depender apenas da saída nominal dos geradores.
 
-### Option 1: Direct Power Through Short Cables
+### Opção 1: Energia Direta por Cabos Curtos
 
-Four <ItemLink id="gregtech:gt.blockmachines:1120" showIcon="left" />s can supply an early EBF, each outputting at most 1 A LV. The example below assigns two turbines to each Energy Hatch and keeps both branches short.
+Quatro <ItemLink id="gregtech:gt.blockmachines:1120" showIcon="left" />s podem alimentar um EBF inicial, cada um fornecendo no máximo 1 A LV. O exemplo abaixo atribui duas turbinas a cada Energy Hatch e mantém ambos os ramais curtos.
 
 <GameScene interactive={true} width="480" height="340" zoom="1.2">
   <ImportStructure src="/assets/structures/powering_ebf_1.snbt" />
@@ -177,72 +177,72 @@ Four <ItemLink id="gregtech:gt.blockmachines:1120" showIcon="left" />s can suppl
   <ImportPonder src="/assets/ponders/ebf_power_direct.json" />
 </GameScene>
 
-- Each hatch receives power from two turbines; its branch needs at least 2 A LV capacity. If all four turbines share one supply trunk, that trunk needs at least 4 A capacity.
-- Use a Wrench to face turbine energy outputs toward the cables. Steam must enter through valid fluid input faces; simply placing a turbine against an Energy Hatch does not guarantee a connection.
-- Continuous turbine output requires continuous steam. An unwarmed boiler, exhausted fuel, or insufficient pipe distribution can stop a turbine from generating.
-- This setup has very little headroom and is suited to a dedicated early EBF supply. Recalculate the load if you connect other machines.
+- Cada escotilha recebe energia de duas turbinas; seu ramal precisa de pelo menos 2 A de capacidade em LV. Se todas as quatro turbinas compartilharem um tronco de alimentação, esse tronco precisa de pelo menos 4 A de capacidade.
+- Use uma Wrench para orientar as saídas de energia das turbinas em direção aos cabos. O vapor deve entrar por faces de entrada de fluido válidas; apenas encostar uma turbina em uma Energy Hatch não garante conexão.
+- A saída contínua da turbina exige vapor contínuo. Uma caldeira fria, falta de combustível ou distribuição insuficiente por canos podem impedir uma turbina de gerar energia.
+- Essa configuração tem pouquíssima margem e é adequada para uma alimentação dedicada de um EBF inicial. Recalcule a carga se conectar outras máquinas.
 
-When adding roofs over the turbines and Energy Hatches, keep the Muffler Hatch vent clear. The animation's arrows show connection directions; actual power still depends on cables, generators, and a steady supply of fuel and steam.
+Ao adicionar telhados sobre as turbinas e Energy Hatches, mantenha a exaustão da Muffler Hatch livre. As setas da animação mostram as direções de conexão; a energia real ainda depende de cabos, geradores e um fornecimento constante de combustível e vapor.
 
-### Option 2: A Battery Buffer Near the EBF
+### Opção 2: Um Battery Buffer Próximo ao EBF
 
-You can place a <ItemLink id="gregtech:gt.blockmachines:171" showIcon="left" /> near the EBF, install four usable LV batteries, and connect both Energy Hatches through short cables. The buffer's maximum output amperage depends on the number of usable batteries: **a four-slot buffer with only one battery cannot output 4 A**.
+Você pode colocar um <ItemLink id="gregtech:gt.blockmachines:171" showIcon="left" /> próximo ao EBF, instalar quatro baterias LV utilizáveis e conectar ambas as Energy Hatches por cabos curtos. A amperagem máxima de saída do buffer depende do número de baterias utilizáveis: **um buffer de quatro slots com apenas uma bateria não consegue fornecer 4 A**.
 
 <GameScene interactive={true} width="480" height="340" zoom="1.1">
   <ImportStructure src="/assets/structures/powering_ebf_2.snbt" />
   <ImportPonder src="/assets/ponders/ebf_power_buffer.json" />
 </GameScene>
 
-This example uses eight LV Steam Turbines and also supplies other LV machines. Adjust the generator count to your actual load. Along with the EBF's 120 EU/t, account for cable losses, losses associated with the Battery Buffer, and other machines.
+Este exemplo usa oito LV Steam Turbines e também alimenta outras máquinas LV. Ajuste a quantidade de geradores à sua carga real. Além dos 120 EU/t do EBF, considere perdas nos cabos, perdas associadas ao Battery Buffer e outras máquinas.
 
-Point the buffer's output face toward the EBF branch and connect generators to its other valid input faces. The output trunk needs at least 4 A LV capacity, and each Energy Hatch branch needs at least 2 A. Size the generator-side cables for the combined current that can pass through them too.
+Aponte a face de saída do buffer em direção ao ramal do EBF e conecte os geradores às outras faces de entrada válidas dele. O tronco de saída precisa de pelo menos 4 A de capacidade em LV, e cada ramal de Energy Hatch precisa de pelo menos 2 A. Dimensione também os cabos do lado dos geradores para a corrente combinada que pode passar por eles.
 
-The buffer smooths fluctuations from the generators and allows shorter cables near the EBF. It still needs enough average generation. Charge the batteries, then run several consecutive batches. If charge falls after each batch, increase generation, reduce cable loss, or reduce other loads. Adding battery capacity only delays the time at which the batteries run out.
+O buffer suaviza oscilações dos geradores e permite cabos mais curtos perto do EBF. Ele ainda precisa de geração média suficiente. Carregue as baterias e, em seguida, execute vários lotes consecutivos. Se a carga cair após cada lote, aumente a geração, reduza a perda nos cabos ou reduza outras cargas. Adicionar capacidade de bateria apenas adia o momento em que as baterias acabam.
 
 > [!WARNING]
-> Energy Hatch voltage limits still apply. Do not connect MV power directly to LV Energy Hatches. When upgrading to MV power, replace the hatches and check the cables too. Cables must meet both voltage and amperage limits or they may burn out.
+> Os limites de tensão das Energy Hatches ainda se aplicam. Não conecte energia MV diretamente a LV Energy Hatches. Ao atualizar para energia MV, substitua as escotilhas e verifique os cabos também. Os cabos precisam atender aos limites de tensão e amperagem, ou podem queimar.
 
-### Upgrading Power and Overclocking
+### Atualizando Energia e Overclocking
 
-Higher-tier or additional normal Energy Hatches can support higher-power recipes and shorten processing through [tier skipping](/tierskipping_overcloking_parallels/tierskipping.md) and [overclocking](/tierskipping_overcloking_parallels/overclocking.md). Each regular overclock multiplies EU/t by four and halves duration. Available power and temperature still limit the number of overclocks.
+Energy Hatches normais de nível mais alto ou adicionais podem suportar receitas de maior potência e encurtar o processamento por meio de [tier skipping](/tierskipping_overcloking_parallels/tierskipping.md) e [overclocking](/tierskipping_overcloking_parallels/overclocking.md). Cada overclock comum multiplica o EU/t por quatro e reduz a duração pela metade. A energia disponível e a temperatura ainda limitam o número de overclocks.
 
-For example, ignoring excess-heat discounts, one regular overclock raises a 120 EU/t recipe to about 480 EU/t and halves its duration. After upgrading the Energy Hatch, check generator count and steam supply again; the original 120 EU/t power budget is no longer sufficient.
+Por exemplo, ignorando descontos de calor excedente, um overclock comum eleva uma receita de 120 EU/t para cerca de 480 EU/t e reduz sua duração pela metade. Após atualizar a Energy Hatch, verifique novamente a quantidade de geradores e o suprimento de vapor; o orçamento original de 120 EU/t não é mais suficiente.
 
-## Temperature and Heating Coils
+## Temperatura e Heating Coils
 
-### Meeting the Recipe Requirement
+### Atendendo ao Requisito da Receita
 
-Coils of the same tier determine the base temperature. Cupronickel Coils with two LV Energy Hatches provide **1801 K**, enough for aluminium recipes requiring 1300 K. Still check the specific recipe you choose.
+Coils do mesmo nível determinam a temperatura base. Cupronickel Coils com duas LV Energy Hatches fornecem **1801 K**, o suficiente para receitas de alumínio que exigem 1300 K. Ainda assim, confira a receita específica que você escolher.
 
-| Coil | Temperature with two LV Energy Hatches or one MV Energy Hatch |
+| Coil | Temperatura com duas LV Energy Hatches ou uma MV Energy Hatch |
 | --- | --- |
 | <ItemLink id="gregtech:gt.blockcasings5:0" showIcon="left" /> | 1801 K |
 | <ItemLink id="gregtech:gt.blockcasings5:1" showIcon="left" /> | 2701 K |
 | <ItemLink id="gregtech:gt.blockcasings5:2" showIcon="left" /> | 3601 K |
 
-The machine also adjusts temperature according to **the voltage tier of the sum of its normal Energy Hatches' nominal voltages**. MV is the baseline; each tier above it adds 100 K. One HV Energy Hatch with Cupronickel Coils therefore gives 1901 K. Changing the number of same-tier hatches can also change temperature. With only one LV Energy Hatch, Cupronickel Coils give 1701 K.
+A máquina também ajusta a temperatura de acordo com **o nível de tensão da soma das tensões nominais de suas Energy Hatches normais**. MV é a linha de base; cada nível acima dele adiciona 100 K. Uma HV Energy Hatch com Cupronickel Coils, portanto, fornece 1901 K. Alterar a quantidade de escotilhas do mesmo nível também pode alterar a temperatura. Com apenas uma LV Energy Hatch, Cupronickel Coils fornecem 1701 K.
 
-This temperature calculation is separate from incoming cable voltage, actual amperage, and cable loss. After upgrading coils or Energy Hatches, use a <ItemLink id="gregtech:gt.metaitem.01:32762" showIcon="left" /> to check the actual temperature. Do not infer it from the EU/t the machine is currently consuming.
+Esse cálculo de temperatura é separado da tensão recebida pelos cabos, da amperagem real e da perda nos cabos. Após atualizar coils ou Energy Hatches, use um <ItemLink id="gregtech:gt.metaitem.01:32762" showIcon="left" /> para verificar a temperatura real. Não a deduza pelo EU/t que a máquina está consumindo no momento.
 
-If machine temperature is below the recipe requirement, more power will not make the recipe start. Replace all sixteen coils with the same tier and check coils shared with adjacent machines too.
+Se a temperatura da máquina estiver abaixo do requisito da receita, mais energia não fará a receita iniciar. Substitua todas as dezesseis coils pelo mesmo nível e verifique também as coils compartilhadas com máquinas adjacentes.
 
-### Benefits of Excess Heat
+### Benefícios do Calor Excedente
 
-Every 900 K above the recipe requirement gives another multiplicative 5% power discount. Every 1800 K lets one regular overclock become a perfect overclock. A perfect overclock still multiplies EU/t by four, but divides duration by four, so that overclock does not increase total energy per recipe.
+A cada 900 K acima do requisito da receita, há um desconto multiplicativo adicional de 5% na energia. A cada 1800 K, um overclock comum pode se tornar um overclock perfeito. Um overclock perfeito ainda multiplica o EU/t por quatro, mas divide a duração por quatro, de modo que esse overclock não aumenta a energia total por receita.
 
-| Temperature above the recipe requirement | Power multiplier | Overclocks that can become perfect |
+| Temperatura acima do requisito da receita | Multiplicador de energia | Overclocks que podem se tornar perfeitos |
 | --- | --- | --- |
-| Less than 900 K | 100% | 0 |
+| Menos de 900 K | 100% | 0 |
 | 900–1799 K | 95% | 0 |
-| 1800–2699 K | 0.95 × 0.95 = 90.25% | 1 |
-| 2700–3599 K | 0.95³ ≈ 85.74% | 1 |
-| 3600–4499 K | 0.95⁴ ≈ 81.45% | 2 |
+| 1800–2699 K | 0,95 × 0,95 = 90,25% | 1 |
+| 2700–3599 K | 0,95³ ≈ 85,74% | 1 |
+| 3600–4499 K | 0,95⁴ ≈ 81,45% | 2 |
 
-For example, one HV Energy Hatch and Nichrome Coils give 3701 K. An aluminium recipe requiring 1300 K has 2401 K of excess heat, giving two 5% power discounts and allowing one perfect overclock. Check NEI and the machine display for the resulting recipe power and duration.
+Por exemplo, uma HV Energy Hatch e Nichrome Coils fornecem 3701 K. Uma receita de alumínio que exige 1300 K tem 2401 K de calor excedente, concedendo dois descontos de 5% na energia e permitindo um overclock perfeito. Confira o NEI e o visor da máquina para ver a energia e a duração resultantes da receita.
 
-Perfect overclocks improve overclocks that your power supply already supports. Extra heat does not create extra power. First get the early machine running reliably, then compare the costs of better coils, more power, and additional EBFs.
+Overclocks perfeitos melhoram os overclocks que sua fonte de energia já suporta. Calor extra não cria energia extra. Primeiro faça a máquina inicial funcionar de forma confiável e, em seguida, compare os custos de coils melhores, mais energia e EBFs adicionais.
 
-## Wall Sharing and Automation
+## Compartilhamento de Paredes (Wall Sharing) e Automação
 
 <GameScene interactive={true} width="240" height="240" zoom="1.2" wrap="square" align="right">
   <ImportStructure src="/assets/structures/quad_ebf.snbt" />
@@ -250,34 +250,34 @@ Perfect overclocks improve overclocks that your power supply already supports. E
   <RemoveBlocks id="Railcraft:residual.heat" />
 </GameScene>
 
-Multiple EBFs can share side-wall casings and coils. Four in a 2×2 arrangement reduce the coil count from 64 for independent structures to 42. Shared coils must meet every connected machine's tier requirements, so check all affected EBFs when upgrading.
+Vários EBFs podem compartilhar revestimentos (casings) e coils nas paredes laterais. Quatro em um arranjo 2×2 reduzem a contagem de coils de 64 (para estruturas independentes) para 42. Coils compartilhadas devem atender aos requisitos de nível de cada máquina conectada, então verifique todos os EBFs afetados ao atualizar.
 
-Maintenance Hatches and some input/output interfaces can also be shared. Power must cover all machines running simultaneously. Shared Energy Hatches make machines compete for amperage, which is especially likely to cause power failures when using two-hatch tier skipping.
+Maintenance Hatches e algumas interfaces de entrada/saída também podem ser compartilhadas. A energia precisa cobrir todas as máquinas funcionando simultaneamente. Energy Hatches compartilhadas fazem as máquinas competirem por amperagem, o que tem maior chance de causar falhas de energia ao usar tier skipping com duas escotilhas.
 
-For automation, arrange dust, circuit, and fluid inputs and leave enough output space for hot ingots, regular items, and fluids. If an EBF feeds a Vacuum Freezer, test with a small batch and confirm that only hot ingots requiring cooling reach it. See the [Vacuum Freezer guide](./vacuum_freezer.md#hot-ingot-routing) for input filtering, item transport, and storage settings.
+Para a automação, organize entradas de poeira, circuito e fluido e deixe espaço de saída suficiente para lingotes quentes (hot ingots), itens comuns e fluidos. Se um EBF alimentar uma Vacuum Freezer, teste com um pequeno lote e confirme que apenas os lingotes quentes que exigem resfriamento cheguem até ela. Veja o [guia da Vacuum Freezer](./vacuum_freezer.md#hot-ingot-routing) para configurações de filtragem de entrada, transporte de itens e armazenamento.
 
-With multiple Input Buses, check the controller's **input separation** setting. When enabled, each bus's items are considered as a separate recipe group. Keep the dusts and circuit needed for a recipe in a bus that can match them together. Separate buses and circuits for different recipes can reduce unintended recipe matches.
+Com múltiplos Input Buses, verifique a configuração de **separação de entrada (input separation)** no controlador. Quando ativada, os itens de cada barramento são considerados um grupo de receita separado. Mantenha as poeiras e o circuito necessários para uma receita em um barramento que consiga combiná-los juntos. Barramentos e circuitos separados para receitas diferentes podem reduzir correspondências indesejadas de receitas.
 
-Before obtaining a Vacuum Freezer, prioritize recipes that produce regular ingots and whose downstream processing is available to you. Later, you can dedicate EBFs to aluminium, steel, and high-temperature materials. Four EBFs sharing coils save structure materials, but simultaneous operation still requires enough power for all four.
+Antes de obter uma Vacuum Freezer, priorize receitas que produzam lingotes comuns e cujo processamento subsequente esteja disponível para você. Depois, você pode dedicar EBFs a alumínio, aço e materiais de alta temperatura. Quatro EBFs compartilhando coils economizam materiais estruturais, mas a operação simultânea ainda exige energia suficiente para todos os quatro.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Structure is incomplete | All sixteen coils are the same tier; both middle centers are air; the Muffler Hatch is in the top center; the base has Energy Hatches, a Maintenance Hatch, and input/output interfaces |
-| A new machine has maintenance issues | Repair with all six tools at the Maintenance Hatch, then confirm at the controller; forming the structure and completing maintenance are separate steps |
-| Insufficient temperature | Scan the actual temperature and check coil tier, power configuration, and the recipe's temperature requirement in NEI |
-| Ingredients are present but no recipe is found | Check ingredient types and quantities, circuit setting, fluids, and EU/t; with input separation, make sure required items are not split across buses |
-| Insufficient voltage or power | Check for two LV Energy Hatches in an early build, or suitable hatches for upgraded recipes; Input Bus tier does not determine machine voltage |
-| Machine stops immediately after starting | Check generation, cable capacity and loss, and continuous power to the hatches; do not repeatedly insert expensive ingredients to test |
-| Machine runs briefly, then loses power | Watch battery and hatch buffers for a continuous decline; check boiler steam output, pipe distribution, other loads, and maintenance |
-| A four-slot Battery Buffer provides insufficient power | Check for four usable, charged LV batteries, the correct output face, and enough average generation |
-| Insufficient output space | Check that the appropriate Output Buses and Output Hatches exist, are not full, and can hold the complete recipe output |
-| Pollution cannot be vented | Check that the Muffler Hatch vents into air and that an advanced Muffler Hatch has any required Air Filter |
-| Cables burn out or Energy Hatches explode | Check cable voltage and amperage limits, overvoltage at Energy Hatches, and exposure to rain |
+| Estrutura incompleta | Todas as dezesseis coils são do mesmo nível; ambos os centros intermediários são ar; a Muffler Hatch está no centro superior; a base tem Energy Hatches, uma Maintenance Hatch e interfaces de entrada/saída |
+| Uma máquina nova tem problemas de manutenção | Repare com todas as seis ferramentas na Maintenance Hatch e depois confirme no controlador; formar a estrutura e concluir a manutenção são etapas separadas |
+| Temperatura insuficiente | Escaneie a temperatura real e verifique o nível das coils, a configuração de energia e o requisito de temperatura da receita no NEI |
+| Ingredientes estão presentes, mas nenhuma receita é encontrada | Verifique tipos e quantidades de ingredientes, configuração do circuito, fluidos e EU/t; com separação de entrada, certifique-se de que os itens exigidos não estejam divididos entre barramentos |
+| Tensão ou energia insuficientes | Verifique se há duas LV Energy Hatches em uma construção inicial, ou escotilhas adequadas para receitas atualizadas; o nível do Input Bus não determina a tensão da máquina |
+| A máquina para imediatamente após iniciar | Verifique a geração, a capacidade e perda dos cabos e a energia contínua para as escotilhas; não insira ingredientes caros repetidamente para testar |
+| A máquina funciona por pouco tempo e depois perde energia | Observe os buffers das baterias e das escotilhas em busca de queda contínua; verifique a saída de vapor da caldeira, a distribuição por canos, outras cargas e a manutenção |
+| Um Battery Buffer de quatro slots fornece energia insuficiente | Verifique se há quatro baterias LV utilizáveis e carregadas, a face de saída correta e geração média suficiente |
+| Espaço de saída insuficiente | Verifique se os Output Buses e Output Hatches adequados existem, não estão cheios e conseguem comportar a saída completa da receita |
+| A poluição não consegue ser liberada | Verifique se a Muffler Hatch ventila para o ar e se uma Muffler Hatch avançada possui algum Air Filter exigido |
+| Cabos queimam ou Energy Hatches explodem | Verifique os limites de tensão e amperagem dos cabos, sobretensão nas Energy Hatches e exposição à chuva |
 
-See [Multiblock Machines](/gtnh_basics/multiblocks.md) for general rules. As material demand grows, additional EBFs can divide the workload instead of relying only on repeated overclocks of one machine.
+Veja [Máquinas Multibloco](/gtnh_basics/multiblocks.md) para regras gerais. À medida que a demanda por materiais cresce, EBFs adicionais podem dividir a carga de trabalho em vez de depender apenas de repetidos overclocks de uma única máquina.
 
-## References
+## Referências
 
-- [GTNH Wiki: Electric Blast Furnace](https://wiki.gtnewhorizons.com/wiki/Electric_Blast_Furnace)
+- [Wiki do GTNH: Electric Blast Furnace](https://wiki.gtnewhorizons.com/wiki/Electric_Blast_Furnace)

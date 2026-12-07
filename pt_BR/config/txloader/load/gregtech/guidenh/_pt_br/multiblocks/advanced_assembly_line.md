@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:13532
+- gregtech:gt.blockmachines:13532
 bindings:
-  - {type: "betterquesting", id: "ZIotzqvnRiKu1_1Hb9i1dg=="}
+- {type: "betterquesting", id: "ZIotzqvnRiKu1_1Hb9i1dg=="}
 navigation:
   title: Advanced Assembly Line
   parent: ./multiblocks_index.md
@@ -16,22 +16,22 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:13532" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" /> (AAL) is an IV tier multiblock for running [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) recipes in parallel by leveraging item pipelining; ingredients are consumed slice-by-slice instead of all at once, much like a real Assembly Line. That means the maximum number of parallels corresponds to the number of solid ingredients in a recipe. 
+A <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" /> (AAL) é um multibloco de Nível IV para executar receitas da [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) em paralelo aproveitando o pipelining de itens; os ingredientes são consumidos fatia por fatia em vez de todos de uma vez, de forma bem semelhante a uma Linha de Montagem real. Isso significa que o número máximo de paralelos corresponde ao número de ingredientes sólidos em uma receita.
 
-The AAL supports multi-amp and laser energy hatches for serious overclocking and massive parallel operation, but **CANNOT** tier skip and is harder to automate compared to regular [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md), which makes AAL specialized in late-game mass production like stargate material rather than early-game progression. 
+A AAL suporta escotilhas de energia multi-amp e a laser para overclocks pesados e operação massiva em paralelo, mas **NÃO PODE** pular níveis (tier skip) e é mais difícil de automatizar em comparação à [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) comum, o que torna a AAL especializada na produção em massa do fim do jogo (late-game), como materiais de portal estelar (stargate), em vez da progressão inicial.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | IV |
-| Structure Size (LxWxH) | 3x5-16x4 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | Unique |
-| Maintenance | Need Maintenance |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | IV |
+| Tamanho da Estrutura (CxLxA) | 3x5-16x4 |
+| Energia | Qualquer Escotilha permitida, inclui Escotilhas Multi-Amp e a Laser |
+| Overclocks | Único |
+| Manutenção | Exige Manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:13532" handlerId="gt.recipe.fakeAssemblylineProcess" />
 
 <RecipesFor id="gregtech:gt.blockcasings3:10" />
@@ -42,32 +42,32 @@ The AAL supports multi-amp and laser energy hatches for serious overclocking and
 
 <RecipesFor id="gregtech:gt.blockcasings2:9" />
 
-### Structure
-The only structural difference between the AAL and the [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) is the controller. 
+### Estrutura
+A única diferença estrutural entre a AAL e a [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) é o controlador.
 
-AAL can be rotated or flipped.
+A AAL pode ser girada ou espelhada.
 
-The glass can be any tier and has no effect on the operation of the machine. 
+O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass and subchannel "length" to specify the number of slices $$(\text{Slices} = \text{Length} + 4)$$
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro e o subcanal "length" para especificar o número de fatias $$(\text{Fatias} = \text{Comprimento} + 4)$$
 
-#### Base Structure (Minimum requirements)
-| Component | Quantity and placement |
+#### Estrutura Base (Requisitos mínimos)
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" /> | First slice, 3rd layer |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 10, Both sides of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 8, Both sides of 3rd layer |
-| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-12, Both sides of 1st layer and center of 4th layer |
-| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 5, Center of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 5, Center of 3rd layer |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 1+, Any 4th layer Casing |
-| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Maintenance Hatch | 1+, Any 1st layer side casings |
-| <ItemImage id="gregtech:gt.blockmachines:145" noTooltip />Data Access Hatch | 1, Any both sides of 3rd layer but <Color id="red">**NOT**</Color> on first slice |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 5, Center of 1st layer |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Any 1st layer side casings |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1, Any 1st layer on last slice |
+| <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" /> | Primeira fatia, 3ª camada |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 10, Ambos os lados da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 8, Ambos os lados da 3ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-12, Ambos os lados da 1ª camada e centro da 4ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 5, Centro da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 5, Centro da 3ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Pode usar Comum, Multi-Amp, Laser</Tooltip> | 1+, Qualquer revestimento da 4ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Escotilha de Manutenção | 1+, Qualquer revestimento lateral da 1ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:145" noTooltip />Escotilha de Acesso a Dados | 1, Qualquer um dos lados da 3ª camada, mas <Color id="red">**NÃO**</Color> na primeira fatia |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 5, Centro da 1ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilha de Entrada | 0+, Qualquer revestimento lateral da 1ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 1, Qualquer 1ª camada na última fatia |
 
-#### Each Additional Slice
+#### Cada Fatia Adicional
 
 <GameScene interactive={true} wrap="square" align="right" width="170" height="130">
   <Block id="gregtech:gt.blockmachines:71" />
@@ -82,73 +82,73 @@ Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showI
   <Block id="gregtech:gt.blockcasings2" y="3"/>
 </GameScene>
 
-Each additional slice (1 length) requires these blocks:
+Cada fatia adicional (1 de comprimento) requer estes blocos:
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 2, Both sides of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 2, Both sides of 3rd layer |
-| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-3, Both sides of 1st layer and center of 4th layer |
-| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 1, Center of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 1, Center of 3rd layer |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1, Center of 1st layer |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 2, Ambos os lados da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 2, Ambos os lados da 3ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-3, Ambos os lados da 1ª camada e centro da 4ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 1, Centro da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 1, Centro da 3ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 1, Centro da 1ª camada |
 
-In any slice, <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatches">Can use Regular, Multi-Amp, Laser</Tooltip> can replace 4th layer casing and <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> in 1st layer can be replaced with <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatches.
+Em qualquer fatia, <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilhas de Energia">Podem usar Comum, Multi-Amp, Laser</Tooltip> podem substituir o revestimento da 4ª camada e <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> na 1ª camada pode ser substituído por <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilhas de Entrada.
 
-Note that the <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus must be moved to the last slice when you extend AAL slices.
+Observe que o <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída deve ser movido para a última fatia ao estender as fatias da AAL.
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-AALs may wallshare each of their sides to save on casings, glass, and buses/hatches. That includes any input hatches, maintenance hatches, data access hatches, and output buses. Sharing a data access hatch is particularly valuable for saving TPS and reducing the number of [<ItemLink id="gregtech:gt.blockmachines:15313" showIcon="left" />](./data_bank.md) multiblocks needed to operate.
+AALs podem compartilhar paredes em cada um de seus lados para economizar revestimentos, vidro e barramentos/escotilhas. Isso inclui quaisquer escotilhas de entrada, escotilhas de manutenção, escotilhas de acesso a dados e barramentos de saída. Compartilhar uma escotilha de acesso a dados é particularmente valioso para economizar TPS e reduzir a quantidade de multiblocos [<ItemLink id="gregtech:gt.blockmachines:15313" showIcon="left" />](./data_bank.md) necessários para operar.
 
-## Usage
+## Uso
 
 <GameScene wrap="square" align="right" width="300" height="300">
   <ImportStructure src="/assets/structures/aal_operation_ponder.snbt" />
   <ImportPonder src="/assets/ponders/multiblocks/aal/aal_operation_ponder.json" />
 </GameScene>
 
-The AAL starts processing once the contents of the buses/hatches align with a stored data stick, much like the regular [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md). Every recipe must pass through N slices on the machine, where N is the number of solid ingredients. Each slice takes $$\text{T} = (\text{base duration} / \text{N})$$ seconds to process the ONE type of item in its input bus before continuing to the next slice for the next item. This repeats until all ingredients are consumed and the final product is sent to the output bus for retrieval. All fluids are consumed at the very start of processing.
+A AAL começa a processar assim que o conteúdo dos barramentos/escotilhas corresponder a um bastão de dados armazenado, de forma bem semelhante à [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) comum. Toda receita deve passar por N fatias na máquina, onde N é o número de ingredientes sólidos. Cada fatia leva $$\text{T} = (\text{duração base} / \text{N})$$ segundos para processar o ÚNICO tipo de item no seu barramento de entrada antes de prosseguir para a próxima fatia para o próximo item. Isso se repete até que todos os ingredientes sejam consumidos e o produto final seja enviado ao barramento de saída para coleta. Todos os fluidos são consumidos logo no início do processamento.
 
-The AAL supports parallel processing by allowing the next recipe to begin once the first slice is done with the first recipe. This creates a staggered pattern that allows every slice to work simultaneously, if there are enough resources available.
+A AAL suporta processamento paralelo ao permitir que a próxima receita comece assim que a primeira fatia terminar com a primeira receita. Isso cria um padrão escalonado que permite que cada fatia trabalhe simultaneamente, se houver recursos suficientes disponíveis.
 
-If the next slice is missing the required item in its input bus, the current slice enters the **STUCK** state which halts the entire machine until the missing item is found/returned. The status light on the face of the controller turns orange to indicate that the machine is STUCK. Use WAILA to locate where exactly the problem occurred.
+Se a próxima fatia estiver sem o item exigido no barramento de entrada, a fatia atual entra no estado **STUCK** (travado), o que paralisa a máquina inteira até que o item faltante seja encontrado/devolvido. A luz de status na face do controlador fica laranja para indicar que a máquina está em STUCK. Use o WAILA para localizar exatamente onde o problema ocorreu.
 
-The scene on the right shows how the AAL processes the same recipe simultaneously slice by slice, why the AAL gets stuck, and how to resolve it.
+A cena à direita mostra como a AAL processa a mesma receita simultaneamente fatia por fatia, por que a AAL trava (gets stuck) e como resolver isso.
 
-### Laser Overclocks
+### Overclocks a Laser
 
-The energy consumption of the AAL is the number of active slices times the base EU/t, similar to parallels. The AAL then runs up to N imperfect overclocks where N is the difference between the voltage tier of the lowest tier energy hatch and the voltage tier of the recipe. 
+O consumo de energia da AAL é o número de fatias ativas vezes o EU/t base, semelhante aos paralelos. A AAL então executa até N overclocks imperfeitos, onde N é a diferença entre o nível de tensão da escotilha de energia de menor nível e o nível de tensão da receita.
 
-Further overclocks are all laser overclocks, which consume more power and scale even worse than an imperfect overclock. The first one is 2x speed for 4.3x the power and each additional one increases the power multiplier by 0.3, scaling infinitely.
+Overclocks adicionais são todos overclocks a laser, que consomem mais energia e escalam ainda pior do que um overclock imperfeito. O primeiro é 2x de velocidade por 4,3x de energia e cada um adicional aumenta o multiplicador de energia em 0,3, escalando indefinidamente.
 
-- Imperfect Overclocks - 2x speed for 4.0x power (2/4.0).
-- 1st Laser Overclock - 2x speed for 4.3x power (2/4.3).
-- 2nd Laser Overclock - 2x speed for 4.6x power (2/4.6).
-- 3rd Laser Overclock - 2x speed for 4.9x power (2/4.9).
+- Overclocks Imperfeitos - 2x de velocidade por 4,0x de energia (2/4.0).
+- 1º Overclock a Laser - 2x de velocidade por 4,3x de energia (2/4.3).
+- 2º Overclock a Laser - 2x de velocidade por 4,6x de energia (2/4.6).
+- 3º Overclock a Laser - 2x de velocidade por 4,9x de energia (2/4.9).
 
-The increased power cost of laser overclocks means that upgrading the energy hatch(es) is not always going to overclock the machine. It all depends on the recipe's base EU/t and the maximum number of parallels. 
+O custo aumentado de energia dos overclocks a laser significa que aprimorar a(s) escotilha(s) de energia nem sempre vai fazer overclock na máquina. Tudo depende do EU/t base da receita e do número máximo de paralelos.
 
-Consider the UIV field generator recipe as an example. There can be up to 14 slices active simultaneously and each one consumes 15/16A of UEV power for a total of 13.1A. That means a 16A UEV energy hatch is enough to cover the base cost of the recipe, but does not grant any laser overclocks. Upgrading to a 64A energy hatch grants one laser overclock because that is greater than 13.1 x 4.3 = 56.4A, but upgrading to a 256A energy hatch does NOT grant a second laser overclock because that is less than 56.4 x 4.6 = 259A. The following table lists the amperage needed for a given number of laser overclocks for on-tier recipes (i.e. UEV recipes with one UEV laser energy hatch) that consume 15/16A of power.
+Considere a receita do gerador de campo UIV como exemplo. Pode haver até 14 fatias ativas simultaneamente e cada uma consome 15/16A de energia UEV, totalizando 13,1A. Isso significa que uma escotilha de energia UEV de 16A é suficiente para cobrir o custo base da receita, mas não concede nenhum overclock a laser. Atualizar para uma escotilha de energia de 64A concede um overclock a laser porque isso é maior do que 13,1 x 4,3 = 56,4A, mas atualizar para uma escotilha de energia de 256A NÃO concede um segundo overclock a laser porque isso é menor do que 56,4 x 4,6 = 259A. A tabela a seguir lista a amperagem necessária para um determinado número de overclocks a laser em receitas no mesmo nível (ou seja, receitas UEV com uma escotilha de energia a laser UEV) que consomem 15/16A de energia.
 
 
-| Slices | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Fatias | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | 64 | 256 | 1,024 | 4,096 | 16,384 | 65,536 | 1,048,576 | 4,194,304 | 
 | 5 | 64 | 256 | 1,024 | 4,096 | 16,384 | 262,144 | 1,048,576 | 4,194,304 | 
-| 6 | 64 | 256 | 1,024 | 4,096 | 16,384 | 262,144 | 1,048,576 | 4,194,304 |
+| 6 | 64 | 256 | 1,024 | 4,096 | 16,384 | 262,144 | 1,048,576 | 4,194,304 | 
 | 7 | 64 | 256 | 1,024 | 4,096 | 65,536 | 262,144 | 1,048,576 | 4,194,304 | 
 | 8 | 64 | 256 | 1,024 | 4,096 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
 | 9 | 64 | 256 | 1,024 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
 | 10 | 64 | 256 | 1,024 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
-| 11 | 64 | 256 | 1,024 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 |
-| 12 | 64 | 256 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 |
-| 13 | 64 | 256 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 |
-| 14 | 64 | 1,024 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 |
-| 15 | 64 | 1,024 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 |
+| 11 | 64 | 256 | 1,024 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
+| 12 | 64 | 256 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
+| 13 | 64 | 256 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
+| 14 | 64 | 1,024 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
+| 15 | 64 | 1,024 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 | 
 | 16 | 256 | 1,024 | 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 | 16,777,216 |
 
 
-## References
+## Referências
 
-- [GTNH Wiki: Advanced Assembly Line](https://wiki.gtnewhorizons.com/wiki/Advanced_Assembly_Line)
+- [Wiki do GTNH: Advanced Assembly Line](https://wiki.gtnewhorizons.com/wiki/Advanced_Assembly_Line)

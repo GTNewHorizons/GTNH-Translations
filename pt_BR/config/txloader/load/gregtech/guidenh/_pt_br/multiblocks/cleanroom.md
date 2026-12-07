@@ -1,9 +1,9 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:1172
+- gregtech:gt.blockmachines:1172
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADrA=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAHfQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADrA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAHfQ=="}
 navigation:
   title: Cleanroom
   parent: ./multiblocks_index.md
@@ -16,26 +16,26 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:1172" tier={2} />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:1172" showIcon="left" /> is a multiblock facility available in HV. It provides a clean environment for machines placed inside it, enabling recipes for more advanced or less expensive circuits, circuit boards, and other products.
+A <ItemLink id="gregtech:gt.blockmachines:1172" showIcon="left" /> é uma instalação multibloco disponível em HV. Ela fornece um ambiente limpo para máquinas colocadas em seu interior, habilitando receitas para circuitos mais avançados ou mais baratos, placas de circuito e outros produtos.
 
-The Cleanroom itself does not take processing ingredients or output products. Place the actual processing machines inside, supply them with their own power, and arrange their item and fluid I/O. The Cleanroom's Energy Hatch only powers the environment.
+A Cleanroom em si não recebe ingredientes de processamento nem expele produtos. Coloque as máquinas de processamento reais lá dentro, forneça a elas sua própria energia e organize sua entrada e saída (I/O) de itens e fluidos. A Energy Hatch da Cleanroom alimenta apenas o ambiente.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | HV; the Cleanroom can be maintained with LV power |
-| Dimensions | External width and length of 3–15 blocks each, height of 4–15 blocks; a rectangular footprint is allowed |
-| First build | 5×5×5, providing a usable interior of 3×3×3 |
-| Power | Exactly one ordinary Energy Hatch; an LV Energy Hatch can accept 2A |
-| Cleanness | Gradually rises from 0% to 100%; below 100%, item outputs from recipes requiring a Cleanroom may be lost |
-| Overclocking and bonuses | Upgrading the Energy Hatch speeds up cleaning; it grants no extra speed, parallels, or power discount to machines inside |
-| Maintenance and pollution | Requires one Maintenance Hatch; each maintenance issue lowers maximum cleanness by 10 percentage points; no pollution may be generated inside |
+| Nível de desbloqueio | HV; a Cleanroom pode ser mantida com energia LV |
+| Dimensões | Largura e comprimento externos de 3–15 blocos cada, altura de 4–15 blocos; uma base retangular é permitida |
+| Primeira construção | 5×5×5, fornecendo um interior utilizável de 3×3×3 |
+| Energia | Exatamente uma Energy Hatch comum; uma LV Energy Hatch pode aceitar 2A |
+| Limpeza | Sobe gradualmente de 0% a 100%; abaixo de 100%, saídas de itens de receitas que exigem Cleanroom podem ser perdidas |
+| Overclocking e bônus | Atualizar a Energy Hatch acelera a limpeza; não concede velocidade extra, paralelos ou desconto de energia às máquinas internas |
+| Manutenção e poluição | Exige uma Maintenance Hatch; cada problema de manutenção reduz a limpeza máxima em 10 pontos percentuais; nenhuma poluição pode ser gerada no interior |
 
 > [!WARNING]
-> **Wait for 100% cleanness before supplying ingredients for recipes that require a Cleanroom.** Below 100%, a machine may consume the ingredients and run the recipe normally, yet lose an item output.
+> **Aguarde 100% de limpeza antes de fornecer ingredientes para receitas que exigem Cleanroom.** Abaixo de 100%, uma máquina pode consumir os ingredientes e executar a receita normalmente, mas perder uma saída de item.
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller, Plascrete Blocks, and Filter Machine Casings are shown below.
+As receitas atuais para o controlador, Plascrete Blocks e Filter Machine Casings são exibidas abaixo.
 
 <RecipesFor id="gregtech:gt.blockmachines:1172" />
 
@@ -43,144 +43,144 @@ The current recipes for the controller, Plascrete Blocks, and Filter Machine Cas
 
 <RecipesFor id="gregtech:gt.blockcasings3:11" />
 
-### Your First 5×5×5 Cleanroom
+### Sua Primeira Cleanroom 5×5×5
 
-These dimensions include the walls, floor, and ceiling, leaving a 3×3×3 interior. Complete the shell and power supply first, then add access and transport ports as needed.
+Essas dimensões incluem as paredes, o piso e o teto, deixando um interior de 3×3×3. Complete a carcaça e o fornecimento de energia primeiro e, em seguida, adicione portas de acesso e transporte conforme necessário.
 
-| Component | Basic quantity and position |
+| Componente | Quantidade básica e posição |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:1172" showIcon="left" /> | One, at the center of the ceiling; the controller must face horizontally, never up or down |
-| <ItemLink id="gregtech:gt.blockcasings3:11" showIcon="left" /> | Eight, filling the rest of the ceiling's inner area |
-| <ItemLink id="gregtech:gt.blockreinforced:2" showIcon="left" /> | 87, forming the floor, walls, and ceiling perimeter; this count already accounts for the two required hatches |
-| Energy Hatch | Exactly one, replacing a Plascrete Block |
-| <ItemLink id="gregtech:gt.blockmachines:90" showIcon="left" /> | Exactly one, replacing a Plascrete Block |
+| <ItemLink id="gregtech:gt.blockmachines:1172" showIcon="left" /> | Um, no centro do teto; o controlador deve ficar voltado na horizontal, nunca para cima ou para baixo |
+| <ItemLink id="gregtech:gt.blockcasings3:11" showIcon="left" /> | Oito, preenchendo o restante da área interna do teto |
+| <ItemLink id="gregtech:gt.blockreinforced:2" showIcon="left" /> | 87, formando o piso, as paredes e o perímetro do teto; essa contagem já leva em conta as duas escotilhas exigidas |
+| Energy Hatch | Exatamente uma, substituindo um Plascrete Block |
+| <ItemLink id="gregtech:gt.blockmachines:90" showIcon="left" /> | Exatamente uma, substituindo um Plascrete Block |
 
-The preview above shows the shell. When building, replace two Plascrete Blocks with the Energy Hatch and Maintenance Hatch. Each additional valid transport port or glass block replaces one more Plascrete Block.
+A pré-visualização acima mostra a carcaça. Ao construir, substitua dois Plascrete Blocks pela Energy Hatch e pela Maintenance Hatch. Cada porta de transporte válida ou bloco de vidro adicional substitui mais um Plascrete Block.
 
-Build in the following order:
+Construa na seguinte ordem:
 
-1. Lay a solid 5×5 floor and build the four walls, reserving positions for power, maintenance, and access.
-2. Build the ceiling perimeter with Plascrete Blocks. Place the controller in the center and the eight Filter Machine Casings in the remaining inner positions.
-3. Install the Energy Hatch and Maintenance Hatch, then close all remaining gaps.
-4. Place processing machines, cables, and pipes within the walls, above the floor, and below the filters. Processing machines cannot replace wall blocks.
-5. Check the structure, fix all maintenance issues, connect a stable power supply, and wait for 100% cleanness.
+1. Faça um piso sólido de 5×5 e construa as quatro paredes, reservando posições para energia, manutenção e acesso.
+2. Construa o perímetro do teto com Plascrete Blocks. Coloque o controlador no centro e os oito Filter Machine Casings nas posições internas restantes.
+3. Instale a Energy Hatch e a Maintenance Hatch e, em seguida, feche todas as lacunas restantes.
+4. Coloque as máquinas de processamento, cabos e canos dentro das paredes, acima do piso e abaixo dos filtros. Máquinas de processamento não podem substituir blocos de parede.
+5. Verifique a estrutura, corrija todos os problemas de manutenção, conecte um fornecimento de energia estável e aguarde 100% de limpeza.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. Before expanding, stop production and ingredient input. Check and clean the rebuilt room before resuming processing.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. Antes de expandir, interrompa a produção e a entrada de ingredientes. Verifique e limpe a sala reconstruída antes de retomar o processamento.
 
-### Expansion and Casing Replacements
+### Expansão e Substituições de Revestimento
 
-The footprint may be rectangular. Keep the controller at the center of the ceiling and fill every other position inside the ceiling perimeter with Filter Machine Casings. If the width or length is even, either middle position along that axis is valid. If both are even, there are four possible central positions.
+A base pode ser retangular. Mantenha o controlador no centro do teto e preencha todas as outras posições dentro do perímetro do teto com Filter Machine Casings. Se a largura ou o comprimento for par, qualquer uma das posições centrais ao longo desse eixo é válida. Se ambos forem pares, há quatro posições centrais possíveis.
 
-The default configuration requires **at least 20 actual Plascrete Blocks** and limits replacements with other valid blocks. The replacement share is calculated as “replacement blocks ÷ (Plascrete Blocks + replacement blocks)”; its percentage is rounded down to an integer and must not exceed **30%**. Filters and the controller are excluded from this calculation. Energy and Maintenance Hatches, doors, glass, and transport ports all count as replacements.
+A configuração padrão exige **pelo menos 20 Plascrete Blocks reais** e limita substituições por outros blocos válidos. A proporção de substituição é calculada como “blocos de substituição ÷ (Plascrete Blocks + blocos de substituição)”; sua porcentagem é arredondada para baixo para um número inteiro e não deve exceder **30%**. Filtros e o controlador são excluídos desse cálculo. Energy e Maintenance Hatches, portas, vidro e portas de transporte contam todos como substituições.
 
-| Replacement | Placement rules |
+| Substituição | Regras de posicionamento |
 | --- | --- |
-| Ordinary Energy Hatch and Maintenance Hatch | Plascrete positions; exactly one of each |
-| GT Machine Hulls and Cable Diodes | Plascrete positions; used for transport through the shell |
-| Valid glass | Plascrete positions; ordinary vanilla glass is invalid |
-| IC2 Reinforced Door | Side walls, away from vertical edges and corners; not in the floor or ceiling |
-| OpenBlocks Elevators and Ender IO Travel Anchors | Plascrete positions, including the floor |
+| Energy Hatch e Maintenance Hatch comuns | Posições de Plascrete; exatamente uma de cada |
+| GT Machine Hulls e Cable Diodes | Posições de Plascrete; usados para transporte através da carcaça |
+| Vidro válido | Posições de Plascrete; vidro vanilla comum é inválido |
+| IC2 Reinforced Door | Paredes laterais, longe de bordas verticais e cantos; não no piso ou no teto |
+| OpenBlocks Elevators e Ender IO Travel Anchors | Posições de Plascrete, incluindo o piso |
 
-EV and higher tier glass is accepted. The pack's default configuration also allows specific blocks such as BartWorks tiered glass, including HV glass. Therefore, not every valid glass needs to be EV, and not every decorative glass is a valid replacement.
+Vidro de nível EV e superior é aceito. A configuração padrão do modpack também permite blocos específicos, como o vidro escalonado do BartWorks (BartWorks tiered glass), incluindo vidro HV. Portanto, nem todo vidro válido precisa ser EV, e nem todo vidro decorativo é uma substituição válida.
 
-The Cleanroom does not need Input Buses, Output Buses, fluid hatches, or a Muffler Hatch, and these cannot replace its wall blocks. Deliver items and fluids to the processing machines' own interfaces inside.
+A Cleanroom não precisa de Input Buses, Output Buses, escotilhas de fluido ou Muffler Hatch, e esses blocos não podem substituir suas paredes. Entregue itens e fluidos diretamente nas interfaces das próprias máquinas de processamento lá dentro.
 
-Extra Utilities' <ItemLink id="ExtraUtilities:etherealglass:0" showIcon="left" /> is recommended as a doorway, allowing players to pass through without reducing cleanness.
+O <ItemLink id="ExtraUtilities:etherealglass:0" showIcon="left" /> do Extra Utilities é recomendado como passagem, permitindo que os jogadores atravessem sem reduzir a limpeza.
 
-## Uses and First Startup
+## Usos e Primeira Inicialização
 
-**Some recipes** in Circuit Assemblers, Laser Engravers, Assembling Machines, Cutting Machines, and Autoclaves require a clean environment. Check the individual recipe's “Requires Cleanroom” note in NEI.
+**Algumas receitas** em Circuit Assemblers, Laser Engravers, Assembling Machines, Cutting Machines e Autoclaves exigem um ambiente limpo. Verifique a nota “Requires Cleanroom” de cada receita no NEI.
 
-Before the first startup, switch off the processing machines or hold back their ingredients, then prepare the room:
+Antes da primeira inicialização, desligue as máquinas de processamento ou retenha seus ingredientes e, em seguida, prepare a sala:
 
-1. Confirm that the controller reports a complete structure with the correct hatch counts.
-2. Fix all six maintenance issues. See [Multiblock Machines: Maintenance](./multiblocks_index.md#maintenance).
-3. Close the doors and make sure no equipment inside generates pollution.
-4. Supply the Cleanroom continuously and watch its cleanness rise.
-5. At 100%, connect each processing machine to its own power supply and insert the ingredients to start processing.
+1. Confirme que o controlador relata uma estrutura completa com a contagem correta de escotilhas.
+2. Corrija todos os seis problemas de manutenção. Veja [Máquinas Multibloco: Manutenção](./multiblocks_index.md#maintenance).
+3. Feche as portas e certifique-se de que nenhum equipamento interno gere poluição.
+4. Alimente a Cleanroom continuamente e observe a limpeza subir.
+5. Ao atingir 100%, conecte cada máquina de processamento à sua própria fonte de energia e insira os ingredientes para iniciar o processamento.
 
-Ordinary GT singleblock machines can start recipes requiring a Cleanroom once cleanness is above 0%, but their outputs are not guaranteed safe. Item loss due to insufficient cleanness is decided **when the recipe starts and consumes its ingredients**. Reaching 100% halfway through processing cannot recover an output already selected for loss.
+Máquinas monobloco comuns do GT podem iniciar receitas que exigem Cleanroom assim que a limpeza estiver acima de 0%, mas suas saídas não têm segurança garantida. A perda de itens por limpeza insuficiente é decidida **quando a receita começa e consome seus ingredientes**. Atingir 100% no meio do processamento não recupera uma saída já marcada para perda.
 
-100% cleanness only removes losses caused by the environment. A recipe with inherently probabilistic outputs still uses the chances shown in NEI.
+100% de limpeza remove apenas as perdas causadas pelo ambiente. Uma receita com saídas inerentemente probabilísticas ainda usa as chances mostradas no NEI.
 
-Some later multiblocks, such as the Large Chemical Reactor and Hyper-Intensity Laser Engraver, do not need to be placed in a Cleanroom. **All multiblock machines have a built-in cleanroom environment.**
+Alguns multiblocos posteriores, como o Large Chemical Reactor e o Hyper-Intensity Laser Engraver, não precisam ser colocados em uma Cleanroom. **Todas as máquinas multibloco possuem um ambiente de cleanroom integrado.**
 
-## Cleanness and Power
+## Limpeza e Energia
 
-HV is the controller's unlock tier, not the minimum power tier. With an LV Energy Hatch, the Cleanroom initially consumes **40 EU/t**. Consumption gradually decreases as cleanness rises, reaching **4 EU/t** at 100%.
+HV é o nível de desbloqueio do controlador, não o nível mínimo de energia. Com uma LV Energy Hatch, a Cleanroom consome inicialmente **40 EU/t**. O consumo diminui gradualmente à medida que a limpeza sobe, chegando a **4 EU/t** em 100%.
 
-40 EU/t exceeds the rated output of one LV generator, but the Cleanroom's LV Energy Hatch can accept 2A. For a first build, use two LV generators or another LV supply that can continuously provide enough power, with cabling rated for the current. A single 32 EU/t LV generator cannot clean the room from 0% on its own. Account for cable losses as well.
+40 EU/t excede a saída nominal de um gerador LV, mas a LV Energy Hatch da Cleanroom pode aceitar 2A. Para uma primeira construção, use dois geradores LV ou outra fonte LV capaz de fornecer energia suficiente de forma contínua, com cabeamento dimensionado para a corrente. Um único gerador LV de 32 EU/t não consegue limpar a sala a partir de 0% sozinho. Considere também as perdas nos cabos.
 
-The following example assumes an **external height of five blocks, no maintenance issues, closed doors, and cleaning from 0% to 100%**. Times assume normal operation at 20 TPS.
+O exemplo a seguir pressupõe uma **altura externa de cinco blocos, sem problemas de manutenção, portas fechadas e limpeza de 0% a 100%**. Os tempos consideram operação normal a 20 TPS.
 
-| Energy Hatch tier | Startup consumption | Consumption at 100% | Approximate cleaning time |
+| Nível da Energy Hatch | Consumo inicial | Consumo em 100% | Tempo aproximado de limpeza |
 | --- | --- | --- | --- |
-| LV | 40 EU/t | 4 EU/t | 15 minutes |
-| MV | 40 EU/t | 4 EU/t | 15 minutes |
-| HV | 160 EU/t | 16 EU/t | 7 minutes 30 seconds |
-| EV | 640 EU/t | 64 EU/t | 3 minutes 45 seconds |
+| LV | 40 EU/t | 4 EU/t | 15 minutos |
+| MV | 40 EU/t | 4 EU/t | 15 minutos |
+| HV | 160 EU/t | 16 EU/t | 7 minutos e 30 segundos |
+| EV | 640 EU/t | 64 EU/t | 3 minutos e 45 segundos |
 
-MV does not clean faster than LV. Starting at HV, standard lossy overclocking multiplies power by four and halves cleaning time per overclock. Taller rooms take longer to clean; increasing only width or length does not lengthen a cleaning cycle.
+MV não limpa mais rápido que LV. A partir de HV, o overclocking padrão com perdas multiplica a energia por quatro e reduz o tempo de limpeza pela metade a cada overclock. Salas mais altas levam mais tempo para limpar; aumentar apenas a largura ou o comprimento não prolonga o ciclo de limpeza.
 
-**Power the Cleanroom and its processing machines separately.** The Cleanroom's Energy Hatch tier does not limit the voltage of machines inside or grant them overclocking bonuses. Add the Cleanroom's consumption to that of all processing machines when sizing the power supply.
+**Alimente a Cleanroom e suas máquinas de processamento separadamente.** O nível da Energy Hatch da Cleanroom não limita a tensão das máquinas internas nem concede bônus de overclocking a elas. Some o consumo da Cleanroom ao de todas as máquinas de processamento ao dimensionar o fornecimento de energia.
 
-Keep the room running after reaching 100%. Do not switch it off to save its idle power. After a shutdown, power failure, or broken structure, restore the environment and confirm 100% cleanness before resuming processing.
+Mantenha a sala ligada após atingir 100%. Não a desligue para economizar sua energia em repouso. Após um desligamento, falta de energia ou quebra da estrutura, restaure o ambiente e confirme 100% de limpeza antes de retomar o processamento.
 
-## Access, Power, and Transport Through the Walls
+## Acesso, Energia e Transporte Através das Paredes
 
-### Access
+### Acesso
 
-An IC2 Reinforced Door provides access. When an open door is detected, the Cleanroom continuously loses cleanness, normally two percentage points every five seconds. Close doors after use. For frequent access, use Extra Utilities' <ItemLink id="ExtraUtilities:etherealglass:0" showIcon="left" /> to avoid repeatedly opening a door.
+Uma IC2 Reinforced Door fornece acesso. Quando uma porta aberta é detectada, a Cleanroom perde limpeza continuamente, normalmente dois pontos percentuais a cada cinco segundos. Feche as portas após o uso. Para acesso frequente, use o <ItemLink id="ExtraUtilities:etherealglass:0" showIcon="left" /> do Extra Utilities para evitar abrir uma porta repetidamente.
 
-Wooden doors, vanilla iron doors, holes, and ordinary pipes are not valid Cleanroom wall blocks. Do not leave a gap for power cables or ME cables.
+Portas de madeira, portas de ferro vanilla, buracos e canos comuns não são blocos de parede válidos para a Cleanroom. Não deixe aberturas para cabos de energia ou cabos ME.
 
-### Power Through the Walls
+### Energia Através das Paredes
 
-Embed a **GT Machine Hull** or **Cable Diode** of the appropriate tier in the wall, connecting the external power supply to the internal machine cables. For example, an <ItemLink id="gregtech:gt.blockmachines:13" showIcon="left" /> can carry HV power through the wall.
+Embuta um **GT Machine Hull** ou **Cable Diode** do nível apropriado na parede, conectando o fornecimento de energia externo aos cabos internos das máquinas. Por exemplo, um <ItemLink id="gregtech:gt.blockmachines:13" showIcon="left" /> pode conduzir energia HV através da parede.
 
-A Machine Hull outputs power through its front face and accepts power from its other faces. Face its output inward and connect the cables on both sides. For higher current, use a suitably rated Cable Diode and check the current capacity of both cable runs.
-
-> [!WARNING]
-> When upgrading the voltage supplied to internal machines, also check the Machine Hulls, Cable Diodes, and cables in the wall. Connecting higher-tier power to an old lower-tier port causes an overvoltage explosion. An unpowered hull used only for item transport does not need upgrading with the machine's voltage.
-
-### Items and Fluids
-
-GT Machine Hulls have an item slot and a fluid buffer, allowing them to serve as transfer containers through the wall. Use pipes or Conveyor Modules on either side to insert into and extract from this buffer, then deliver to the internal machines. The hull does not process recipes or automatically distribute everything to the intended machines.
-
-Use separate ports for ingredients, products, and different fluids where practical, so unwanted materials cannot fill a shared small buffer. Configure the processing machines' input faces, output faces, and automatic output separately; a hull in the wall does not replace those settings.
-
-With AE2, establish a link using <ItemLink id="appliedenergistics2:tile.BlockWirelessConnector" showIcon="left" />s inside and outside the room, then connect the internal ME Interfaces, buses, and other devices. Wireless Connectors do not occupy wall positions, leaving more room in the casing replacement allowance.
-
-Powering the ME network does not supply GT EU to its processing machines. Provide machine power through Machine Hulls, Cable Diodes, or a separately configured GT EU P2P setup.
-
-## Maintenance, Pollution, and Monitoring
-
-Each unresolved maintenance issue lowers maximum cleanness by **10 percentage points**. One issue caps it at 90%, and two at 80%. The Cleanroom may still run, but it cannot reach a safe 100%. After repairs, wait for cleanness to recover before resuming recipes that require the environment.
+Um Machine Hull envia energia pela sua face frontal e aceita energia pelas outras faces. Aponte sua saída para dentro e conecte os cabos em ambos os lados. Para correntes mais altas, use um Cable Diode com classificação adequada e verifique a capacidade de corrente de ambos os trechos de cabo.
 
 > [!WARNING]
-> Do not put polluting generators or other polluting equipment inside the Cleanroom. Pollution from a machine inside resets cleanness to zero and triggers all six maintenance issues, stopping the Cleanroom. A Muffler Hatch cannot fix this. Move the pollution source outside, then repair, restart, and clean the room again.
+> Ao atualizar a tensão fornecida às máquinas internas, verifique também os Machine Hulls, Cable Diodes e cabos na parede. Conectar energia de nível mais alto a uma porta antiga de nível mais baixo causa uma explosão por sobretensão. Um hull sem energia usado apenas para transporte de itens não precisa ser atualizado junto com a tensão da máquina.
 
-Use the controller GUI and Waila to check cleanness, maintenance, and operation. An Industrial Information Panel or a Needs Maintenance Cover connected to a light or alarm can help monitor maintenance issues. Having no maintenance issues does not mean cleanness is already 100%; check the environment after opening doors, power failures, or restarting.
+### Itens e Fluidos
 
-The controller also emits a redstone signal on every side reflecting cleanness. **100% corresponds to signal strength 15.** To control ingredient input automatically, check for strength 15. Any nonzero signal is insufficient, since low cleanness can also produce a signal. Structure checks and redstone updates have a delay, so keep doors closed, power stable, and maintenance resolved alongside any interlock.
+GT Machine Hulls possuem um slot de item e um buffer de fluido, permitindo que sirvam como contêineres de transferência através da parede. Use canos ou Conveyor Modules em qualquer um dos lados para inserir e extrair desse buffer e, em seguida, entregar às máquinas internas. O hull não processa receitas nem distribui tudo automaticamente para as máquinas desejadas.
 
-## Troubleshooting
+Use portas separadas para ingredientes, produtos e fluidos diferentes sempre que prático, para que materiais indesejados não preencham um pequeno buffer compartilhado. Configure as faces de entrada, faces de saída e saída automática das máquinas de processamento separadamente; um hull na parede não substitui essas configurações.
 
-| Symptom | What to check |
+Com AE2, estabeleça um link usando <ItemLink id="appliedenergistics2:tile.BlockWirelessConnector" showIcon="left" />s dentro e fora da sala e, em seguida, conecte as ME Interfaces, barramentos e outros dispositivos internos. Wireless Connectors não ocupam posições na parede, deixando mais margem no limite de substituição de revestimentos.
+
+Alimentar a rede ME não fornece GT EU às máquinas de processamento. Forneça energia às máquinas por meio de Machine Hulls, Cable Diodes ou uma configuração separada de GT EU P2P.
+
+## Manutenção, Poluição e Monitoramento
+
+Cada problema de manutenção não resolvido reduz a limpeza máxima em **10 pontos percentuais**. Um problema a limita a 90%, e dois a 80%. A Cleanroom ainda pode funcionar, mas não consegue atingir os 100% seguros. Após os reparos, aguarde a limpeza se recuperar antes de retomar receitas que exigem o ambiente.
+
+> [!WARNING]
+> Não coloque geradores poluentes ou outros equipamentos poluentes dentro da Cleanroom. A poluição de uma máquina interna zera a limpeza e aciona todos os seis problemas de manutenção, parando a Cleanroom. Uma Muffler Hatch não resolve isso. Mova a fonte de poluição para fora e, em seguida, repare, reinicie e limpe a sala novamente.
+
+Use a interface (GUI) do controlador e o Waila para verificar limpeza, manutenção e operação. Um Industrial Information Panel ou uma Needs Maintenance Cover conectada a uma luz ou alarme pode ajudar a monitorar problemas de manutenção. Não ter problemas de manutenção não significa que a limpeza já esteja em 100%; verifique o ambiente após abrir portas, quedas de energia ou reinicializações.
+
+O controlador também emite um sinal de redstone em todos os lados refletindo a limpeza. **100% corresponde à força de sinal 15.** Para controlar a entrada de ingredientes automaticamente, verifique se a força é 15. Qualquer sinal diferente de zero não é suficiente, já que limpeza baixa também pode produzir sinal. Verificações de estrutura e atualizações de redstone têm atraso, portanto mantenha as portas fechadas, a energia estável e a manutenção resolvida junto com qualquer intertravamento.
+
+## Solução de Problemas
+
+| Sintoma | O que verificar |
 | --- | --- |
-| Incomplete structure | External dimensions, a central ceiling controller facing horizontally, filters throughout the inner ceiling, and fully enclosed walls and floor |
-| Wrong hatch count | Exactly one ordinary Energy Hatch and one Maintenance Hatch; no Input Buses, fluid hatches, or Muffler Hatch in the shell |
-| Room fails to form after adding glass or ports | Whether the replacements are valid, at least 20 Plascrete Blocks remain, and all replacements together satisfy the percentage limit |
-| Immediate shutdown with LV power | Whether only one 32 EU/t generator is connected; sufficient sustained startup power, cable current capacity, cable losses, and energy buffer |
-| MV power does not speed up cleaning | MV has no cleaning overclock; faster cleaning starts at HV. Upgrade the Energy Hatch and supply cabling before raising voltage |
-| Cleanness stays at 90% or 80% | Unresolved maintenance issues; if cleanness keeps falling, also check for open Reinforced Doors |
-| Ingredients consumed but an item output is missing | Whether cleanness was 100% when the recipe started; then check inherent output chances and the machine's output configuration |
-| Internal machine still requires a Cleanroom | Whether it is fully inside, the Cleanroom is formed with cleanness above 0%, and a structure check has occurred since placement or expansion |
-| Cleanroom runs but an internal machine does not | Separate machine power, voltage, ingredients, fluids, Integrated Circuit configuration, and output space |
-| Cleanness suddenly resets with all maintenance issues | Find and remove an internal pollution source, repair maintenance, and restart; hold back processing ingredients |
+| Estrutura incompleta | Dimensões externas, um controlador central no teto voltado na horizontal, filtros em todo o interior do teto e paredes e piso totalmente fechados |
+| Contagem errada de escotilhas | Exatamente uma Energy Hatch comum e uma Maintenance Hatch; sem Input Buses, escotilhas de fluido ou Muffler Hatch na carcaça |
+| A sala não se forma após adicionar vidro ou portas | Se as substituições são válidas, se restam pelo menos 20 Plascrete Blocks e se todas as substituições juntas atendem ao limite percentual |
+| Desligamento imediato com energia LV | Se apenas um gerador de 32 EU/t está conectado; energia inicial sustentada suficiente, capacidade de corrente do cabo, perdas de cabo e buffer de energia |
+| Energia MV não acelera a limpeza | MV não possui overclock de limpeza; a limpeza mais rápida começa em HV. Atualize a Energy Hatch e o cabeamento de fornecimento antes de elevar a tensão |
+| A limpeza fica presa em 90% ou 80% | Problemas de manutenção não resolvidos; se a limpeza continuar caindo, verifique também se há Reinforced Doors abertas |
+| Ingredientes consumidos, mas falta uma saída de item | Se a limpeza estava em 100% quando a receita começou; depois verifique as chances inerentes de saída e a configuração de saída da máquina |
+| Máquina interna ainda exige Cleanroom | Se ela está totalmente dentro, se a Cleanroom está formada com limpeza acima de 0% e se ocorreu uma verificação de estrutura desde a colocação ou expansão |
+| A Cleanroom funciona, mas uma máquina interna não | Energia separada da máquina, tensão, ingredientes, fluidos, configuração do Integrated Circuit e espaço de saída |
+| A limpeza zera repentinamente com todos os problemas de manutenção | Encontre e remova uma fonte interna de poluição, repare a manutenção e reinicie; retenha os ingredientes de processamento |
 
-See [Multiblock Machines](./multiblocks_index.md) for general tool controls, maintenance, and power failure guidance.
+Veja [Máquinas Multibloco](./multiblocks_index.md) para controles gerais de ferramentas, manutenção e orientações sobre falhas de energia.
 
-## References
+## Referências
 
-- [GTNH Wiki: Cleanroom](https://wiki.gtnewhorizons.com/wiki/Cleanroom)
+- [Wiki do GTNH: Cleanroom](https://wiki.gtnewhorizons.com/wiki/Cleanroom)

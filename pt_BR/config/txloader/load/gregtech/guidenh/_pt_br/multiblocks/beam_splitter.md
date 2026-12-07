@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:3017
+- gregtech:gt.blockmachines:3017
 bindings:
-  - {type: "betterquesting", id: "RLJR8nFySzSaZLeCRsabDg=="}
+- {type: "betterquesting", id: "RLJR8nFySzSaZLeCRsabDg=="}
 navigation:
   title: Beam Splitter
   parent: ./large_hadron_collider.md
@@ -13,65 +13,65 @@ navigation:
 <GameScene interactive={true} wrap="square" align="right" width="220" height="200">
   <ImportStructureLib controller="gregtech:gt.blockmachines:3017" />
 </GameScene>
-The <ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" /> is a UV tier multiblock for filtering and/or splitting particle beams. 
+O <ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" /> é um multibloco de Nível UV para filtrar e/ou dividir feixes de partículas.
 
-The Beam Splitter only supports one beam input hatch and four filtered beam output hatches, but it does not require any power or maintenance to run. 
+O Beam Splitter suporta apenas uma escotilha de entrada de feixe e quatro escotilhas de saída de feixe filtradas, mas não exige energia nem manutenção para funcionar.
 
-The Beam Splitter is completely optional, but may assist with the [Beam Line](./beam_line.md) and/or the [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md). Also try the [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" />](./beam_mirror.md) and [<ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" />](./beam_stabilizer.md) before processing recipes in the [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
+O Beam Splitter é totalmente opcional, mas pode auxiliar na [Beam Line](./beam_line.md) e/ou no [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md). Experimente também o [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" />](./beam_mirror.md) e o [<ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" />](./beam_stabilizer.md) antes de processar receitas no [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UV |
-| Structure Size (LxWxH) | 9x9x3 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UV |
+| Tamanho da Estrutura (CxLxA) | 9x9x3 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:3017" handlerBlacklist="gt.recipe.researchStation" />
 
 <RecipesFor id="gregtech:gt.blockcasings3:10" />
 
 <RecipesFor id="gtnhlanth:casing.shielded_accelerator" handlerBlacklist="bq_quest" />
 
-### Structure
-The Beam Splitter has no tiered components. The glass can be any tier and has no effect on the operation of the machine. 
+### Estrutura
+O Beam Splitter não possui componentes escalonados por nível. O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-The Beam Splitter can be rotated or flipped.
+O Beam Splitter pode ser girado ou espelhado.
 
-The Beam Splitter only supports <ItemLink id="gregtech:gt.blockmachines:3014" showIcon="left" />.
+O Beam Splitter suporta apenas <ItemLink id="gregtech:gt.blockmachines:3014" showIcon="left" />.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" /> | 1, Front bottom center |
+| <ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" /> | 1, Centro inferior frontal |
 | <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> | 42 |
-| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 27, Edge and corner of both ends of the machine |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 9 |
-| <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Above controller |
-| <ItemLink id="gregtech:gt.blockmachines:3014" showIcon="left" /> | 4, On the opposite side of the controller, each gap is 1 block |
+| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 27, Borda e canto de ambas as extremidades da máquina |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 9 |
+| <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Acima do controlador |
+| <ItemLink id="gregtech:gt.blockmachines:3014" showIcon="left" /> | 4, No lado oposto ao controlador, cada vão tem 1 bloco |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Beam Splitters may wallshare each of their sides to save on casings and glass. However, it is not possible to share the beam input hatch or filtered beam output hatches due to the restrictions on their locations.
+Beam Splitters podem compartilhar paredes em cada um de seus lados para economizar revestimentos e vidro. No entanto, não é possível compartilhar a escotilha de entrada de feixe nem as escotilhas de saída de feixe filtradas devido às restrições em suas localizações.
 
-## Usage
+## Uso
 
-<GameScene interactive={true} wrap="square" align="right" width="300" height="300">
+<GameScene wrap="square" align="right" width="300" height="300">
   <ImportStructure src="/assets/structures/beam_splitter_example_ponder.snbt" />
   <ImportPonder src="/assets/ponders/multiblocks/beam_splitter/beam_splitter_example_ponder.json" />
 </GameScene>
 
-The Beam Splitter filters and/or splits an input particle beam into 1-4 parts and never shuts down unless manually disabled. Particle beams also do not suffer any penalties or lose any energy/focus when passing through the machine. Only the rate is split evenly between all valid outputs. Fractional rates are always rounded down.
+O Beam Splitter filtra e/ou divide um feixe de partículas de entrada em 1-4 partes e nunca desliga, a menos que seja desativado manualmente. Os feixes de partículas também não sofrem penalidades nem perdem energia/foco ao passar pela máquina. Apenas a taxa (rate) é dividida igualmente entre todas as saídas válidas. Taxas fracionárias são sempre arredondadas para baixo.
 
-The scene on the right shows the Beam Splitter's operation with an example.
+A cena à direita mostra a operação do Beam Splitter com um exemplo.
 
-The Beam Splitter perfectly complements the [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md) because the latter generates many different types of particles from the same beam output hatches and it would be wasteful for those to all go to the same [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
+O Beam Splitter complementa perfeitamente o [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md), pois este último gera muitos tipos diferentes de partículas a partir das mesmas escotilhas de saída de feixe, e seria um desperdício que todas fossem para o mesmo [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
 
-There is no possible way to join particle beams together so recipes are going to be split across machines and therefore the particles should be too.
+Não há nenhuma forma possível de unir feixes de partículas, portanto as receitas serão divididas entre as máquinas e, consequentemente, as partículas também devem ser.
 
-## References
-- [GTNH Wiki : Beam Splitter](https://wiki.gtnewhorizons.com/wiki/Beam_Splitter)
+## Referências
+- [Wiki do GTNH : Beam Splitter](https://wiki.gtnewhorizons.com/wiki/Beam_Splitter)

@@ -1,12 +1,12 @@
 ---
 item_ids:
-  - personalspace:personalPortal
+- personalspace:personalPortal
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAA2Q=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAA2Q=="}
 navigation:
-  title: Personal Dimension
+  title: Dimensão Pessoal
   parent: ./_index.md
   icon: personalspace:personalPortal
   position: -7
 ---
-# Personal Dimension
+# Dimensão Pessoal

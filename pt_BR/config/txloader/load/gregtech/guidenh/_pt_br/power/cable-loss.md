@@ -1,29 +1,29 @@
 ---
 navigation:
-  title: "Cable Loss"
+  title: "Perda de Cabo"
   icon: gregtech:gt.metatool.01:26
   parent: power-index.md
   position: -5
 ---
 
-# Cable Loss
+# Perda de Cabo
 
-**Cable loss** is the extra power cost that may occur while power is transmitted through [wires and cables](cable.md). It is a core mechanic of the GT [local power network](enet.md). Early in the game, because machine voltages are low, controlling cable loss is very important. As voltage tiers rise, cable loss becomes less important.
+**Perda de cabo** é o custo extra de energia que pode ocorrer enquanto a energia é transmitida por [fios e cabos](cable.md). É uma mecânica central da [rede elétrica local](enet.md) do GT. No início do jogo, como as tensões das máquinas são baixas, controlar a perda de cabo é muito importante. Conforme os níveis de tensão aumentam, a perda de cabo se torna menos importante.
 
-# Loss Rate
+# Taxa de Perda
 
-Each [wire and cable](cable.md) has a cable loss rate parameter (shown in the tooltip as "loss/m/amp: x V"). Let that loss rate be $$\rho$$ and wire length be $$L$$. Then the actual input voltage after a packet passes through the wire is:
+Cada [fio e cabo](cable.md) possui um parâmetro de taxa de perda de cabo (exibido na descrição como "loss/m/amp: x V"). Seja essa taxa de perda $$\rho$$ e o comprimento do fio $$L$$. Então, a tensão real de entrada após um pacote passar pelo fio é:
 
-$$U_{\text{input}} = U_{\text{output}} - \rho L_{\text{wire}}$$
+$$U_{\text{entrada}} = U_{\text{saída}} - \rho L_{\text{fio}}$$
 
-The power lost to the wire is:
+A energia perdida no fio é:
 
-$$P_{\text{cable loss}} = I \rho L_{\text{wire}}$$
+$$P_{\text{perda de cabo}} = I \rho L_{\text{fio}}$$
 
-So cable loss is proportional to loss rate, current, and wire length. If wire length, loss rate, and transmitted power stay the same, then raising transmission voltage lowers current and therefore indirectly lowers cable loss. **Every tier increase in transmission voltage reduces cable loss to one quarter**.
+Portanto, a perda de cabo é proporcional à taxa de perda, à corrente e ao comprimento do fio. Se o comprimento do fio, a taxa de perda e a energia transmitida permanecerem os mesmos, aumentar a tensão de transmissão reduz a corrente e, portanto, reduz indiretamente a perda de cabo. **Cada aumento de nível na tensão de transmissão reduz a perda de cabo a um quarto**.
 
-Example: any Tin Cable has a loss rate of 1 V/m. If 32V 2A power travels through 2 m of Tin Cable, it becomes 30V 2A at the destination, and the cable loss along the way is 4 EU/t.
+Exemplo: qualquer Tin Cable tem uma taxa de perda de 1 V/m. Se energia de 32V 2A percorrer 2 m de Tin Cable, ela se torna 30V 2A no destino, e a perda de cabo ao longo do caminho é de 4 EU/t.
 
-The section [Providing Power Reliably](enet.md#providing-power-reliably) only considers the zero-loss case. With cable loss present, first calculate the actual packet voltage the consumer receives, then apply the rest of the logic unchanged.
+A seção [Fornecendo Energia de Forma Confiável](enet.md#providing-power-reliably) considera apenas o caso sem perdas. Com a perda de cabo presente, primeiro calcule a tensão real do pacote que o consumidor recebe e, em seguida, aplique o restante da lógica sem alterações.
 
-When cable loss reduces voltage, you can compensate for the lost power by increasing input current. However, current cannot exceed either the wire's maximum current or the consumer's maximum input current. If increasing current is still not enough, you need lower-loss wire, higher-current wire, or a shorter transmission path.
+Quando a perda de cabo reduz a tensão, você pode compensar a energia perdida aumentando a corrente de entrada. No entanto, a corrente não pode exceder nem a corrente máxima do fio nem a corrente máxima de entrada do consumidor. Se aumentar a corrente ainda não for suficiente, você precisará de um fio com menor perda, um fio de maior corrente ou um caminho de transmissão mais curto.

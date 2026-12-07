@@ -1,10 +1,10 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:32019
-  - gregtech:gt.blockmachines:32020
-  - gregtech:gt.blockmachines:32021
-  - gregtech:gt.blockmachines:32022
-  - gregtech:gt.blockmachines:32023
+- gregtech:gt.blockmachines:32019
+- gregtech:gt.blockmachines:32020
+- gregtech:gt.blockmachines:32021
+- gregtech:gt.blockmachines:32022
+- gregtech:gt.blockmachines:32023
 navigation:
   title: Compact Fusion Reactor
   parent: ./multiblocks_index.md
@@ -42,27 +42,27 @@ navigation:
   </ContentTabs>
 </Column>
 
-The <ItemLink id="gregtech:gt.blockmachines:32019" showIcon="left">Compact Fusion Reactor</ItemLink>(I\~V) is an LuV\~UEV tier multiblock for mass producing plasmas and molten rare metals from nuclear fusion. 
+O <ItemLink id="gregtech:gt.blockmachines:32019" showIcon="left">Compact Fusion Reactor</ItemLink>(I\~V) é um multibloco de Nível LuV\~UEV para produção em massa de plasmas e metais raros fundidos a partir de fusão nuclear. 
 
-Unlike the regular [<ItemLink id="gregtech:gt.blockmachines:1193" showIcon="left">Fusion Reactor</ItemLink>](./fusion_reactor.md), the Compact Fusion Reactor has a built-in 64 parallels plus an additional 64 for every machine tier above the minimum recipe tier. Multi-amp and laser energy hatches are also supported to compensate for energy hatches being able to pull more than 2A of power.  Overclocks only occur when the tier of the machine exceeds the minimum recipe tier.
+Diferente do [<ItemLink id="gregtech:gt.blockmachines:1193" showIcon="left">Fusion Reactor</ItemLink>](./fusion_reactor.md) comum, o Compact Fusion Reactor possui 64 paralelos integrados mais 64 adicionais para cada nível de máquina acima do nível mínimo da receita. Escotilhas de energia multi-amp e a laser também são suportadas para compensar o fato de as escotilhas de energia poderem puxar mais de 2A de energia. Overclocks ocorrem apenas quando o nível da máquina excede o nível mínimo da receita.
 
-The Compact Fusion Reactor is not technically required for progression, but it is extremely useful for producing catalyst for the [<ItemLink id="gregtech:gt.blockmachines:1004" showIcon="left" />](./dimensionally_transcendent_plasma_forge.md) and generating power in the [<ItemLink id="gregtech:gt.blockmachines:15523" showIcon="left" />](./xl_turbo_plasma_turbine.md) or the [<ItemLink id="gregtech:gt.blockmachines:32017" showIcon="left" />](./extreme_heat_exchanger.md) with a series of [<ItemLink id="gregtech:gt.blockmachines:15519" showIcon="left" />](./xl_turbo_steam_turbines.md) behind it.
+O Compact Fusion Reactor não é tecnicamente obrigatório para a progressão, mas é extremamente útil para produzir catalisadores para a [<ItemLink id="gregtech:gt.blockmachines:1004" showIcon="left" />](./dimensionally_transcendent_plasma_forge.md) e gerar energia na [<ItemLink id="gregtech:gt.blockmachines:15523" showIcon="left" />](./xl_turbo_plasma_turbine.md) ou no [<ItemLink id="gregtech:gt.blockmachines:32017" showIcon="left" />](./extreme_heat_exchanger.md) com uma série de [<ItemLink id="gregtech:gt.blockmachines:15519" showIcon="left" />](./xl_turbo_steam_turbines.md) atrás dele.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | LuV(T1) |
+| Nível de Desbloqueio | LuV(T1) |
 | ^^ | ZPM(T2) |
 | ^^ | UV(T3) |
 | ^^ | UHV(T4) |
 | ^^ | UEV(T5) |
-| Structure Size (LxWxH) | 47x47x7 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | Perfect |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Tamanho da Estrutura (CxLxA) | 47x47x7 |
+| Energia | Qualquer escotilha permitida, incluindo Escotilhas Multi-Amp e a Laser |
+| Overclocks | Perfeito |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-While the structure of the Compact Fusion Reactor remains the same, the types of blocks required and the minimum tier of Energy Hatches vary by tier.
+## Fabricação e Construção
+Embora a estrutura do Compact Fusion Reactor permaneça a mesma, os tipos de blocos necessários e o nível mínimo das Energy Hatches variam de acordo com o nível.
 <ContentTabs>
   <Tab title="T1">
     <Template 
@@ -116,49 +116,49 @@ While the structure of the Compact Fusion Reactor remains the same, the types of
   </Tab>
 </ContentTabs>
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Compact Fusion Reactors may wallshare each of their sides to save on casings, glass, frame boxes, and buses/hatches. However, that does not include any of the compact fusion coils.
+Compact Fusion Reactors podem compartilhar paredes em cada um de seus lados para economizar revestimentos, vidro, frame boxes e barramentos/escotilhas. No entanto, isso não inclui nenhuma das compact fusion coils.
 
 > [!TIP]
-> You can place <ItemLink id="appliedenergistics2:tile.BlockWirelessConnector" showIcon="left" /> and ME Cables inside the structure to connect Stocking Input Hatches or <ItemLink id="gregtech:gt.blockmachines:2713" showIcon="left" /> wallshared by two reactors.
-> Right click the ME Hatches with a wire cutter to make them connectable from all directions.
+> Você pode colocar <ItemLink id="appliedenergistics2:tile.BlockWirelessConnector" showIcon="left" /> e ME Cables dentro da estrutura para conectar Stocking Input Hatches ou <ItemLink id="gregtech:gt.blockmachines:2713" showIcon="left" /> compartilhadas por dois reatores.
+> Clique com o botão direito nas ME Hatches com um alicate de corte (wire cutter) para torná-las conectáveis por todas as direções.
 
-## Usage
+## Uso
 
 > [!NOTE]
-> Read [<ItemLink id="gregtech:gt.blockmachines:1193" showIcon="left">Regular Fusion Reactor Guide</ItemLink>](./fusion_reactor.md) if you aren't familiar with how the Fusion Reactor works.
-> This guide explains the Compact Fusion Reactor's unique functionality like parallel processing, high-amp energy hatches, and more.
+> Leia o [<ItemLink id="gregtech:gt.blockmachines:1193" showIcon="left">Guia do Fusion Reactor Comum</ItemLink>](./fusion_reactor.md) se você não estiver familiarizado com o funcionamento do Fusion Reactor.
+> Este guia explica as funcionalidades exclusivas do Compact Fusion Reactor, como processamento paralelo, escotilhas de energia de alta amperagem e muito mais.
 
-The Compact Fusion Reactor functions the same as a regular [<ItemLink id="gregtech:gt.blockmachines:1193" showIcon="left">Fusion Reactor</ItemLink>](./fusion_reactor.md). There can be up to 32 energy hatches per machine to increase its total energy capacity and split the total power consumed. Consecutive recipes do not pay the start cost which means a lot of power can be saved by continuously running the Compact Fusion Reactor or at least increasing the size of crafting requests.
+O Compact Fusion Reactor funciona da mesma forma que um [<ItemLink id="gregtech:gt.blockmachines:1193" showIcon="left">Fusion Reactor</ItemLink>](./fusion_reactor.md) comum. Pode haver até 32 escotilhas de energia por máquina para aumentar sua capacidade total de energia e dividir o consumo total. Receitas consecutivas não pagam o custo inicial, o que significa que muita energia pode ser economizada mantendo o Compact Fusion Reactor funcionando continuamente ou, pelo menos, aumentando o tamanho dos pedidos de fabricação.
 
-Overclocks only occur when the tier of the Compact Fusion Reactor exceeds the minimum recipe tier, similar to the regular Fusion Reactor. They have nothing to do with the tier of the energy hatches or the available power. The T2\~T3 machines run 2/2 perfect overclocks while the last two tiers run 4/4 perfect overclocks.
+Overclocks ocorrem apenas quando o nível do Compact Fusion Reactor excede o nível mínimo da receita, de forma semelhante ao Fusion Reactor comum. Eles não têm relação com o nível das escotilhas de energia ou com a energia disponível. As máquinas T2\~T3 executam overclocks perfeitos 2/2, enquanto os dois últimos níveis executam overclocks perfeitos 4/4.
 
-The Compact Fusion Reactor offers a significant number of parallels. There is a built-in 64 parallels plus an additional 64 for every machine tier above the minimum recipe tier. Furthermore, recipes that are overclocked beyond 0.05s (1 tick) multiply the total number of parallels as compensation for the capped speed. A Mk-I recipe in a Mk-V Compact Fusion Reactor can have up to 5120 parallels, for example.
+O Compact Fusion Reactor oferece um número significativo de paralelos. Há 64 paralelos integrados mais 64 adicionais para cada nível de máquina acima do nível mínimo da receita. Além disso, receitas que sofrem overclock além de 0,05s (1 tick) multiplicam o número total de paralelos como compensação pela velocidade limitada. Uma receita Mk-I em um Compact Fusion Reactor Mk-V pode ter até 5120 paralelos, por exemplo.
 
-The voltage of the energy hatches is irrelevant as long as it is above the minimum tier and supplies enough EU/t. However, there are potential scenarios where the energy hatches can draw more than 2A of power depending on the recipe, tier of the machine, and number of parallels/overclocks.  
-The solution is switching to 4A or even 16A energy hatches in those scenarios. Laser energy hatches can also technically work but they are extreme overkill and not worth it at all, especially because the power the controller takes from each hatch is always the same; there cannot be one really high amp energy hatch to compensate for many low amp energy hatches.  
+A tensão das escotilhas de energia é irrelevante, desde que esteja acima do nível mínimo e forneça EU/t suficiente. No entanto, há cenários potenciais em que as escotilhas de energia podem puxar mais de 2A de energia dependendo da receita, do nível da máquina e do número de paralelos/overclocks.  
+A solução é trocar para escotilhas de energia de 4A ou até 16A nesses cenários. Escotilhas de energia a laser também funcionam tecnicamente, mas são um exagero extremo e não valem a pena, especialmente porque a energia que o controlador puxa de cada escotilha é sempre a mesma; não é possível usar uma única escotilha de altíssima amperagem para compensar várias escotilhas de baixa amperagem.  
 
-Check the table below to see each tier's Overclocks, maximum power usage, capacity required, and Minimal Requirements to run recipes universally.
-| Tier | Overclocks |: Energy Hatches :|||
+Confira a tabela abaixo para ver os Overclocks de cada nível, consumo máximo de energia, capacidade exigida e Requisitos Mínimos para executar receitas de forma universal.
+| Nível | Overclocks |: Energy Hatches :|||
 | --- | --- | --- | --- | --- |
-| ^^ | ^^ | Min Tier | Max Power Use/Hatch | Energy Capacity/Hatch | 
-| T1 | None | LuV | 65,536 EU/t (2A LuV) | 5M EU |
-| T2 | 2/2 | ZPM | 524,288 EU/t (4A ZPM) | 10M EU |
-| T3 | 2/2 | UV | 3,145,728 EU/t (6A UV) | 20M EU |
-| T4 | 4/4 | UHV | 16,777,216 EU/t (8A UHV) | 160M EU |
-| T5 | 4/4 | UEV | 83,886,080 EU/t (10A UEV) | 640M EU |
+| ^^ | ^^ | Nível Mín. | Uso Máx. de Energia/Escotilha | Capacidade de Energia/Escotilha | 
+| T1 | Nenhum | LuV | 65.536 EU/t (2A LuV) | 5M EU |
+| T2 | 2/2 | ZPM | 524.288 EU/t (4A ZPM) | 10M EU |
+| T3 | 2/2 | UV | 3.145.728 EU/t (6A UV) | 20M EU |
+| T4 | 4/4 | UHV | 16.777.216 EU/t (8A UHV) | 160M EU |
+| T5 | 4/4 | UEV | 83.886.080 EU/t (10A UEV) | 640M EU |
 {: widths="40,50,30,,70"}
 
 <br />
 
 > [!WARNING]
-> Reducing the number of Energy Hatches doesn't make each hatch draw more power. Each hatch always pulls <Latex formula="\text{Recipe EU/t}\div32" scale="0.6" />.
+> Reduzir o número de Energy Hatches não faz com que cada escotilha puxe mais energia. Cada escotilha sempre puxa <Latex formula="\text{Recipe EU/t}\div32" scale="0.6" />.
 > 
-> Also, unlike other multiblocks, reducing the Reactor's power throughput won't reduce the parallels or overclocks it tries to run. The Reactor will always try to operate at full capacity, even if it cannot draw the power the recipe requires.
+> Além disso, diferente de outros multiblocos, reduzir a vazão de energia do Reator não reduz os paralelos ou overclocks que ele tenta executar. O Reator sempre tentará operar em capacidade máxima, mesmo que não consiga puxar a energia exigida pela receita.
 
-Like other TecTech multiblocks, the Compact Fusion Reactor’s operation can be controlled via parameters; however, the only setting that can be adjusted is the batch size.  
-Unlike parallels, increasing the batch size does NOT improve the throughput of the machine. It processes multiple recipes at once with longer duration, which helps to save TPS and reduce lagging.
+Assim como outros multiblocos TecTech, a operação do Compact Fusion Reactor pode ser controlada por meio de parâmetros; no entanto, a única configuração que pode ser ajustada é o tamanho do lote (batch size).  
+Diferente dos paralelos, aumentar o tamanho do lote NÃO melhora a vazão da máquina. Ele processa múltiplas receitas de uma vez com duração maior, o que ajuda a economizar TPS e reduzir lag.
 
-## References
-- [GTNH Wiki : Compact Fusion Reactor](https://wiki.gtnewhorizons.com/wiki/Compact_Fusion_Reactor)
+## Referências
+- [Wiki do GTNH : Compact Fusion Reactor](https://wiki.gtnewhorizons.com/wiki/Compact_Fusion_Reactor)

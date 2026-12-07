@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:1126
+- gregtech:gt.blockmachines:1126
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADAA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADAA=="}
 navigation:
   title: Distillation Tower
   parent: ./multiblocks_index.md
@@ -14,113 +14,113 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:1126" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" /> (Distillation Tower, abbreviated DT and often called the "large distillery") is an HV-tier processing multiblock. It separates one fluid into all of the fractions listed by its NEI recipe at the same time. As a direct upgrade from the singleblock Distillery, it is commonly used to process oil, Wood Tar, biomass, and many chemical fluids.
+A <ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" /> (Distillation Tower, abreviada como DT e frequentemente chamada de "large distillery") é um multibloco de processamento de Nível HV. Ela separa um fluido em todas as frações listadas em sua receita do NEI ao mesmo tempo. Como melhoria direta em relação à Distillery monobloco, é comumente usada para processar óleo, Wood Tar, biomassa e vários fluidos químicos.
 
-The required height of a Distillation Tower depends on the number of fluid outputs in the recipe. Each fluid output occupies its own output layer, so check the target recipe before building instead of copying the height of another tower.
+A altura exigida de uma Distillation Tower depende do número de saídas de fluido na receita. Cada saída de fluido ocupa sua própria camada de saída, portanto verifique a receita desejada antes de construir em vez de copiar a altura de outra torre.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | HV; the controller recipe requires EV-tier circuits, so a Cleanroom is generally needed first |
-| Structure size | 3×3×3–12, hollow above the bottom layer and capped at the center of the top layer |
-| Power | Standard Energy Hatches; multiple hatches are allowed, but Multi-Amp Energy Hatches and Laser Energy Hatches are not supported |
-| Overclocking | Standard imperfect overclocking: each overclock uses 4× the power and halves the duration |
-| Processing bonuses | Maximum parallel of 1, with no additional speed or power bonuses |
-| Maintenance and pollution | Requires maintenance, produces no pollution, and does not need a Muffler Hatch |
+| Nível de desbloqueio | HV; a receita do controlador exige circuitos de nível EV, então uma Cleanroom costuma ser necessária primeiro |
+| Tamanho da estrutura | 3×3×3–12, oca acima da camada inferior e fechada no centro da camada superior |
+| Energia | Energy Hatches padrão; múltiplas escotilhas são permitidas, mas Multi-Amp Energy Hatches e Laser Energy Hatches não são suportadas |
+| Overclocking | Overclocking imperfeito padrão: cada overclock usa 4× a energia e reduz a duração pela metade |
+| Bônus de processamento | Máximo de 1 paralelo, sem bônus adicionais de velocidade ou energia |
+| Manutenção e poluição | Exige manutenção, não produz poluição e não precisa de Muffler Hatch |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller and Clean Stainless Steel Machine Casing are shown below.
+As receitas atuais para o controlador e para o Clean Stainless Steel Machine Casing são exibidas abaixo.
 
 <RecipesFor id="gregtech:gt.blockmachines:1126" />
 
 <RecipesFor id="gregtech:gt.blockcasings4:1" />
 
-The Distillation Tower has a fixed 3×3 footprint and a variable height. Place the controller in the center of the front face on the bottom layer, and put the input interfaces on that layer. Starting with the second layer, every layer must contain at least one Output Hatch. Keep the center of each intermediate layer as air and cap the center of the top layer with a Clean Stainless Steel Machine Casing.
+A Distillation Tower tem uma base fixa de 3×3 e altura variável. Coloque o controlador no centro da face frontal na camada inferior e posicione as interfaces de entrada nessa camada. A partir da segunda camada, toda camada deve conter pelo menos uma Output Hatch. Mantenha o centro de cada camada intermediária como ar e feche o centro da camada superior com um Clean Stainless Steel Machine Casing.
 
-For a total height of $$h$$, the structure must retain at least $$7h-5$$ actual Clean Stainless Steel Machine Casings. Hatches and buses do not count toward this minimum.
+Para uma altura total de $$h$$, a estrutura deve manter pelo menos $$7h-5$$ Clean Stainless Steel Machine Casings reais. Escotilhas e barramentos não contam para esse mínimo.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" /> | 1, in the center of the front face on the bottom layer |
-| <ItemLink id="gregtech:gt.blockcasings4:1" showIcon="left" /> | At least 16–79 |
-| Input Hatch | At least 1, in any bottom-layer casing position |
-| Input Bus | Optional, in any bottom-layer casing position; install one when a recipe requires item inputs |
-| Output Bus | Optional, in any bottom-layer casing position; install one when a recipe produces item outputs |
-| Output Hatch | At least 1 on every layer above the bottom, for a total minimum of 2–11 |
-| Standard Energy Hatch | At least 1, in any suitable casing position |
-| Maintenance Hatch | 1, in any suitable casing position |
+| <ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" /> | 1, no centro da face frontal na camada inferior |
+| <ItemLink id="gregtech:gt.blockcasings4:1" showIcon="left" /> | Pelo menos 16–79 |
+| Input Hatch | Pelo menos 1, em qualquer posição de revestimento da camada inferior |
+| Input Bus | Opcional, em qualquer posição de revestimento da camada inferior; instale um quando uma receita exigir entradas de itens |
+| Output Bus | Opcional, em qualquer posição de revestimento da camada inferior; instale um quando uma receita produzir saídas de itens |
+| Output Hatch | Pelo menos 1 em cada camada acima da inferior, para um mínimo total de 2–11 |
+| Standard Energy Hatch | Pelo menos 1, em qualquer posição de revestimento adequada |
+| Maintenance Hatch | 1, em qualquer posição de revestimento adequada |
 
-The minimum 3-layer structure needs 2 output layers and at least 16 casings. A common recipe with four fluid outputs needs a 5-layer structure, 4 output layers, and at least 30 casings. The maximum 12-layer structure can handle 11 fluid outputs and needs at least 79 casings.
+A estrutura mínima de 3 camadas precisa de 2 camadas de saída e pelo menos 16 revestimentos. Uma receita comum com quatro saídas de fluido precisa de uma estrutura de 5 camadas, 4 camadas de saída e pelo menos 30 revestimentos. A estrutura máxima de 12 camadas pode lidar com 11 saídas de fluido e exige pelo menos 79 revestimentos.
 
-A layer can contain more than one Output Hatch, but adding hatches cannot reduce the casing count below the minimum. Using one Output Hatch per layer is usually the easiest arrangement to route. Additional hatches on a layer only add buffering or another output interface for the same fluid assigned to that layer; they do not allow the machine to process another output.
+Uma camada pode conter mais de uma Output Hatch, mas adicionar escotilhas não pode reduzir a contagem de revestimentos abaixo do mínimo. Usar uma Output Hatch por camada costuma ser a disposição mais fácil de rotear. Escotilhas adicionais em uma camada adicionam apenas buffer ou outra interface de saída para o mesmo fluido atribuído àquela camada; elas não permitem que a máquina processe outra saída.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview the structure and assist with construction. Right-click in the air to open the channel settings, set the `height` subchannel from 3 to 12 to choose the total projected height, then use the projector on the controller.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar a estrutura e auxiliar na construção. Clique com o botão direito no ar para abrir as configurações de canal, defina o subcanal `height` de 3 a 12 para escolher a altura total projetada e, em seguida, use o projetor no controlador.
 
-## Capabilities
+## Capacidades
 
-A singleblock Distillery normally uses a Programmed Circuit to select one target fraction, while the other fractions are not produced at the same time. The Distillation Tower runs its own Distillation Tower recipes and obtains every fluid output from the same batch of input. This is the main reason it improves material efficiency and simplifies complex chemical processing lines.
+Uma Distillery monobloco normalmente usa um Programmed Circuit para selecionar uma fração alvo, enquanto as outras frações não são produzidas ao mesmo tempo. A Distillation Tower executa suas próprias receitas de Distillation Tower e obtém todas as saídas de fluido do mesmo lote de entrada. Esse é o principal motivo pelo qual ela melhora a eficiência de materiais e simplifica linhas de processamento químico complexas.
 
-Common uses include:
+Os usos comuns incluem:
 
-- **Oil fractionation**: Produces fractions such as Heavy Fuel, Light Fuel, Naphtha, and Refinery Gas at the same time, supplying Diesel, Cetane-Boosted Diesel, and oil-cracking production lines.
-- **Wood chemistry**: Processes Wood Tar, Wood Vinegar, and Wood Gas into fuels and chemical feedstocks such as Benzene, Toluene, Phenol, and Methanol.
-- **Biomass processing**: Recovers multiple byproducts from fluids such as Fermented Biomass.
-- **Chemical separation**: Processes diluted acids, cracked fuels, and other fluids whose recipes contain multiple useful outputs.
+- **Fracionamento de óleo**: Produz frações como Heavy Fuel, Light Fuel, Naphtha e Refinery Gas ao mesmo tempo, abastecendo linhas de produção de Diesel, Cetane-Boosted Diesel e craqueamento de óleo.
+- **Química da madeira**: Processa Wood Tar, Wood Vinegar e Wood Gas em combustíveis e matérias-primas químicas como Benzene, Toluene, Phenol e Methanol.
+- **Processamento de biomassa**: Recupera múltiplos subprodutos de fluidos como Fermented Biomass.
+- **Separação química**: Processa ácidos diluídos, combustíveis craqueados e outros fluidos cujas receitas contêm múltiplas saídas úteis.
 
-Follow NEI's Distillation Tower recipe for the exact inputs, outputs, Programmed Circuit, power usage, and duration. Some recipes include item inputs or item byproducts, so fluid hatches alone are not always sufficient.
+Siga a receita de Distillation Tower no NEI para ver entradas, saídas, Programmed Circuit, consumo de energia e duração exatos. Algumas receitas incluem entradas de itens ou subprodutos de itens, então apenas escotilhas de fluido nem sempre são suficientes.
 
-## Tower Height and Layered Outputs
+## Altura da Torre e Saídas em Camadas
 
-First count the number of **fluid outputs** $$n$$ in the NEI recipe; item outputs do not affect tower height. The required total height is:
+Primeiro conte o número de **saídas de fluido** $$n$$ na receita do NEI; saídas de itens não afetam a altura da torre. A altura total exigida é:
 
 $$
 h=\max(3,n+1)
 $$
 
-The minimum height is always 3, so even a recipe with only one fluid output still requires two output layers. A structure may be taller than the recipe requires, in which case the extra Output Hatches at the top remain unused, but it cannot be shorter than required.
+A altura mínima é sempre 3, então mesmo uma receita com apenas uma saída de fluido ainda exige duas camadas de saída. Uma estrutura pode ser mais alta do que a receita exige — nesse caso, as Output Hatches extras no topo permanecem sem uso —, mas não pode ser mais baixa do que o exigido.
 
-Read fluid outputs in NEI **from left to right, then from bottom to top**. The first fluid output goes to the Output Hatch on the second layer, the second goes to the third layer, and so on. For example, a recipe with four fluid outputs uses layers two through five and therefore requires a tower at least 5 layers tall.
-
-> [!WARNING]
-> Output Hatches are not assigned automatically according to their existing fluid or connected pipe filters. Connecting the wrong layer sends a product into the wrong tank or pipe, which can mix fluids or block the production line. Recheck every layer against NEI whenever the recipe changes.
-
-## Power and Throughput
-
-HV is the tier at which the controller becomes available, but the Distillation Tower is not limited to HV power. Its available voltage is determined by the installed standard Energy Hatches. Replacing them with higher-tier hatches allows the machine to process higher-voltage recipes and [overclock](../../tierskipping_overcloking_parallels/overclocking.md). Two standard Energy Hatches of the same tier can also provide [dual-hatch tier skipping](../../tierskipping_overcloking_parallels/tierskipping.md) under the normal multiblock rules.
-
-The Distillation Tower does not support Multi-Amp Energy Hatches or Laser Energy Hatches and has no parallel capability. Each standard imperfect overclock uses 4× the power and halves the duration. The machine can continue overclocking after reaching 1 tick, but this does not make it process multiple copies of a recipe at once.
-
-Producing every fraction at the same time is a property of the Distillation Tower's recipes, not a parallel bonus. When evaluating throughput, use the input amount, duration, and power shown in the Distillation Tower recipe in NEI rather than extrapolating from one output recipe of a singleblock Distillery.
+Leia as saídas de fluido no NEI **da esquerda para a direita e, em seguida, de baixo para cima**. A primeira saída de fluido vai para a Output Hatch na segunda camada, a segunda vai para a terceira camada e assim por diante. Por exemplo, uma receita com quatro saídas de fluido usa as camadas de dois a cinco e, portanto, exige uma torre com pelo menos 5 camadas de altura.
 
 > [!WARNING]
-> Losing power during processing aborts the current recipe and destroys the inserted inputs. After upgrading Energy Hatches or using dual-hatch tier skipping, make sure the cables, transformers, and generators can continuously provide the required power.
+> As Output Hatches não são atribuídas automaticamente de acordo com o fluido existente nelas ou com filtros de canos conectados. Conectar a camada errada envia um produto para o tanque ou cano errado, o que pode misturar fluidos ou bloquear a linha de produção. Confira novamente cada camada no NEI sempre que a receita mudar.
 
-## Automation and Output Routing
+## Energia e Vazão
 
-Connect every output layer to a separate fluid pipe and tank. The Distillation Tower only starts its next operation when all relevant products have output space, so filling the buffer for one low-demand byproduct can stop the entire tower.
+HV é o nível em que o controlador fica disponível, mas a Distillation Tower não se limita à energia HV. Sua tensão disponível é determinada pelas Standard Energy Hatches instaladas. Substituí-las por escotilhas de nível mais alto permite que a máquina processe receitas de tensão mais alta e faça [overclock](../../tierskipping_overcloking_parallels/overclocking.md). Duas Standard Energy Hatches do mesmo nível também podem fornecer [tier skipping com duas escotilhas](../../tierskipping_overcloking_parallels/tierskipping.md) sob as regras normais de multibloco.
 
-| Method | Considerations |
+A Distillation Tower não suporta Multi-Amp Energy Hatches nem Laser Energy Hatches e não tem capacidade de paralelos. Cada overclock imperfeito padrão usa 4× a energia e reduz a duração pela metade. A máquina pode continuar fazendo overclock após atingir 1 tick, mas isso não a faz processar múltiplas cópias de uma receita de uma só vez.
+
+Produzir todas as frações ao mesmo tempo é uma propriedade das receitas da Distillation Tower, e não um bônus de paralelo. Ao avaliar a vazão, use a quantidade de entrada, a duração e a energia mostradas na receita da Distillation Tower no NEI, em vez de extrapolar a partir de uma receita de saída única de uma Distillery monobloco.
+
+> [!WARNING]
+> Perder energia durante o processamento aborta a receita atual e destrói as entradas inseridas. Após atualizar Energy Hatches ou usar tier skipping com duas escotilhas, certifique-se de que os cabos, transformadores e geradores possam fornecer continuamente a energia exigida.
+
+## Automação e Roteamento de Saída
+
+Conecte cada camada de saída a um cano de fluido e tanque separados. A Distillation Tower só inicia sua próxima operação quando todos os produtos relevantes têm espaço de saída, então encher o buffer de um subproduto de baixa demanda pode parar a torre inteira.
+
+| Método | Considerações |
 | --- | --- |
-| Standard Output Hatch | Connect each layer to a separate tank; the tank should buffer temporary downstream shutdowns |
-| ME Output Hatch | Each output layer still needs its own hatch; right-click the hatch with Wire Cutters to allow ME cables to connect from any side |
-| Void Overflow | Enable it only when the affected product can safely be discarded; fluid that cannot enter a full downstream destination is permanently destroyed |
-| Shared casings or hatches | Wallsharing saves materials, but shared Output Hatches can make two towers block each other unless their outputs on that layer are compatible |
+| Standard Output Hatch | Conecte cada camada a um tanque separado; o tanque deve amortecer paradas temporárias adiante |
+| ME Output Hatch | Cada camada de saída ainda precisa de sua própria escotilha; clique com o botão direito na escotilha com Wire Cutters para permitir que cabos ME conectem de qualquer lado |
+| Void Overflow | Ative apenas quando o produto afetado puder ser descartado com segurança; o fluido que não puder entrar em um destino cheio adiante é destruído permanentemente |
+| Revestimentos ou escotilhas compartilhados | O compartilhamento de paredes (wallsharing) economiza materiais, mas Output Hatches compartilhadas podem fazer duas torres bloquearem uma à outra, a menos que suas saídas nessa camada sejam compatíveis |
 
-If a recipe needs a Programmed Circuit or another item input, install an Input Bus on the bottom layer. If it produces dust or another item output, install an Output Bus as well. After connecting the automation, process one batch first and verify the actual product and destination tank on every layer before enabling continuous input.
+Se uma receita precisar de um Programmed Circuit ou de outra entrada de item, instale um Input Bus na camada inferior. Se ela produzir poeira ou outra saída de item, instale também um Output Bus. Após conectar a automação, processe um lote primeiro e verifique o produto real e o tanque de destino em cada camada antes de ativar a entrada contínua.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Structure is incomplete | The total height is 3–12; each intermediate center is air; the top center is capped; every layer above the bottom has an Output Hatch; at least $$7h-5$$ actual casings remain |
-| Insufficient output space | The tower is tall enough for every fluid output; the relevant Output Hatch, pipe, or tank is not full; an Output Bus is installed when the recipe has an item output |
-| Inputs and power are present but no recipe is available | The input fluid, Programmed Circuit, and other items match NEI; items are in an Input Bus; the Energy Hatch provides sufficient voltage |
-| Products enter the wrong pipe | Re-read NEI from left to right and bottom to top, then compare it with the Output Hatches from the second layer upward |
-| The tower still forms at its old height after being extended | The old top-center cap was removed; every new layer has an Output Hatch; a manual structure check was run after construction |
-| Machine stops immediately after starting | Check available power, cable loss, energy buffers, and maintenance status before inserting more test materials |
+| Estrutura incompleta | Se a altura total é 3–12; se cada centro intermediário é ar; se o centro superior está fechado; se toda camada acima da inferior tem uma Output Hatch; se restam pelo menos $$7h-5$$ revestimentos reais |
+| Espaço de saída insuficiente | Se a torre é alta o suficiente para cada saída de fluido; se a Output Hatch, o cano ou o tanque correspondente não está cheio; se há um Output Bus instalado quando a receita tem saída de item |
+| Entradas e energia estão presentes, mas nenhuma receita está disponível | Se o fluido de entrada, o Programmed Circuit e outros itens correspondem ao NEI; se os itens estão em um Input Bus; se a Energy Hatch fornece tensão suficiente |
+| Produtos entram no cano errado | Releia o NEI da esquerda para a direita e de baixo para cima e compare com as Output Hatches da segunda camada para cima |
+| A torre ainda se forma na altura antiga após ser estendida | Se a tampa central antiga do topo foi removida; se toda nova camada tem uma Output Hatch; se foi executada uma verificação manual de estrutura após a construção |
+| A máquina para imediatamente após iniciar | Verifique a energia disponível, perda de cabos, buffers de energia e status de manutenção antes de inserir mais materiais de teste |
 
-See [Multiblock Machines](./multiblocks_index.md) for general multiblock operation. In IV, the Dangote Distillus becomes available; in LuV, the Mega Distillation Tower can provide greater throughput.
+Veja [Máquinas Multibloco](./multiblocks_index.md) para a operação geral de multiblocos. Em IV, o Dangote Distillus fica disponível; em LuV, a Mega Distillation Tower pode fornecer maior vazão.
 
-## References
+## Referências
 
-- [GTNH Wiki: Distillation Tower](https://wiki.gtnewhorizons.com/wiki/Distillation_Tower)
+- [Wiki do GTNH: Distillation Tower](https://wiki.gtnewhorizons.com/wiki/Distillation_Tower)

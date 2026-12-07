@@ -1,32 +1,32 @@
 ---
 navigation:
-  title: "Power Generation and Consumption"
+  title: "Geração e Consumo de Energia"
   icon: gregtech:gt.blockmachines:1120
   parent: power-index.md
   position: -2
 ---
 
-# Power Generation and Consumption
+# Geração e Consumo de Energia
 
-# Generation
+# Geração
 
-Generators are machines that convert resources into power, or under special conditions generate power seemingly from nothing.
+Geradores são máquinas que convertem recursos em energia ou, sob condições especiais, geram energia aparentemente do nada.
 
-**Singleblock generators** first store their output in an internal EU buffer (its size is shown in the tooltip), then output up to 1A at the standard voltage of their tier. Singleblock generators produce power on demand: they only consume fuel when there is enough room left in their internal EU buffer. You can feed them fuel without worrying about waste.
+**Geradores de bloco único** primeiro armazenam sua saída em um buffer interno de EU (seu tamanho é exibido na descrição) e, em seguida, emitem até 1A na tensão padrão de seu nível. Geradores de bloco único produzem energia sob demanda: eles só consomem combustível quando há espaço suficiente em seu buffer interno de EU. Você pode alimentá-los com combustível sem se preocupar com desperdício.
 
-**Multiblock generators** have output determined by their exact configuration, while output voltage and current are limited by their Dynamo Hatches. Multiblock generators do not produce power on demand: any energy beyond the internal capacity of the Dynamo Hatches is voided.
+**Geradores multibloco** têm sua saída determinada por sua configuração exata, enquanto a tensão e a corrente de saída são limitadas por suas Válvulas de Dínamo. Geradores multibloco não produzem energia sob demanda: qualquer energia além da capacidade interna das Válvulas de Dínamo é descartada.
 
-# Consumption
+# Consumo
 
 > [!WARNING]
-> Overvolting a consumer block causes an explosion.
+> Aplicar sobretensão a um bloco consumidor causa uma explosão.
 
-Machines that receive and consume EU are collectively called machines. A machine can only accept energy packets whose voltage is not greater than its maximum input voltage, which is usually the standard voltage of its tier. Overvolting a machine causes it to explode immediately.
+Máquinas que recebem e consomem EU são chamadas coletivamente de máquinas. Uma máquina só pode aceitar pacotes de energia cuja tensão não seja maior que sua tensão máxima de entrada, que geralmente é a tensão padrão de seu nível. Aplicar sobretensão a uma máquina faz com que ela exploda imediatamente.
 
-Machines can only run recipes whose power requirement is less than or equal to their own rated power. Recipe power is usually at most $$\frac{15}{16}\text{ A}$$ at the standard voltage of the corresponding tier. This special value is called the recipe's standard power.
+As máquinas só podem executar receitas cujo requisito de potência seja menor ou igual à sua própria potência nominal. A potência da receita é geralmente de no máximo $$\frac{15}{16}\text{ A}$$ na tensão padrão do nível correspondente. Esse valor especial é chamado de potência padrão da receita.
 
-**[Singleblock machines](../singleblock/singleblock-index.md)** become available at LV. They first accept energy packets on demand into their internal EU buffer, then continuously consume EU while running recipes. The maximum input current is usually 2A, except for the Thermal Centrifuge at 4A and the Arc Furnace at 6A.
+**[Máquinas de bloco único](../singleblock/singleblock-index.md)** ficam disponíveis em LV. Elas primeiro aceitam pacotes de energia sob demanda em seu buffer interno de EU e, em seguida, consomem EU continuamente enquanto executam receitas. A corrente máxima de entrada é geralmente 2A, exceto pela Thermal Centrifuge com 4A e pelo Arc Furnace com 6A.
 
-**[Multiblock machines](../multiblocks/multiblocks-index.md)** usually receive power through Energy Hatches. Standard Energy Hatches accept up to 2A. Multi-Amp Energy Hatches accept up to 1.25 times their rated amperage.
+**[Máquinas multibloco](../multiblocks/multiblocks-index.md)** geralmente recebem energia através de Válvulas de Energia. Válvulas de Energia padrão aceitam até 2A. Válvulas de Energia Multi-Amp aceitam até 1,25 vez sua amperagem nominal.
 
-When a machine runs out of energy in its internal buffer, it stops executing the recipe and enters a **power failure**. Singleblock machines lose recipe progress but keep their input state; multiblocks lose both recipe progress and their inputs. Make sure you [provide power reliably](enet.md#providing-power-reliably).
+Quando uma máquina fica sem energia em seu buffer interno, ela para de executar a receita e entra em **falha de energia**. Máquinas de bloco único perdem o progresso da receita, mas mantêm o estado de seus insumos; multiblocos perdem tanto o progresso da receita quanto seus insumos. Certifique-se de [fornecer energia de forma confiável](enet.md#providing-power-reliably).

@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15755
+- gregtech:gt.blockmachines:15755
 bindings:
-  - {type: "betterquesting", id: "0U_ex_O9TKWF-ShWD_4UuQ=="}
+- {type: "betterquesting", id: "0U_ex_O9TKWF-ShWD_4UuQ=="}
 navigation:
   title: Bose-Einstein Condensate Containment Field
   parent: ./bose_einstein_condensate_line.md
@@ -14,23 +14,23 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15755" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left" /> is a UIV tier multiblock for storing entangled condensate in the [BEC Line](./bose_einstein_condensate_line.md)--similar to a fluid tank. 
+O <ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left" /> é um multibloco de Nível UIV para armazenar condensado emaranhado na [Linha BEC](./bose_einstein_condensate_line.md) — semelhante a um tanque de fluidos.
 
-Entangled condensate is generated in the [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) and transferred to the Containment Field via BEC hatches. 
+O condensado emaranhado é gerado no [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) e transferido para o Containment Field por meio de escotilhas BEC.
 
-Stored condensate is exposed to all [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) on the current network and only ever leaves the machine when requested by an IO Node for a recipe.
+O condensado armazenado fica exposto a todos os [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) na rede atual e só deixa a máquina quando solicitado por um IO Node para uma receita.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UIV |
-| Structure Size (LxWxH) | 45x45x17 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UIV |
+| Tamanho da Estrutura (CxLxA) | 45x45x17 |
+| Energia | Qualquer escotilha permitida, incluindo Escotilhas Multi-Amp e a Laser |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:15755" handlerBlacklist="gt.recipe.researchStation" />
 
 <RecipesFor id="gregtech:gt.blockglass1:9" handlerBlacklist="gt.recipe.researchStation" />
@@ -47,23 +47,23 @@ Stored condensate is exposed to all [<ItemLink id="gregtech:gt.blockmachines:157
 
 <RecipesFor id="gregtech:gt.blockcasings.bec:5" handlerBlacklist="gt.recipe.researchStation" />
 
-### Structure
+### Estrutura
 
-The Containment Field has no tiered components. 
+O Containment Field não possui componentes escalonados por nível.
 
-Multi-amp and laser energy hatches are supported for greatly increasing the capacity of the machine. 
+Escotilhas de energia multi-amp e a laser são suportadas para aumentar consideravelmente a capacidade da máquina.
 
-The Containment Field can be rotated or flipped.
+O Containment Field pode ser girado ou espelhado.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-Unique to the Containment Field is the <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" /> which emits a redstone signal if the set condition inside its GUI is true.  
-There is a filter for specifying a particular type of entangled condensate, a comparison operator, and a threshold value.  
-For example, emit a redstone signal if entangled infinity condensate is greater than or equal to 100,000L. Leave the filter blank to sum all stored condensates together.
+Exclusivo do Containment Field é o <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" />, que emite um sinal de redstone se a condição definida em sua interface (GUI) for verdadeira.  
+Há um filtro para especificar um tipo específico de condensado emaranhado, um operador de comparação e um valor limite.  
+Por exemplo, emitir um sinal de redstone se o condensado infinito emaranhado for maior ou igual a 100.000L. Deixe o filtro em branco para somar todos os condensados armazenados.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left" /> | 1, Front center, 3rd layer |
+| <ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left" /> | 1, Centro frontal, 3ª camada |
 | <ItemLink id="gregtech:gt.blockglass1:9" showIcon="left" /> | 1236 |
 | <ItemLink id="gregtech:gt.blockcasings.bec" showIcon="left" /> | 1045 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:4" showIcon="left" /> | 896 |
@@ -71,69 +71,63 @@ For example, emit a redstone signal if entangled infinity condensate is greater 
 | <ItemLink id="gregtech:gt.blockcasings.bec:2" showIcon="left" /> | 508 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> | 439-442 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:5" showIcon="left" /> | 324-343 |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Pode usar Regular, Multi-Amp, Laser</Tooltip> | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
 | <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> | 1-4, Replaces the <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> on each of the four sides of layer 9 |
 | <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" /> | 0+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Containment Field may wallshare each of their sides to save lots of blocks, but since the capacity can be increased virtually infinitely with a single Containment Field via the GUI, more than one is generally not built.
+Containment Fields podem compartilhar paredes em cada um de seus lados para economizar muitos blocos, mas como a capacidade pode ser aumentada virtualmente ao infinito com um único Containment Field pela GUI, geralmente não se constrói mais de um.
 
-## Usage
+## Uso
 
-The Containment Field is the second step in the [BEC Line](./bose_einstein_condensate_line.md) and stores entangled condensate until it is requested by an [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) for a recipe. Condensate both enters and leaves the Containment Field through BEC hatches on the sides of the structure and is exposed to all [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) on the current network. Optionally, use a [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">Maxwell Gate</ItemLink>](./bose_einstein_condensate_maxwell_gate.md) to filter and limit the direction of condensate flow--similar to a diode and fluid filter.
+O Containment Field é a segunda etapa na [Linha BEC](./bose_einstein_condensate_line.md) e armazena condensado emaranhado até ser solicitado por um [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) para uma receita. O condensado entra e sai do Containment Field pelas escotilhas BEC nas laterais da estrutura e fica exposto a todos os [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) na rede atual. Opcionalmente, use um [<ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left">Maxwell Gate</ItemLink>](./bose_einstein_condensate_maxwell_gate.md) para filtrar e limitar a direção do fluxo de condensado — semelhante a um diodo e filtro de fluido.
 
-The field strength of the Containment Field is set manually in the GUI of the controller by clicking the "Edit Parameter" button<FloatingImage src="gtnhintergalactic:textures/gui/overlay_button/options.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={4.0} scaleY={4.0} />(or with OpenComputers) and determines both the maximum capacity and passive power consumption of the machine; every 1 unit of field strength increases the maximum capacity by 1L at the cost of 1 EU/t. It is not possible to filter or partition the storage based on condensate type.
+A força de campo (field strength) do Containment Field é definida manualmente na GUI do controlador clicando no botão "Edit Parameter"<FloatingImage src="gtnhintergalactic:textures/gui/overlay_button/options.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={4.0} scaleY={4.0} />(ou com OpenComputers) e determina tanto a capacidade máxima quanto o consumo passivo de energia da máquina; cada 1 unidade de força de campo aumenta a capacidade máxima em 1L ao custo de 1 EU/t. Não é possível filtrar ou particionar o armazenamento com base no tipo de condensado.
 
-The maximum capacity is only a soft cap since excess condensate can still enter the Containment Field, but 11% of all condensate is voided each second until it falls back below the maximum capacity. This penalty applies evenly to all stored condensates and never prioritizes any one over the others.  
-Avoid this penalty by setting the field strength really high, or by using an unfiltered <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" /> to disable the [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) with a machine controller cover when condensate levels get too high.
+A capacidade máxima é apenas um limite suave (soft cap), já que o excesso de condensado ainda pode entrar no Containment Field, mas 11% de todo o condensado é descartado (voided) a cada segundo até voltar abaixo da capacidade máxima. Essa penalidade se aplica igualmente a todos os condensados armazenados e nunca prioriza nenhum sobre os outros.  
+Evite essa penalidade definindo a força de campo bem alta, ou usando um <ItemLink id="gregtech:gt.blockmachines:15761" showIcon="left" /> sem filtro para desativar o [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) com uma cobertura controladora de máquina (machine controller cover) quando os níveis de condensado ficarem altos demais.
 
 > [!CAUTION]
-> The Containment Field voids all of its contents if it ever powerfails or is manually disabled. Keep it running at all times while in use unless it is absolutely necessary to shut it down.
+> O Containment Field descarta (voids) todo o seu conteúdo se sofrer falha de energia ou for desativado manualmente. Mantenha-o funcionando o tempo todo enquanto estiver em uso, a menos que seja absolutamente necessário desligá-lo.
 
-If multiple Containment Fields are available on the same network, then the condensate inserted into network is split proportional to their total field strength.  
-For example, if one Containment Field has a 150,000 field strength and another has a 50,000 field strength, then the former receives 75% of the condensate and the latter receives only 25% of the condensate.
+Se múltiplos Containment Fields estiverem disponíveis na mesma rede, o condensado inserido na rede é dividido proporcionalmente à força de campo total de cada um.  
+Por exemplo, se um Containment Field tiver 150.000 de força de campo e outro tiver 50.000 de força de campo, o primeiro receberá 75% do condensado e o segundo receberá apenas 25% do condensado.
 
-### OpenComputers Integration
+### Integração com OpenComputers
 
-The Containment Field is automatable with OpenComputers and has a few additional functions/methods compared to standard GregTech multiblocks, as seen below. These can be used to dynamically change the field strength of the Containment Field based on the current condensate levels as an extra protection against voiding.
+O Containment Field é automatizável com OpenComputers e possui algumas funções/métodos adicionais em comparação aos multiblocos padrão do GregTech, conforme visto abaixo. Eles podem ser usados para alterar dinamicamente a força de campo do Containment Field com base nos níveis atuais de condensado como uma proteção extra contra descarte (voiding).
 
-```lua
--- List all available methods for the Containment Field
+-- Lista todos os métodos disponíveis para o Containment Field
 local component = require('component')
 local bec_storage = component.bec_storage
 
 for k,v in pairs(bec_storage) do print(k,v) end
 
--- Returns all stored condensate as a table mapping fluid names to amounts
+-- Retorna todo o condensado armazenado como uma tabela mapeando nomes de fluidos para quantidades
 bec_storage.getStoredCondensate()
 
--- Returns the field strength of the Containment Field as a number
+-- Retorna a força de campo do Containment Field como um número
 bec_storage.getFieldStrength()
 
--- Sets the field strength of the Containment Field from a number
+-- Define a força de campo do Containment Field a partir de um número
 bec_storage.setFieldStrength(strength)
-```
-```lua
+Lua
 ---@meta
 
--- Stub for the OpenComputers `bec_storage` component.
+-- Stub para o componente `bec_storage` do OpenComputers.
 
 ---@class BecStorageComponentProxy: ComponentProxy
 BecStorageComponentProxy = {}
 
----Get all condensates stored in **current** Containment Field.
----@return table[string, number] table of condensates stored.
+---Obtém todos os condensados armazenados no Containment Field **atual**.
+---@return table[string, number] tabela de condensados armazenados.
 function BecStorageComponentProxy.getStoredCondensate() end
 
----Get the current field strength of the Containment Field connected.
----@return number current field strength.
+---Obtém a força de campo atual do Containment Field conectado.
+---@return number força de campo atual.
 function BecStorageComponentProxy.getFieldStrength() end
   
----Config the field strength of the Containment Field. number below 0 will be interpreted as 1.
+---Configura a força de campo do Containment Field. Números abaixo de 0 serão interpretados como 1.
 ---@param  strength number
 function BecStorageComponentProxy.setFieldStrength(strength) end
-```
-
-## References
-- [GTNH Wiki : Bose-Einstein Condensate Containment Field](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Containment_Field)

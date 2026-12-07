@@ -1,28 +1,28 @@
 ---
 navigation:
-  title: Improved ArchitectureCraft Lighting
+  title: Iluminação Melhorada do ArchitectureCraft
   parent: misc.md
   icon: ArchitectureCraft:sawbench
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-22
 ---
-# Improved ArchitectureCraft Lighting
-Are you one of the many players that love using <Color id="BLUE">ArchitectureCraft</Color> for building, but hate the lighting effects on the angles it creates! Well cry no more!
-By changing the way the internal calculations work, the transitions between these blocks is now more seamless than ever! Just look:
+# Iluminação Melhorada do ArchitectureCraft
+Você é um dos muitos jogadores que adoram usar o <Color id="BLUE">ArchitectureCraft</Color> para construir, mas odeiam os efeitos de iluminação nos ângulos que ele cria? Bem, não chore mais!
+Ao mudar a forma como os cálculos internos funcionam, as transições entre esses blocos estão mais suaves do que nunca! Dê uma olhada:
 <FloatingImage src="../assets/misc/lighting.png" displayWidth="256" wrap="square">
   <ImageAnnotation>
-    Before and After for some specific cases
+    Antes e Depois para alguns casos específicos
 </ImageAnnotation>
 </FloatingImage>
 <FloatingImage src="../assets/misc/lighting_2.png" displayWidth="256" wrap="square">
   <ImageAnnotation>
-    Before and After for some specific cases
+    Antes e Depois para alguns casos específicos
 </ImageAnnotation>
 </FloatingImage>
 <FloatingImage src="../assets/misc/lighting_3.png" displayWidth="256" wrap="square">
   <ImageAnnotation>
-    Before and After for some specific cases
+    Antes e Depois para alguns casos específicos
 </ImageAnnotation>
 </FloatingImage>

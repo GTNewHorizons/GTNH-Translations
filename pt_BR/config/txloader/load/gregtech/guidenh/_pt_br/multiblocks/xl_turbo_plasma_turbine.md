@@ -1,10 +1,10 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15523
+- gregtech:gt.blockmachines:15523
 navigation:
-  title: XL Turbo Plasma Turbine
+  title: Turbina a Plasma XL Turbo
   parent: ./multiblocks_index.md
   icon: gregtech:gt.blockmachines:15523
   position: -7001
 ---
-# XL Turbo Plasma Turbine
+# Turbina a Plasma XL Turbo

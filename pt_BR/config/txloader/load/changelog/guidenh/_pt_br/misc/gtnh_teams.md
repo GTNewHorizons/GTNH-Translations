@@ -1,28 +1,28 @@
 ---
 navigation:
-  title: GTNH Teams
+  title: Equipes do GTNH
   parent: misc.md
   icon: minecraft:skull:3
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# GTNH Teams
-New to 2.9 is a new team system, but don't raise your pitchforks yet! This system intends to replace effectively every team system currently in the pack!
+# Equipes do GTNH
+Novidade na 2.9 é um novo sistema de equipes, mas não levantem seus forcados ainda! Este sistema pretende substituir praticamente todos os sistemas de equipe atualmente no pacote!
 
-All players will by default be in a team (of just yourself), and can the standard commands are listed at the end of this page. This team system currently works with the [Vending Machine](../qol/vending_machine.md) and [Visual Prospecting](../qol/shared_prospecting.md), but the dev team is working to slowly move everything across to this system to avoid the barrage of different existing team systems.
+Todos os jogadores estarão por padrão em uma equipe (apenas você mesmo), e os comandos padrão estão listados no final desta página. Este sistema de equipes atualmente funciona com a [Máquina de Vendas](../qol/vending_machine.md) e a [Prospecção Visual](../qol/shared_prospecting.md), mas a equipe de desenvolvimento está trabalhando para migrar tudo aos poucos para este sistema, a fim de evitar a enxurrada de diferentes sistemas de equipe existentes.
 
-## Commands:
-| Command   | Use    |
+## Comandos:
+| Comando   | Uso    |
 |--------------- | --------------- |
-| `/gtnhteam help`   | Displays this list of commands   |
-| `/gtnhteam info`   | Print out the members list of your current team   |
-| `/gtnhteam invite <player>`   | Officer - Invite an online player to your team   |
-| `/gtnhteam accept [team]`   | Accept a pending team invitation  |
-| `gtnhteam deny [team]`   | Decline a pending team invitation |
-| `gtnhteam leave`   | Leave your current team and form a new solo team |
-| `gtnhteam rename <new name>`   | Owner - Change your team's name |
-| `/gtnhteam promote <player>`   | Owner - Promote a member to officer, or an officer to owner |
-| `/gtnhteam demote`   | Owner - Demote an owner to officer, or officer to member |
+| `/gtnhteam help`   | Exibe esta lista de comandos   |
+| `/gtnhteam info`   | Mostra a lista de membros da sua equipe atual   |
+| `/gtnhteam invite <player>`   | Oficial - Convida um jogador online para a sua equipe   |
+| `/gtnhteam accept [team]`   | Aceita um convite de equipe pendente  |
+| `gtnhteam deny [team]`   | Recusa um convite de equipe pendente |
+| `gtnhteam leave`   | Sai da sua equipe atual e forma uma nova equipe solo |
+| `gtnhteam rename <new name>`   | Dono - Altera o nome da sua equipe |
+| `/gtnhteam promote <player>`   | Dono - Promove um membro a oficial, ou um oficial a dono |
+| `/gtnhteam demote`   | Dono - Rebaixa um dono a oficial, ou um oficial a membro |

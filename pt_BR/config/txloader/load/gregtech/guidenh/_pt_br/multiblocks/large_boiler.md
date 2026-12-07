@@ -1,15 +1,15 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15529
-  - gregtech:gt.blockmachines:15530
-  - gregtech:gt.blockmachines:15531
-  - gregtech:gt.blockmachines:15532
+- gregtech:gt.blockmachines:15529
+- gregtech:gt.blockmachines:15530
+- gregtech:gt.blockmachines:15531
+- gregtech:gt.blockmachines:15532
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAALww=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADEA=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADEw=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADFA=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMIQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAALww=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADEA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADEw=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADFA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMIQ=="}
 navigation:
   title: Large Boiler
   parent: ./multiblocks_index.md

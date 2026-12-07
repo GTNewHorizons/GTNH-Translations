@@ -1,7 +1,7 @@
-Can be equipped with up to {color_amount:12} Space Elevator Modules
-{color_name:Motor Tier} limits module Tier and amount of possible modules
-Each module has its own space for IO, except energy
-Energy is supplied to this controller and gets distributed
-Starting from {light_purple:Motor Mk-III} the structure can be expanded to fit {color_amount:24} modules
-Max module amount is {green:6}/{blue:12}/{light_purple:15}/{gold:18}/{red:24} for {green:Mk-I}/{blue:Mk-II}/{light_purple:Mk-III}/{gold:Mk-IV}/{red:Mk-V} motors correspondingly
-Disabling this controller also pauses all modules
+Pode ser equipado com até {color_amount:12} Módulos do Elevador Espacial
+{color_name:Nível do Motor} limita o Nível do módulo e a quantidade de módulos possíveis
+Cada módulo tem seu próprio espaço para E/S, exceto energia
+A energia é fornecida a este controlador e distribuída
+A partir do {light_purple:Motor Mk-III} a estrutura pode ser expandida para comportar {color_amount:24} módulos
+A quantidade máxima de módulos é {green:6}/{blue:12}/{light_purple:15}/{gold:18}/{red:24} para motores {green:Mk-I}/{blue:Mk-II}/{light_purple:Mk-III}/{gold:Mk-IV}/{red:Mk-V}, respectivamente
+Desativar este controlador também pausa todos os módulos

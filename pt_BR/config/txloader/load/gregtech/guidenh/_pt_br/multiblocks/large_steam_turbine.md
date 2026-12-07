@@ -1,11 +1,11 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15524
-  - gregtech:gt.blockmachines:15525
-  - gregtech:gt.blockmachines:15526
+- gregtech:gt.blockmachines:15524
+- gregtech:gt.blockmachines:15525
+- gregtech:gt.blockmachines:15526
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADDw=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAALDA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAADDw=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAALDA=="}
 navigation:
   title: Large Steam Turbine
   parent: ./multiblocks_index.md

@@ -1,18 +1,18 @@
 ---
 navigation:
-  title: Multiblock Diagnostic Feedback
+  title: Feedback de Diagnóstico de Multiblocos
   parent: misc.md
   icon: structurelib:item.structurelib.constructableTrigger
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Multiblock Diagnostic Feedback
-As part of 2.9, every GregTech multiblock now tells you exactly what hatches, buses, casings and more are missing (and where!). If all casings are placed, it will display the missing hatches. If a casing is missing, it will show you what can be placed at that location, alongside a button to highlight that block in-world!
+# Feedback de Diagnóstico de Multiblocos
+Como parte da 2.9, todo multibloco do GregTech agora informa exatamente quais escotilhas, barramentos, revestimentos e outros componentes estão faltando (e onde!). Se todos os revestimentos estiverem posicionados, ele exibirá as escotilhas ausentes. Se um revestimento estiver faltando, ele mostrará o que pode ser colocado naquele local, junto com um botão para destacar esse bloco no mundo!
 <FloatingImage src="../assets/misc/diagnostic.png" displayWidth="384">
   <ImageAnnotation>
-    An example of missing hatch checks
+    Um exemplo de verificação de escotilhas ausentes
   </ImageAnnotation>
 </FloatingImage>

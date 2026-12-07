@@ -1,9 +1,9 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15300
+- gregtech:gt.blockmachines:15300
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKqw=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKqg=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKqw=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAKqg=="}
 navigation:
   title: Active Transformer
   parent: ./multiblocks_index.md
@@ -17,54 +17,54 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15300" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15300" showIcon="left" /> (AT) is a ZPM-tier multiblock for transforming power from any voltage tier to any other voltage tier with virtually unlimited amperage throughput. 
+O <ItemLink id="gregtech:gt.blockmachines:15300" showIcon="left" /> (AT) é um multibloco de Nível ZPM para transformar energia de qualquer nível de tensão para qualquer outro nível de tensão com vazão de amperagem virtualmente ilimitada.
 
-The AT is a direct upgrade from singleblock transformers and buck converters because it supports multi-amp and laser energy/dynamo hatches, can change input/output voltage without building a new machine, and supports multiple input/outputs with different voltages. 
+O AT é uma melhoria direta em relação aos transformadores de bloco único e conversores buck porque suporta escotilhas de energia/dínamo multi-amp e a laser, pode alterar a tensão de entrada/saída sem construir uma nova máquina e suporta múltiplas entradas/saídas com diferentes tensões.
 
-The only downside is that there is a 0.004% power loss for all EU that passes through the machine. 
+A única desvantagem é que há uma perda de energia de 0,004% para todo o EU que passa pela máquina.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | ZPM |
-| Structure Size | 3×3×3 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | ZPM |
+| Tamanho da Estrutura | 3×3×3 |
+| Energia | Qualquer Escotilha permitida, inclui Escotilhas Multi-Amp e a Laser |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:15300" handlerId="gt.recipe.assembler"/>
 
 <RecipesFor id="tectech:gt.blockcasingsTT" handlerId="gt.recipe.assembler" />
 
-The AT requires 1 <ItemLink id="gregtech:gt.blockcasings:15" showIcon="left" />(You can press <KeyBind id="nei.options.keys.recipe.recipe" /> while hovering over the Item link to see the recipes for this). You can craft this with recipes that match your current superconductor tier.
+O AT exige 1 <ItemLink id="gregtech:gt.blockcasings:15" showIcon="left" /> (você pode pressionar <KeyBind id="nei.options.keys.recipe.recipe" /> enquanto passa o cursor sobre o link do item para ver as receitas dele). Você pode fabricá-lo com receitas compatíveis com o seu nível atual de supercondutor.
 
-### Structure
-AT can rotate in any direction, include up and down.
+### Estrutura
+O AT pode girar em qualquer direção, incluindo para cima e para baixo.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15300" showIcon="left" /> | 1, Front center, 2nd layer. |
+| <ItemLink id="gregtech:gt.blockmachines:15300" showIcon="left" /> | 1, Frente central, 2ª camada. |
 | <ItemLink id="tectech:gt.blockcasingsTT" showIcon="left" /> | 5-24 |
-| <ItemLink id="gregtech:gt.blockcasings:15" showIcon="left" /> | 1, Center of the structure |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 1+, Any casing. |
-| <ItemImage id="gregtech:gt.blockmachines:31" noTooltip /><Tooltip label="Dynamo Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 0+, Any casing. |
+| <ItemLink id="gregtech:gt.blockcasings:15" showIcon="left" /> | 1, Centro da estrutura |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Pode usar Comum, Multi-Amp, Laser</Tooltip> | 1+, Qualquer revestimento. |
+| <ItemImage id="gregtech:gt.blockmachines:31" noTooltip /><Tooltip label="Escotilha de Dínamo">Pode usar Comum, Multi-Amp, Laser</Tooltip> | 0+, Qualquer revestimento. |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-ATs may wallshare each of their sides to save on casings and even split power. At full throughput, the input EU/t is divided evenly between ATs sharing the same energy hatch or laser target hatch. If one is full or no longer consumes power then the difference is split amongst the remaining ATs.
+ATs podem compartilhar paredes em cada um de seus lados para economizar revestimentos e até mesmo dividir energia. Na vazão máxima, o EU/t de entrada é dividido igualmente entre os ATs que compartilham a mesma escotilha de energia ou escotilha alvo a laser. Se um estiver cheio ou não consumir mais energia, a diferença é dividida entre os ATs restantes.
 
-## Usage
-The AT receives power from Energy Hatches and outputs power via Dynamo Hatches, similar to the [<ItemLink id="gregtech:gt.blockmachines:13106" showIcon="left" />](./lapotronic_supercapacitor.md). The voltage and amperage do NOT matter. 
+## Uso
+O AT recebe energia por Escotilhas de Energia e emite energia por Escotilhas de Dínamo, de forma semelhante ao [<ItemLink id="gregtech:gt.blockmachines:13106" showIcon="left" />](./lapotronic_supercapacitor.md). A tensão e a amperagem NÃO importam.
 
-This means that your input/output voltage and amperage are entirely influenced only by the Energy/Dynamo Hatches' voltage and maximum amperage, and that no excess power is voided or new power is generated.
+Isso significa que a sua tensão e amperagem de entrada/saída são inteiramente influenciadas apenas pela tensão e amperagem máxima das Escotilhas de Energia/Dínamo, e que nenhum excesso de energia é descartado (voided) nem nova energia é gerada.
 
-Since ATs can have multiple inputs and outputs, they can integrate multiple power supplies into a single unit or distribute integrated power across multiple machines through several Dynamo Hatches or Laser Source Hatches.
+Como os ATs podem ter múltiplas entradas e saídas, eles podem integrar várias fontes de energia em uma única unidade ou distribuir energia integrada por várias máquinas por meio de várias Escotilhas de Dínamo ou Escotilhas Fonte a Laser.
 
-Until <ItemLink id="gregtech:gt.blockmachines:15466" showIcon="left" /> becomes available at UHV+, AT is mainly used to redirect the laser power lines.
+Até que o <ItemLink id="gregtech:gt.blockmachines:15466" showIcon="left" /> fique disponível no Nível UHV+, o AT é usado principalmente para redirecionar as linhas de energia a laser.
 
-## References
-- [GTNH Wiki: Active Transformer](https://wiki.gtnewhorizons.com/wiki/Active_Transformer)
+## Referências
+- [Wiki do GTNH: Active Transformer](https://wiki.gtnewhorizons.com/wiki/Active_Transformer)

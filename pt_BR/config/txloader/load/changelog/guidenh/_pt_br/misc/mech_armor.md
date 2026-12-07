@@ -1,19 +1,19 @@
 ---
 navigation:
-  title: Mechanical Armor
+  title: Armadura Mecânica
   parent: misc.md
   icon: minecraft:diamond_chestplate
 categories:
-    - Miscellaneous Armor
+- Armaduras Diversas
 author: Skorched
 date: 2026-05-20
 ---
 
-# Mechanical Armor
-<Color id="RED">Mechanical Armor</Color> is a new set of powerful tech-based armor that can scale with your progression! First constructed in HV, you can unlock new augments, frames and energy cores as you progress through the tiers to become more powerful as you go.
+# Armadura Mecânica
+A <Color id="RED">Armadura Mecânica</Color> é um novo conjunto poderoso de armadura tecnológica que escala junto com a sua progressão! Construída inicialmente em HV, você pode desbloquear novos aprimoramentos, estruturas e núcleos de energia conforme avança pelos níveis para se tornar mais poderoso ao longo do caminho.
 
-Different frames will have different numbers of **Movement**, **Protection**, **Utility**, and **Prismatic** slots, which determine which augment types can be placed into the armor! Choose your frames wisely to make use of those critical slots!
+Diferentes estruturas terão quantidades diferentes de espaços de **Movimento**, **Proteção**, **Utilidade** e **Prismáticos**, que determinam quais tipos de aprimoramentos podem ser colocados na armadura! Escolha suas estruturas com sabedoria para aproveitar esses espaços essenciais!
 
-Expect this armor set to cover the same range and abilities of the current tech armors (NanoSuit, QuantumSuit etc.) with similar tiering
+Espere que este conjunto de armadura cubra o mesmo alcance e habilidades das armaduras tecnológicas atuais (NanoTraje, Traje Quântico, etc.) com uma progressão de níveis semelhante
 
-This guide will not go in depth on the specifics, those are for you to discover as you progress!
+Este guia não se aprofundará nos detalhes específicos — eles ficam para você descobrir conforme avança!

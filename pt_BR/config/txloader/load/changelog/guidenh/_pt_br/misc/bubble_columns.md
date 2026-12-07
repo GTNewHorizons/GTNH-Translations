@@ -1,18 +1,18 @@
 ---
 navigation:
-  title: Bubble Columns
+  title: Colunas de Bolhas
   parent: misc.md
   icon: harvestcraft:boiledwaterItem
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Bubble Columns
-<Color id="GREEN">Bubble Columns</Color> have been backported from 1.13, using the same mechanics as in modern versions. For those who have never used them, please read below:
+# Colunas de Bolhas
+As <Color id="GREEN">Colunas de Bolhas</Color> foram portadas retroativamente da 1.13, usando as mesmas mecânicas das versões modernas. Para quem nunca as usou, leia abaixo:
 
-## Usage
-Players and air-breathing mobs can enter a bubble column, which replenishes air supply at the same speed as if they left the water. Slower mining speed penalties still apply where relevant. Water-breathing mobs will suffocate when inside a bubble column.
+## Uso
+Jogadores e criaturas que respiram ar podem entrar em uma coluna de bolhas, o que reabastece o suprimento de ar na mesma velocidade como se tivessem saído da água. Penalidades de velocidade de mineração mais lenta ainda se aplicam onde for relevante. Criaturas que respiram água sufocarão quando estiverem dentro de uma coluna de bolhas.
 
-Bubble columns can be created by placing either Magma Blocks <ItemImage id="etfuturum:magma"/> or Soul Sand <ItemImage id="minecraft:soul_sand"/>, creating either a whirlpool, or upwards column respectively. These will then propel the player in the direction of the bubble column
+Colunas de bolhas podem ser criadas colocando Blocos de Magma <ItemImage id="etfuturum:magma"/> ou Areia das Almas <ItemImage id="minecraft:soul_sand"/>, criando um redemoinho ou uma coluna ascendente, respectivamente. Elas então impulsionarão o jogador na direção da coluna de bolhas

@@ -1,6 +1,6 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:1002
+- gregtech:gt.blockmachines:1002
 navigation:
   title: Vacuum Freezer
   parent: ./multiblocks_index.md
@@ -12,93 +12,93 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:1002" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:1002" showIcon="left" /> (Vacuum Freezer, abbreviated VF and often called the "freezer") is an HV-tier processing multiblock. It is commonly paired with the [Electric Blast Furnace](./electric_blast_furnace.md) to cool its hot ingots into regular ingots that can undergo further processing.
+O <ItemLink id="gregtech:gt.blockmachines:1002" showIcon="left" /> (Vacuum Freezer, abreviado como VF e frequentemente chamado de "freezer") é um multibloco de processamento de Nível HV. Ele é comumente combinado com o [Electric Blast Furnace](./electric_blast_furnace.md) para resfriar seus lingotes quentes em lingotes comuns que podem passar por processamento adicional.
 
-Not every Electric Blast Furnace product needs cooling. Before setting up a production line, check the product's uses in NEI. If the furnace already produces a regular ingot, it does not need to pass through the Vacuum Freezer.
+Nem todo produto do Electric Blast Furnace precisa de resfriamento. Antes de montar uma linha de produção, verifique os usos do produto no NEI. Se a fornalha já produzir um lingote comum, ele não precisa passar pelo Vacuum Freezer.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | HV |
-| Structure size | 3×3×3, with an air block at the center |
-| Power | Standard Energy Hatches; Multi-Amp Energy Hatches and Laser Energy Hatches are not supported |
-| Overclocking | Standard imperfect overclocking: each overclock uses 4× the power and halves the duration |
-| Processing bonuses | No additional speed, power, or parallel bonuses |
-| Maintenance and pollution | Requires maintenance, produces no pollution, and does not need a Muffler Hatch |
+| Nível de desbloqueio | HV |
+| Tamanho da estrutura | 3×3×3, com um bloco de ar no centro |
+| Energia | Escotilhas de Energia Padrão; Escotilhas de Energia Multi-Amp e a Laser não são suportadas |
+| Overclocking | Overclocking imperfeito padrão: cada overclock usa 4× a energia e reduz a duração pela metade |
+| Bônus de processamento | Sem bônus adicionais de velocidade, energia ou paralelos |
+| Manutenção e poluição | Exige manutenção, não produz poluição e não precisa de Escotilha de Silenciador |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller and casing are shown below.
+As receitas atuais para o controlador e o revestimento são exibidas abaixo.
 
 <RecipesFor id="gregtech:gt.blockmachines:1002" />
 
 <RecipesFor id="gregtech:gt.blockcasings2:1" />
 
-Build a hollow 3×3×3 shell with the controller in the center of the second layer on the front face. The single block at the center must remain air; no coils, ice, or coolant are required inside the structure.
+Construa um invólucro oco de 3×3×3 com o controlador no centro da segunda camada na face frontal. O bloco único no centro deve permanecer como ar; nenhuma bobina, gelo ou refrigerante é exigido dentro da estrutura.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:1002" showIcon="left" /> | 1, in the center of the second layer on the front face |
-| <ItemLink id="gregtech:gt.blockcasings2:1" showIcon="left" /> | At least 16; the remaining casing positions may be replaced by the hatches and buses listed below |
-| Energy Hatch | At least 1, in any casing position |
-| Maintenance Hatch | 1, in any casing position |
-| Input Bus or Input Hatch | At least one of either type, in any casing position |
-| Output Bus or Output Hatch | At least one of either type, in any casing position |
+| <ItemLink id="gregtech:gt.blockmachines:1002" showIcon="left" /> | 1, no centro da segunda camada na face frontal |
+| <ItemLink id="gregtech:gt.blockcasings2:1" showIcon="left" /> | Pelo menos 16; as posições restantes de revestimento podem ser substituídas pelas escotilhas e barramentos listados abaixo |
+| Escotilha de Energia | Pelo menos 1, em qualquer posição de revestimento |
+| Escotilha de Manutenção | 1, em qualquer posição de revestimento |
+| Barramento de Entrada ou Escotilha de Entrada | Pelo menos um de qualquer tipo, em qualquer posição de revestimento |
+| Barramento de Saída ou Escotilha de Saída | Pelo menos um de qualquer tipo, em qualquer posição de revestimento |
 
-Use an Input Bus and Output Bus to cool hot ingots. For fluid recipes, install the Input and Output Hatches required by the recipe. Both kinds of interface may be installed at the same time, but the structure must retain at least 16 actual Frost Proof Machine Casings; hatches and buses do not count toward this minimum.
+Use um Barramento de Entrada e um Barramento de Saída para resfriar lingotes quentes. Para receitas de fluidos, instale as Escotilhas de Entrada e de Saída exigidas pela receita. Ambos os tipos de interface podem ser instalados ao mesmo tempo, mas a estrutura deve manter pelo menos 16 Frost Proof Machine Casings reais; escotilhas e barramentos não contam para esse mínimo.
 
-A machine used only for hot ingots, with one Energy Hatch, one Maintenance Hatch, one Input Bus, and one Output Bus, requires **21 Frost Proof Machine Casings**. Adding more hatches or buses reduces the required number of casing blocks accordingly, down to the minimum of 16.
+Uma máquina usada apenas para lingotes quentes, com uma Escotilha de Energia, uma Escotilha de Manutenção, um Barramento de Entrada e um Barramento de Saída, exige **21 Frost Proof Machine Casings**. Adicionar mais escotilhas ou barramentos reduz o número necessário de blocos de revestimento de acordo, até o mínimo de 16.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview the structure and assist with construction. Once it is complete, run a structure check and use maintenance tools to resolve any maintenance problems shown by the controller.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar a estrutura e auxiliar na construção. Assim que estiver concluída, execute uma verificação de estrutura e use ferramentas de manutenção para resolver quaisquer problemas de manutenção mostrados pelo controlador.
 
-## Capabilities
+## Capacidades
 
-The Vacuum Freezer does more than cool hot ingots. Its recipes also include liquefying certain gases, restoring coolant cells, and cooling plasmas. Recipes have different voltage and input/output requirements, so an item's name alone does not determine whether the machine can process it.
+O Vacuum Freezer faz mais do que resfriar lingotes quentes. Suas receitas também incluem liquefazer certos gases, restaurar células de refrigerante e resfriar plasmas. As receitas têm diferentes requisitos de tensão e de entrada/saída, portanto apenas o nome de um item não determina se a máquina pode processá-lo.
 
-- **Hot ingot cooling**: Converts hot ingots from the Electric Blast Furnace into their regular counterparts, such as Hot Nichrome Ingots.
-- **Fluid cooling**: Accepts the gases or plasmas required by a recipe through Input Hatches and sends the products to Output Hatches.
-- **Coolant cell restoration**: Only cells and components with a matching Vacuum Freezer recipe can be processed; not every reactor component can be repaired here.
+- **Resfriamento de lingotes quentes**: Converte lingotes quentes do Electric Blast Furnace em seus equivalentes comuns, como Hot Nichrome Ingots.
+- **Resfriamento de fluidos**: Aceita os gases ou plasmas exigidos por uma receita por meio de Escotilhas de Entrada e envia os produtos para Escotilhas de Saída.
+- **Restauração de células de refrigerante**: Apenas células e componentes com uma receita correspondente no Vacuum Freezer podem ser processados; nem todo componente de reator pode ser reparado aqui.
 
-The structure itself does not consume coolant, although individual recipes may require fluid inputs. Follow the inputs, outputs, and power usage shown in NEI.
+A estrutura em si não consome refrigerante, embora receitas individuais possam exigir entradas de fluidos. Siga as entradas, saídas e o consumo de energia mostrados no NEI.
 
-## Power and Throughput
+## Energia e Vazão
 
-HV is the tier at which the machine becomes available, but the Vacuum Freezer is not limited to HV power. Upgrading its Energy Hatch raises the available voltage and overclocks eligible recipes. It also follows the usual multiblock [tier-skipping rules](/tierskipping_overcloking_parallels/tierskipping.md).
+HV é o nível no qual a máquina se torna disponível, mas o Vacuum Freezer não se limita à energia HV. Atualizar sua Escotilha de Energia aumenta a tensão disponível e faz overclock nas receitas elegíveis. Ele também segue as regras habituais de [pulo de nível (tier-skipping)](/tierskipping_overcloking_parallels/tierskipping.md) de multiblocos.
 
-The Vacuum Freezer has no heating coils, so it does not receive the Electric Blast Furnace's heat discounts or heat-based perfect overclocks. Each standard imperfect [overclock](/tierskipping_overcloking_parallels/overclocking.md) quadruples power usage and halves processing time, increasing the total energy consumed by each operation.
+O Vacuum Freezer não tem bobinas de aquecimento, portanto não recebe os descontos de calor do Electric Blast Furnace nem os overclocks perfeitos baseados em calor. Cada [overclock](/tierskipping_overcloking_parallels/overclocking.md) imperfeito padrão quadruplica o consumo de energia e reduz o tempo de processamento pela metade, aumentando a energia total consumida por cada operação.
 
-After expanding an Electric Blast Furnace production line, check whether hot ingots are accumulating at the Vacuum Freezer's input. The furnace's parallels, coil bonuses, and recipe duration all affect its actual output rate. Matching the Energy Hatch tier of the two machines does not guarantee matching throughput.
+Após expandir uma linha de produção do Electric Blast Furnace, verifique se os lingotes quentes estão acumulando na entrada do Vacuum Freezer. Os paralelos da fornalha, os bônus de bobina e a duração da receita afetam sua taxa real de saída. Igualar o nível da Escotilha de Energia das duas máquinas não garante vazão compatível.
 
 > [!WARNING]
-> Losing power during processing aborts the current recipe and destroys the inserted inputs. The power network must meet the recipe voltage and continuously provide the power required while the machine runs.
+> Perder energia durante o processamento aborta a receita atual e destrói as entradas inseridas. A rede elétrica deve atender à tensão da receita e fornecer continuamente a energia exigida enquanto a máquina estiver funcionando.
 
-## Hot Ingot Routing
+## Roteamento de Lingotes Quentes
 
-An Electric Blast Furnace may produce both hot ingots and items that do not require cooling. Filtering the Vacuum Freezer's input prevents regular products from filling its Input Bus.
+Um Electric Blast Furnace pode produzir tanto lingotes quentes quanto itens que não exigem resfriamento. Filtrar a entrada do Vacuum Freezer impede que produtos comuns encham seu Barramento de Entrada.
 
-A regular Input Bus supports recipe filtering. Right-click it with a Screwdriver to toggle the filter, without holding Shift; Shift-right-click changes other input settings. When enabled, the bus only accepts items recognized by the machine's recipe map. Recipe filtering is not the same as accepting only hot ingots, because the Vacuum Freezer can process other items as well.
+Um Barramento de Entrada comum suporta filtragem de receitas. Clique nele com o botão direito usando uma Chave de Fenda (Screwdriver) para alternar o filtro, sem segurar Shift; Shift + clique direito altera outras configurações de entrada. Quando ativado, o barramento aceita apenas itens reconhecidos pelo mapa de receitas da máquina. A filtragem de receitas não é o mesmo que aceitar apenas lingotes quentes, porque o Vacuum Freezer também pode processar outros itens.
 
-Use the following guidelines when choosing a transport system:
+Use as diretrizes a seguir ao escolher um sistema de transporte:
 
-| Transport system | Routing considerations |
+| Sistema de transporte | Considerações de roteamento |
 | --- | --- |
-| GregTech Item Pipes | Enable valid recipe filtering on the Vacuum Freezer and leave another reachable destination for the remaining products; account for pipe distance and the routing behavior of Restrictive Item Pipes |
-| Ender IO Item Conduits | Configure insertion filters and destination priorities so that the Vacuum Freezer receives items that need cooling while other products go to storage |
-| AE2 | Filter for specific hot ingots; devices with ore dictionary filtering can use `ingotHot*` to match hot ingots |
+| GregTech Item Pipes | Ative a filtragem de receitas válidas no Vacuum Freezer e deixe outro destino alcançável para os produtos restantes; considere a distância dos tubos e o comportamento de roteamento dos Restrictive Item Pipes |
+| Ender IO Item Conduits | Configure filtros de inserção e prioridades de destino para que o Vacuum Freezer receba os itens que precisam de resfriamento enquanto outros produtos vão para o armazenamento |
+| AE2 | Filtre por lingotes quentes específicos; dispositivos com filtragem por dicionário de minérios (ore dictionary) podem usar `ingotHot*` para corresponder a lingotes quentes |
 
-After connecting the automation, insert one hot ingot and one regular product separately and verify their destinations. Make sure cooled ingots also have a reliable output route so that a full Output Bus cannot stop production.
+Após conectar a automação, insira um lingote quente e um produto comum separadamente e verifique seus destinos. Certifique-se de que os lingotes resfriados também tenham uma rota de saída confiável para que um Barramento de Saída cheio não interrompa a produção.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Structure is incomplete | The center is air; at least 16 Frost Proof Machine Casings remain; an Energy Hatch, Maintenance Hatch, input interface, and output interface are present |
-| Inputs will not enter | The bus belongs to a formed machine; recipe filtering is configured correctly; transport direction, filters, and priorities are correct |
-| Inputs are present but no recipe is available | The input actually requires cooling; the item or fluid matches a recipe; the Energy Hatch provides sufficient voltage |
-| Insufficient output space | The correct Output Bus or Output Hatch exists, is not full, and can hold the complete recipe output |
-| Machine stops immediately after starting | Check available power, cable loss, energy buffers, and maintenance status before inserting more test materials |
+| A estrutura está incompleta | O centro é ar; restam pelo menos 16 Frost Proof Machine Casings; há uma Escotilha de Energia, Escotilha de Manutenção, interface de entrada e interface de saída presentes |
+| As entradas não entram | O barramento pertence a uma máquina formada; a filtragem de receitas está configurada corretamente; a direção do transporte, os filtros e as prioridades estão corretos |
+| As entradas estão presentes, mas nenhuma receita está disponível | A entrada realmente exige resfriamento; o item ou fluido corresponde a uma receita; a Escotilha de Energia fornece tensão suficiente |
+| Espaço de saída insuficiente | O Barramento de Saída ou a Escotilha de Saída corretos existem, não estão cheios e conseguem comportar a saída completa da receita |
+| A máquina para imediatamente após iniciar | Verifique a energia disponível, perda nos cabos, buffers de energia e status de manutenção antes de inserir mais materiais de teste |
 
-See [Multiblock Machines](./multiblocks_index.md) for general multiblock operation. For greater cooling capacity later in progression, look into the Cryogenic Freezer.
+Veja [Máquinas Multibloco](./multiblocks_index.md) para a operação geral de multiblocos. Para maior capacidade de resfriamento mais adiante na progressão, confira o Cryogenic Freezer.
 
-## References
+## Referências
 
-- [GTNH Wiki: Vacuum Freezer](https://wiki.gtnewhorizons.com/wiki/Vacuum_Freezer)
+- [Wiki do GTNH: Vacuum Freezer](https://wiki.gtnewhorizons.com/wiki/Vacuum_Freezer)

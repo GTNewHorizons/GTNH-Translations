@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15545
+- gregtech:gt.blockmachines:15545
 bindings:
-  - {type: "betterquesting", id: "Ds_ok-hRS2ODJNs3LUP9kw=="}
+- {type: "betterquesting", id: "Ds_ok-hRS2ODJNs3LUP9kw=="}
 navigation:
   title: Algae Farm
   parent: ./multiblocks_index.md
@@ -16,20 +16,20 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15545" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15545" showIcon="left" /> is an MV tier multiblock for cultivating different types of algae. The Algae Farm requires no inputs other than power to run and produces no pollution. The type and amount of algae depends on the tier of the energy hatch, and can be boosted one tier further by supplying GT++ compost. The algae is mainly used as a renewable feedstock for the [<ItemLink id="gregtech:gt.blockmachines:998" showIcon="left" />](./exxonmobil_chemical_plant.md).
+A <ItemLink id="gregtech:gt.blockmachines:15545" showIcon="left" /> é um multibloco de Nível MV para cultivar diferentes tipos de algas. A Algae Farm não exige nenhuma entrada além de energia para funcionar e não produz poluição. O tipo e a quantidade de algas dependem do nível da escotilha de energia e podem ser impulsionados em mais um nível ao fornecer composto do GT++. As algas são usadas principalmente como matéria-prima renovável para a [<ItemLink id="gregtech:gt.blockmachines:998" showIcon="left" />](./exxonmobil_chemical_plant.md).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | MV |
-| Structure Size (LxWxH) | 10x3x6 |
-| Power | Regular |
-| Overclocks | Unique |
-| Maintenance | Need Maintenance |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | MV |
+| Tamanho da Estrutura (CxLxA) | 10x3x6 |
+| Energia | Regular |
+| Overclocks | Único |
+| Manutenção | Exige Manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 
 <RecipesFor id="gregtech:gt.blockmachines:15545" handlerId="gt.recipe.assembler" />
 
@@ -41,48 +41,48 @@ The <ItemLink id="gregtech:gt.blockmachines:15545" showIcon="left" /> is an MV t
 
 <RecipesFor id="gregtech:gt.blockcasings3:11" />
 
-### Structure
+### Estrutura
 
-The Algae Farm has one tiered component. The glass determines the maximum tier of the energy hatch. UMV tier glass removes all restrictions. 
+A Algae Farm possui um componente escalonado por nível. O vidro determina o nível máximo da escotilha de energia. Vidro de nível UMV remove todas as restrições.
 
-The Algae Farm cannot be rotated.
+A Algae Farm não pode ser girada.
 
-Buses/hatches may replace any algae casing anywhere on the structure. 
+Barramentos/escotilhas podem substituir qualquer revestimento de alga em qualquer parte da estrutura.
 
-Multi-amp and laser energy hatches are not supported and there can only be ONE regular energy hatch. 
+Escotilhas de energia multi-amp e a laser não são suportadas e só pode haver UMA escotilha de energia regular.
 
-The water is a one-time-cost to prime the machine and inserted into the structure via a reservoir hatch or input hatch. 
+A água é um custo único para preparar (prime) a máquina e é inserida na estrutura por meio de uma escotilha de reservatório ou escotilha de entrada.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15545" showIcon="left" /> | 1, Front Center, 3rd layer |
-| <ItemImage id="bartworks:BW_TieredGlass" /><Color id="blue">Tiered</Color> Glass | 64 |
+| <ItemLink id="gregtech:gt.blockmachines:15545" showIcon="left" /> | 1, Centro frontal, 3ª camada |
+| <ItemImage id="bartworks:BW_TieredGlass" /><Color id="blue">Vidro</Color> Escalonado | 64 |
 | <ItemLink id="gregtech:gt.blockcasings12:15" showIcon="left" /> | 20-25 |
 | <ItemLink id="gregtech:gt.blockframes:306" showIcon="left" /> | 6 |
 | <ItemLink id="gregtech:gt.blockcasings3:11" showIcon="left" /> | 5 |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Only regular Hatch allowed, tier limited by glass</Tooltip> | 1, Any casing |
-| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Maintenance Hatch | 1, Any casing |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 0+, Any casing |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Any casing |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1+, Any casing |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Apenas Escotilha regular permitida, nível limitado pelo vidro</Tooltip> | 1, Qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Escotilha de Manutenção | 1, Qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 0+, Qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilha de Entrada | 0+, Qualquer revestimento |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 1+, Qualquer revestimento |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Algae Farms may wallshare each of their sides to save on casings, glass, and buses/hatches. No recipe uses more than 1A of power so it is possible to share one energy hatch between two machines.
+As Algae Farms podem compartilhar paredes em cada um de seus lados para economizar revestimentos, vidros e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar uma escotilha de energia entre duas máquinas.
 
-## Usage
+## Uso
 
-The duration of each iteration and the type/amount of algae produced depends on the tier of the energy hatch, as seen in the following table. Many outputs are not guaranteed and instead have a 90% chance of being produced. For example, an HV Algae Farm always produces 1 brown algae and 90% of the time produces 4 more, for a total of 5 per iteration and an average of 0.066 per second.
+A duração de cada iteração e o tipo/quantidade de algas produzidas dependem do nível da escotilha de energia, como visto na tabela a seguir. Muitas saídas não são garantidas e, em vez disso, têm 90% de chance de serem produzidas. Por exemplo, uma Algae Farm HV sempre produz 1 alga marrom e, em 90% das vezes, produz mais 4, totalizando 5 por iteração e uma média de 0,066 por segundo.
 
-Notice the improved scaling for LuV and above. The recipe length is halved with each tier instead of being reduced by 10 seconds which drastically increases the average algae produced. The very last tier is currently unobtainable because there are no craftable energy hatches above UXV.
+Observe o escalonamento aprimorado para LuV e superiores. A duração da receita é reduzida pela metade a cada nível em vez de ser reduzida em 10 segundos, o que aumenta drasticamente a média de algas produzidas. O último nível é atualmente impossível de obter, pois não existem escotilhas de energia fabricáveis acima de UXV.
 
-Optionally, supply GT++ compost through an input bus to boost the tier of the machine by one. For example, an MV Algae Farm could produce brown algae despite not normally being able to and its recipe length would be reduced from 80s to 70s. The amount of compost required per operation doubles with each tier, up to the maximum of 64.
+Opcionalmente, forneça composto do GT++ por meio de um barramento de entrada para aumentar o nível da máquina em um. Por exemplo, uma Algae Farm MV poderia produzir algas marrons apesar de normalmente não conseguir, e a duração de sua receita seria reduzida de 80s para 70s. A quantidade de composto exigida por operação dobra a cada nível, até o máximo de 64.
 
-The table below shows the recipe time, the compost needed for boosting, and the average algae produced per second on each tier.
+A tabela abaixo mostra o tempo da receita, o composto necessário para o impulso e a média de algas produzidas por segundo em cada nível.
 
-| Voltage | Recipe Time | Compost Required | <ItemImage id="miscutils:item.BasicAgrichemItem" /> Algae | <ItemImage id="miscutils:item.BasicAgrichemItem:1" /> Green | <ItemImage id="miscutils:item.BasicAgrichemItem:2" /> Brown | <ItemImage id="miscutils:item.BasicAgrichemItem:3" /> Golden-Brown | <ItemImage id="miscutils:item.BasicAgrichemItem:4" /> Red |
+| Tensão | Tempo da Receita | Composto Necessário | <ItemImage id="miscutils:item.BasicAgrichemItem" /> Algas | <ItemImage id="miscutils:item.BasicAgrichemItem:1" /> Verde | <ItemImage id="miscutils:item.BasicAgrichemItem:2" /> Marrom | <ItemImage id="miscutils:item.BasicAgrichemItem:3" /> Marrom-Dourada | <ItemImage id="miscutils:item.BasicAgrichemItem:4" /> Vermelha |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ULV | 100.0s | 1 | 0.060 /s | 0.018 /s | - | - | - |
 | LV | 90.0s | 1 | 0.111 /s | 0.082 /s | - | - | - |
@@ -101,8 +101,8 @@ The table below shows the recipe time, the compost needed for boosting, and the 
 | MAX | 0.10s | 64 | 100.0 /s | 2,036 /s | 1,486 /s | 996.0 /s | 578.0 /s |
 | MAX+ | 0.05s | 64 | 200.0 /s | 4,872 /s | 3,572 /s | 2,392 /s | 1,356 /s |
 
-The algae itself is primarily used in the [<ItemLink id="gregtech:gt.blockmachines:998" showIcon="left" />](./exxonmobil_chemical_plant.md) as a renewable alternative for methane, sulfuric acid, ethylene, and ammonia. Brown algae is also used to make lithium chloride for smelting MAR-Ce-M200 ingots and red algae is used to make prismarine shards.
+As próprias algas são usadas principalmente na [<ItemLink id="gregtech:gt.blockmachines:998" showIcon="left" />](./exxonmobil_chemical_plant.md) como uma alternativa renovável para metano, ácido sulfúrico, etileno e amônia. A alga marrom também é usada para fazer cloreto de lítio para fundir lingotes de MAR-Ce-M200 e a alga vermelha é usada para fazer fragmentos de prismarinho.
 
-## References
+## Referências
 
-- [GTNH Wiki: Algae Farm](https://wiki.gtnewhorizons.com/wiki/Algae_Farm)
+- [Wiki do GTNH: Algae Farm](https://wiki.gtnewhorizons.com/wiki/Algae_Farm)

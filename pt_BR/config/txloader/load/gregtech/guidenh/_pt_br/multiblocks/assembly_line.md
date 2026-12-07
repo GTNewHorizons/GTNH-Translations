@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:1170
+- gregtech:gt.blockmachines:1170
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAFhA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAFhA=="}
 navigation:
   title: Assembly Line
   parent: ./multiblocks_index.md
@@ -16,26 +16,26 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:1170" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" /> (assline or AL) is an IV tier multiblock for crafting LuV+ tier components. 
+A <ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" /> (assline ou AL) é um multibloco de Nível IV para fabricar componentes de Nível LuV+.
 
-The machine is built as a series of slices and inputs must be inserted in the exact order in which they appear in NEI. 
+A máquina é construída como uma série de fatias e as entradas devem ser inseridas na ordem exata em que aparecem no NEI.
 
-Recipes are also NOT implicit and must be explicitly shared with the AL via <ItemLink id="gregtech:gt.metaitem.01:32708" showIcon="left" />. This is unlike any multiblock the player has encountered up to this point and requires more advanced techniques for automation. For normal assembler recipes, see the [<ItemLink id="gregtech:gt.blockmachines:32018" showIcon="left" />](./precise_auto_assembler_mt_3662.md) or [<ItemLink id="gregtech:gt.blockmachines:876" showIcon="left" />](./large_scale_auto_assembler_v101.md). 
+As receitas também NÃO são implícitas e devem ser compartilhadas explicitamente com a AL por meio de <ItemLink id="gregtech:gt.metaitem.01:32708" showIcon="left" />. Isso é diferente de qualquer multibloco que o jogador tenha encontrado até este ponto e exige técnicas mais avançadas para automação. Para receitas normais de montadora (assembler), veja o [<ItemLink id="gregtech:gt.blockmachines:32018" showIcon="left" />](./precise_auto_assembler_mt_3662.md) ou o [<ItemLink id="gregtech:gt.blockmachines:876" showIcon="left" />](./large_scale_auto_assembler_v101.md).
 
-The AL is generally superseded by the [<ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" />](./advanced_assembly_line.md) with its parallel processing and support for multi-amp and laser energy hatches, but AL's tier skipping prevents AAL from fully replacing AL, since AAL cannot do tier skipping.
+A AL é geralmente substituída pela [<ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" />](./advanced_assembly_line.md) por seu processamento paralelo e suporte a escotilhas de energia multi-amp e a laser, mas a capacidade de pular níveis (tier skipping) da AL impede que a AAL a substitua completamente, já que a AAL não consegue fazer tier skipping.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | IV |
-| Structure Size(LxWxH) | 3x5-16x4 |
-| Power | Regular |
-| Overclocks | Imperfect |
-| Maintenance | Need Maintenance |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | IV |
+| Tamanho da Estrutura (CxLxA) | 3x5-16x4 |
+| Energia | Regular |
+| Overclocks | Imperfeitos |
+| Manutenção | Exige Manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:1170" handlerBlacklist="gt.recipe.scanner" />
 
 <RecipesFor id="gregtech:gt.blockcasings3:10" />
@@ -46,43 +46,43 @@ The AL is generally superseded by the [<ItemLink id="gregtech:gt.blockmachines:1
 
 <RecipesFor id="gregtech:gt.blockcasings2:9" />
 
-### Structure
+### Estrutura
 
-The AL is built as a series of slices with an input bus at the bottom center of each one to hold a single unique input. The total number of slices required therefore depends on the total number of inputs in the recipe. For example, the LuV motor has five solid inputs and therefore needs five slices to craft. The order in which the ingredients are inserted is the same order in which they appear in NEI.
+A AL é construída como uma série de fatias com um barramento de entrada no centro inferior de cada uma para conter uma única entrada exclusiva. O número total de fatias necessárias depende, portanto, do número total de entradas na receita. Por exemplo, o motor LuV tem cinco entradas sólidas e, portanto, precisa de cinco fatias para ser fabricado. A ordem em que os ingredientes são inseridos é a mesma ordem em que aparecem no NEI.
 
-AL can be rotated and mirrored, and the first slice is where controller exists.
+A AL pode ser girada e espelhada, e a primeira fatia é onde o controlador fica.
 
-The glass can be any tier and has no effect on the operation of the machine. 
+O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. The AL can only tier skip ONE time (ie. IV energy hatches can run up to LuV recipes). 
+Escotilhas de energia multi-amp e a laser não são suportadas, mas pode haver múltiplas escotilhas de energia regulares para overclocking. A AL só pode pular níveis (tier skip) UMA vez (ou seja, escotilhas de energia IV podem rodar receitas de até LuV).
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass and subchannel "length" to specify the number of slices $$(\text{Slices} = \text{Length} + 4)$$.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro e o subcanal "length" para especificar o número de fatias $$(\text{Fatias} = \text{Comprimento} + 4)$$.
 
-The input buses can be any tier but it is recommended to use <ItemLink id="gregtech:gt.blockmachines:70" showIcon="left" /> because their limited capacity(1 slot) is very useful for automation. 
+Os barramentos de entrada podem ser de qualquer nível, mas recomenda-se usar <ItemLink id="gregtech:gt.blockmachines:70" showIcon="left" /> porque sua capacidade limitada (1 espaço) é muito útil para a automação.
 
-<ItemLink id="gregtech:gt.blockmachines:2711" showIcon="left" /> set to auto-pull and linked input buses do <Color id="red">**NOT**</Color> work if they make more than one item type visible per slice. 
+<ItemLink id="gregtech:gt.blockmachines:2711" showIcon="left" /> configurados para puxada automática (auto-pull) e barramentos de entrada vinculados <Color id="red">**NÃO**</Color> funcionam se tornarem visível mais de um tipo de item por fatia.
 
-At max length, the output bus should replace a solid steel machine casing on layer 1 of the last slice instead of replacing the final input bus. 
+No comprimento máximo, o barramento de saída deve substituir um revestimento sólido de máquina de aço na 1ª camada da última fatia, em vez de substituir o barramento de entrada final.
 
-Only four input hatches are required because no recipe uses more than four fluids, and <ItemImage id="gregtech:gt.blockmachines:200" noTooltip /> Quadruple input hatches do <Color id="red">**NOT**</Color> work, but there can be gaps between the input hatches if necessary.
+Apenas quatro escotilhas de entrada são necessárias porque nenhuma receita usa mais de quatro fluidos, e escotilhas de entrada quádruplas <ItemImage id="gregtech:gt.blockmachines:200" noTooltip /> <Color id="red">**NÃO**</Color> funcionam, mas pode haver espaços entre as escotilhas de entrada se necessário.
 
-#### Base Structure (Minimum requirements)
-| Component | Quantity and placement |
+#### Estrutura Base (Requisitos mínimos)
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" /> | First slice, 3rd layer |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any tiered glass | 10, Both sides of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 8, Both sides of 3rd layer |
-| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-12, Both sides of 1st layer and center of 4th layer |
-| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 5, Center of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 5, Center of 3rd layer |
-| <ItemImage id="gregtech:gt.blockmachines:145" noTooltip />Data Access Hatch | 1, Any both sides of 3rd layer but <Color id="red">**NOT**</Color> on first slice |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Only Regular Hatches allowed</Tooltip> | 1+, Any 4th layer Casings |
-| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Maintenance Hatch | 1+, Any 1st layer side Casings |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 5, Center of 1st layer |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Any 1st layer side Casings |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1, Last slice's 1st layer side Casings |
+| <ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" /> | Primeira fatia, 3ª camada |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 10, Ambos os lados da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 8, Ambos os lados da 3ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-12, Ambos os lados da 1ª camada e centro da 4ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 5, Centro da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 5, Centro da 3ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:145" noTooltip />Escotilha de Acesso a Dados | 1, Qualquer um dos lados da 3ª camada, mas <Color id="red">**NÃO**</Color> na primeira fatia |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Apenas Escotilhas Regulares permitidas</Tooltip> | 1+, Qualquer Revestimento da 4ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Escotilha de Manutenção | 1+, Qualquer Revestimento lateral da 1ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 5, Centro da 1ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilha de Entrada | 0+, Qualquer Revestimento lateral da 1ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 1, Revestimentos laterais da 1ª camada da última fatia |
 
-#### Each Additional Slice
+#### Cada Fatia Adicional
 
 <GameScene interactive={true} wrap="square" align="right" width="170" height="130">
   <Block id="gregtech:gt.blockmachines:71" />
@@ -97,50 +97,50 @@ Only four input hatches are required because no recipe uses more than four fluid
   <Block id="gregtech:gt.blockcasings2" y="3"/>
 </GameScene>
 
-Each additional slice (1 length) requires these blocks:
+Cada fatia adicional (1 de comprimento) requer estes blocos:
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any tiered glass | 2, Both sides of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 2, Both sides of 3rd layer |
-| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-3, Both sides of 1st layer and center of 4th layer |
-| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 1, Center of 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 1, Center of 3rd layer |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Only Regular Hatches allowed</Tooltip> | 0+, Any 4th layer Casings |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1, Center of 1st layer |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 2, Ambos os lados da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 2, Ambos os lados da 3ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2" showIcon="left" /> | 0-3, Ambos os lados da 1ª camada e centro da 4ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:5" showIcon="left" /> | 1, Centro da 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings2:9" showIcon="left" /> | 1, Centro da 3ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Apenas Escotilhas Regulares permitidas</Tooltip> | 0+, Qualquer Revestimento da 4ª camada |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 1, Centro da 1ª camada |
 
-Note that the <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus must be moved to the last slice when you extend AL slices.
+Observe que o <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída deve ser movido para a última fatia ao estender as fatias da AL.
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-ALs may wallshare each of their sides to save on casings, glass, and buses/hatches. That includes any input hatches, maintenance hatches, data access hatches, and output buses. Sharing a data access hatch is particuarly valuable for saving TPS and reducing the amount of data sticks needed.
+ALs podem compartilhar paredes em cada um de seus lados para economizar revestimentos, vidro e barramentos/escotilhas. Isso inclui quaisquer escotilhas de entrada, escotilhas de manutenção, escotilhas de acesso a dados e barramentos de saída. Compartilhar uma escotilha de acesso a dados é particularmente valioso para economizar TPS e reduzir a quantidade de bastões de dados (data sticks) necessários.
 
-## Usage
+## Uso
 
-### Scanning Recipes
+### Escaneando Receitas
 
-Simply inserting the inputs of a recipe into the AL (and in the correct order) is not enough for the machine to start processing. Recipes must be explicitly shared with the AL via <ItemLink id="gregtech:gt.metaitem.01:32708" showIcon="left" /> scanned with the necessary information in a singleblock scanner.
+Simplesmente inserir as entradas de uma receita na AL (e na ordem correta) não é o suficiente para que a máquina comece a processar. As receitas devem ser compartilhadas explicitamente com a AL por meio de <ItemLink id="gregtech:gt.metaitem.01:32708" showIcon="left" /> escaneados com as informações necessárias em um escâner de bloco único.
 
-To scan the recipe for an <ItemLink id="gregtech:gt.metaitem.01:32606" showIcon="left" />, for example, insert both an IV motor and data stick into a scanner, as seen in the recipe below. The output is a data stick specifically for LuV motors and goes in the Data Access Hatch on the AL. The IV motor is consumed in the process. All data stick recipes and the items to scan for them are visible through NEI. Note that recipes may change with updates of GTNH and would require the player to update their data sticks.
+Para escanear a receita de um <ItemLink id="gregtech:gt.metaitem.01:32606" showIcon="left" />, por exemplo, insira um motor IV e um bastão de dados em um escâner, como visto na receita abaixo. A saída é um bastão de dados específico para motores LuV e vai na Escotilha de Acesso a Dados da AL. O motor IV é consumido no processo. Todas as receitas de bastões de dados e os itens a serem escaneados para obtê-las são visíveis pelo NEI. Observe que as receitas podem mudar com atualizações do GTNH e exigiriam que o jogador atualizasse seus bastões de dados.
 
 <Recipe id="gregtech:gt.metaitem.01:32606" handlerId="gt.recipe.scanner" /> 
 
-Later in the game, the scanner is replaced by the [<ItemLink id="gregtech:gt.blockmachines:15331" showIcon="left" />](./research_station.md) and [<ItemLink id="gregtech:gt.blockmachines:15311" showIcon="left" />](./quantum_computer.md). These two multiblocks work together to unlock the recipes for some of the most advanced items in GTNH.
+Mais adiante no jogo, o escâner é substituído pela [<ItemLink id="gregtech:gt.blockmachines:15331" showIcon="left" />](./research_station.md) e pelo [<ItemLink id="gregtech:gt.blockmachines:15311" showIcon="left" />](./quantum_computer.md). Esses dois multiblocos trabalham juntos para desbloquear as receitas de alguns dos itens mais avançados do GTNH.
 
-### Data Access Hatches
-There are four types of data access hatches, listed below. There can only be one per AL but they can be safely wallshared between machines.
+### Escotilhas de Acesso a Dados
+Existem quatro tipos de escotilhas de acesso a dados, listados abaixo. Só pode haver uma por AL, mas elas podem ser compartilhadas em paredes com segurança entre máquinas.
 
-- <ItemLink id="gregtech:gt.blockmachines:145" showIcon="left" /> - Holds up to four data sticks
-- <ItemLink id="gregtech:gt.blockmachines:146" showIcon="left" /> - Holds up to sixteen data sticks
-- <ItemLink id="gregtech:gt.blockmachines:147" showIcon="left" /> - Holds up to sixteen data sticks and allows for input/output of data sticks.
-- <ItemLink id="gregtech:gt.blockmachines:15442" showIcon="left" /> - Reads any number of data sticks from a [<ItemLink id="gregtech:gt.blockmachines:15313" showIcon="left" />](./data_bank.md).
+- <ItemLink id="gregtech:gt.blockmachines:145" showIcon="left" /> - Comporta até quatro bastões de dados
+- <ItemLink id="gregtech:gt.blockmachines:146" showIcon="left" /> - Comporta até dezesseis bastões de dados
+- <ItemLink id="gregtech:gt.blockmachines:147" showIcon="left" /> - Comporta até dezesseis bastões de dados e permite entrada/saída de bastões de dados.
+- <ItemLink id="gregtech:gt.blockmachines:15442" showIcon="left" /> - Lê qualquer quantidade de bastões de dados a partir de um [<ItemLink id="gregtech:gt.blockmachines:15313" showIcon="left" />](./data_bank.md).
 
-### Troubleshooting
+### Solução de Problemas
 
-1. **No Valid Recipe Found.** There are numerous reasons for this error such as missing items, missing fluids, ingredients in the wrong order, more than one output bus, etc. Check that all items are in the correct input bus/hatch.
-1. **No Data Sticks Found.** The controller cannot find any data sticks. Either the data access hatch is empty or the data sticks are not scanned with a recipe. Holding shift shows what item the data stick is scanned with, similar to an AE2 pattern.
-1. **Recipes keep overlapping.** You likely forgot to either insert a blocking card or enable blocking mode on an interface that stores patterns.
+1. **No Valid Recipe Found.** Existem vários motivos para esse erro, como itens faltando, fluidos faltando, ingredientes na ordem errada, mais de um barramento de saída, etc. Verifique se todos os itens estão no barramento/escotilha de entrada correto.
+1. **No Data Sticks Found.** O controlador não consegue encontrar nenhum bastão de dados. Ou a escotilha de acesso a dados está vazia ou os bastões de dados não estão escaneados com uma receita. Segurar Shift mostra com qual item o bastão de dados está escaneado, de forma semelhante a um padrão do AE2.
+1. **Recipes keep overlapping.** Você provavelmente esqueceu de inserir um cartão de bloqueio (blocking card) ou de ativar o modo de bloqueio em uma interface que armazena padrões.
 
-## References
+## Referências
 
-- [GTNH Wiki: Assembly Line](https://wiki.gtnewhorizons.com/wiki/Assembly_Line)
+- [Wiki do GTNH: Assembly Line](https://wiki.gtnewhorizons.com/wiki/Assembly_Line)

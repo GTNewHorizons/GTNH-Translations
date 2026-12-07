@@ -1,73 +1,72 @@
 ---
 navigation:
-  title: Full Color System
+  title: Sistema Completo de Cores
   parent: misc.md
   icon: gregtech:gt.metaitem.02:32415
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-20
 ---
 
-# Full Color System
-What is life without a little <Color id="GREEN">Color!</Color> GTNH now has a fully built-in complete color system! This works with quests, signs, anvils, chat, and just about anywhere that text is rendered!
+# Sistema Completo de Cores
+O que é a vida sem um pouco de <Color id="GREEN">Cor!</Color> O GTNH agora tem um sistema completo de cores totalmente integrado! Isso funciona com missões, placas, bigornas, chat e praticamente em qualquer lugar onde texto seja renderizado!
 
-## Included Features
-- All 16 classic colors - just type "\&" and a color code!
-- RGB hex colors - any of 16 million colors
-- Gradients - create smooth color transitions
-- Rainbow text - hey, why not?
-- Wavy text - animated bouncing text
-- Bold, italic, underline and more - combined freely with any color
+## Recursos Incluídos
+- Todas as 16 cores clássicas - basta digitar "\&" e um código de cor!
+- Cores hexadecimais RGB - qualquer uma das 16 milhões de cores
+- Gradientes - crie transições suaves de cores
+- Texto arco-íris - ei, por que não?
+- Texto ondulado - texto saltitante animado
+- Negrito, itálico, sublinhado e mais - combinados livremente com qualquer cor
 
-# Usage
-Simply type the color before your text and everything will be that color until you either use another color, or reset with `\&r`.
-## Vanilla Colors:
+# Uso
+Simplesmente digite a cor antes do seu texto e tudo ficará nessa cor até que você use outra cor ou redefina com `\&r`.
+## Cores Vanilla:
 
-| Code | Color |
+| Código | Cor |
 | -------------- | --------------- |
-| `\&0` | <Color id="BLACK">Black</Color> |
-| `\&1` | <Color color="#0000AA">Dark Blue</Color> |
-| `\&2` | <Color color="#00AA00">Dark Green</Color> |
-| `\&3` | <Color color="#00AAAA">Dark Aqua</Color> |
-| `\&4` | <Color color="#AA0000">Dark Red</Color> |
-| `\&5` | <Color color="#AA00AA">Dark Purple</Color> |
-| `\&6` | <Color color="#FFAA00">Gold</Color> |
-| `\&7` | <Color color="#AAAAAA">Gray</Color> |
-| `\&8` | <Color color="#555555">Dark Gray</Color> |
-| `\&9` | <Color color="#5555FF">Blue</Color> |
-| `\&a` | <Color color="#55FF55">Green</Color> |
-| `\&b` | <Color color="#55FFFF">Aqua</Color> |
-| `\&c` | <Color color="#FF5555">Red</Color> |
-| `\&d` | <Color color="#FF55FF">Light Purple</Color> |
-| `\&e` | <Color color="#FFFF55">Yellow</Color> |
-| `\&f` | <Color color="#FFFFFF">White</Color> |
+| `\&0` | <Color id="BLACK">Preto</Color> |
+| `\&1` | <Color color="#0000AA">Azul Escuro</Color> |
+| `\&2` | <Color color="#00AA00">Verde Escuro</Color> |
+| `\&3` | <Color color="#00AAAA">Ciano Escuro</Color> |
+| `\&4` | <Color color="#AA0000">Vermelho Escuro</Color> |
+| `\&5` | <Color color="#AA00AA">Roxo Escuro</Color> |
+| `\&6` | <Color color="#FFAA00">Dourado</Color> |
+| `\&7` | <Color color="#AAAAAA">Cinza</Color> |
+| `\&8` | <Color color="#555555">Cinza Escuro</Color> |
+| `\&9` | <Color color="#5555FF">Azul</Color> |
+| `\&a` | <Color color="#55FF55">Verde</Color> |
+| `\&b` | <Color color="#55FFFF">Ciano</Color> |
+| `\&c` | <Color color="#FF5555">Vermelho</Color> |
+| `\&d` | <Color color="#FF55FF">Roxo Claro</Color> |
+| `\&e` | <Color color="#FFFF55">Amarelo</Color> |
+| `\&f` | <Color color="#FFFFFF">Branco</Color> |
 
 
-## Formatting:
-| Code | Effect |
+## Formatação:
+| Código | Efeito |
 | -------------- | --------------- |
-| `\&l` | __Bold Text__ |
-| `\&o` | _Italic Text_  |
-| `\&n` | <u>Underlined Text</u> |
-| `\&m` | ~~Strikethrough Text~~ (Strikethrough) |
-| `\&k` | Obfuscated Text (Not rendered for clarity)|
-| `\&z` | Wavy Text |
-| `\&r` | Resets to regular typing|
+| `\&l` | __Texto em Negrito__ |
+| `\&o` | _Texto em Itálico_  |
+| `\&n` | <u>Texto Sublinhado</u> |
+| `\&m` | ~~Texto Tachado~~ (Tachado) |
+| `\&k` | Texto Ofuscado (Não renderizado para maior clareza)|
+| `\&z` | Texto Ondulado |
+| `\&r` | Redefine para a digitação normal|
 
 
-## RGB Hex Colors:
-16 colors not enough? Just make up your own! You can use any valid hex code (or use an online color picker if stuck)
-| Code | Color |
+## Cores Hexadecimais RGB:
+16 cores não são suficientes? Crie as suas próprias! Você pode usar qualquer código hexadecimal válido (ou usar um seletor de cores online se ficar sem ideias)
+| Código | Cor |
 | -------------- | --------------- |
-| `\&#FF6B4A` | <Color color="#FF6B4A">Coral Orange</Color> |
-| `\&#4ECDC4` | <Color color="#4ECDC4">Soft Teal</Color> |
-| `\&#7B68EE` | <Color color="#7B68EE">Slate Blue</Color> |
-| `\&#FF69B4` | <Color color="#FF69B4">Hot Pink</Color> |
+| `\&#FF6B4A` | <Color color="#FF6B4A">Laranja Coral</Color> |
+| `\&#4ECDC4` | <Color color="#4ECDC4">Verde-Azulado Suave</Color> |
+| `\&#7B68EE` | <Color color="#7B68EE">Azul Ardósia</Color> |
+| `\&#FF69B4` | <Color color="#FF69B4">Rosa Choque</Color> |
 
 
-## Gradients:
-By typing `\&g` followed by two valid hex colors, a gradient will be made between the two specified colors! Try typing `\&g\&#FF0000\&#FFFF00<YourTextHere>` to make fire!
+## Gradientes:
+Ao digitar `\&g` seguido de duas cores hexadecimais válidas, um gradiente será criado entre as duas cores especificadas! Experimente digitar `\&g\&#FF0000\&#FFFF00<SeuTextoAqui>` para fazer fogo!
 
-One special type of gradient has its own special code! Type `\&q` for Rainbow effects!
-
+Um tipo especial de gradiente tem seu próprio código especial! Digite `\&q` para efeitos de Arco-Íris!

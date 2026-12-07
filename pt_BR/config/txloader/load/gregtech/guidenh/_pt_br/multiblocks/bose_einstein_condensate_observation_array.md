@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15756
+- gregtech:gt.blockmachines:15756
 bindings:
-  - {type: "betterquesting", id: "KV1vw68JTb-KiHQzBEPzBw=="}
+- {type: "betterquesting", id: "KV1vw68JTb-KiHQzBEPzBw=="}
 navigation:
   title: Bose-Einstein Condensate Observation Array
   parent: ./bose_einstein_condensate_line.md
@@ -15,27 +15,27 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15756" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left" /> is a UIV tier multiblock for supplying power, condensate, and nanites to any connected [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Nodes</ItemLink>](./bose_einstein_condensate_teleportation_node.md) in the [BEC Line](./bose_einstein_condensate_line.md). 
+O <ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left" /> é um multibloco de Nível UIV para fornecer energia, condensado e nanites a quaisquer [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Nodes</ItemLink>](./bose_einstein_condensate_teleportation_node.md) conectados na [Linha BEC](./bose_einstein_condensate_line.md). 
 
-The Observation Array is really just a large router rather than an assembler because it does not process any recipes or hold condensate itself. It only ever stores nanites locally for IO Nodes to read from and transfers condensate from the [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) to IO Nodes upon request. 
+O Observation Array é, na verdade, apenas um grande roteador em vez de um montador (assembler), pois ele não processa receitas nem armazena condensado em si. Ele apenas armazena nanites localmente para que os IO Nodes façam a leitura e transfere condensado dos [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) para os IO Nodes sob demanda. 
 
-Up to 16 IO Nodes may connect to the same Observation Array via line-of-sight connector hatches, but it is not recommended to run different recipes at the same time because that could introduce penalties and potentially void outputs. IO Nodes do not have their own energy hatches so their individual power costs are summed together and covered by the Observation Array, which supports multi-amp and laser energy hatches for serious throughput.
+Até 16 IO Nodes podem se conectar ao mesmo Observation Array por meio de escotilhas conectoras em linha de visão, mas não é recomendado executar receitas diferentes ao mesmo tempo, pois isso pode introduzir penalidades e potencialmente descartar (void) as saídas. Os IO Nodes não possuem suas próprias escotilhas de energia, então seus custos individuais de energia são somados e cobertos pelo Observation Array, que suporta escotilhas de energia multi-amp e a laser para alta vazão.
 
-BEC recipes appear as [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) recipes in NEI but there is no strict item or condensate order to follow. Instead, they have a certain number of equal-length steps equivalent to their number of solid inputs. The steps are not exactly hard stops but each one requests a specific nanite tier or better to run and exceeding the requested tier significantly reduces the IO Node's processing speed.  
-The nanites are never actually consumed but they do need to be rapidly swapped out of the Observation Array to perfectly match the requested nanite at all times.  
-The nanite order is constant per recipe but varies between recipes so any automation method needs to be highly precise and flexible.
+As receitas de BEC aparecem como receitas de [<ItemLink id="gregtech:gt.blockmachines:1170" showIcon="left" />](./assembly_line.md) no NEI, mas não há uma ordem estrita de itens ou condensados a seguir. Em vez disso, elas possuem um certo número de etapas de mesma duração equivalente ao número de entradas sólidas. As etapas não são exatamente paradas rígidas, mas cada uma solicita um nível específico de nanite ou superior para funcionar, e exceder o nível solicitado reduz significativamente a velocidade de processamento do IO Node.  
+Os nanites nunca são realmente consumidos, mas precisam ser trocados rapidamente no Observation Array para corresponder perfeitamente ao nanite solicitado o tempo todo.  
+A ordem dos nanites é constante por receita, mas varia entre receitas, então qualquer método de automação precisa ser altamente preciso e flexível.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UIV |
-| Structure Size (LxWxH) | 61x31x31 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UIV |
+| Tamanho da Estrutura (CxLxA) | 61x31x31 |
+| Energia | Qualquer escotilha permitida, incluindo Escotilhas Multi-Amp e a Laser |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 
 <RecipesFor id="gregtech:gt.blockmachines:15756" handlerBlacklist="gt.recipe.researchStation" />
 
@@ -55,21 +55,21 @@ The nanite order is constant per recipe but varies between recipes so any automa
 
 <RecipesFor id="gregtech:gt.blockcasings.bec:6" handlerBlacklist="gt.recipe.researchStation" />
 
-### Structure
+### Estrutura
 
-The Observation Array has no tiered components, and can be rotated or flipped.
+O Observation Array não possui componentes escalonados por nível e pode ser girado ou espelhado.
 
-Each <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> must face directly into one on an [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) for them to link, but there is no cabling inbetween and they can be up to 128 blocks apart if necessary. 
+Cada <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> deve ficar voltado diretamente para um em um [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) para que eles se conectem, mas não há cabeamento entre eles e eles podem ficar a até 128 blocos de distância, se necessário. 
 
-Multi-amp and laser energy hatches are supported for serious throughput. 
+Escotilhas de energia multi-amp e a laser são suportadas para alta vazão. 
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-The <ItemLink id="gregtech:gt.blockmachines:9415" showIcon="left" /> is effectively an input bus exclusively for nanites and can hold up to 2,147,483,647 at once.
+O <ItemLink id="gregtech:gt.blockmachines:9415" showIcon="left" /> é efetivamente um barramento de entrada exclusivo para nanites e pode armazenar até 2.147.483.647 de uma vez.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left" /> | 1, Front center, 16th layer |
+| <ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left" /> | 1, Centro frontal, 16ª camada |
 | <ItemLink id="gregtech:gt.blockcasings.bec:2" showIcon="left" /> | 1700 |
 | <ItemLink id="gregtech:gt.blockcasings.bec" showIcon="left" /> | 1515 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> | 1444-1458 |
@@ -78,56 +78,56 @@ The <ItemLink id="gregtech:gt.blockmachines:9415" showIcon="left" /> is effectiv
 | <ItemLink id="gregtech:gt.blockglass1:9" showIcon="left" /> | 664 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:5" showIcon="left" /> | 560 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:6" showIcon="left" /> | 464 |
-| <ItemLink id="gregtech:gt.blockmachines:9415" showIcon="left" /> | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
-| <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> | 1+, Can replace <ItemLink id="gregtech:gt.blockcasings.bec:2" showIcon="left" /> in the center of each ring's edge |
-| <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> | 1-2, Replaces the <ItemLink id="gregtech:gt.blockcasings.bec:2" showIcon="left" /> on the center part at the left or right end of the machine |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:9415" showIcon="left" /> | 1+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:15481" showIcon="left" /> | 1+, Pode substituir <ItemLink id="gregtech:gt.blockcasings.bec:2" showIcon="left" /> no centro de cada borda do anel |
+| <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> | 1-2, Substitui o <ItemLink id="gregtech:gt.blockcasings.bec:2" showIcon="left" /> na parte central da extremidade esquerda ou direita da máquina |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Pode usar Regular, Multi-Amp, Laser</Tooltip> | 1+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Using a wallshare saves a small number of casings, but in return you lose 4 [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) connections (8 in total since there are 2 observation arrays), and the condensate hatches cannot be shared.
+Usar wallshare economiza uma pequena quantidade de revestimentos (casings), mas em contrapartida você perde 4 conexões de [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Node</ItemLink>](./bose_einstein_condensate_teleportation_node.md) (8 no total, já que há 2 Observation Arrays), e as escotilhas de condensado não podem ser compartilhadas.
 
-## Usage
+## Uso
 
-The Observation Array works as a router that provides power, condensate, and nanites to connected [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Nodes</ItemLink>](./bose_einstein_condensate_teleportation_node.md). Up to 16 IO Nodes can be connected to the Observation Array.  
-Despite it being listed as an assembler, think of the Observation Array as a large router and the IO Node as the assembler since the latter actually processes the recipes.
+O Observation Array funciona como um roteador que fornece energia, condensado e nanites para os [<ItemLink id="gregtech:gt.blockmachines:15757" showIcon="left">IO Nodes</ItemLink>](./bose_einstein_condensate_teleportation_node.md) conectados. Até 16 IO Nodes podem ser conectados ao Observation Array.  
+Apesar de estar listado como um montador (assembler), pense no Observation Array como um grande roteador e no IO Node como o montador, já que este último é quem realmente processa as receitas.
 
 > [!NOTE]
-> Check [BEC Line](./bose_einstein_condensate_line.md) for how the BEC line operates overall and what the Observation Array performs in BEC Line. This guide covers Observation Array specific information only.
+> Confira a [Linha BEC](./bose_einstein_condensate_line.md) para ver como a linha BEC opera como um todo e o que o Observation Array faz nela. Este guia cobre apenas informações específicas do Observation Array.
 
-### Condensate
+### Condensado
 
-The Observation Array does not hold any condensate itself unlike [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md), only ever transfers it from the Containment Field to the IO Node upon request.
+O Observation Array não armazena nenhum condensado em si, diferente dos [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md), apenas o transfere do Containment Field para o IO Node sob demanda.
 
-Any condensate in the network that is not requested by the current recipe is considered a contaminant or slowdown. Each contaminant significantly reduces the processing speed of the IO node and if there are ever more than three contaminants in the network at once then the recipe immediately fails and voids.  
-Condensate supplied to an IO Node is no longer considered in the network and therefore does not affect other IO Nodes processing other recipes on the same Observation Array. However, it is still recommended to process only one recipe at a time to avoid these penalties altogether.
+Qualquer condensado na rede que não seja solicitado pela receita atual é considerado um contaminante ou fator de lentidão. Cada contaminante reduz significativamente a velocidade de processamento do IO Node e, se houver mais de três contaminantes na rede ao mesmo tempo, a receita falha imediatamente e descarta (voids) o conteúdo.  
+O condensado fornecido a um IO Node não é mais considerado parte da rede e, portanto, não afeta outros IO Nodes processando outras receitas no mesmo Observation Array. No entanto, ainda é recomendado processar apenas uma receita por vez para evitar completamente essas penalidades.
 
 ### Nanites
 
 <LineChart 
   wrap="square" align="right"
   categories="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20"
-  xAxisLabel="Nanite Count"
+  xAxisLabel="Quantidade de Nanites"
 >
-  <Series name="Δ=0, no unmatched contaminants" data="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20" />
-  <Series name="Δ=3, no unmatched contaminants" data="0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2" />
-  <Series name="Δ=0, 2 unmatched contaminants" data="0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6" />
-  <Series name="Δ=3, 2 unmatched contaminants" data="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+  <Series name="Δ=0, sem contaminantes não correspondentes" data="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20" />
+  <Series name="Δ=3, sem contaminantes não correspondentes" data="0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2" />
+  <Series name="Δ=0, 2 contaminantes não correspondentes" data="0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6" />
+  <Series name="Δ=3, 2 contaminantes não correspondentes" data="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
 </LineChart>
 
-Recipes are processed in sequential, equal-length steps equivalent to its number of solid inputs.  
-For example, the <ItemLink id="gregtech:gt.metaitem.03:32310" /> is processed in five steps that are each 1/5th of the total overall duration because it has five solid inputs in its recipe. 
+As receitas são processadas em etapas sequenciais de mesma duração, equivalentes ao número de entradas sólidas.  
+Por exemplo, o <ItemLink id="gregtech:gt.metaitem.03:32310" /> é processado em cinco etapas, cada uma correspondendo a 1/5 da duração total, porque possui cinco entradas sólidas em sua receita. 
 
-The steps are not exactly hard stops but each one requests a specific nanite tier or better to run and exceeding the requested tier significantly reduces the IO Node's processing speed, as seen in the following equations and graphs. 
+As etapas não são exatamente paradas rígidas, mas cada uma solicita um nível específico de nanite ou superior para funcionar, e exceder o nível solicitado reduz significativamente a velocidade de processamento do IO Node, conforme visto nas equações e gráficos a seguir. 
 
 <Latex formula="\Delta = \text{Nanite Tier Provided} - \text{Nanite Tier Requested}" scale="0.8" />
 <Latex formula="d = \text{Max}(1 + \text{Unrequested Contaminant}, \text{Speed Divisor})" scale="0.8" />
 <Latex formula="+\text{Progress Ticks/t} = \Biggl\lfloor \frac{\text{Min}(30720, \text{ Nanites Available})}{\text{Active Parallels} \times 2^\Delta \times d } \Biggl\rfloor" scale="0.8" />
 
-It is possible to skip steps or complete entire recipes in one tick if there are enough nanites available at once, but there is a hard cap of 30,720 nanites.
+É possível pular etapas ou concluir receitas inteiras em um tick se houver nanites suficientes disponíveis de uma vez, mas há um limite rígido de 30.720 nanites.
 
-Below table shows each nanite's tiers.
-| Tier | Nanite |
+A tabela abaixo mostra o nível de cada nanite.
+| Nível | Nanite |
 | --- | --- |
 | 1 | <ItemLink id="gregtech:gt.metaitem.03:4010" showIcon="left" >Carbon</ItemLink>/<ItemLink id="gregtech:gt.metaitem.03:4811" showIcon="left" >Glowstone</ItemLink> |
 | 2 | <ItemLink id="gregtech:gt.metaitem.03:4054" showIcon="left" >Silver</ItemLink>/<ItemLink id="gregtech:gt.metaitem.03:4129" showIcon="left" >Neutronium</ItemLink> |
@@ -141,9 +141,9 @@ Below table shows each nanite's tiers.
 | 10 | <ItemLink id="gregtech:gt.metaitem.03:4143" showIcon="left" >Magmatter</ItemLink> |
 {: widths="30" width="220"}
 
-### Recipes
+### Receitas
 
-You can check recipes with nanite required for each step in [BEC Line Guide - Recipes](./bose_einstein_condensate_line.md#recipes).
+Você pode conferir as receitas com o nanite exigido para cada etapa em [Guia da Linha BEC - Receitas](./bose_einstein_condensate_line.md#recipes).
 
-## References
-- [GTNH Wiki : Bose-Einstein Condensate Observation Array](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Observation_Array)
+## Referências
+- [Wiki do GTNH : Bose-Einstein Condensate Observation Array](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Observation_Array)

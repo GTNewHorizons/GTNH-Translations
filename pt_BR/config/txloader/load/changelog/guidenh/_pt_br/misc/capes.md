@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Cape Switching
+  title: Troca de Capas
   parent: misc.md
   icon: BloodArsenal:vampire_cape
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Cape Switching
-Have you either donated to the pack, or helped to develop it? Well... <Color id="GREEN">__THANK YOU!!__</Color>
+# Troca de Capas
+Você fez doação para o pacote ou ajudou a desenvolvê-lo? Bem... <Color id="GREEN">__MUITO OBRIGADO!!__</Color>
 
-Capes can now be switched between using the `/cape` command in game! Your choice is then saved on the client so you don't have to worry about making the change in every different world. If you feel you should have a cape but don't, please reach out on the [Discord](https://discord.gg/gtnh)
+Agora é possível alternar entre capas usando o comando `/cape` no jogo! Sua escolha fica salva no cliente, então você não precisa se preocupar em fazer a alteração em cada mundo diferente. Se você acha que deveria ter uma capa mas não tem, entre em contato no [Discord](https://discord.gg/gtnh)

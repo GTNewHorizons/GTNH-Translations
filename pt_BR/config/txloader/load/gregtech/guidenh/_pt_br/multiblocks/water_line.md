@@ -1,12 +1,12 @@
 ---
 navigation:
-  title: Water Line
+  title: Linha de Água
   parent: ./multiblocks_index.md
   icon: minecraft:potion:8205
   position: -6001
 ---
-# Water Line
+# Linha de Água
 
-## Crafting and Construction
-## Usage
-### Shared Mechanics
+## Fabricação e Construção
+## Uso
+### Mecânicas Compartilhadas

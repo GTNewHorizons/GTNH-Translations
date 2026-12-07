@@ -4,32 +4,32 @@ navigation:
   parent: misc.md
   icon: minecraft:book
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-27
 ---
 
 # GuideNH
-GuideNH is a brand new mod to 2.9, designed to provide more accessible in-game information that was previously buried either in the quest book, or on external sites such as the wiki.
+O GuideNH é um mod totalmente novo na 2.9, projetado para fornecer informações mais acessíveis dentro do jogo que antes ficavam escondidas no livro de missões ou em sites externos, como a wiki.
 
 > [!IMPORTANT]
-> This is not intended to __replace__ the wiki, but instead provide vital in-game information to get started
+> Isso não tem a intenção de __substituir__ a wiki, mas sim fornecer informações vitais dentro do jogo para começar
 
-## Usage
-Hovering your mouse on the left side brings up the "Navigation" bar. This will show the "top-level" categories defined by the guides. Guides are generally sectioned into relevant mods (for example, AE2 guides under AppliedEnergistics2), but there are some exceptions, such as the changelog you are now reading!
+## Uso
+Passar o mouse no lado esquerdo abre a barra de "Navegação". Ela mostrará as categorias de "nível superior" definidas pelos guias. Os guias geralmente são divididos nos mods relevantes (por exemplo, guias de AE2 em AppliedEnergistics2), mas há algumas exceções, como o registro de alterações que você está lendo agora!
 
-From here, those categories expand to show the guides within that category. The category index page can also be clicked for a basic overview of the category, and links to all sub-pages
+A partir daqui, essas categorias se expandem para mostrar os guias dentro daquela categoria. A página inicial da categoria também pode ser clicada para obter uma visão geral básica da categoria e links para todas as subpáginas
 
-Pages can be bookmarked from the right side of the Navigation bar, and the home page (accessed on the header-bar) will show any recommended guides, alongside your history!
+As páginas podem ser marcadas como favoritas no lado direito da barra de Navegação, e a página inicial (acessada na barra superior) mostrará quaisquer guias recomendados, junto com o seu histórico!
 
-Searching also is in-built, allowing you to find what you need without searching.
+A busca também é integrada, permitindo que você encontre o que precisa sem precisar procurar por fora.
 
-Guide authors can also set an item or block as the "item_id" for the page, allowing you to "Hold [G] to open guide" either in the inventory, or in NEI itself.
+Os autores dos guias também podem definir um item ou bloco como o "item_id" da página, permitindo que você "Segure [G] para abrir o guia" tanto no inventário quanto no próprio NEI.
 
-## Features
-The list of features is frankly too long to properly list here, so please accept this semi-random collation of things simply to showcase the range of ideas that can be rendered in this mod:
+## Recursos
+A lista de recursos é francamente longa demais para ser listada adequadamente aqui, então aceite esta seleção semialeatória de coisas simplesmente para mostrar a variedade de ideias que podem ser renderizadas neste mod:
 
-<Color id="GREEN">This _is_ an __example__ of ~~the same~~ <u>different</u> ___formats___</Color>
+<Color id="GREEN">Este _é_ um __exemplo__ dos ~~mesmos~~ <u>diferentes</u> ___formatos___</Color>
 
 <GameScene width="420" height="280" zoom={3} interactive={true}>
   <ImportStructure src="../assets/reworks/coke_oven.snbt" />
@@ -38,16 +38,16 @@ The list of features is frankly too long to properly list here, so please accept
 
 <br clear="all"/>
 
-<Latex tooltip="Look mom! A tooltip!" color="FF55FF" formula="\text{EU/t} (\leq \dot{m}^*) = \dot{m} \times \Biggl( 1 - \frac{|\dot{m} - \dot{m}^*|}{\dot{m}^*} \Biggr) \times 1.0 \times \eta">
-  - $$\dot{m}$$: Current <Color id="GREEN">Flow</Color> Rate
-  - $$\dot{m}^*$$: Optimal Flow Rate
-  - $$\eta$$: Efficiency
+<Latex tooltip="Olha mãe! Uma dica de ferramenta!" color="FF55FF" formula="\text{EU/t} (\leq \dot{m}^*) = \dot{m} \times \Biggl( 1 - \frac{|\dot{m} - \dot{m}^*|}{\dot{m}^*} \Biggr) \times 1.0 \times \eta">
+- $$\dot{m}$$: Taxa de <Color id="GREEN">Fluxo</Color> Atual
+- $$\dot{m}^*$$: Taxa de Fluxo Ideal
+- $$\eta$$: Eficiência
 </Latex>
 
 <br clear="all"/>
 
-<FunctionGraph title="Efficiency of Fuels Based on Promoter Ratio" xRange="0..2" domain="0..2" xLabel="Combustion Promotor to Fuel Ratio ($$R$$)" yLabel="Efficiency (%)"> <Plot expr="1.5*e^((-0.04)/x)*100" color="#ff55ff" label="Gas/Diesel Fuels (C=0.04)"/>
-<Plot expr="1.5*e^((-0.005)/x)*100" color="#ffff55" label="Rocket Fuels (C=0.005)"/>
+<FunctionGraph title="Eficiência dos Combustíveis Baseada na Proporção do Promotor" xRange="0..2" domain="0..2" xLabel="Proporção de Promotor de Combustão para Combustível ($$R$$)" yLabel="Eficiência (%)"> <Plot expr="1.5*e^((-0.04)/x)*100" color="#ff55ff" label="Combustíveis a Gás/Diesel (C=0.04)"/>
+<Plot expr="1.5*e^((-0.005)/x)*100" color="#ffff55" label="Combustíveis de Foguete (C=0.005)"/>
 </FunctionGraph>
 
 <br clear="all"/>
@@ -60,7 +60,7 @@ The list of features is frankly too long to properly list here, so please accept
   <ImportStructureLib controller="gregtech:gt.blockmachines:9500" />
 </GameScene>
 
-## Technical Details
-GuideNH works using <Color id="GREEN">Markdown</Color> pages, with YAML frontmatter and MDX-Style runtime tags. Pages are specified as being under a certain language by placing under a language folder such as `_en_us`.
+## Detalhes Técnicos
+O GuideNH funciona usando páginas em <Color id="GREEN">Markdown</Color>, com frontmatter YAML e tags de execução no estilo MDX. As páginas são especificadas como pertencentes a um determinado idioma ao serem colocadas em uma pasta de idioma, como `_en_us`.
 
-For a full list of tags, and how specifics of navigation and more are handled, check the [Wiki!](https://github.com/ABKQPO/GuideNH)
+Para uma lista completa de tags e como os detalhes de navegação e outros recursos são tratados, confira a [Wiki!](https://github.com/ABKQPO/GuideNH)

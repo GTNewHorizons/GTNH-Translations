@@ -1,53 +1,53 @@
 ---
 navigation:
-  title: "Overclocking"
+  title: "Overclock"
   icon: gregtech:gt.blockmachines:15410
   parent: T_O_P_index.md
   position: -2
 ---
 
-# Overclocking
+# Overclock
 
-**Overclocking** means increasing [rated power](T_O_P_index.md#rated-power) so the machine can complete recipes in less time. Whenever the machine's rated power exceeds (actual parallels x actual recipe power) by a sufficient factor, usually 4x, the machine gains one overclock and the recipe duration is reduced. Unlike **[tier skipping](tierskipping.md)**, overclocking can happen multiple times.
+**Overclock** significa aumentar a [potência nominal](T_O_P_index.md#rated-power) para que a máquina possa concluir receitas em menos tempo. Sempre que a potência nominal da máquina exceder (paralelos reais x potência real da receita) por um fator suficiente, geralmente 4x, a máquina ganha um overclock e a duração da receita é reduzida. Diferente de **[pular níveis](tierskipping.md)**, o overclock pode acontecer múltiplas vezes.
 
-Overclocking has nothing to do with [voltage tier](T_O_P_index.md#voltage-tier). Using higher-tier Energy Hatches raises the rated power of a single hatch, allowing more overclocks; stacking multiple Energy Hatches can achieve a similar effect. The common case of installing two same-tier Energy Hatches is often called **dual-hatch overclocking**.
+O overclock não tem nada a ver com o [nível de tensão](T_O_P_index.md#voltage-tier). Usar Válvulas de Energia de nível mais alto aumenta a potência nominal de uma única válvula, permitindo mais overclocks; empilhar múltiplas Válvulas de Energia pode alcançar um efeito semelhante. O caso comum de instalar duas Válvulas de Energia do mesmo nível é frequentemente chamado de **overclock com válvula dupla**.
 
-Before it starts overclocking, a multiblock first calculates and attempts **[parallels](parallels.md)**. Overclocking and batch mode are completely separate features.
+Antes de começar a fazer overclock, um multibloco primeiro calcula e tenta aplicar **[paralelos](parallels.md)**. Overclock e modo em lote (batch mode) são recursos completamente separados.
 
-# Types of Overclocking
+# Tipos de Overclock
 
-## Imperfect Overclocking (4/2)
+## Overclock Imperfeito (4/2)
 
-This is the default behavior. Each overclock multiplies power draw by 4 and cuts duration in half. Total energy doubles, so this is called **imperfect overclocking**. Most machines use this mode.
+Este é o comportamento padrão. Cada overclock multiplica o consumo de potência por 4 e reduz a duração pela metade. A energia total dobra, por isso é chamado de **overclock imperfeito**. A maioria das máquinas usa este modo.
 
-## Perfect Overclocking (4/4)
+## Overclock Perfeito (4/4)
 
-Each overclock multiplies rated power by 4, cuts duration to one quarter, and leaves total energy unchanged. This is called **perfect overclocking**. One example is <ItemLink id="gregtech:gt.blockmachines:1169" showIcon="left" />.
+Cada overclock multiplica a potência nominal por 4, reduz a duração para um quarto e deixa a energia total inalterada. Isso é chamado de **overclock perfeito**. Um exemplo é <ItemLink id="gregtech:gt.blockmachines:1169" showIcon="left" />.
 
-## Lossless Overclocking (2/2)
+## Overclock Sem Perdas (2/2)
 
-When rated power increases by 4x, actual power usage only increases by 2x and duration is halved. The singleblock Mass Fabricator is an example.
+Quando a potência nominal aumenta em 4x, o uso real de potência aumenta apenas em 2x e a duração é reduzida pela metade. O Mass Fabricator de bloco único é um exemplo.
 
-## Special Overclocking
+## Overclock Especial
 
-Many machines do not fit cleanly into the categories above. For example:
-- <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" />: first uses imperfect overclocks up to the Energy Hatch tier, then uses laser overclocks based on amperage, where the $$n$$th step increases power by $$(4+0.3n)$$
-- <ItemLink id="gregtech:gt.blockmachines:15410" showIcon="left" />: one overclock multiplies input energy by 4 and halves duration, which works out roughly like an 8/2 overclock
+Muitas máquinas não se encaixam perfeitamente nas categorias acima. Por exemplo:
+- <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" />: primeiro usa overclocks imperfeitos até o nível da Válvula de Energia e depois usa overclocks a laser baseados em amperagem, onde o $$n$$-ésimo passo aumenta a potência em $$(4+0.3n)$$
+- <ItemLink id="gregtech:gt.blockmachines:15410" showIcon="left" />: um overclock multiplica a energia de entrada por 4 e reduz a duração pela metade, o que funciona aproximadamente como um overclock 8/2
 
-## Cannot Overclock
+## Não Pode Fazer Overclock
 
-Special-purpose machines such as <ItemLink id="gregtech:gt.blockmachines:15331" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:9402" showIcon="left" />, and <ItemLink id="gregtech:gt.blockmachines:1006" showIcon="left" /> do not allow overclocking.
+Máquinas de propósito especial, como <ItemLink id="gregtech:gt.blockmachines:15331" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:9402" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:1006" showIcon="left" />, não permitem overclock.
 
-# Overclocking Low-Power Recipes
+# Overclock em Receitas de Baixa Potência
 
-Any recipe whose actual power is below 32 EU/t is treated as 32 EU/t for overclock calculations. This means ULV recipes, 1 to 8 EU/t, are treated as LV power. ULV is not treated as a standard voltage tier and does not participate in overclocking or parallel calculations as its own tier.
+Qualquer receita cuja potência real seja inferior a 32 EU/t é tratada como 32 EU/t para cálculos de overclock. Isso significa que receitas ULV, de 1 a 8 EU/t, são tratadas como potência LV. ULV não é tratado como um nível de tensão padrão e não participa de cálculos de overclock ou paralelos como um nível próprio.
 
-# Calculating Recipe Duration
+# Calculando a Duração da Receita
 
-Recipe duration is measured in ticks, where one tick is 0.05 seconds. Overclocking is calculated using floating-point values, and the final duration is rounded down to an integer number of ticks. If rounding down would produce 0, it is forced to 1 tick. At that point, some multiblocks trigger **1tOC** ([overclocking after reaching 1 tick](parallels.md#overclocking-after-reaching-1-tick-1toc)).
+A duração da receita é medida em ticks, onde um tick equivale a 0,05 segundos. O overclock é calculado usando valores de ponto flutuante, e a duração final é arredondada para baixo para um número inteiro de ticks. Se o arredondamento para baixo resultar em 0, ele é forçado para 1 tick. Nesse ponto, alguns multiblocos ativam o **1tOC** ([overclock após atingir 1 tick](parallels.md#overclocking-after-reaching-1-tick-1toc)).
 
-Rounding always favors the player, so in some cases overclocking can make total energy efficiency exceed 100%.
+O arredondamento sempre favorece o jogador, então, em alguns casos, o overclock pode fazer a eficiência energética total exceder 100%.
 
-Example - imperfect overclocking: $$10 \text{ tick} \to 5\text{ tick} \to 2\text{ tick} \to 1 \text{ tick} \to 1\text{ tick}$$
+Exemplo - overclock imperfeito: $$10 \text{ tick} \to 5\text{ tick} \to 2\text{ tick} \to 1 \text{ tick} \to 1\text{ tick}$$
 
-Example - perfect overclocking: $$40 \text{ tick} \to 10\text{ tick} \to 2\text{ tick} \to 1\text{ tick} \to 1\text{ tick}$$
+Exemplo - overclock perfeito: $$40 \text{ tick} \to 10\text{ tick} \to 2\text{ tick} \to 1 \text{ tick} \to 1\text{ tick}$$

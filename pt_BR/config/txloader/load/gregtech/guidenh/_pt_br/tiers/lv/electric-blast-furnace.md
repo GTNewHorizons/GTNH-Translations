@@ -2,79 +2,79 @@
 item_ids:
     gregtech:gt.blockmachines:1000
 navigation:
-    title: Electric Blast Furnace
+    title: Alto-Forno Elétrico
     parent: ./tier-lv-index.md
     icon: gregtech:gt.blockmachines:1000
 quest_ids:
-    - AAAAAAAAAAAAAAAAAAAATQ
+- AAAAAAAAAAAAAAAAAAAATQ
 ---
 
-# Electric Blast Furnace
+# Alto-Forno Elétrico
 
 <GameScene interactive={true} wrap="square" align="right" width="380" height="300" >
   <ImportStructure src="/assets/structures/ebf_ponder.snbt" />
   <ImportPonder src="/assets/ponders/ebf_ponder.json" />
 </GameScene>
 
-## <ItemImage id="gregtech:gt.blockmachines:1000"/> Electric Blast Furnace
+## <ItemImage id="gregtech:gt.blockmachines:1000"/> Alto-Forno Elétrico
 
 ```filetree
-|-- **Source**:         [GregTech5u](https://github.com/GTNewHorizons/GT5-Unofficial/blob/master/src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java)
-|-- **Machine Type**:   Blast Furnace
-|-- **Tier**:           [LV](./tier-lv-index.md)
-|-- **Details**
-|   |-- **Size**:                   3x3x4
-|   |-- **Energy Hatches**:         Standard
-|   |-- **[Overclocks](../../tierskipping-overcloking-parallels/overclocking.md)**: Imperfect
-|   \-- **Pollution**:              400 gibbl/s
-|-- [Wiki Page](https://wiki.gtnewhorizons.com/wiki/Electric_Blast_Furnace)
-\-- Quest: <QuestLink id="AAAAAAAAAAAAAAAAAAAATQ==" />
+|-- **Fonte**:              [GregTech5u](https://github.com/GTNewHorizons/GT5-Unofficial/blob/master/src/main/java/gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java)
+|-- **Tipo de Máquina**:    Alto-Forno
+|-- **Nível**:              [LV](./tier-lv-index.md)
+|-- **Detalhes**
+|   |-- **Tamanho**:                3x3x4
+|   |-- **Válvulas de Energia**:    Padrão
+|   |-- **[Overclocks](../../tierskipping-overcloking-parallels/overclocking.md)**: Imperfeito
+|   \-- **Poluição**:               400 gibbl/s
+|-- [Página da Wiki](https://wiki.gtnewhorizons.com/wiki/Electric_Blast_Furnace)
+\-- Missão: <QuestLink id="AAAAAAAAAAAAAAAAAAAATQ=="/>
 ```
 
-The <ItemImage id="gregtech:gt.blockmachines:1000" /> **Electric Blast Furnace** (**EBF**) is an [LV](./tier-lv-index.md)
-tier [multiblock](/gtnh-basics/multiblocks.md) for smelting dusts into ingots at a higher heat than standard furnaces. 
+O <ItemImage id="gregtech:gt.blockmachines:1000" /> **Alto-Forno Elétrico** (**EBF**) é um [multibloco](/gtnh-basics/multiblocks.md) de nível [LV](./tier-lv-index.md)
+para fundir pós em lingotes a uma temperatura mais alta do que fornalhas padrão. 
 
-The EBF is a direct upgrade from the <ItemImage id="gregtech:gt.blockmachines:140" /> Bricked Blast Furnace because it runs off electricity instead of burnable fuels and can process higher tier materials. 
+O EBF é uma melhoria direta do <ItemImage id="gregtech:gt.blockmachines:140" /> Bricked Blast Furnace, pois funciona com eletricidade em vez de combustíveis queimáveis e pode processar materiais de níveis mais altos. 
 
-The heating coils in the structure determine the heat capacity of the machine and the energy hatch(es) determine the 
-voltage. Upgrade both to unlock new recipes and [overclock](../../tierskipping-overcloking-parallels/overclocking.md) the machine. 
+As bobinas de aquecimento na estrutura determinam a capacidade de calor da máquina e a(s) válvula(s) de energia determinam a 
+tensão. Melhore ambas para desbloquear novas receitas e fazer [overclock](../../tierskipping-overcloking-parallels/overclocking.md) na máquina. 
 
-The EBF follows standard multiblock behaviors such as releasing pollution from a muffler hatch, 
-occasionally requiring maintenance, and voiding ingredients on power fail. 
-Items and fluids are inserted/extracted through buses and hatches, respectively.
+O EBF segue os comportamentos padrão de multiblocos, como liberar poluição por uma válvula silenciadora, 
+exigir manutenção ocasionalmente e descartar ingredientes em caso de falha de energia. 
+Itens e fluidos são inseridos/extraídos através de barramentos e válvulas, respectivamente.
 
 <RecipesFor id="gregtech:gt.blockmachines:1000" input="gregtech:gt.blockcasings:11" />
 
-# Construction
-The EBF is built with <ItemImage id="gregtech:gt.blockcasings:11" /> **Heat Proof Machine Casings** on the top and bottom layers and heating coils in the middle two layers. 
+# Construção
+O EBF é construído com <ItemImage id="gregtech:gt.blockcasings:11" /> **Heat Proof Machine Casings** nas camadas superior e inferior e bobinas de aquecimento nas duas camadas do meio. 
 
-The heating coils determine the heat capacity of the machine and must all be the same tier for the structure to form.
+As bobinas de aquecimento determinam a capacidade de calor da máquina e devem ser todas do mesmo nível para que a estrutura se forme.
 
-Buses/hatches may only replace the casings on the bottom layer, except for the muffler hatch which is restricted to the top center casing. 
-Another exception is the output hatch which collects fluids while on the bottom layer and gases while on the top layer. The amount of gas recovered depends on the tier of the muffler hatch. 
+Barramentos/válvulas só podem substituir os revestimentos na camada inferior, exceto pela válvula silenciadora, que é restrita ao revestimento central superior. 
+Outra exceção é a válvula de saída, que coleta fluidos quando está na camada inferior e gases quando está na camada superior. A quantidade de gás recuperada depende do nível da válvula silenciadora. 
 
-The EBF runs at the [voltage tier](../../power/voltage-tiers.md) of the energy hatch, but can overclock to the next voltage tier with two of them. 
+O EBF opera no [nível de tensão](../../power/voltage-tiers.md) da válvula de energia, mas pode fazer overclock para o próximo nível de tensão com duas delas. 
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "coil" to specify the tier of the heating coils. 
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "coil" para especificar o nível das bobinas de aquecimento. 
 
-| Requires                                                                                    |
-|:--------------------------------------------------------------------------------------------|
-| 1 <ItemImage id="gregtech:gt.blockmachines:1000" /> **Electric Blast Furnace** (controller) |
-| 16 <ItemImage id="gregtech:gt.blockcasings5" /> **Heating Coil**[^one]                      |
-| 0-15 <ItemImage id="gregtech:gt.blockcasings:11" /> **Heat Proof Machine Casing**           |
-| 1+ <ItemImage id="gregtech:gt.blockmachines:41" /> **Energy Hatch** (any bottom casing)     |
-| 1 <ItemImage id="gregtech:gt.blockmachines:90" /> **Maintenance Hatch** (any bottom casing) |
-| 1 <ItemImage id="gregtech:gt.blockmachines:91" /> **Muffler Hatch** (top center casing)     |
-| 0+ <ItemImage id="gregtech:gt.blockmachines:71" /> **Input Bus** (any bottom casing)        |
-| 0+ <ItemImage id="gregtech:gt.blockmachines:51" /> **Input Hatch** (any bottom casing)      |
-| 0+ <ItemImage id="gregtech:gt.blockmachines:81" /> **Output Bus** (any bottom casing)       |
-| 0+ <ItemImage id="gregtech:gt.blockmachines:61" /> **Output Hatch** (any top/bottom casing) |
-[^one]: This is a **TIERED** component.
+| Requer                                                                                          |
+|:------------------------------------------------------------------------------------------------|
+| 1 <ItemImage id="gregtech:gt.blockmachines:1000" /> **Alto-Forno Elétrico** (controlador)       |
+| 16 <ItemImage id="gregtech:gt.blockcasings5" /> **Bobina de Aquecimento**[^one]                 |
+| 0-15 <ItemImage id="gregtech:gt.blockcasings:11" /> **Heat Proof Machine Casing**               |
+| 1+ <ItemImage id="gregtech:gt.blockmachines:41" /> **Válvula de Energia** (qualquer base)       |
+| 1 <ItemImage id="gregtech:gt.blockmachines:90" /> **Válvula de Manutenção** (qualquer base)     |
+| 1 <ItemImage id="gregtech:gt.blockmachines:91" /> **Válvula Silenciadora** (centro do topo)     |
+| 0+ <ItemImage id="gregtech:gt.blockmachines:71" /> **Barramento de Entrada** (qualquer base)    |
+| 0+ <ItemImage id="gregtech:gt.blockmachines:51" /> **Válvula de Entrada** (qualquer base)       |
+| 0+ <ItemImage id="gregtech:gt.blockmachines:81" /> **Barramento de Saída** (qualquer base)      |
+| 0+ <ItemImage id="gregtech:gt.blockmachines:61" /> **Válvula de Saída** (qualquer topo/base)    |
+[^one]: Este é um componente **POR NÍVEL**.
 
 > [!WARNING]
-> Multi-amp and laser energy hatches are not supported.
+> Válvulas de energia multi-amp e laser não são suportadas.
 
-## Wallsharing
+## Compartilhamento de Paredes (Wallsharing)
 
 <GameScene interactive={true} width="240" height="240" zoom="1.2" wrap="square" align="right" >
   <ImportStructure src="/assets/structures/quad_ebf.snbt" />
@@ -82,89 +82,89 @@ Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showI
   <RemoveBlocks id="Railcraft:residual.heat" />
 </GameScene>
 
-EBFs may wallshare each of their sides to save on casings, heating coils, and buses/hatches. 
-Overlapping EBFs side-by-side is the most effective and highly recommended because it saves a significant amount of 
-heating coils and reduces the cost of additional EBFs.
+EBFs podem compartilhar cada um de seus lados para economizar em revestimentos, bobinas de aquecimento e barramentos/válvulas. 
+Sobrepor EBFs lado a lado é o mais eficaz e altamente recomendado, pois economiza uma quantidade significativa de 
+bobinas de aquecimento e reduz o custo de EBFs adicionais.
 
-For example, a quad-shared EBF requires only 42 heating coils to build instead of the full 64. 
-The only downside is the difficulty in upgrading heating coils because they must all be the same tier for the structure(s) to form. 
+Por exemplo, um EBF quádruplo compartilhado requer apenas 42 bobinas de aquecimento para construir, em vez de todas as 64. 
+A única desvantagem é a dificuldade em melhorar as bobinas de aquecimento, pois todas precisam ser do mesmo nível para que a(s) estrutura(s) se forme(m). 
 
-Sharing a maintenance hatch, output bus, and input hatch is also quite useful, but do NOT share energy hatches because the EBF frequently needs to be overclocked to a higher voltage tier which uses the maximum 4A from two energy hatches. Splitting that between two machines is simply not possible and causes one to power fail. 
+Compartilhar uma válvula de manutenção, um barramento de saída e uma válvula de entrada também é bastante útil, mas NÃO compartilhe válvulas de energia, pois o EBF frequentemente precisa fazer overclock para um nível de tensão mais alto, o que usa o máximo de 4A de duas válvulas de energia. Dividir isso entre duas máquinas simplesmente não é possível e faz com que uma delas sofra falha de energia. 
 
-To easily reach the buses and hatches without having to run your logistics under the machine, you may choose to rotate the controller block 90 degrees with a wrench and build the quad EBF sideways.
+Para alcançar facilmente os barramentos e válvulas sem ter que passar sua logística por baixo da máquina, você pode optar por girar o bloco controlador em 90 graus com uma chave inglesa e construir o EBF quádruplo de lado.
 
 > [!CAUTION]
-> There are a few potential hazards for GregTech multiblocks that could cause them to power fail or even ++**explode**++. 
-> * Do not expose the EBF to the rain. 
-> * Do not block the muffler hatch with any sort of block, cable, or pipe. 
-> * Do not exceed the voltage tier of the energy hatches. 
-> * Provide consistent power during the entire recipe. 
-> * Ensure there is space for any outputs if void protection is enabled.
+> Existem alguns perigos potenciais para multiblocos do GregTech que podem fazê-los sofrer falha de energia ou até ++**explodir**++. 
+> * Não exponha o EBF à chuva. 
+> * Não bloqueie a válvula silenciadora com nenhum tipo de bloco, cabo ou tubo. 
+> * Não exceda o nível de tensão das válvulas de energia. 
+> * Forneça energia consistente durante toda a receita. 
+> * Certifique-se de que haja espaço para todas as saídas se a proteção contra descarte (void protection) estiver ativada.
 
-# Usage
-The EBF is finally ready for use once the structure is formed and all maintenance issues are repaired. However, there are no LV recipes despite the player only having access to LV energy hatches; processing <ItemImage id="gregtech:gt.metaitem.01:11305" /> steel and <ItemImage id="gregtech:gt.metaitem.01:11019" /> aluminium requires at least MV power. 
+# Uso
+O EBF está finalmente pronto para uso assim que a estrutura for formada e todos os problemas de manutenção forem reparados. No entanto, não há receitas LV, apesar de o jogador ter acesso apenas a válvulas de energia LV; processar <ItemImage id="gregtech:gt.metaitem.01:11305" /> aço e <ItemImage id="gregtech:gt.metaitem.01:11019" /> alumínio requer pelo menos energia MV. 
 
-The solution is to build two energy hatches into the structure to [overclock](../../tierskipping-overcloking-parallels/overclocking.md) the machine to the next voltage tier. Energy hatches normally only pull 1A of power but they are capable of pulling up to 2A for scenarios such as this. This means two energy hatches can pull 4A of power, or the equivalent of 1A of the next voltage tier.
+A solução é construir duas válvulas de energia na estrutura para fazer [overclock](../../tierskipping-overcloking-parallels/overclocking.md) na máquina para o próximo nível de tensão. Válvulas de energia normalmente puxam apenas 1A de energia, mas são capazes de puxar até 2A para cenários como este. Isso significa que duas válvulas de energia podem puxar 4A de energia, ou o equivalente a 1A do próximo nível de tensão.
 
-Supplying a continuous 4A of power requires at least four [singleblock](../../singleblock/singleblock-index.md) <ItemImage id="gregtech:gt.blockmachines:1115" /> steam turbines nearby. The recipes for steel and aluminium only consume 120 EU/t so there can be some cable loss but not very much. 
+Fornecer 4A contínuos de energia requer pelo menos quatro turbinas a vapor de [bloco único](../../singleblock/singleblock-index.md) <ItemImage id="gregtech:gt.blockmachines:1115" /> por perto. As receitas de aço e alumínio consomem apenas 120 EU/t, então pode haver alguma perda de cabo, mas não muita. 
 
-The following are the two methods for meeting these power requirements and running the EBF. These both assume that the player is **NOT** using superconductor wires which have zero cable loss regardless of the amps or distance.
+A seguir estão os dois métodos para atender a esses requisitos de energia e operar o EBF. Ambos assumem que o jogador **NÃO** está usando fios supercondutores, que têm perda de cabo zero independentemente da amperagem ou distância.
 
-## Method 1: Minimize the Cable Loss
+## Método 1: Minimizar a Perda de Cabo
 <GameScene interactive={true} width="240" height="240" zoom="1.5">
   <ImportStructure src="/assets/structures/powering_ebf_1.snbt" />
   <RemoveBlocks id="Railcraft:residual.heat" />
 </GameScene>
 
-Place <u>four</u> steam turbines close to the energy hatches to keep losses at a minimum.
-* Only four steam turbines needed.
-* Cannot power anything else.
-* Lower cable loss.
+Coloque <u>quatro</u> turbinas a vapor perto das válvulas de energia para manter as perdas no mínimo.
+- Apenas quatro turbinas a vapor necessárias.
+- Não pode alimentar mais nada.
+- Menor perda de cabo.
 
-## Method 2: Buffer the Cable Loss
+## Método 2: Compensar a Perda de Cabo com Buffer
 <GameScene interactive={true} width="240" height="240" zoom="1.5">
   <ImportStructure src="/assets/structures/powering_ebf_2.snbt" />
   <RemoveBlocks id="Railcraft:residual.heat" />
 </GameScene>
 
-Place a <ItemImage id="gregtech:gt.blockmachines:171" /> Battery Buffer with 4+ slots near the energy hatches to cover any loss with extra turbines.
-* Five or more steam turbines needed.
-* Batteries and high-amp cables needed.
-* Can power other machines.
-* Higher cable loss.
+Coloque um <ItemImage id="gregtech:gt.blockmachines:171" /> Battery Buffer com 4+ slots perto das válvulas de energia para cobrir qualquer perda com turbinas extras.
+- Cinco ou mais turbinas a vapor necessárias.
+- Baterias e cabos de alta amperagem necessários.
+- Pode alimentar outras máquinas.
+- Maior perda de cabo.
 
-## Heat Capacity
-The heating coils built into the structure determine the heat capacity of the EBF and therefore which recipes it can run. Use a <ItemImage id="gregtech:gt.metaitem.01:32762" /> Portable Scanner on the controller to see its current heat capacity, and [NEI](/introduction/introduction-index.md) to see a recipe's minimum heat capacity. 
+## Capacidade de Calor
+As bobinas de aquecimento construídas na estrutura determinam a capacidade de calor do EBF e, portanto, quais receitas ele pode executar. Use um <ItemImage id="gregtech:gt.metaitem.01:32762" /> Portable Scanner no controlador para ver sua capacidade de calor atual e o [NEI](/introduction/introduction-index.md) para ver a capacidade mínima de calor de uma receita. 
 
-For example, a cupronickel EBF has a heat capacity of 1,801K which is more than enough to smelt steel (1,000K) and aluminium (1,300K), but **NOT** <ItemImage id="gregtech:gt.metaitem.01:11856" /> silicon solar grade (2,273K). There is also a +100K heat bonus for every voltage tier past MV, as seen in the following chart:
+Por exemplo, um EBF de cuproníquel tem uma capacidade de calor de 1.801K, o que é mais do que suficiente para fundir aço (1.000K) e alumínio (1.300K), mas **NÃO** <ItemImage id="gregtech:gt.metaitem.01:11856" /> silício de grau solar (2.273K). Há também um bônus de calor de +100K para cada nível de tensão acima de MV, conforme visto no gráfico a seguir:
 
-<LineChart title="Heat Bonus" categories="LV,MV,HV,EV,IV,LuV,ZPM,UV,UHV,UEV,UIV,UMV,UXV,MAX,MAX+" yAxisUnit="K" width="600">
-  <Series name="Heat" data="0,0,100,200,300,400,500,600,700,800,900,1000,1100,1200,1300" color="#E15759"/>
+<LineChart title="Bônus de Calor" categories="LV,MV,HV,EV,IV,LuV,ZPM,UV,UHV,UEV,UIV,UMV,UXV,MAX,MAX+" yAxisUnit="K" width="600">
+  <Series name="Calor" data="0,0,100,200,300,400,500,600,700,800,900,1000,1100,1200,1300" color="#E15759"/>
 </LineChart>
 
-Exceeding the minimum heat capacity of a recipe grants two separate bonuses. The first is a 5% energy discount (**multiplicative**) for every 900K above. The second is a [perfect overclock](../../tierskipping-overcloking-parallels/overclocking.md#perfect-overclocking-44) for every 1,800K above. The latter is particularly strong because the EBF normally runs imperfect overclocks which are half as effective for the same amount of power.
+Exceder a capacidade mínima de calor de uma receita concede dois bônus separados. O primeiro é um desconto de energia de 5% (**multiplicativo**) para cada 900K acima. O segundo é um [overclock perfeito](../../tierskipping-overcloking-parallels/overclocking.md#perfect-overclocking-44) para cada 1.800K acima. Este último é particularmente forte porque o EBF normalmente executa overclocks imperfeitos, que têm metade da eficácia pela mesma quantidade de energia.
 
 > [!NOTE]
-> *Imperfect Overclock* - Consume 4x the power for 2x the speed (4/2).
-> *Perfect Overclock* - Consume 4x the power for 4x the speed (4/4).
+> *Overclock Imperfeito* - Consome 4x a potência para 2x a velocidade (4/2).
+> *Overclock Perfeito* - Consome 4x a potência para 4x a velocidade (4/4).
 
-For example, consider smelting <ItemImage id="TConstruct:materials:12" /> **Raw Aluminium** (1,300K) with HV power and <ItemImage id="gregtech:gt.blockcasings5:2" /> **Nichrome Coils**. The base recipe with nitrogen consumes 144,000 EU over 60 seconds at a rate of 120 EU/t. The heat capacity of the EBF is 3,701K or precisely 2,401K above the minimum heat capacity of the recipe. This means there are two 5% energy discounts and one perfect overclock. The result is a recipe that only consumes 130,200 EU over 15 seconds at a rate of 120 EU/t x 0.95 x 0.95 x 4 = 434 EU/t.
+Por exemplo, considere fundir <ItemImage id="TConstruct:materials:12" /> **Alumínio Bruto** (1.300K) com energia HV e <ItemImage id="gregtech:gt.blockcasings5:2" /> **Bobinas de Nicromo**. A receita base com nitrogênio consome 144.000 EU durante 60 segundos a uma taxa de 120 EU/t. A capacidade de calor do EBF é de 3.701K, ou exatamente 2.401K acima da capacidade mínima de calor da receita. Isso significa que há dois descontos de energia de 5% e um overclock perfeito. O resultado é uma receita que consome apenas 130.200 EU durante 15 segundos a uma taxa de 120 EU/t x 0,95 x 0,95 x 4 = 434 EU/t.
 
 > [!TIP]
-> * There can be more than one input bus/hatch which may be useful for holding the various fluid inputs (ie. hydrogen, oxygen, nitrogen, helium). A quadruple input hatch also works very well once they are unlocked in EV.
-> * It is highly recommended to build additional EBFs as their demand increases. Recipe times are intentionally long in GTNH to force the player into expanding their infrastructure.
-> * There is often more than one recipe for the same material so periodically scroll through [NEI](/introduction/introduction-index.md) to find the best one for you. For example, most ingots have a recipe with each of the noble gases to lower their smelting times, and steel can be made from wrought iron dust instead of iron dust for a significant time and energy discount.
-> * One MV EBF smelting wrought iron dust is as fast as 48 Bricked Blast Furnaces for making steel, and it can overclock beyond that.
+> * Pode haver mais de um barramento/válvula de entrada, o que pode ser útil para armazenar as várias entradas de fluidos (ex.: hidrogênio, oxigênio, nitrogênio, hélio). Uma válvula de entrada quádrupla também funciona muito bem assim que for desbloqueada em EV.
+> * É altamente recomendável construir EBFs adicionais conforme a demanda aumenta. Os tempos das receitas são intencionalmente longos no GTNH para forçar o jogador a expandir sua infraestrutura.
+> * Frequentemente há mais de uma receita para o mesmo material, então navegue periodicamente pelo [NEI](/introduction/introduction-index.md) para encontrar a melhor para você. Por exemplo, a maioria dos lingotes tem uma receita com cada um dos gases nobres para reduzir o tempo de fundição, e o aço pode ser feito a partir de pó de ferro forjado em vez de pó de ferro para um desconto significativo de tempo e energia.
+> * Um EBF MV fundindo pó de ferro forjado é tão rápido quanto 48 Bricked Blast Furnaces para fazer aço, e ele ainda pode fazer overclock além disso.
 
-# Troubleshooting
-## Incomplete Structure
-Check that it meets all the minimum requirements (number of casings, one maintenance hatch, one muffler hatch, and one or more energy hatches). If the EBF has everything, try forcing a structure check inside the GUI of the controller. Also check that nothing is inside the EBF, such as an invisible lighting block.
+# Solução de Problemas
+## Estrutura Incompleta
+Verifique se ela atende a todos os requisitos mínimos (número de revestimentos, uma válvula de manutenção, uma válvula silenciadora e uma ou mais válvulas de energia). Se o EBF tiver tudo, tente forçar uma verificação de estrutura dentro da interface do controlador. Verifique também se não há nada dentro do EBF, como um bloco de iluminação invisível.
 
-## Does not start
-Check that the recipe is correct (items, fluids, and programmed circuit). Also check that the muffler hatch is not blocked by a block, cable, or pipe. This problem could even occur if the EBF is not receiving any power at all. Check that cables are connected and that any steam turbines are pointed in the correct direction.
+## Não inicia
+Verifique se a receita está correta (itens, fluidos e circuito programado). Verifique também se a válvula silenciadora não está bloqueada por um bloco, cabo ou tubo. Esse problema pode até ocorrer se o EBF não estiver recebendo nenhuma energia. Verifique se os cabos estão conectados e se quaisquer turbinas a vapor estão apontadas na direção correta.
 
-## Runs for a second before turning off and voiding ingredients
-Check that enough EU is being supplied. There is probably too much cable loss or not enough steam turbines. Also check that any advanced mufflers have air filters in them.
+## Funciona por um segundo antes de desligar e descartar ingredientes
+Verifique se está sendo fornecido EU suficiente. Provavelmente há muita perda de cabo ou não há turbinas a vapor suficientes. Verifique também se quaisquer válvulas silenciadoras avançadas possuem filtros de ar dentro delas.
 
-## Not enough output space.
-Check that the output bus/hatch is not filled. The recipe may also be trying to output a gas which requires an output hatch on the top layer of the structure, as opposed to fluid outputs which require an output hatch on the bottom layer of the structure. If one of the outputs is not particularly important, try enabling void mode for items, fluids, or both.
+## Sem espaço de saída suficiente.
+Verifique se o barramento/válvula de saída não está cheio. A receita também pode estar tentando emitir um gás, o que exige uma válvula de saída na camada superior da estrutura, ao contrário das saídas de fluidos, que exigem uma válvula de saída na camada inferior da estrutura. Se uma das saídas não for particularmente importante, tente ativar o modo de descarte (void mode) para itens, fluidos ou ambos.

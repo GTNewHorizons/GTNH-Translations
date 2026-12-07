@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15760
+- gregtech:gt.blockmachines:15760
 bindings:
-  - {type: "betterquesting", id: "HvtY6xu3RAKjwhAZCTwK8A=="}
+- {type: "betterquesting", id: "HvtY6xu3RAKjwhAZCTwK8A=="}
 navigation:
   title: Bose-Einstein Condensate Maxwell Gate
   parent: ./bose_einstein_condensate_line.md
@@ -14,33 +14,33 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15760" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left" /> is a UIV tier multiblock for limiting condensate flow in only one direction in the [BEC Line](./bose_einstein_condensate_line.md)--similar to an ME storage bus. 
+O <ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left" /> é um multibloco de Nível UIV para limitar o fluxo de condensado em apenas uma direção na [Linha BEC](./bose_einstein_condensate_line.md)--semelhante a um barramento de armazenamento do ME (ME storage bus). 
 
-The Maxwell Gate may be emplaced anywhere on a BEC network and effectively splits it into two separate subnetworks that connect to the <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> on either side of the structure. Everything on the left network is exposed to the right network, but not the other way around. 
+O Maxwell Gate pode ser instalado em qualquer ponto de uma rede BEC e efetivamente a divide em duas sub-redes separadas que se conectam ao <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> em cada lado da estrutura. Tudo o que está na rede esquerda fica exposto à rede direita, mas não no sentido inverso. 
 
-The Maxwell Gate can also filter for specific condensates and only consumes 1A UIV while active, regardless of either network's status. 
+O Maxwell Gate também pode filtrar condensados específicos e consome apenas 1A UIV enquanto estiver ativo, independentemente do status de qualquer uma das redes. 
 
-Set the filter manually in the GUI of the controller or by filling input hatches with the original fluid of the desired condensate.
+Defina o filtro manualmente na interface (GUI) do controlador ou preenchendo escotilhas de entrada (input hatches) com o fluido original do condensado desejado.
 
 > [!WARNING]
-> In this guide, "Left Network" means exposed network, and "Right Network" is watching network. terms are unified for ease of explanation.
+> Neste guia, "Rede Esquerda" ("Left Network") significa rede exposta, e "Rede Direita" ("Right Network") é a rede observadora. Os termos são unificados para facilitar a explicação.
 >
-> You should check your machine's side and flipped status - the term `left` and `right` are based on default machine formation - flipping controller will change direction.
+> Você deve verificar o lado da sua máquina e o status de espelhamento - os termos `left` e `right` baseiam-se na formação padrão da máquina - espelhar o controlador mudará a direção.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UIV |
-| Structure Size (LxWxH) | 11x17x11 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UIV |
+| Tamanho da Estrutura (CxLxA) | 11x17x11 |
+| Energia | Qualquer escotilha permitida, incluindo Escotilhas Multi-Amp e a Laser |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
 > [!TIP]
-> You can check Maxwell Gate's side by checking controller animation - It shows some "flows" that moves from input network to output network.
+> Você pode verificar o lado do Maxwell Gate observando a animação do controlador - ele mostra alguns "fluxos" que se movem da rede de entrada para a rede de saída.
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:15760" handlerBlacklist="gt.recipe.researchStation" />
 
 <RecipesFor id="gregtech:gt.blockcasings.bec" handlerBlacklist="gt.recipe.researchStation" />
@@ -59,20 +59,20 @@ Set the filter manually in the GUI of the controller or by filling input hatches
 
 <RecipesFor id="gregtech:gt.blockcasings.bec:6" handlerBlacklist="gt.recipe.researchStation" />
 
-### Structure
+### Estrutura
 
-The Maxwell Gate has no tiered components, and can be rotated or flipped.
+O Maxwell Gate não possui componentes escalonados por nível e pode ser girado ou espelhado.
 
-The energy hatch may replace any electromagnetically-isolated casing anywhere on the structure. 
+A escotilha de energia pode substituir qualquer revestimento isolado eletromagneticamente em qualquer lugar da estrutura. 
 
-Multi-amp and laser energy hatches are supported, but it only ever consumes 1A UIV(33,554,432 EU/t) anyway.  
-Power tier doesn't matters, so you can provide 4A UEV, 16A UHV, or else.
+Escotilhas de energia multi-amp e a laser são suportadas, mas ele consome apenas 1A UIV(33.554.432 EU/t) de qualquer forma.  
+O nível de tensão não importa, então você pode fornecer 4A UEV, 16A UHV ou outro.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left" /> | 1, Front center, 6th layer |
+| <ItemLink id="gregtech:gt.blockmachines:15760" showIcon="left" /> | 1, Centro frontal, 6ª camada |
 | <ItemLink id="gregtech:gt.blockcasings.bec" showIcon="left" /> | 148 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:3" showIcon="left" /> | 92 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> | 75-90 |
@@ -81,73 +81,45 @@ Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showI
 | <ItemLink id="gregtech:gt.blockcasings.bec:4" showIcon="left" /> | 68 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:5" showIcon="left" /> | 40 |
 | <ItemLink id="gregtech:gt.blockcasings.bec:6" showIcon="left" /> | 24 |
-| <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> | 2, Center of each left and right casing |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 1+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Can replace any <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> | 2, Centro de cada revestimento esquerdo e direito |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Pode usar Regular, Multi-Amp, Laser</Tooltip> | 1+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Pode substituir qualquer <ItemLink id="gregtech:gt.blockcasings.bec:1" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-The Maxwell Gate may wallshare each of its sides to save few blocks, and can share 1 Energy Hatch between two machines.
+O Maxwell Gate pode compartilhar paredes em cada um de seus lados para economizar poucos blocos e pode compartilhar 1 Escotilha de Energia entre duas máquinas.
 
-## Usage
+## Uso
 
-The Maxwell Gate or BEC Diode is an optional step in the [BEC Line](./bose_einstein_condensate_line.md) for controlling condensate exposure/visibility. The Maxwell Gate does not push, pull, or buffer any condensate itself.
+O Maxwell Gate ou BEC Diode é uma etapa opcional na [Linha BEC](./bose_einstein_condensate_line.md) para controlar a exposição/visibilidade do condensado. O Maxwell Gate não empurra, puxa nem armazena em buffer nenhum condensado por si só.
 
-The Maxwell Gate may be emplaced anywhere on a BEC network and effectively splits it into two separate subnetworks that connect to the <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> on either side of the structure. Everything on the left network is exposed to everything on the right network, but not the other way around.
+O Maxwell Gate pode ser instalado em qualquer ponto de uma rede BEC e efetivamente a divide em duas sub-redes separadas que se conectam ao <ItemLink id="gregtech:gt.blockmachines:15476" showIcon="left" /> em cada lado da estrutura. Tudo o que está na rede esquerda fica exposto a tudo o que está na rede direita, mas não no sentido inverso.
 
-For the [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) to push condensate to a [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) through a Maxwell Gate, the Entanglement Apparatus __**must**__ be on the right network and the Containment Field __**must**__ be on the left network, as seen in the following image.  
-Equal distribution rules still apply; if multiple Containment Fields are available, then the condensate is split proportional to their total field strength.
+Para que o [<ItemLink id="gregtech:gt.blockmachines:15754" showIcon="left">Entanglement Apparatus</ItemLink>](./bose_einstein_condensate_entanglement_apparatus.md) envie condensado para um [<ItemLink id="gregtech:gt.blockmachines:15755" showIcon="left">Containment Fields</ItemLink>](./bose_einstein_condensate_containment_field.md) através de um Maxwell Gate, o Entanglement Apparatus __**deve**__ estar na rede direita e o Containment Field __**deve**__ estar na rede esquerda, conforme visto na imagem a seguir.  
+As regras de distribuição igualitária ainda se aplicam; se múltiplos Containment Fields estiverem disponíveis, o condensado é dividido proporcionalmente à força de campo total de cada um.
 
-For the [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) to pull condensate from a Containment Field through a Maxwell Gate, the Observation Array __**must**__ be on the right network and the Containment Field __**must**__ be on the left network, as seen in the following image.  
-Contaminant penalties still apply; each unrequested condensate significantly slows down processing speed and if there are ever more than three contaminants in the network at once then the recipe immediately fails and voids.  
+Para que o [<ItemLink id="gregtech:gt.blockmachines:15756" showIcon="left">Observation Array</ItemLink>](./bose_einstein_condensate_observation_array.md) puxe condensado de um Containment Field através de um Maxwell Gate, o Observation Array __**deve**__ estar na rede direita e o Containment Field __**deve**__ estar na rede esquerda, conforme visto na imagem a seguir.  
+As penalidades de contaminantes ainda se aplicam; cada condensado não solicitado reduz significativamente a velocidade de processamento e, se houver mais de três contaminantes na rede de uma só vez, a receita falha imediatamente e descarta (voids) o conteúdo.  
 
-![Valid and invalid Maxwell Gate setups - Image from Fox](/assets/images/multiblocks/bec_diode_setup.png)
+![Configurações válidas e inválidas do Maxwell Gate - Imagem de Fox](/assets/images/multiblocks/bec_diode_setup.png)
 
-The Maxwell Gate allows all condensate through by default but it can also filter for specific condensates.  
-Set the filter manually in the GUI of the controller <FloatingImage src="gtnhintergalactic:textures/gui/overlay_button/options.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={4.0} scaleY={4.0} />or by filling input hatches with the original fluid of the desired condensate. 
+O Maxwell Gate permite a passagem de todo condensado por padrão, mas também pode filtrar condensados específicos.  
+Defina o filtro manualmente na interface (GUI) do controlador <FloatingImage src="gtnhintergalactic:textures/gui/overlay_button/options.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={4.0} scaleY={4.0} />ou preenchendo escotilhas de entrada com o fluido original do condensado desejado. 
 
-Filtering is particularly useful for passive condensate production and prevents contaminants from being exposed to the Observation Array. Without it, condensate would have to be requested on-demand which could take a very long time since the Entanglement Apparatus cannot be overclocked.
+A filtragem é particularmente útil para a produção passiva de condensado e impede que contaminantes sejam expostos ao Observation Array. Sem ela, o condensado teria de ser solicitado sob demanda, o que poderia levar muito tempo, já que o Entanglement Apparatus não pode receber overclock.
 
-### OpenComputers Integration
-The Maxwell Gate is automatable with OpenComputers and has a few additional functions/methods compared to standard GregTech multiblocks, as seen below. These can be used to dynamically change the condensate filter with a script, instead of using actual fluids and input hatches.
+### Integração com OpenComputers
+O Maxwell Gate é automatizável com OpenComputers e possui algumas funções/métodos adicionais em comparação aos multiblocos padrão do GregTech, conforme visto abaixo. Eles podem ser usados para alterar dinamicamente o filtro de condensado com um script, em vez de usar fluidos reais e escotilhas de entrada.
 
 ```lua
--- List all available methods for the Maxwell Gate
+-- Lista todos os métodos disponíveis para o Maxwell Gate
 local component = require('component')
 local bec_diode = component.bec_diode
 
 for k,v in pairs(bec_diode) do print(k,v) end
 
--- Returns the fluid name of the current condensate filter
+-- Retorna o nome de fluido do filtro de condensado atual
 bec_diode.getCondensateFilter()
 
--- Sets the condensate filter to the given fluid name
+-- Define o filtro de condensado para o nome de fluido informado
 bec_diode.setCondensateFilter('name')
-```
-
-Below table shows fluid name OpenComputers uses, and which condensate matches. 
-| Condensate | Names in OC |
-| --- | --- |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:941" showIcon="left" /> | entangled_neutronium |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:942" showIcon="left" /> | entangled_cosmicneutronium |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:943" showIcon="left" /> | entangled_bedrockium |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:944" showIcon="left" /> | entangled_chromaticglass |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:945" showIcon="left" /> | entangled_celestialtungsten |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:946" showIcon="left" /> | entangled_infinity |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:947" showIcon="left" /> | entangled_hypogen |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:948" showIcon="left" /> | entangled_transcendentmetal |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:949" showIcon="left" /> | entangled_dimshiftedsuperfluid |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:950" showIcon="left" /> | entangled_phononmedium |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:951" showIcon="left" /> | entangled_quarkgluonplasma |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:952" showIcon="left" /> | entangled_spacetime |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:953" showIcon="left" /> | entangled_time |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:954" showIcon="left" /> | entangled_space |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:955" showIcon="left" /> | entangled_cosmicsolder |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:956" showIcon="left" /> | entangled_mhdcsm |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:957" showIcon="left" /> | entangled_magmatter |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:958" showIcon="left" /> | entangled_universium |
-| <ItemLink id="NotEnoughItems:neiFluidDisplay:959" showIcon="left" /> | entangled_eternity |
-
-
-## References
-- [GTNH Wiki : Bose-Einstein Condensate Maxwell Gate](https://wiki.gtnewhorizons.com/wiki/Bose-Einstein_Condensate_Maxwell_Gate)

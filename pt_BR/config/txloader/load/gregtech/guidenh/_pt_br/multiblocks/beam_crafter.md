@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:3015
+- gregtech:gt.blockmachines:3015
 bindings:
-  - {type: "betterquesting", id: "xTkeDXIZSlmRkde8LZgzLw=="}
+- {type: "betterquesting", id: "xTkeDXIZSlmRkde8LZgzLw=="}
 navigation:
   title: Beam Crafter
   parent: ./large_hadron_collider.md
@@ -15,22 +15,22 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:3015" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" /> is a UV tier multiblock that captures particle beams for crafting recipes.
+O <ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" /> é um multibloco de Nível UV que captura feixes de partículas para receitas de fabricação.
 
-If necessary, use the [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" />](./beam_mirror.md), [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md), and/or the [<ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" />](./beam_stabilizer.md) to control the flow of particle beams following the [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md).
+Se necessário, use o [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" />](./beam_mirror.md), o [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) e/ou o [<ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" />](./beam_stabilizer.md) para controlar o fluxo dos feixes de partículas provenientes do [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UV |
-| Structure Size (LxWxH) | 11x17x5 |
-| Power | Any Hatches allowed, includes Multi-Amp and Laser Hatches |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Nível de Desbloqueio | UV |
+| Tamanho da Estrutura (CxLxA) | 11x17x5 |
+| Energia | Qualquer Escotilha permitida, incluindo Multi-Amp e a Laser |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 
 <RecipesFor id="gregtech:gt.blockmachines:3015" handlerBlacklist="gt.recipe.scanner" />
 
@@ -40,47 +40,47 @@ If necessary, use the [<ItemLink id="gregtech:gt.blockmachines:3016" showIcon="l
 
 <RecipesFor id="gregtech:gt.blockmachines:10503" handlerBlacklist="gt.recipe.scanner" />
 
-### Structure
+### Estrutura
 
-The Beam Crafter has no tiered components. The glass can be any tier and has no effect on the operation of the machine.
+O Beam Crafter não possui componentes escalonados por nível. O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-The Beam Crafter can be rotated or flipped.
+O Beam Crafter pode ser girado ou espelhado.
 
-<ItemLink id="gregtech:gt.blockmachines:2715" showIcon="left" /> and <ItemLink id="gregtech:gt.blockmachines:2714" showIcon="left" /> are incompatible with the Beam Crafter, so use regular or stocking input buses/hatches.
+<ItemLink id="gregtech:gt.blockmachines:2715" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:2714" showIcon="left" /> são incompatíveis com o Beam Crafter, portanto use barramentos/escotilhas comuns ou com estoque (stocking).
 
-Multi-Amp and Laser Energy Hatches are supported, but they **do not overclock** the machine.
+Escotilhas de Energia Multi-Amp e a Laser são suportadas, mas elas **não fazem overclock** na máquina.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" /> | 1, Front center, 1st layer |
+| <ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" /> | 1, Frente central, 1ª camada |
 | <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> | 0-225 |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 26 |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer Vidro Escalonado | 26 |
 | <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 16 |
-| <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 2, Center of both ends of the structure |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Can use Regular, Multi-Amp, Laser</Tooltip> | 1+, Can replace any <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Can replace any <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Can replace any <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1+, Can replace any <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Output Hatch | 0+, Can replace any <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 2, Centro de ambas as extremidades da estrutura |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Pode usar Comum, Multi-Amp, Laser</Tooltip> | 1+, Pode substituir qualquer <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 1+, Pode substituir qualquer <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilha de Entrada | 0+, Pode substituir qualquer <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 1+, Pode substituir qualquer <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Escotilha de Saída | 0+, Pode substituir qualquer <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-Beam Crafters may wallshare each of their sides to save on casings and glass. However, it is not possible to share the beam input hatches due to the restrictions on their locations.
+Beam Crafters podem compartilhar paredes em cada um de seus lados para economizar revestimentos e vidro. No entanto, não é possível compartilhar as escotilhas de entrada de feixe devido às restrições em suas localizações.
 
-## Usage
-The Beam Crafter is the final step in the [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md) and captures one or more of the output particle beams for recipes. More specifically, it permanently buffers up to 2B of each particle type and only ever consumes them when a recipe requires them.
+## Uso
+O Beam Crafter é a etapa final no [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md) e captura um ou mais dos feixes de partículas de saída para receitas. Mais especificamente, ele armazena permanentemente em buffer até 2B de cada tipo de partícula e só os consome quando uma receita os exige.
 
-There is no passive decay and it does not matter which beam input hatch the particles enter through.
+Não há decaimento passivo e não importa por qual escotilha de entrada de feixe as partículas entrem.
 
-Beam Crafter recipes start immediately upon receiving any valid inputs and only finish when the machine receives enough of the required particles, similar to how the [<ItemLink id="gregtech:gt.blockmachines:15331" showIcon="left" />](./research_station.md) consumes computation. Therefore, the duration of recipes is strictly determined by the rate at which particles are consumed. It could be instantaneous if there are enough particles stored in the buffer, or last forever if the collision energy of the LHC is not high enough to produce the required particles.
+As receitas do Beam Crafter começam imediatamente ao receber quaisquer entradas válidas e só terminam quando a máquina recebe partículas suficientes exigidas, de forma semelhante a como a [<ItemLink id="gregtech:gt.blockmachines:15331" showIcon="left" />](./research_station.md) consome computação. Portanto, a duração das receitas é estritamente determinada pela taxa na qual as partículas são consumidas. Ela pode ser instantânea se houver partículas suficientes armazenadas no buffer, ou durar para sempre se a energia de colisão do LHC não for alta o bastante para produzir as partículas exigidas.
 
-All available recipes are listed in the following table along with their requirements and the module(s) that can produce both particles on their own. The "None" column refers to using only a [<ItemLink id="gregtech:gt.blockmachines:10506" showIcon="left" />](./source_chamber.md) to produce the required particles - no LHC necessary.
+Todas as receitas disponíveis estão listadas na tabela a seguir junto com seus requisitos e o(s) módulo(s) que podem produzir ambas as partículas por conta própria. A coluna "Nenhum" refere-se ao uso apenas de uma [<ItemLink id="gregtech:gt.blockmachines:10506" showIcon="left" />](./source_chamber.md) para produzir as partículas exigidas — sem necessidade do LHC.
 
-| Recipe | Tier | Particle 1 || Particle 2 || Modules |||||
+| Receita | Nível | Partícula 1 || Partícula 2 || Módulos |||||
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ^^ | ^^ | Type | Amount | Type | Amount | None | CMS | ATLAS | ALICE | LHCb |
+| ^^ | ^^ | Tipo | Quantidade | Tipo | Quantidade | Nenhum | CMS | ATLAS | ALICE | LHCb |
 | <ItemLink id="miscutils:dustNeptunium238" showIcon="left" /> | EV | <ItemLink id="gtnhlanth:particle:12" showIcon="left" /> | 250 | <ItemLink id="gtnhlanth:particle:12" showIcon="left" /> | 250 | &a✓ | &c✗ | &a✓ | &a✓ | &c✗ |
 | <ItemLink id="miscutils:particleBase:24" showIcon="left" />(1) | LuV | <ItemLink id="gtnhlanth:particle:11" showIcon="left" /> | 120 | <ItemLink id="gtnhlanth:particle:5" showIcon="left" /> | 720 | &a✓ | &a✓ | &a✓ | &c✗ | &c✗ |
 | <ItemLink id="miscutils:particleBase:24" showIcon="left" />(64) | ^^ | <ItemLink id="gtnhlanth:particle:11" showIcon="left" /> | 5 | <ItemLink id="gtnhlanth:particle:6" showIcon="left" /> | 3 | &c✗ | &a✓ | &a✓ | &c✗ | &c✗ |
@@ -107,8 +107,8 @@ All available recipes are listed in the following table along with their require
 | <ItemLink id="NotEnoughItems:neiFluidDisplay:183" showIcon="left" /> | ^^ | <ItemLink id="gtnhlanth:particle:4" showIcon="left" /> | 50 | <ItemLink id="gtnhlanth:particle:3" showIcon="left" /> | 5 | &c✗ | &c✗ | &c✗ | &c✗ | &a✓ |
 {: widths="200, 30, 90, 40, 90, 40, 32, 32, 32, 32, 32"}
 
-The CMS module only supports a few basic recipes such as the two for unknown particles. The ATLAS module supports nearly every recipe because it has such a large pool of particles, but that also makes it difficult to obtain any one in particular. The ALICE module is also quite flexible, but its pool is much smaller for more concentrated crafts. The LHCb module supports the most advanced recipes like the ZPIC wafer and stable boson containment unit, and has a higher yield of the two rarest particles.
+O módulo CMS suporta apenas algumas receitas básicas, como as duas de partículas desconhecidas. O módulo ATLAS suporta quase todas as receitas porque tem um conjunto de partículas muito grande, mas isso também torna difícil obter qualquer uma em particular. O módulo ALICE também é bastante flexível, mas seu conjunto é bem menor para criações mais concentradas. O módulo LHCb suporta as receitas mais avançadas, como o wafer ZPIC e a unidade estável de contenção de bósons, e tem um rendimento maior das duas partículas mais raras.
 
-## References
+## Referências
 
-- [GTNH Wiki : Beam Crafter](https://wiki.gtnewhorizons.com/wiki/Beam_Crafter)
+- [Wiki do GTNH : Beam Crafter](https://wiki.gtnewhorizons.com/wiki/Beam_Crafter)

@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - Railcraft:machine.alpha:12
+- Railcraft:machine.alpha:12
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMHw=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAMHw=="}
 navigation:
   title: Advanced Coke Oven
   parent: ./multiblocks_index.md
@@ -16,70 +16,70 @@ navigation:
   <ImportStructureLib controller="Railcraft:machine.alpha:12" />
 </GameScene>
 
-The <ItemImage id="Railcraft:machine.alpha:12" /> Advanced Coke Oven (ACO) is an MV tier multiblock for burning logs into charcoal. 
+O <ItemImage id="Railcraft:machine.alpha:12" /> Advanced Coke Oven (ACO) é um multibloco de Nível MV para queimar troncos e transformá-los em carvão vegetal.
 
-The ACO is a direct upgrade to the basic [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md) because it is 90x faster, but it requires a burnable fuel such as the very charcoal that it produces and it does not produce creosote oil. Therefore, the ACO's maximum output is 1 charcoal per second, but its net output is 15 charcoal per 16 seconds. 
+O ACO é uma melhoria direta em relação ao [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md) básico por ser 90x mais rápido, mas exige um combustível queimável, como o próprio carvão vegetal que produz, e não produz óleo de creosoto. Portanto, a saída máxima do ACO é de 1 carvão vegetal por segundo, mas sua saída líquida é de 15 carvões vegetais a cada 16 segundos.
 
-The ACO does not consume power and is initially faster than the [<ItemLink id="gregtech:gt.blockmachines:15546" showIcon="left" />](./pyrolyse_oven.md), but that quickly changes as better heating coils and energy hatches are unlocked. 
+O ACO não consome energia e é inicialmente mais rápido que o [<ItemLink id="gregtech:gt.blockmachines:15546" showIcon="left" />](./pyrolyse_oven.md), mas isso muda rapidamente à medida que melhores bobinas de aquecimento e escotilhas de energia são desbloqueadas.
 
-The ACO is superseded by the [<ItemLink id="gregtech:gt.blockmachines:15543" showIcon="left" />](./industrial_coke_oven.md) in EV.
+O ACO é substituído pelo [<ItemLink id="gregtech:gt.blockmachines:15543" showIcon="left" />](./industrial_coke_oven.md) em EV.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | MV |
-| Structure Size (LxWxH) | 3x3x4 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces 80 gibbl/s pollution |
+| Nível de Desbloqueio | MV |
+| Tamanho da Estrutura (CxLxA) | 3x3x4 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Produz 80 gibbl/s de poluição |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 
 <RecipesFor id="dreamcraft:AdvancedCokeOvenBrick" handlerId="gt.recipe.blastfurnace" />
 
 <RecipesFor id="Railcraft:machine.alpha:12" />
 
-### Structure
+### Estrutura
 
-The ACO consists of a single type of block and does not have a controller or any buses/hatches. The <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> does not visualize/build the structure, but it is very easy to build.
+O ACO consiste em um único tipo de bloco e não possui controlador nem barramentos/escotilhas. O <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> não visualiza/constrói a estrutura, mas ela é muito fácil de montar.
 
-ACO cannot be rotated at all.
+O ACO não pode ser girado de forma alguma.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="Railcraft:machine.alpha:12" showIcon="left" /> | 34, 3x3x4 with hollow 1x1x2 center |
+| <ItemLink id="Railcraft:machine.alpha:12" showIcon="left" /> | 34, 3x3x4 com centro oco de 1x1x2 |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-As a Railcraft multiblock, **the ACO <Color id="red">cannot wallshare</Color> any part of its structure** and must be at least one block apart from other ACOs to form.
+Como um multibloco do Railcraft, **o ACO <Color id="red">não pode compartilhar paredes</Color> em nenhuma parte de sua estrutura** e deve ficar a pelo menos um bloco de distância de outros ACOs para se formar.
 
-## Usage
+## Uso
 
 <GameScene wrap="square" align="right" width="300" height="300">
   <ImportStructure src="/assets/structures/aco_loop.snbt" />
 </GameScene>
 
-The ACO produces one charcoal per second from logs. That is 90x faster than the basic [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md), but it requires a burnable fuel such as the very charcoal that it produces and it does not produce creosote oil. Charcoal has a burntime of 1600 ticks which fuels the ACO for 16 seconds, resulting in a net loss of only 1/16 of the total output. The ACO can also turn coal into coal coke, sugar charcoal into sugar coke, and cactus charcoal into cactus coke (1 second each).
+O ACO produz um carvão vegetal por segundo a partir de troncos. Isso é 90x mais rápido que o [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md) básico, mas exige um combustível queimável, como o próprio carvão vegetal que produz, e não produz óleo de creosoto. O carvão vegetal tem um tempo de queima de 1600 ticks, o que alimenta o ACO por 16 segundos, resultando em uma perda líquida de apenas 1/16 da produção total. O ACO também pode transformar carvão mineral em coque de carvão, carvão vegetal de açúcar em coque de açúcar e carvão vegetal de cacto em coque de cacto (1 segundo cada).
 
-Inputs can be inserted into any block on any side of the structure and outputs can be extracted from any block on any side of the structure. The ACO does not auto-pull from adjacent inventories but it does auto-push. 
+As entradas podem ser inseridas em qualquer bloco em qualquer lado da estrutura e as saídas podem ser extraídas de qualquer bloco em qualquer lado da estrutura. O ACO não puxa automaticamente de inventários adjacentes, mas empurra automaticamente para eles.
 
-The scene on the side shows an example of a self-feeding loop using EnderIO conduits.
+A cena ao lado mostra um exemplo de ciclo de autoalimentação usando conduítes do EnderIO.
 
-### Charcoal Rate Comparison
+### Comparação da Taxa de Carvão Vegetal
 
-The [<ItemLink id="gregtech:gt.blockmachines:15546" showIcon="left" />](./pyrolyse_oven.md) is another option for turning logs into charcoal in the early game that can be overclocked, boosted with nitrogen, and scales with the tier of its heating coils. 
+O [<ItemLink id="gregtech:gt.blockmachines:15546" showIcon="left" />](./pyrolyse_oven.md) é outra opção para transformar troncos em carvão vegetal no início do jogo que pode receber overclock, ser impulsionado com nitrogênio e escala com o nível de suas bobinas de aquecimento.
 
-To help the player decide between the ACO and the Pyrolyse Oven, the following table compares their average charcoal per second for various recipes, heating coils, and overclocks. The cells highlighted green mean the Pyrolyse Oven is faster than the ACO and the cells highlighted in red mean the Pyrolyse Oven is slower. Note that the ACO does not consume any EU, but it also produces no fluid byproducts, which may also be a deciding factor depending on your current situation.
+Para ajudar o jogador a decidir entre o ACO e o Forno de Pirólise (Pyrolyse Oven), a tabela a seguir compara a média de carvão vegetal por segundo de ambos para várias receitas, bobinas de aquecimento e overclocks. As células destacadas em verde significam que o Forno de Pirólise é mais rápido que o ACO e as células destacadas em vermelho significam que o Forno de Pirólise é mais lento. Observe que o ACO não consome nenhum EU, mas também não produz subprodutos fluidos, o que também pode ser um fator decisivo dependendo da sua situação atual.
 
-| Overclocks | Pyrolyse Oven(Normal) ||| Pyrolyse Oven(With Nitrogen) ||| ACO |
+| Overclocks | Forno de Pirólise (Normal) ||| Forno de Pirólise (Com Nitrogênio) ||| ACO |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ^^ | Cupronickel | Kanthal | Nichrome | Cupronickel | Kanthal | Nichrome | ^^ |
+| ^^ | Cuproníquel | Kanthal | Nicromo | Cuproníquel | Kanthal | Nicromo | ^^ |
 | 0(MV) | <Color id="red">0.313/s</Color> | <Color id="red">0.625/s</Color> | <Color id="green">0.939/s</Color> | <Color id="red">0.625/s</Color> | <Color id="green">1.250/s</Color> | <Color id="green">1.887/s</Color> | 0.938/s |
 | 1(HV) | <Color id="red">0.625/s</Color> | <Color id="green">1.250/s</Color> | <Color id="green">1.887/s</Color> | <Color id="green">1.250/s</Color> | <Color id="green">2.500/s</Color> | <Color id="green">3.774/s</Color> | ^^ |
 | 2(EV) | <Color id="green">1.250/s</Color> | <Color id="green">2.500/s</Color> | <Color id="green">3.774/s</Color> | <Color id="green">2.500/s</Color> | <Color id="green">5.000/s</Color> | <Color id="green">7.692/s</Color> | ^^ |
 
-## References
+## Referências
 
-- [GTNH Wiki: Advanced Coke Oven](https://wiki.gtnewhorizons.com/wiki/Advanced_Coke_Oven)
+- [Wiki do GTNH: Advanced Coke Oven](https://wiki.gtnewhorizons.com/wiki/Advanced_Coke_Oven)

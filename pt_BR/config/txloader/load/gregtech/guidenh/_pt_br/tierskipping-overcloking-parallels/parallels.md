@@ -1,44 +1,44 @@
 ---
 navigation:
-  title: "Parallels"
+  title: "Paralelos"
   icon: gregtech:gt.blockmachines:31041
   parent: T_O_P_index.md
   position: -3
 ---
 
-# Parallels
+# Paralelos
 
 
-**Parallels** are the ability of a multiblock machine to process multiple copies of the same recipe in the same time interval. Singleblock machines do not have this ability.
+**Paralelos** são a capacidade de uma máquina multibloco processar múltiplas cópias da mesma receita no mesmo intervalo de tempo. Máquinas de bloco único não possuem essa capacidade.
 
-When a machine runs in parallel, its power draw becomes (actual parallels x actual recipe power), all input consumption and output production are multiplied by the actual number of parallels, and recipe time stays unchanged.
+Quando uma máquina opera em paralelo, seu consumo de potência torna-se (paralelos reais x potência real da receita), todo o consumo de insumos e a produção de saídas são multiplicados pelo número real de paralelos, e o tempo da receita permanece inalterado.
 
-After parallels are applied, the multiblock then calculates and attempts **[overclocking](overclocking.md)**, assuming [rated power](T_O_P_index.md#rated-power) is still sufficient. Parallels and batch mode are completely separate features.
+Após a aplicação dos paralelos, o multibloco então calcula e tenta fazer **[overclock](overclocking.md)**, assumindo que a [potência nominal](T_O_P_index.md#rated-power) ainda seja suficiente. Paralelos e modo em lote (batch mode) são recursos completamente separados.
 
-# Maximum Parallels
+# Paralelos Máximos
 
-Multiblocks have a parallel configuration window, and the maximum parallels can be manually lowered.
+Multiblocos possuem uma janela de configuração de paralelos, e o máximo de paralelos pode ser reduzido manualmente.
 
-- Machines without any special note default to 1 parallel, such as <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" />
-- <ItemLink id="gregtech:gt.blockmachines:15517" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15518" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15516" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15515" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15569" showIcon="left" />, and <ItemLink id="gregtech:gt.blockmachines:31150" showIcon="left" /> have a fixed maximum of 256 parallels
-- Most machines calculate maximum parallels from voltage or from the tier of a structure component. When a tooltip says "each voltage tier provides $$x$$ parallels", that is calculated from the sum of the voltage inputs of all Energy Hatches, capped at 15 (MAX+)
+- Máquinas sem nenhuma observação especial têm como padrão 1 paralelo, como <ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" />
+- <ItemLink id="gregtech:gt.blockmachines:15517" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15518" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15516" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15515" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15569" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:31150" showIcon="left" /> têm um máximo fixo de 256 paralelos
+- A maioria das máquinas calcula o máximo de paralelos a partir da tensão ou do nível de um componente da estrutura. Quando uma descrição diz "cada nível de tensão fornece $$x$$ paralelos", isso é calculado a partir da soma das entradas de tensão de todas as Válvulas de Energia, limitado a 15 (MAX+)
 
-Only <ItemLink id="gregtech:gt.blockmachines:1003" showIcon="left" /> and <ItemLink id="gregtech:gt.blockmachines:1132" showIcon="left" /> have cross-recipe parallels, meaning a single parallel batch can contain multiple distinct recipes.
+Apenas <ItemLink id="gregtech:gt.blockmachines:1003" showIcon="left" /> e <ItemLink id="gregtech:gt.blockmachines:1132" showIcon="left" /> possuem paralelos entre receitas (cross-recipe parallels), o que significa que um único lote paralelo pode conter múltiplas receitas distintas.
 
-In practice, the bottleneck on actual parallels is usually the machine's maximum parallel limit.
+Na prática, o gargalo nos paralelos reais geralmente é o limite máximo de paralelos da máquina.
 
-# Overclocking After Reaching 1 Tick (1tOC)
+# Overclock Após Atingir 1 Tick (1tOC)
 
-When overclocking would reduce actual recipe time below 1 tick, recipe duration is clamped to 1 tick and the extra overclocking is converted into an additional parallel multiplier. This is called **1tOC**.
+Quando o overclock reduziria o tempo real da receita para menos de 1 tick, a duração da receita é fixada em 1 tick e o overclock extra é convertido em um multiplicador de paralelos adicional. Isso é chamado de **1tOC**.
 
-$$\text{1tOC compensation factor} = \left\lceil\frac{1 \text{ tick}}{\text{actual duration (floating point)}}\right\rceil$$
+$$\text{Fator de compensação 1tOC} = \left\lceil\frac{1 \text{ tick}}{\text{duração real (ponto flutuante)}}\right\rceil$$
 
-This compensation factor increases the machine's maximum parallels by the corresponding multiplier. Because the result is rounded up, it always benefits the player.
+Esse fator de compensação aumenta o máximo de paralelos da máquina pelo multiplicador correspondente. Como o resultado é arredondado para cima, ele sempre beneficia o jogador.
 
-Machines that do not support 1tOC:
-- All singleblock machines
+Máquinas que não suportam 1tOC:
+- Todas as máquinas de bloco único
 - <ItemLink id="gregtech:gt.blockmachines:13532" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:15410" showIcon="left" />, <ItemLink id="gregtech:gt.blockmachines:5001" showIcon="left" />
 
-# Equivalence Between Parallels and Perfect Overclocks
+# Equivalência Entre Paralelos e Overclocks Perfeitos
 
-**[Parallels](parallels.md)** can be treated as the equivalent of perfect overclocks. A machine with a maximum of $$n$$ parallels is effectively equivalent to having $$\log_4{n}$$ opportunities to convert imperfect overclocks into perfect ones, making the machine run at $$\sqrt{n}$$ times the speed.
+**[Paralelos](parallels.md)** podem ser tratados como o equivalente a overclocks perfeitos. Uma máquina com um máximo de $$n$$ paralelos é efetivamente equivalente a ter $$\log_4{n}$$ oportunidades de converter overclocks imperfeitos em perfeitos, fazendo a máquina operar a $$\sqrt{n}$$ vezes a velocidade.

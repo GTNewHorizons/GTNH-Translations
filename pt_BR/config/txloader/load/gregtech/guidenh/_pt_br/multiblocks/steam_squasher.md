@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31078
+- gregtech:gt.blockmachines:31078
 bindings:
-  - {type: "betterquesting", id: "Plg8vg0gS9Ks2Ddc5sIVOg"}
+- {type: "betterquesting", id: "Plg8vg0gS9Ks2Ddc5sIVOg"}
 navigation:
   title: Steam Squasher
   parent: ./multiblocks_index.md
@@ -14,25 +14,25 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:31078" tier={1} />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:31078" showIcon="left" /> is a multiblock Compressor available in the Steam age. It uses steam to compress materials in batches. As an upgrade to the singleblock Steam Compressor, it can process up to eight copies of the same recipe at once, making material blocks, Compressed Fireclay, and Compressed Air Cells.
+O <ItemLink id="gregtech:gt.blockmachines:31078" showIcon="left" /> é um Compressor multibloco disponível na Era do Vapor (Steam age). Ele usa vapor para comprimir materiais em lotes. Como uma melhoria em relação ao Steam Compressor monobloco, ele pode processar até oito cópias da mesma receita de uma vez, produzindo blocos de materiais, Compressed Fireclay e Compressed Air Cells.
 
-The machine has basic bronze and high pressure steel structures that share the same controller. Upgrading to the high pressure structure increases throughput, but does not raise the maximum recipe tier or replace machines with special compression tiers.
+A máquina possui estruturas básicas de bronze e de alta pressão de aço que compartilham o mesmo controlador. Atualizar para a estrutura de alta pressão aumenta a vazão, mas não eleva o nível máximo da receita nem substitui máquinas com níveis especiais de compressão.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | Steam; the controller recipe requires Pistons, Tumbaga Gears, a Tumbaga Frame Box, and other materials |
-| Dimensions | Three blocks wide, seven blocks deep, and three blocks tall; controller at the front center of the second layer |
-| Power | Exactly one Steam Hatch; no Energy Hatch |
-| Recipe range | Ordinary Compressor recipes at LV or below, requiring no more than 32 EU/t |
-| Special limit | Cannot process recipes requiring a special compression tier; the high pressure steel structure does not unlock them |
-| Parallels | Up to eight copies of the same recipe; the high pressure structure does not raise this limit |
-| Processing bonuses | The basic structure runs at 125% of a singleblock bronze Steam Compressor's speed and 62.5% of its steam consumption rate per parallel |
-| Upgrades and overclocking | The high pressure structure doubles speed and steam consumption rate; no voltage overclocking |
-| Maintenance and pollution | No maintenance, no pollution, and no Muffler Hatch required |
+| Nível de desbloqueio | Steam; a receita do controlador exige Pistons, Tumbaga Gears, uma Tumbaga Frame Box e outros materiais |
+| Dimensões | Três blocos de largura, sete blocos de profundidade e três blocos de altura; controlador no centro frontal da segunda camada |
+| Energia | Exatamente uma Escotilha de Vapor (Steam Hatch); sem Escotilha de Energia (Energy Hatch) |
+| Faixa de receitas | Receitas comuns de Compressor em LV ou inferior, exigindo no máximo 32 EU/t |
+| Limite especial | Não pode processar receitas que exijam um nível especial de compressão; a estrutura de alta pressão de aço não as desbloqueia |
+| Paralelos | Até oito cópias da mesma receita; a estrutura de alta pressão não aumenta esse limite |
+| Bônus de processamento | A estrutura básica funciona a 125% da velocidade de um Steam Compressor monobloco de bronze e a 62,5% de sua taxa de consumo de vapor por paralelo |
+| Atualizações e overclocking | A estrutura de alta pressão dobra a velocidade e a taxa de consumo de vapor; sem overclocking de tensão |
+| Manutenção e poluição | Sem manutenção, sem poluição e sem necessidade de Escotilha de Silenciador (Muffler Hatch) |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller, basic casing, and Steam Hatch are shown below. Click the items in the table to view recipes for the other components.
+As receitas atuais para o controlador, revestimento básico e Steam Hatch são exibidas abaixo. Clique nos itens da tabela para ver as receitas dos outros componentes.
 
 <RecipesFor id="gregtech:gt.blockmachines:31078" />
 
@@ -40,124 +40,124 @@ The current recipes for the controller, basic casing, and Steam Hatch are shown 
 
 <RecipesFor id="gregtech:gt.blockmachines:31040" />
 
-### Structure Materials
+### Materiais da Estrutura
 
-The following quantities assume one Steam Hatch, one Input Bus, and one Output Bus. The basic structure uses Bronze Plated Bricks, Bronze Pipe Casings, and Iron Blocks, while the high pressure structure uses their steel counterparts. **The casings, Pipe Casings, and metal blocks in one machine must all be of the same tier.**
+As quantidades a seguir pressupõem um Steam Hatch, um Input Bus e um Output Bus. A estrutura básica usa Bronze Plated Bricks, Bronze Pipe Casings e Iron Blocks, enquanto a estrutura de alta pressão usa seus equivalentes de aço. **Os revestimentos (casings), Pipe Casings e blocos de metal em uma mesma máquina devem ser todos do mesmo nível.**
 
-| Component | Basic structure | High pressure structure | Quantity and position |
+| Componente | Estrutura básica | Estrutura de alta pressão | Quantidade e posição |
 | --- | --- | --- | --- |
-| Casing | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 27 in the basic setup; may be replaced with the hatches or buses below, but at least 14 actual casings must remain |
-| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Ten: eight around the front controller and two more along the center of the second layer inside the structure |
-| Metal block | <ItemLink id="minecraft:iron_block" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmetal6:13" showIcon="left" /> | Six: three on each of the second and third layers in the fifth row counted from the front |
-| Controller | <ItemLink id="gregtech:gt.blockmachines:31078" showIcon="left" /> | Same controller | One, at the front center of the second layer |
-| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Same hatch | Exactly one, replacing a casing |
-| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Fluid Input Hatch | For example, <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> | Same hatch | Optional, replacing a casing; supplies recipe fluids |
+| Revestimento (Casing) | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 27 na configuração básica; podem ser substituídos pelas escotilhas ou barramentos abaixo, mas pelo menos 14 revestimentos reais devem permanecer |
+| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Dez: oito ao redor do controlador frontal e mais dois ao longo do centro da segunda camada dentro da estrutura |
+| Bloco de metal | <ItemLink id="minecraft:iron_block" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmetal6:13" showIcon="left" /> | Seis: três em cada uma das segunda e terceira camadas na quinta fileira contada a partir da frente |
+| Controlador | <ItemLink id="gregtech:gt.blockmachines:31078" showIcon="left" /> | Mesmo controlador | Um, no centro frontal da segunda camada |
+| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Mesma escotilha | Exatamente um, substituindo um revestimento |
+| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Fluid Input Hatch | Por exemplo, <ItemLink id="gregtech:gt.blockmachines:51" showIcon="left" /> | Mesma escotilha | Opcional, substituindo um revestimento; fornece fluidos da receita |
 
-The new structure has 30 positions for casings or hatches. Installing the three required interfaces leaves 27 casings; adding one Fluid Input Hatch leaves 26. At least 14 actual casings must remain when adding more hatches or buses. Hatches and buses cannot replace Pipe Casings or metal blocks.
+A nova estrutura tem 30 posições para revestimentos ou escotilhas. Instalar as três interfaces exigidas deixa 27 revestimentos; adicionar uma Fluid Input Hatch deixa 26. Pelo menos 14 revestimentos reais devem permanecer ao adicionar mais escotilhas ou barramentos. Escotilhas e barramentos não podem substituir Pipe Casings ou blocos de metal.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. Master channel tier 1 selects the basic structure, and tier 2 selects the high pressure structure. After assisted construction, install the hatches and check the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. O canal mestre tier 1 seleciona a estrutura básica, e o tier 2 seleciona a estrutura de alta pressão. Após a construção assistida, instale as escotilhas e verifique a estrutura.
 
-## Machine Uses
+## Usos da Máquina
 
-The Steam Squasher uses the Compressor recipe map. When checking NEI, first confirm that the item has a Compressor recipe, then check its tier, input quantity, outputs, and special requirements.
+O Steam Squasher usa o mapa de receitas de Compressor. Ao verificar o NEI, primeiro confirme se o item tem uma receita de Compressor e, em seguida, verifique seu nível, quantidade de entrada, saídas e requisitos especiais.
 
-| Use | Common recipes and considerations |
+| Uso | Receitas comuns e considerações |
 | --- | --- |
-| Making material blocks | Eligible metals commonly use nine ingots to make one metal block; some dusts also have block compression recipes. Check NEI for the material and recipe tier. |
-| Making building blocks | Compresses Clay Balls, Bricks, Nether Bricks, Glowstone Dust, and other materials into their corresponding blocks; for example, four brick items make one brick block |
-| Making Compressed Fireclay | Compresses Fireclay Dust into Compressed Fireclay for later firing; the Compressor does not perform the firing step itself |
-| Producing Compressed Air Cells | Compresses Empty Cells into Compressed Air Cells for later air processing |
-| Other ordinary compression recipes | Processes Alloy Plates and other materials with eligible recipes; check the Compressor recipe in NEI to confirm compatibility |
+| Fabricação de blocos de materiais | Metais elegíveis geralmente usam nove barras (ingots) para fazer um bloco de metal; algumas dusts também têm receitas de compressão em bloco. Verifique o NEI para o material e o nível da receita. |
+| Fabricação de blocos de construção | Comprime Clay Balls, Bricks, Nether Bricks, Glowstone Dust e outros materiais em seus blocos correspondentes; por exemplo, quatro itens de tijolo fazem um bloco de tijolo |
+| Fabricação de Compressed Fireclay | Comprime Fireclay Dust em Compressed Fireclay para queima posterior; o Compressor não realiza a etapa de queima por si só |
+| Produção de Compressed Air Cells | Comprime Empty Cells em Compressed Air Cells para processamento posterior de ar |
+| Outras receitas comuns de compressão | Processa Alloy Plates e outros materiais com receitas elegíveis; verifique a receita de Compressor no NEI para confirmar a compatibilidade |
 
-### Air Cells and Later Oxygen Production
+### Air Cells e Produção Posterior de Oxigênio
 
-An ordinary compression recipe turns **one Empty Cell into one Compressed Air Cell**. Empty Cells enter through the steam Input Bus, and Compressed Air Cells leave through the steam Output Bus. This recipe only needs steam for power; it does not need an additional water supply, air supplied through an Input Hatch, or a special air collection device.
+Uma receita comum de compressão transforma **uma Empty Cell em uma Compressed Air Cell**. As Empty Cells entram pelo Steam Input Bus e as Compressed Air Cells saem pelo Steam Output Bus. Essa receita precisa apenas de vapor para energia; ela não precisa de fornecimento adicional de água, ar fornecido por uma Input Hatch ou um dispositivo especial de coleta de ar.
 
-Compressed Air Cells can be used in later oxygen and nitrogen production, but this machine only produces Compressed Air Cells. **It does not directly output Oxygen or Nitrogen.** Before further processing, check the uses of Compressed Air Cells and Air fluid in NEI, then supply the fluids, cells, and output interfaces required by the next machine's recipe.
+As Compressed Air Cells podem ser usadas na produção posterior de oxigênio e nitrogênio, mas esta máquina produz apenas Compressed Air Cells. **Ela não produz Oxigênio ou Nitrogênio diretamente.** Antes de prosseguir com o processamento, verifique os usos das Compressed Air Cells e do fluido Air no NEI e forneça os fluidos, células e interfaces de saída exigidos pela receita da próxima máquina.
 
-For automation, send Empty Cells to the Compressor and Compressed Air Cells to the next machine. Empty Cells returned by the process can be routed back to the input. Leave enough buffer for cell circulation so all Empty Cells do not become stuck in other machines.
+Para automação, envie Empty Cells para o Compressor e Compressed Air Cells para a próxima máquina. As Empty Cells devolvidas pelo processo podem ser roteadas de volta para a entrada. Deixe buffer suficiente para a circulação das células, de modo que todas as Empty Cells não fiquem presas em outras máquinas.
 
 > [!NOTE]
-> The machine is available in the Steam age, but only accepts recipes up to LV. The high pressure steel structure raises the machine's structure tier. It does not enable MV or higher-tier recipes, or recipes requiring a special compression tier.
+> A máquina está disponível na Era do Vapor, mas aceita apenas receitas até LV. A estrutura de alta pressão de aço eleva o nível estrutural da máquina. Ela não habilita receitas de nível MV ou superior, nem receitas que exijam um nível especial de compressão.
 
-### First Startup
+### Primeira Inicialização
 
-1. Check the structure and confirm that the Steam Hatch, steam Input Bus, and steam Output Bus are installed.
-2. Connect the steam pipe to the Steam Hatch and confirm that steam actually enters it.
-3. Check the recipe and input quantity in NEI, and leave space in the Output Bus.
-4. Start the machine with a small amount of material and observe the output route and steam buffer.
-5. Increase input quantities and parallels after confirming a continuous steam supply.
+1. Verifique a estrutura e confirme que o Steam Hatch, o Steam Input Bus e o Steam Output Bus estão instalados.
+2. Conecte o cano de vapor ao Steam Hatch e confirme que o vapor realmente entra nele.
+3. Verifique a receita e a quantidade de entrada no NEI e deixe espaço no Output Bus.
+4. Inicie a máquina com uma pequena quantidade de material e observe a rota de saída e o buffer de vapor.
+5. Aumente as quantidades de entrada e os paralelos após confirmar um fornecimento contínuo de vapor.
 
-## Steam Supply and Throughput
+## Fornecimento de Vapor e Vazão
 
-The Steam Squasher can process up to eight copies of **the same recipe** at once. This does not mean it can process eight different items in one cycle. Actual parallels also depend on input quantities, output space, and the parallel limit set in the GUI.
+O Steam Squasher pode processar até oito cópias de **uma mesma receita** de uma vez. Isso não significa que ele possa processar oito itens diferentes em um ciclo. Os paralelos reais também dependem das quantidades de entrada, do espaço de saída e do limite de paralelos definido na interface (GUI).
 
-For example, if a block compression recipe uses nine ingots to make one metal block, eight parallels require 72 ingots and produce eight metal blocks in one cycle.
+Por exemplo, se uma receita de compressão de bloco usa nove barras para fazer um bloco de metal, oito paralelos exigem 72 barras e produzem oito blocos de metal em um ciclo.
 
-The basic structure runs at 125% of a singleblock bronze Steam Compressor's speed, taking roughly 80% as long. Its steam consumption rate per parallel is 62.5% of the singleblock machine's rate. Combining both bonuses gives roughly 50% of the total steam consumption for the same amount of material. However, running more parallels still increases the whole machine's instantaneous steam demand.
+A estrutura básica funciona a 125% da velocidade de um Steam Compressor monobloco de bronze, levando cerca de 80% do tempo. Sua taxa de consumo de vapor por paralelo é de 62,5% da taxa da máquina monobloco. Combinar ambos os bônus resulta em cerca de 50% do consumo total de vapor para a mesma quantidade de material. No entanto, executar mais paralelos ainda aumenta a demanda instantânea de vapor de toda a máquina.
 
-| Property | Basic structure | High pressure structure |
+| Propriedade | Estrutura básica | Estrutura de alta pressão |
 | --- | --- | --- |
-| Accepted recipe tiers | Ordinary Compressor recipes at LV and below | Ordinary Compressor recipes at LV and below |
-| Maximum parallels | 8 | 8 |
-| Speed relative to the basic structure | 1× | 2× |
-| Steam consumption rate for the same recipe and parallel count | 1× | 2× |
-| Total steam consumption per recipe | Baseline | Approximately the same as the basic structure |
+| Níveis de receita aceitos | Receitas comuns de Compressor em LV e inferiores | Receitas comuns de Compressor em LV e inferiores |
+| Máximo de paralelos | 8 | 8 |
+| Velocidade em relação à estrutura básica | 1× | 2× |
+| Taxa de consumo de vapor para a mesma receita e contagem de paralelos | 1× | 2× |
+| Consumo total de vapor por receita | Base | Aproximadamente o mesmo da estrutura básica |
 
-The high pressure upgrade increases speed and steam consumption rate together. It mainly improves throughput, without halving the total steam cost per item again. Actual duration and steam consumption are also affected by tick and integer rounding.
+A atualização para alta pressão aumenta a velocidade e a taxa de consumo de vapor em conjunto. Ela melhora principalmente a vazão, sem reduzir novamente pela metade o custo total de vapor por item. A duração real e o consumo de vapor também são afetados pelo arredondamento de ticks e números inteiros.
 
-The Steam Hatch buffers 64,000 L of steam, but this only covers temporary shortfalls and cannot replace continuous boiler production. Size boilers and pipes for the **steam consumption rate while processing**.
+O Steam Hatch armazena em buffer 64.000 L de vapor, mas isso cobre apenas faltas temporárias e não substitui a produção contínua das caldeiras. Dimensione as caldeiras e os canos para a **taxa de consumo de vapor durante o processamento**.
 
-Use Waila to check the operating steam consumption rate and watch whether the buffer keeps falling during continuous processing. If a value is shown in L/t, multiply by 20 to get L/s at the normal 20 TPS. Use matching units when comparing pipe throughput. If steam supply is insufficient, lower the parallel limit in the GUI, then increase boiler production or improve the piping.
+Use o Waila para verificar a taxa de consumo de vapor em operação e observe se o buffer continua caindo durante o processamento contínuo. Se um valor for exibido em L/t, multiplique por 20 para obter L/s a 20 TPS normais. Use unidades compatíveis ao comparar a vazão dos canos. Se o fornecimento de vapor for insuficiente, reduza o limite de paralelos na interface (GUI) e depois aumente a produção das caldeiras ou melhore a tubulação.
 
 > [!WARNING]
-> Running out of steam during processing aborts the current operation, and materials already consumed are not returned. Check steam production and pipe throughput before upgrading to high pressure or increasing the parallel limit.
+> Ficar sem vapor durante o processamento aborta a operação atual, e os materiais já consumidos não são devolvidos. Verifique a produção de vapor e a vazão dos canos antes de atualizar para alta pressão ou aumentar o limite de paralelos.
 
-## Upgrading to High Pressure
+## Atualizando para Alta Pressão
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31078" tier={2} />
 </GameScene>
 
-The high pressure structure keeps the same dimensions, hatch positions, and controller. Replace **all** Bronze Plated Bricks, Bronze Pipe Casings, and Iron Blocks with the Solid Steel Machine Casings, Steel Pipe Casings, and Steel Blocks listed in the table.
+A estrutura de alta pressão mantém as mesmas dimensões, posições de escotilha e controlador. Substitua **todos** os Bronze Plated Bricks, Bronze Pipe Casings e Iron Blocks pelos Solid Steel Machine Casings, Steel Pipe Casings e Steel Blocks listados na tabela.
 
-Stop processing and material input before upgrading. After replacing the components, check the structure again and confirm the machine displays the high pressure tier before restoring steam and production.
+Interrompa o processamento e a entrada de materiais antes de atualizar. Após substituir os componentes, verifique a estrutura novamente e confirme se a máquina exibe o nível de alta pressão antes de restaurar o vapor e a produção.
 
-High pressure is the machine's structure tier. It still uses ordinary steam, and the existing Steam Hatch and steam buses can be reused. The upgrade doubles speed and steam consumption rate, but the maximum remains eight parallels.
+Alta pressão é o nível estrutural da máquina. Ela ainda usa vapor comum, e o Steam Hatch e os barramentos a vapor existentes podem ser reutilizados. A atualização dobra a velocidade e a taxa de consumo de vapor, mas o máximo continua sendo oito paralelos.
 
-## Automation and Item Routing
+## Automação e Roteamento de Itens
 
-Steam Input and Output Buses each have four item slots. They do not automatically pull from adjacent chests or push products into them; placing a chest next to a bus is not enough for automation.
+Os Steam Input e Output Buses possuem quatro slots de itens cada. Eles não puxam automaticamente de baús adjacentes nem empurram produtos para eles; colocar um baú ao lado de um barramento não é suficiente para automação.
 
-- **Input:** Use hoppers, GT item pipes, conveyors, or item conduits to send items into the front face of the Input Bus.
-- **Output:** Actively extract from the front face of the Output Bus with pipes, conduits, or conveyors, then route products to storage or the next machine.
-- **Steam:** Connect fluid pipes from the boiler to the Steam Hatch. An ordinary Input Hatch cannot replace the Steam Hatch for power.
-- **Recipe fluids:** Only install an additional ordinary Input Hatch and supply the corresponding fluid when the NEI recipe requires a fluid input. Producing Compressed Air Cells does not need this interface.
-- **Routing:** Set filters for material blocks, Compressed Fireclay, Compressed Air Cells, and other products so air cells do not enter material storage and intermediates that need firing do not remain at the output.
+- **Entrada:** Use funis (hoppers), canos de itens do GT, esteiras (conveyors) ou conduítes de itens para enviar itens para a face frontal do Input Bus.
+- **Saída:** Extraia ativamente da face frontal do Output Bus com canos, conduítes ou esteiras e então roteie os produtos para o armazenamento ou próxima máquina.
+- **Vapor:** Conecte canos de fluidos da caldeira ao Steam Hatch. Uma Input Hatch comum não pode substituir o Steam Hatch para energia.
+- **Fluidos da receita:** Instale uma Input Hatch comum adicional e forneça o fluido correspondente apenas quando a receita do NEI exigir uma entrada de fluido. Produzir Compressed Air Cells não precisa dessa interface.
+- **Roteamento:** Defina filtros para blocos de materiais, Compressed Fireclay, Compressed Air Cells e outros produtos para que as células de ar não entrem no armazenamento de materiais e os intermediários que precisam de queima não permaneçam na saída.
 
-Block compression recipes often consume several items at once. Size the input buffer for "inputs per recipe × target parallels". Avoid filling the input slots with small quantities of many different materials, leaving too few of each for even one recipe.
+Receitas de compressão de blocos frequentemente consomem vários itens de uma vez. Dimensione o buffer de entrada para "entradas por receita × paralelos alvo". Evite encher os slots de entrada com pequenas quantidades de muitos materiais diferentes, deixando quantidade insuficiente de cada um até mesmo para uma única receita.
 
-Additional Input Buses expand item buffering, while additional Output Buses help prevent output congestion. Neither raises the parallel limit. Keep at least 14 actual casings when expanding, and do not install a second Steam Hatch.
+Input Buses adicionais ampliam o buffer de itens, enquanto Output Buses adicionais ajudam a evitar o congestionamento da saída. Nenhum dos dois aumenta o limite de paralelos. Mantenha pelo menos 14 revestimentos reais ao expandir e não instale um segundo Steam Hatch.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Incomplete new structure | Is the structure three blocks wide, seven blocks deep, and three blocks tall? Is the controller at the front center of the second layer? Are the ten Pipe Casings and six metal blocks correctly positioned? |
-| Structure tier mismatch | Are the casings, Pipe Casings, and metal blocks all of the same tier? Were only some bronze components replaced, or any Iron Blocks left? |
-| Missing Steam Hatch or buses | Is there exactly one Steam Hatch and at least one steam Input Bus and Output Bus? Were ordinary electric machine item buses used by mistake? |
-| Structure fails after adding hatches | Are at least 14 actual casings left? Were any Pipe Casings or metal blocks replaced with hatches or buses? |
-| Inputs present but no recipe found | Does the item have a Compressor recipe? Are there enough inputs for one recipe? Does the recipe require a compression tier? Is there enough output space? |
-| Recipe tier too high | Does the recipe shown in NEI exceed LV? The high pressure structure also cannot process MV or higher-tier recipes. |
-| Empty Cells do not become Oxygen Cells | The Compressor produces Compressed Air Cells. Oxygen and Nitrogen require further processing in other machines. |
-| Machine stops despite steam in the hatch | Can the continuous supply keep up? Are pipes restricted or sharing steam with other machines? Do the current parallel count and high pressure tier exceed boiler capacity? |
-| Chest next to a bus does not transfer items | Steam buses do not automatically pull or push items. Check the active transfer equipment, connection face, direction, and filters. |
-| Fewer than eight recipes processed at once | Are there enough inputs for eight copies of the same recipe? Is the parallel limit set lower? Can the output slots hold all products? |
+| Nova estrutura incompleta | A estrutura tem três blocos de largura, sete blocos de profundidade e três blocos de altura? O controlador está no centro frontal da segunda camada? Os dez Pipe Casings e os seis blocos de metal estão posicionados corretamente? |
+| Incompatibilidade de nível da estrutura | Os revestimentos, Pipe Casings e blocos de metal são todos do mesmo nível? Apenas alguns componentes de bronze foram substituídos, ou sobrou algum Iron Block? |
+| Steam Hatch ou barramentos ausentes | Há exatamente um Steam Hatch e pelo menos um Steam Input Bus e um Steam Output Bus? Barramentos de itens de máquinas elétricas comuns foram usados por engano? |
+| A estrutura falha após adicionar escotilhas | Restam pelo menos 14 revestimentos reais? Algum Pipe Casing ou bloco de metal foi substituído por escotilhas ou barramentos? |
+| Entradas presentes, mas nenhuma receita encontrada | O item tem uma receita de Compressor? Há entradas suficientes para uma receita? A receita exige um nível de compressão? Há espaço de saída suficiente? |
+| Nível de receita alto demais | A receita exibida no NEI ultrapassa LV? A estrutura de alta pressão também não consegue processar receitas de nível MV ou superior. |
+| Empty Cells não se tornam Oxygen Cells | O Compressor produz Compressed Air Cells. Oxigênio e Nitrogênio exigem processamento posterior em outras máquinas. |
+| A máquina para apesar de haver vapor na escotilha | O fornecimento contínuo acompanha? Os canos estão restritos ou dividindo vapor com outras máquinas? A contagem atual de paralelos e o nível de alta pressão excedem a capacidade da caldeira? |
+| Baú ao lado de um barramento não transfere itens | Barramentos a vapor não puxam nem empurram itens automaticamente. Verifique o equipamento de transferência ativo, a face de conexão, a direção e os filtros. |
+| Menos de oito receitas processadas de uma vez | Há entradas suficientes para oito cópias da mesma receita? O limite de paralelos está definido mais baixo? Os slots de saída comportam todos os produtos? |
 
-For general structure checks and tool use, see [Multiblock Machines](./multiblocks_index.md).
+Para verificações gerais de estrutura e uso de ferramentas, veja [Máquinas Multibloco](./multiblocks_index.md).
 
-## Related Pages
+## Páginas Relacionadas
 
-- [GTNH Wiki: Steam Squasher](https://wiki.gtnewhorizons.com/wiki/Steam_Squasher)
+- [Wiki do GTNH: Steam Squasher](https://wiki.gtnewhorizons.com/wiki/Steam_Squasher)

@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:3016
+- gregtech:gt.blockmachines:3016
 bindings:
-  - {type: "betterquesting", id: "_xupoCqbT52qN_3zQonWNg=="}
+- {type: "betterquesting", id: "_xupoCqbT52qN_3zQonWNg=="}
 navigation:
   title: Beam Mirror
   parent: ./large_hadron_collider.md
@@ -14,68 +14,68 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:3016" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" /> is a UV tier multiblock for bending particle beams at 90° or 180° angles. 
+O <ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" /> é um multibloco de Nível UV para curvar feixes de partículas em ângulos de 90° ou 180°.
 
-The Beam Mirror only supports one beam input hatch and one beam output hatch, but it does not require any power or maintenance to run. Particle beams also do not suffer any penalties or lose any of their stats when passing through the machine. 
+O Beam Mirror suporta apenas uma escotilha de entrada de feixe e uma escotilha de saída de feixe, mas não exige energia nem manutenção para funcionar. Os feixes de partículas também não sofrem penalidades nem perdem nenhuma de suas estatísticas ao passar pela máquina.
 
-The Beam Mirror is completely optional, but may assist with the [Beam Line](./beam_line.md) and/or the [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md). Check the [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) and [<ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" />](./beam_stabilizer.md) to modify beams before processing recipes in the [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
+O Beam Mirror é totalmente opcional, mas pode auxiliar na [Beam Line](./beam_line.md) e/ou no [<ItemLink id="gregtech:gt.blockmachines:3013" showIcon="left" />](./large_hadron_collider.md). Confira o [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) e o [<ItemLink id="gregtech:gt.blockmachines:3018" showIcon="left" />](./beam_stabilizer.md) para modificar feixes antes de processar receitas no [<ItemLink id="gregtech:gt.blockmachines:3015" showIcon="left" />](./beam_crafter.md).
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | UV |
-| Structure Size (LxWxH) | 5x3x5 (90°) |
+| Nível de Desbloqueio | UV |
+| Tamanho da Estrutura (CxLxA) | 5x3x5 (90°) |
 | ^^ | 5x3x6 (180°) |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces no pollution |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Não produz poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:3016" />
 
 <RecipesFor id="gregtech:gt.blockcasings3:10" />
 
 <RecipesFor id="gtnhlanth:casing.shielded_accelerator" handlerBlacklist="bq_quest" />
 
-### Structure
-The Beam Mirror has no tiered components. 
+### Estrutura
+O Beam Mirror não possui componentes escalonados por nível.
 
-The glass can be any tier and has no effect on the operation of the machine. 
+O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-The Beam Mirror can be rotated or flipped.
+O Beam Mirror pode ser girado ou espelhado.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannel "glass" to specify the tier of the glass and the projector stack size to specify the angle (1 for 90°, and 2 for 180°).
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com o subcanal "glass" para especificar o nível do vidro e o tamanho de pilha do projetor para especificar o ângulo (1 para 90° e 2 para 180°).
 
 <ContentTabs>
-  <Tab title="90° Structure">
-  | Component | Quantity and placement |
+  <Tab title="Estrutura de 90°">
+  | Componente | Quantidade e posicionamento |
   | --- | --- |
-  | <ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" /> | 1, Front bottom center |
+  | <ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" /> | 1, Centro inferior frontal |
   | <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> | 31 |
-  | <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 9, Cover both ends of the machine |
-  | <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 5 |
-  | <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Above controller |
-  | <ItemImage id="gregtech:gt.blockmachines:10504" noTooltip /><Tooltip label="Beam Output Hatch">Normal/Filtered both supported</Tooltip> | 1, Top of the side opposite the controller, must be rotated so its back faces the glass |
+  | <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 9, Cobre ambas as extremidades da máquina |
+  | <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 5 |
+  | <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Acima do controlador |
+  | <ItemImage id="gregtech:gt.blockmachines:10504" noTooltip /><Tooltip label="Escotilha de Saída de Feixe">Comum/Filtrada ambas suportadas</Tooltip> | 1, Topo do lado oposto ao controlador, deve ser girada de modo que sua parte traseira fique voltada para o vidro |
   </Tab>
 
-  <Tab title="180° Structure">
-  | Component | Quantity and placement |
+  <Tab title="Estrutura de 180°">
+  | Componente | Quantidade e posicionamento |
   | --- | --- |
-  | <ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" /> | 1, Front bottom center |
+  | <ItemLink id="gregtech:gt.blockmachines:3016" showIcon="left" /> | 1, Centro inferior frontal |
   | <ItemLink id="gtnhlanth:casing.shielded_accelerator" showIcon="left" /> | 52 |
-  | <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 9, Cover both ends of the machine |
-  | <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 8 |
-  | <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Above controller |
-  | <ItemImage id="gregtech:gt.blockmachines:10504" noTooltip /><Tooltip label="Beam Output Hatch">Normal/Filtered both supported</Tooltip> | 1, Top of the side opposite the controller, must be rotated so its back faces the glass |
+  | <ItemLink id="gregtech:gt.blockcasings3:10" showIcon="left" /> | 9, Cobre ambas as extremidades da máquina |
+  | <ItemImage id="bartworks:BW_TieredGlass" />Qualquer vidro escalonado | 8 |
+  | <ItemLink id="gregtech:gt.blockmachines:10503" showIcon="left" /> | 1, Acima do controlador |
+  | <ItemImage id="gregtech:gt.blockmachines:10504" noTooltip /><Tooltip label="Escotilha de Saída de Feixe">Comum/Filtrada ambas suportadas</Tooltip> | 1, Topo do lado oposto ao controlador, deve ser girada de modo que sua parte traseira fique voltada para o vidro |
   </Tab>
 </ContentTabs>
 
 
-### Wallshare
+### Compartilhamento de Paredes (Wallshare)
 
-Beam Mirrors may wallshare each of their sides to save on casings. Sharing is useful for bending the outputs of the [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md) because the beam output hatches are so close together.
+Beam Mirrors podem compartilhar paredes em cada um de seus lados para economizar revestimentos. Compartilhar é útil para curvar as saídas do [<ItemLink id="gregtech:gt.blockmachines:3017" showIcon="left" />](./beam_splitter.md), pois as escotilhas de saída de feixe ficam muito próximas umas das outras.
 
-## References
+## Referências
 
-- [GTNH Wiki : Beam Mirror](https://wiki.gtnewhorizons.com/wiki/Beam_Mirror)
+- [Wiki do GTNH : Beam Mirror](https://wiki.gtnewhorizons.com/wiki/Beam_Mirror)

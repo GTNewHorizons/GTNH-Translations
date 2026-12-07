@@ -1,63 +1,63 @@
 ---
 navigation:
-  title: "Local Power Network (Enet)"
+  title: "Rede Elétrica Local (Enet)"
   icon: tectech:item.em.EuMeterGT
   parent: power-index.md
   position: -4
 ---
 
-# Local Power Network (GT-Enet)
+# Rede Elétrica Local (GT-Enet)
 
-The **local power network** (GT-Enet), built around [wires and cables](cable.md), is the main wired power transport system used throughout GTNH.
+A **rede elétrica local** (GT-Enet), construída em torno de [fios e cabos](cable.md), é o principal sistema de transporte de energia com fio usado em todo o GTNH.
 
-Within a local power network, energy packets move between the internal EU buffers of singleblock machines and Energy Hatches. This is separate from the rules machines use to spend energy while running recipes. The detailed behavior of the latter is covered in **[Tier Skipping, Overclocking, and Parallels](../tierskipping-overcloking-parallels/T-O-P-index.md)**.
+Dentro de uma rede elétrica local, pacotes de energia se movem entre os buffers internos de EU de máquinas de bloco único e Válvulas de Energia. Isso é separado das regras que as máquinas usam para gastar energia ao executar receitas. O comportamento detalhado destas últimas é abordado em **[Pular Níveis, Overclock e Paralelos](../tierskipping-overcloking-parallels/T-O-P-index.md)**.
 
-# Network Structure
+# Estrutura da Rede
 
-A local power network has three parts:
+Uma rede elétrica local possui três partes:
 
-- **Transmitter blocks**: output energy packets from their EU buffer. Examples include singleblock generators, the output side of [transformers](distribution.md#transformers) or battery buffers, and Dynamo Hatches. The voltage of the packets they output is usually the standard voltage of their tier.
-- **Wires** ([wires and cables](cable.md)): carry energy packets and may reduce their voltage through [cable loss](cable-loss.md). Wires do not store EU.
-- **Consumer blocks**: receive energy packets into their EU buffer. Examples include singleblock machines, the input side of transformers or battery buffers, and Energy Hatches. The maximum packet voltage they accept is usually the standard voltage of their tier.
+- **Blocos transmissores**: emitem pacotes de energia a partir de seu buffer de EU. Exemplos incluem geradores de bloco único, o lado de saída de [transformadores](distribution.md#transformers) ou battery buffers, e Válvulas de Dínamo. A tensão dos pacotes que eles emitem é geralmente a tensão padrão de seu nível.
+- **Fios** ([fios e cabos](cable.md)): transportam pacotes de energia e podem reduzir sua tensão através da [perda de cabo](cable-loss.md). Fios não armazenam EU.
+- **Blocos consumidores**: recebem pacotes de energia em seu buffer de EU. Exemplos incluem máquinas de bloco único, o lado de entrada de transformadores ou battery buffers, e Válvulas de Energia. A tensão máxima de pacote que eles aceitam é geralmente a tensão padrão de seu nível.
 
-# Request-and-Push Behavior
+# Comportamento de Solicitação e Envio
 
-In game terms, local power networks use a **request-and-push** system. Assuming the setup is safe:
+Em termos de jogo, as redes elétricas locais usam um sistema de **solicitação e envio** (request-and-push). Assumindo que a configuração seja segura:
 
-- Power transfer is fundamentally a transfer **from the transmitter block's EU buffer directly into the consumer block's EU buffer**.
-- A transmitter block checks consumers whose buffers are not full, then pushes energy packets from its own buffer into them as needed.
-- Aside from the extra [transmission internal resistance](output-loss.md) paid when a transmitter converts buffered EU into packets, and the [cable loss](cable-loss.md) paid as each packet travels through wires, no power is wasted for no reason.
+- A transferência de energia é fundamentalmente uma transferência **diretamente do buffer de EU do bloco transmissor para o buffer de EU do bloco consumidor**.
+- Um bloco transmissor verifica consumidores cujos buffers não estão cheios e, em seguida, envia pacotes de energia de seu próprio buffer para eles conforme necessário.
+- Além da [resistência interna de transmissão](output-loss.md) extra paga quando um transmissor converte EU armazenado em pacotes, e da [perda de cabo](cable-loss.md) paga conforme cada pacote percorre os fios, nenhuma energia é desperdiçada sem motivo.
 
-# Providing Power Safely
+# Fornecendo Energia com Segurança
 
-Unsafe setups have catastrophic consequences:
+Configurações inseguras têm consequências catastróficas:
 
-- If the input voltage of a consumer block exceeds its maximum input voltage, the consumer **explodes immediately**. Do not power an LV Arc Furnace with MV packets; instead, use more LV generators or step the voltage down with a [transformer](distribution.md#transformers).
-- If a wire carries voltage above its maximum voltage or current above its maximum current, the wire **burns up** and is replaced by fire.
+- Se a tensão de entrada de um bloco consumidor exceder sua tensão máxima de entrada, o consumidor **explode imediatamente**. Não alimente um LV Arc Furnace com pacotes MV; em vez disso, use mais geradores LV ou reduza a tensão com um [transformador](distribution.md#transformers).
+- Se um fio transportar tensão acima de sua tensão máxima ou corrente acima de sua corrente máxima, o fio **queima** e é substituído por fogo.
 
-Current is additive: the current carried by a wire segment is the sum of all current flowing through it. The maximum current that can appear in a local power network cannot exceed the total maximum output current of all transmitter blocks in that network. Whether a wire burns depends on the highest packet voltage among all packets flowing through it.
+A corrente é aditiva: a corrente transportada por um segmento de fio é a soma de toda a corrente que flui por ele. A corrente máxima que pode aparecer em uma rede elétrica local não pode exceder a corrente máxima total de saída de todos os blocos transmissores nessa rede. Se um fio queima ou não depende da maior tensão de pacote entre todos os pacotes que fluem por ele.
 
-# Providing Power Reliably
+# Fornecendo Energia de Forma Confiável
 
-Transmitter blocks and consumer blocks each have their own maximum output current and maximum input current. Each tick, there is a limit to how many energy packets a transmitter can push or a consumer can accept.
+Blocos transmissores e blocos consumidores têm, cada um, sua própria corrente máxima de saída e corrente máxima de entrada. A cada tick, há um limite de quantos pacotes de energia um transmissor pode enviar ou um consumidor pode aceitar.
 
-The purpose of reliable power supply is simple: consumer blocks should always receive enough packets to keep their buffers full and avoid power failures.
+O objetivo do fornecimento confiável de energia é simples: os blocos consumidores devem sempre receber pacotes suficientes para manter seus buffers cheios e evitar falhas de energia.
 
-Assuming the packet voltage received by the consumer is fixed, the average input current it needs is:
+Assumindo que a tensão do pacote recebida pelo consumidor seja fixa, a corrente média de entrada necessária é:
 
-$$I_{\text{required input}} = \frac{P_{\text{recipe}}}{U_{\text{input}}}$$
+$$I_{\text{entrada necessária}} = \frac{P_{\text{receita}}}{U_{\text{entrada}}}$$
 
-The necessary conditions for reliable power are:
+As condições necessárias para uma energia confiável são:
 
-- The sum of the average input current required by all consumer blocks must not exceed the total maximum output current available from the transmitter blocks.
-- The average input current required by each consumer block must not exceed that block's own maximum input current.
+- A soma da corrente média de entrada necessária por todos os blocos consumidores não deve exceder a corrente máxima total de saída disponível nos blocos transmissores.
+- A corrente média de entrada necessária por cada bloco consumidor não deve exceder a própria corrente máxima de entrada desse bloco.
 
-If power is insufficient, singleblock machines powerfail and lose progress, while multiblocks powerfail, lose progress, and permanently void their inputs. Make sure the power supply is sufficient.
+Se a energia for insuficiente, máquinas de bloco único sofrem falha de energia e perdem o progresso, enquanto multiblocos sofrem falha de energia, perdem o progresso e descartam permanentemente seus insumos. Certifique-se de que o fornecimento de energia seja suficiente.
 
-# Useful Tools
+# Ferramentas Úteis
 
-Use a GT EU Meter or a portable scanner on any powered block or wire to display its electrical information.
+Use um GT EU Meter ou um portable scanner em qualquer bloco energizado ou fio para exibir suas informações elétricas.
 
-Pay special attention to these two values:
-- **Stored Energy**, which shows the internal EU buffer.
-- **Max Input/Output**, which shows maximum input/output voltage and current.
+Preste atenção especial a estes dois valores:
+- **Stored Energy** (Energia Armazenada), que mostra o buffer interno de EU.
+- **Max Input/Output** (Entrada/Saída Máxima), que mostra a tensão e a corrente máximas de entrada/saída.

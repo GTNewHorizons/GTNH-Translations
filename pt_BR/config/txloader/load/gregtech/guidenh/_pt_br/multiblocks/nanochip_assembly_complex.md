@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:9500
+- gregtech:gt.blockmachines:9500
 bindings:
-  - {type: "betterquesting", id: "c9yhGUSqSBKfUE-I0l_kbw=="}
+- {type: "betterquesting", id: "c9yhGUSqSBKfUE-I0l_kbw=="}
 navigation:
   title: Implosion Compressor
   parent: ./multiblocks_index.md

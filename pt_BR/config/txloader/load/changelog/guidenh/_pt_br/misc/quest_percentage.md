@@ -1,18 +1,18 @@
 ---
 navigation:
-  title: Quest Completion Tracker
+  title: Rastreador de Conclusão de Missões
   parent: misc.md
   icon: questbook:ItemQuestBook
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Quest Completion Tracker
-The quest book now shows the total number of completed quests, as well as the percentage of completion! Chapter completion texts also have a similar percentage completion! Specifically, it does not track some "hidden" quests, or generally anything not immediately viewable.
+# Rastreador de Conclusão de Missões
+O livro de missões agora mostra o número total de missões concluídas, bem como a porcentagem de conclusão! Os textos de conclusão de capítulos também possuem uma porcentagem de conclusão semelhante! Especificamente, ele não rastreia algumas missões "ocultas" ou, de modo geral, qualquer coisa que não seja imediatamente visível.
 <FloatingImage src="../assets/misc/quest_perc.png" displayWidth="384">
   <ImageAnnotation>
-    An example of the questbook showing the percentage completion
+    Um exemplo do livro de missões mostrando a porcentagem de conclusão
   </ImageAnnotation>
 </FloatingImage>

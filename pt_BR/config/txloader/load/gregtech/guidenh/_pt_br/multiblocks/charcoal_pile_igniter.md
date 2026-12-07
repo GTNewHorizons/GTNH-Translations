@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:1155
+- gregtech:gt.blockmachines:1155
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAB8Q=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAB8Q=="}
 navigation:
   title: Charcoal Pile Igniter
   parent: ./multiblocks_index.md
@@ -14,71 +14,71 @@ navigation:
   <ImportStructure src="/assets/structures/cpi_structure.snbt" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:1155" showIcon="left" /> (CPI) is a Steam tier multiblock for mass producing charcoal from logs. 
+O <ItemLink id="gregtech:gt.blockmachines:1155" showIcon="left" /> (CPI) é um multibloco de Nível Steam para produção em massa de carvão vegetal (charcoal) a partir de troncos (logs). 
 
-The CPI is significantly faster than the [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md) but cannot be automated, does not produce creosote oil, and generates pollution.
+O CPI é significativamente mais rápido que o [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md), mas não pode ser automatizado, não produz óleo de creosoto (creosote oil) e gera poluição.
 
-The time required to convert logs into brittle charcoal blocks scales with the square root of the number of logs meaning larger batches are more efficient. A maximum size CPI takes 603 seconds to produce approximately 896 charcoal from 605 logs. That is nearly two orders of magnitude faster than the Coke Oven which takes 60 seconds to produce 1 charcoal from 1 log.
+O tempo necessário para converter troncos em blocos de carvão vegetal quebradiço (brittle charcoal blocks) escala com a raiz quadrada do número de troncos, o que significa que lotes maiores são mais eficientes. Um CPI de tamanho máximo leva 603 segundos para produzir aproximadamente 896 carvões vegetais a partir de 605 troncos. Isso é quase duas ordens de grandeza mais rápido que o Coke Oven, que leva 60 segundos para produzir 1 carvão vegetal a partir de 1 tronco.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | Steam |
-| Structure Size (LxWxH) | 3-13x3-13x3-7 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces 100 gibbl/s pollution |
+| Nível de Desbloqueio | Steam |
+| Tamanho da Estrutura (CxLxA) | 3-13x3-13x3-7 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Produz 100 gibbl/s de poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:1155" />
 
-### Structure
-The dimensions of the CPI are incredibly flexible.
+### Estrutura
+As dimensões do CPI são incrivelmente flexíveis.
 
-Brick floors from 1x1 to 11x11 are acceptable; they do not have to be square.
+Pisos de tijolos (bricks) de 1x1 até 11x11 são aceitáveis; eles não precisam ser quadrados.
 
-The logs can be stacked between 1 and 5 layers, without any air gaps. The machine will not form if there are missing logs inside the structure.  
-The type of logs can be mixed and they can have any rotation.
+Os troncos podem ser empilhados entre 1 e 5 camadas, sem espaços vazios de ar. A máquina não se formará se houver troncos faltando dentro da estrutura.  
+O tipo de tronco pode ser misturado e eles podem ter qualquer rotação.
 
-After the logs are placed, surround the logs in dirt or grass.
+Depois de colocar os troncos, cerque-os com terra (dirt) ou grama (grass).
 
-Finally, place the CPI controller on the top layer, so that a log is at the bottom of the machine.
+Por fim, coloque o controlador do CPI na camada superior, de modo que haja um tronco logo abaixo da máquina.
 
-The controller always faces upward - you cannot rotate it to face in any other direction.
+O controlador sempre fica voltado para cima - você não pode girá-lo para apontar em nenhuma outra direção.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:1155" showIcon="left" /> | 1, Top layer, touching a log below |
-| <ItemImage id="minecraft:log" />Any Log | 1-605, Fills the cube formed by dirts and bricks |
-| <ItemImage id="minecraft:dirt" />Dirt or Grass | 4-340, Covering the logs |
-| <ItemLink id="minecraft:brick_block" showIcon="left" /> | 1-121, Underneath the logs |
+| <ItemLink id="gregtech:gt.blockmachines:1155" showIcon="left" /> | 1, Camada superior, tocando um tronco abaixo |
+| <ItemImage id="minecraft:log" />Qualquer Tronco (Log) | 1-605, Preenche o cubo formado pela terra e pelos tijolos |
+| <ItemImage id="minecraft:dirt" />Terra (Dirt) ou Grama (Grass) | 4-340, Cobrindo os troncos |
+| <ItemLink id="minecraft:brick_block" showIcon="left" /> | 1-121, Abaixo dos troncos |
 
-### Wallshare
+### Compartilhamento de Paredes (Wallshare)
 
-CPI cannot wallshare, and will not work when there are 2 or more controllers on the same pile.
+O CPI não pode compartilhar paredes e não funcionará quando houver 2 ou mais controladores na mesma pilha.
 
-## Usage
+## Uso
 <FunctionGraph
-  title="Duration of CPI by Log Count"
-  width="260" wrap="square" align="right" xLabel="Logs" xRange="0..605"
+  title="Duração do CPI por Quantidade de Troncos"
+  width="260" wrap="square" align="right" xLabel="Troncos" xRange="0..605"
 >
-  <Plot expr="10*sqrt(6*x)" label="duration" />
+  <Plot expr="10*sqrt(6*x)" label="duração" />
 
 </FunctionGraph>
 
-As soon as the structure is built correctly, the CPI controller lights up, starts spinning, and emits smoke to indicate that it has begun converting the logs into brittle charcoal blocks. 
+Assim que a estrutura é construída corretamente, o controlador do CPI acende, começa a girar e emite fumaça para indicar que iniciou a conversão dos troncos em blocos de carvão vegetal quebradiço. 
 
-Use the following equation to determine the duration of the "recipe" (in seconds) from the total number of logs. Note that larger batches are more efficient because they produce more charcoal per second, on average.
+Use a equação a seguir para determinar a duração da "receita" (em segundos) a partir do número total de troncos. Note que lotes maiores são mais eficientes porque produzem mais carvão vegetal por segundo, em média.
 
 <Latex formula="\text{Duration (s)}=10\sqrt{6 \times \text{Logs}}" />
 
-The pollution of the CPI similarly scales with the duration of the recipe and therefore the number of logs, as seen in the following equation. This always averages out to 100 gibbl/s, but the pollution is **released all at once at the very beginning** of a recipe instead of during processing. That means no additional pollution is generated while the machine is running despite the particle effects making it appear otherwise.
+A poluição do CPI escala de forma semelhante com a duração da receita e, portanto, com o número de troncos, conforme visto na equação a seguir. Isso sempre resulta em uma média de 100 gibbl/s, mas a poluição é **liberada toda de uma vez bem no início** da receita em vez de durante o processamento. Isso significa que nenhuma poluição adicional é gerada enquanto a máquina está funcionando, apesar de os efeitos de partículas fazerem parecer o contrário.
 
 <Latex formula="\text{Pollution (gibbl)} = 100 \times \text{Duration}" />
 
-Once finished, the <ItemLink id="gregtech:gt.blockreinforced:4" showIcon="left" /> blocks inside the structure must be broken manually with an axe. Each block drops 1-2 charcoal, which is slightly more efficient than the [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md) to compensate for the extra effort. Applying luck/fortune to an axe does **NOT** increase the charcoal drop rate, but you can use the Lumber Axe from Tinkers' Construct to clear them out much faster.
+Após a conclusão, os blocos de <ItemLink id="gregtech:gt.blockreinforced:4" showIcon="left" /> dentro da estrutura devem ser quebrados manualmente com um machado. Cada bloco dropa de 1 a 2 carvões vegetais, o que é ligeiramente mais eficiente que o [<ItemLink id="gregtech:gt.blockmachines:236" showIcon="left" />](./coke_oven.md) para compensar o esforço extra. Aplicar sorte/fortuna (luck/fortune) em um machado **NÃO** aumenta a taxa de drop de carvão vegetal, mas você pode usar o Lumber Axe do Tinkers' Construct para limpá-los muito mais rápido.
 
 
-## References
-- [GTNH Wiki : Charcoal Pile Igniter](https://wiki.gtnewhorizons.com/wiki/Charcoal_Pile_Igniter)
+## Referências
+- [Wiki do GTNH : Charcoal Pile Igniter](https://wiki.gtnewhorizons.com/wiki/Charcoal_Pile_Igniter)

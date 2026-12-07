@@ -1,136 +1,136 @@
 ---
 navigation:
-  title: "Singleblock Machines"
+  title: "Máquinas de Bloco Único"
   icon: gregtech:gt.blockmachines:106
   parent: /index.md
   position: 10
 ---
 
-# Singleblock Machines
+# Máquinas de Bloco Único
 
-Singleblock machines consist of only one block. Their uses are narrow, and they are always slower or less efficient than the equivalent [multiblock machine](../multiblocks/multiblocks_index.md), if one exists. They cannot be upgraded, except for high-pressure steam machines, so replacing them always means crafting a new machine. Even so, they are essential for early progression, and some remain useful through the entire game. By EV through IV, once most [multiblock machines](../multiblocks/multiblocks_index.md) become available, players gradually transition away from singleblocks.
+Máquinas de bloco único consistem em apenas um bloco. Seus usos são restritos, e elas são sempre mais lentas ou menos eficientes do que a [máquina multibloco](../multiblocks/multiblocks_index.md) equivalente, caso exista uma. Elas não podem ser melhoradas, exceto pelas máquinas a vapor de alta pressão, portanto substituí-las sempre significa fabricar uma nova máquina. Mesmo assim, elas são essenciais para a progressão inicial, e algumas permanecem úteis durante todo o jogo. Entre EV e IV, assim que a maioria das [máquinas multibloco](../multiblocks/multiblocks_index.md) fica disponível, os jogadores gradualmente deixam de usar blocos únicos.
 
-# Machine Facing
+# Orientação da Máquina
 
-Every singleblock machine, whether steam or electric, has two special faces and four ordinary faces. You can change its facing with <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" />, using the GregTech 3x3 wrench rules.
+Toda máquina de bloco único, seja a vapor ou elétrica, possui duas faces especiais e quatro faces comuns. Você pode alterar sua orientação com <ItemLink id="gregtech:gt.metatool.01:16" showIcon="left" />, usando as regras de grade 3x3 da chave inglesa do GregTech.
 
-- **Front face**: the most visually distinctive face, and it can only point horizontally. It cannot input or output items, fluids, steam, or power at all.
-  - Hold a wrench, then <kbd>Shift</kbd> + <kbd>Right-click</kbd> a side face to change the front face direction.
-- **Output face**: the face with a small white-framed port on a black background.
-  - For steam machines, this is the exhaust vent that releases spent steam pressure.
-  - For electric machines, this is the item output face used to eject products.
-  - Hold a wrench, then <kbd>Right-click</kbd> a side face to change the output face.
-- **All other faces**: the remaining four faces are equivalent and can input or output items, fluids, steam, or power.
+- **Face frontal**: a face mais distinta visualmente, e ela só pode apontar na horizontal. Ela não pode receber nem enviar itens, fluidos, vapor ou energia de forma alguma.
+  - Segure uma chave inglesa e pressione <kbd>Shift</kbd> + <kbd>Clique direito</kbd> em uma face lateral para alterar a direção da face frontal.
+- **Face de saída**: a face com uma pequena porta de moldura branca sobre fundo preto.
+  - Para máquinas a vapor, esta é a saída de exaustão que libera a pressão do vapor gasto.
+  - Para máquinas elétricas, esta é a face de saída de itens usada para ejetar produtos.
+  - Segure uma chave inglesa e pressione <kbd>Clique direito</kbd> em uma face lateral para alterar a face de saída.
+- **Todas as outras faces**: as quatro faces restantes são equivalentes e podem receber ou enviar itens, fluidos, vapor ou energia.
 
-# Steam Machines
+# Máquinas a Vapor
 
-Singleblock steam machines run on steam and are used heavily during the steam age. Steam is produced by boilers. Every standard version has a corresponding high-pressure version made with steel.
+Máquinas a vapor de bloco único funcionam a vapor e são muito usadas durante a era do vapor. O vapor é produzido por caldeiras. Cada versão padrão tem uma versão correspondente de alta pressão feita com aço.
 
-Steam machines do not explode, are resistant to rain and snow, and can be placed outdoors safely.
+Máquinas a vapor não explodem, são resistentes à chuva e à neve e podem ser colocadas ao ar livre com segurança.
 
-## Categories
+## Categorias
 
-There are only six singleblock steam machines, each with a standard and a high-pressure version:
+Existem apenas seis máquinas a vapor de bloco único, cada uma com uma versão padrão e uma de alta pressão:
 
-| Function | Standard | High Pressure |
-|----------|----------|---------------|
-| Furnace | <ItemLink id="gregtech:gt.blockmachines:103" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:104" showIcon="left" /> |
-| Alloy Smelter | <ItemLink id="gregtech:gt.blockmachines:118" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:119" showIcon="left" /> |
+| Função | Padrão | Alta Pressão |
+|--------|--------|--------------|
+| Fornalha | <ItemLink id="gregtech:gt.blockmachines:103" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:104" showIcon="left" /> |
+| Fundidor de Ligas | <ItemLink id="gregtech:gt.blockmachines:118" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:119" showIcon="left" /> |
 | Compressor | <ItemLink id="gregtech:gt.blockmachines:115" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:116" showIcon="left" /> |
-| Macerator | <ItemLink id="gregtech:gt.blockmachines:106" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:107" showIcon="left" /> |
-| Extractor | <ItemLink id="gregtech:gt.blockmachines:109" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:110" showIcon="left" /> |
-| Forge Hammer | <ItemLink id="gregtech:gt.blockmachines:112" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:113" showIcon="left" /> |
+| Macerador | <ItemLink id="gregtech:gt.blockmachines:106" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:107" showIcon="left" /> |
+| Extrator | <ItemLink id="gregtech:gt.blockmachines:109" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:110" showIcon="left" /> |
+| Martelo de Forja | <ItemLink id="gregtech:gt.blockmachines:112" showIcon="left" /> | <ItemLink id="gregtech:gt.blockmachines:113" showIcon="left" /> |
 
-## Graphical User Interface
+## Interface Gráfica do Usuário
 
-- **Steam gauge**: top left, showing the internal steam buffer. All steam machines have a 16,000 L internal buffer.
-- **Storage slots**: the two bottom slots, with no special behavior.
-- **Mute button**: top right. You can also toggle it by <kbd>Right-clicking</kbd> the machine with <ItemLink id="gregtech:gt.metatool.01:12" showIcon="left" />.
+- **Medidor de vapor**: canto superior esquerdo, mostrando o buffer interno de vapor. Todas as máquinas a vapor têm um buffer interno de 16.000 L.
+- **Slots de armazenamento**: os dois slots inferiores, sem comportamento especial.
+- **Botão de silenciar**: canto superior direito. Você também pode alterná-lo clicando com o <kbd>Botão direito</kbd> na máquina com <ItemLink id="gregtech:gt.metatool.01:12" showIcon="left" />.
 
-Steam machines do not support auto-output.
+Máquinas a vapor não suportam saída automática.
 
-## Power
+## Energia
 
-The machine accepts steam from the four faces that are neither the front face nor the exhaust face, filling its internal buffer. It runs LV-tier recipes at a ratio of 4 L steam = 1 EU, which is 50% efficiency. Bronze machines take twice the normal duration of an LV recipe.
+A máquina aceita vapor pelas quatro faces que não são nem a face frontal nem a face de exaustão, enchendo seu buffer interno. Ela executa receitas de nível LV na proporção de 4 L de vapor = 1 EU, o que equivale a 50% de eficiência. Máquinas de bronze levam o dobro da duração normal de uma receita LV.
 
-| Machine Type | Steam Cost (L/t) | Duration |
-|--------------|------------|----------|
-| Steam machine | 2x | 2x |
-| High-pressure steam machine | 4x | 1x |
+| Tipo de Máquina | Custo de Vapor (L/t) | Duração |
+|-----------------|----------------------|---------|
+| Máquina a vapor | 2x | 2x |
+| Máquina a vapor de alta pressão | 4x | 1x |
 
-The high-pressure version consumes steam at twice the rate and halves recipe duration, effectively performing one 2/2 lossless [overclock](../tierskipping-overcloking-parallels/overclocking.md).
+A versão de alta pressão consome vapor no dobro da taxa e reduz pela metade a duração da receita, realizando efetivamente um [overclock](../tierskipping-overcloking-parallels/overclocking.md) 2/2 sem perdas.
 
-You can pause or resume the machine by <kbd>Right-clicking</kbd> it with <ItemLink id="gregtech:gt.metatool.01:14" showIcon="left" />.
+Você pode pausar ou retomar a máquina clicando com o <kbd>Botão direito</kbd> nela com <ItemLink id="gregtech:gt.metatool.01:14" showIcon="left" />.
 
-## Item Transport and Exhaust
+## Transporte de Itens e Exaustão
 
-The four faces other than the front and exhaust faces can input or output. Steam machines cannot eject items on their own, so you need hoppers or another transport system to extract products.
+As quatro faces diferentes da face frontal e da face de exaustão podem receber ou enviar itens. Máquinas a vapor não conseguem ejetar itens por conta própria, então você precisa de funis ou outro sistema de transporte para extrair os produtos.
 
-The exhaust vent is the output face of a steam machine. After each recipe completes, the machine must vent its exhaust through that face. If the vent is blocked, the machine cannot finish the recipe. Standing next to the vent when a recipe completes deals 3.5 hearts of damage to the player.
+A saída de exaustão é a face de saída de uma máquina a vapor. Após cada receita ser concluída, a máquina precisa liberar sua exaustão por essa face. Se a saída estiver bloqueada, a máquina não consegue finalizar a receita. Ficar ao lado da saída de exaustão quando uma receita é concluída causa 3,5 corações de dano ao jogador.
 
-## Failures
+## Falhas
 
-- Exhaust vent blocked -> a failure icon appears, and the machine does not continue until the exhaust is released.
-- Steam buffer empty -> a failure icon appears. If the steam buffer refills shortly afterward, the machine retries the recipe. If your steam supply is fundamentally insufficient, the machine may repeatedly fail, lose all progress, and waste steam.
+- Saída de exaustão bloqueada -> um ícone de falha aparece, e a máquina não continua até que a exaustão seja liberada.
+- Buffer de vapor vazio -> um ícone de falha aparece. Se o buffer de vapor encher novamente logo em seguida, a máquina tenta a receita de novo. Se o seu fornecimento de vapor for fundamentalmente insuficiente, a máquina pode falhar repetidamente, perder todo o progresso e desperdiçar vapor.
 
-# Electric Machines
+# Máquinas Elétricas
 
 > [!WARNING]
-> Singleblock electric machines can explode. Read the [explosions](#explosions) section carefully.
+> Máquinas elétricas de bloco único podem explodir. Leia a seção de [explosões](#explosions) com atenção.
 
-Singleblock electric machines are the first must-craft machines at LV. They have specific uses, fixed voltage tiers, and must be fully replaced when upgraded.
+Máquinas elétricas de bloco único são as primeiras máquinas obrigatórias em LV. Elas têm usos específicos, níveis de tensão fixos e precisam ser totalmente substituídas ao serem melhoradas.
 
-## Graphical User Interface
+## Interface Gráfica do Usuário
 
-The electric machine GUI is more complex than the steam one:
+A interface das máquinas elétricas é mais complexa do que a das máquinas a vapor:
 
-- **Item input/output slots**: the light-colored slots to the left and right of the progress bar.
-- **Fluid input/output slots**: the dark slots beneath the item slots. You can interact with them directly while holding containers: <kbd>Left-click</kbd> fills or drains all matching fluid containers, while <kbd>Right-click</kbd> processes only one container.
-- **Power slot**: accepts same-voltage tools or batteries. When the internal buffer is full enough it charges them; when the buffer is low it can draw from them. It can also be used as a normal storage slot.
-- **Data slot**: only appears on special machines like scanners, printers, and copiers.
-- **Integrated circuit slot**: bottom right. Scroll the <kbd>mouse wheel</kbd> or click to raise or lower the circuit number; <kbd>Shift</kbd> + <kbd>Left-click</kbd> opens the selector GUI; <kbd>Shift</kbd> + <kbd>Right-click</kbd> clears it.
-- **Auto-output toggles**: the two buttons in the bottom left. Once enabled, the machine can eject items or fluids. Steam machines do not have this feature.
-- **Mute button**: top right. You can also toggle it by <kbd>Right-clicking</kbd> the machine with <ItemLink id="gregtech:gt.metatool.01:12" showIcon="left" />.
+- **Slots de entrada/saída de itens**: os slots claros à esquerda e à direita da barra de progresso.
+- **Slots de entrada/saída de fluidos**: os slots escuros abaixo dos slots de itens. Você pode interagir diretamente com eles segurando recipientes: <kbd>Clique esquerdo</kbd> enche ou esvazia todos os recipientes de fluido correspondentes, enquanto <kbd>Clique direito</kbd> processa apenas um recipiente.
+- **Slot de energia**: aceita ferramentas ou baterias da mesma tensão. Quando o buffer interno está cheio o suficiente, ele as carrega; quando o buffer está baixo, pode puxar energia delas. Também pode ser usado como um slot de armazenamento normal.
+- **Slot de dados**: aparece apenas em máquinas especiais, como scanners, impressoras e copiadoras.
+- **Slot de circuito integrado**: canto inferior direito. Role a <kbd>roda do mouse</kbd> ou clique para aumentar ou diminuir o número do circuito; <kbd>Shift</kbd> + <kbd>Clique esquerdo</kbd> abre a interface de seleção; <kbd>Shift</kbd> + <kbd>Clique direito</kbd> o limpa.
+- **Botões de saída automática**: os dois botões no canto inferior esquerdo. Uma vez ativados, a máquina pode ejetar itens ou fluidos. Máquinas a vapor não possuem esse recurso.
+- **Botão de silenciar**: canto superior direito. Você também pode alterná-lo clicando com o <kbd>Botão direito</kbd> na máquina com <ItemLink id="gregtech:gt.metatool.01:12" showIcon="left" />.
 
-## Power
+## Energia
 
-Electric machines run on EU. They have a small internal EU buffer equal to 64 times the machine voltage in EU, which is the amount consumed by 1A at standard voltage over 3.2 seconds. For example, an LV machine stores 2,048 EU, while an HV machine stores 32,768 EU.
+Máquinas elétricas funcionam com EU. Elas têm um pequeno buffer interno de EU igual a 64 vezes a tensão da máquina em EU, o que equivale à quantidade consumida por 1A na tensão padrão durante 3,2 segundos. Por exemplo, uma máquina LV armazena 2.048 EU, enquanto uma máquina HV armazena 32.768 EU.
 
-Machines continuously request energy packets from the local power network to fill their buffer. Their maximum input current is:
+As máquinas solicitam continuamente pacotes de energia da rede elétrica local para encher seu buffer. Sua corrente máxima de entrada é:
 
-$$\text{Maximum Input Current} = \left\lfloor\frac{\text{Recipe Rated Power} \times 2}{\text{Machine Operating Voltage}}\right\rfloor + 1 \text{ A}$$
+$$\text{Corrente Máxima de Entrada} = \left\lfloor\frac{\text{Potência Nominal da Receita} \times 2}{\text{Tensão de Operação da Máquina}}\right\rfloor + 1 \text{ A}$$
 
-- Most singleblock machines: 2A maximum.
-- Thermal Centrifuge: 4A maximum.
-- Arc Furnace: 6A maximum.
+- Maioria das máquinas de bloco único: máximo de 2A.
+- Thermal Centrifuge: máximo de 4A.
+- Arc Furnace: máximo de 6A.
 
-You can pause or resume the machine by <kbd>Right-clicking</kbd> it with <ItemLink id="gregtech:gt.metatool.01:14" showIcon="left" />.
+Você pode pausar ou retomar a máquina clicando com o <kbd>Botão direito</kbd> nela com <ItemLink id="gregtech:gt.metatool.01:14" showIcon="left" />.
 
-## Overclocking
+## Overclock
 
-Singleblock electric machines use 4/2 imperfect overclocks: each overclock multiplies power draw by 4 and halves recipe time, so total energy doubles. The singleblock Mass Fabricator is the only exception, using 2/2 lossless overclocks.
+Máquinas elétricas de bloco único usam overclocks imperfeitos 4/2: cada overclock multiplica o consumo de potência por 4 e reduz o tempo da receita pela metade, fazendo com que a energia total dobre. O Mass Fabricator de bloco único é a única exceção, usando overclocks 2/2 sem perdas.
 
-See **[Overclocking](../tierskipping-overcloking-parallels/overclocking.md)** for the full system.
+Veja **[Overclock](../tierskipping-overcloking-parallels/overclocking.md)** para o sistema completo.
 
-## Logistics
+## Logística
 
-All five faces other than the front face can output. The four faces that are neither the front nor the output face can input.
+Todas as cinco faces diferentes da face frontal podem enviar saída. As quatro faces que não são nem a face frontal nem a face de saída podem receber entrada.
 
-- **Auto-output**: enable the auto-output toggle in the GUI, and the output face can eject items or fluids.
-- **Allow input from output face**: hold <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> and <kbd>Right-click</kbd> the front face or output face to toggle it.
-- **Input filtering**: hold a screwdriver and <kbd>Shift</kbd> + <kbd>Right-click</kbd> the front face or output face to enable it. When enabled, input items are filtered by the recipe map.
-- **Input stacking**: hold <ItemLink id="Forestry:solderingIron" showIcon="left" /> and <kbd>Shift</kbd> + <kbd>Right-click</kbd> the front face to enable it, allowing multiple item types in the same slot.
+- **Saída automática**: ative o botão de saída automática na interface, e a face de saída poderá ejetar itens ou fluidos.
+- **Permitir entrada pela face de saída**: segure <ItemLink id="gregtech:gt.metatool.01:22" showIcon="left" /> e pressione <kbd>Clique direito</kbd> na face frontal ou na face de saída para alternar.
+- **Filtragem de entrada**: segure uma chave de fenda e pressione <kbd>Shift</kbd> + <kbd>Clique direito</kbd> na face frontal ou na face de saída para ativar. Quando ativada, os itens de entrada são filtrados pelo mapa de receitas.
+- **Empilhamento de entrada**: segure <ItemLink id="Forestry:solderingIron" showIcon="left" /> e pressione <kbd>Shift</kbd> + <kbd>Clique direito</kbd> na face frontal para ativar, permitindo múltiplos tipos de itens no mesmo slot.
 
-## Failures
+## Falhas
 
-When the internal EU buffer runs dry, the machine fails. Recipe progress is lost, but the input state is preserved. If the buffer refills shortly afterward, the machine retries the recipe. If the power supply itself is insufficient, the machine may repeatedly fail, lose progress, and waste EU.
+Quando o buffer interno de EU seca, a máquina falha. O progresso da receita é perdido, mas o estado dos insumos é preservado. Se o buffer encher novamente logo em seguida, a máquina tenta a receita de novo. Se o próprio fornecimento de energia for insuficiente, a máquina pode falhar repetidamente, perder progresso e desperdiçar EU.
 
-## Explosions
+## Explosões
 
-Singleblock electric machines can explode in the following situations:
+Máquinas elétricas de bloco único podem explodir nas seguintes situações:
 
-- **Overvoltage**: if they receive an energy packet above their own voltage, they explode immediately. For example, feeding MV packets into an LV machine.
-- **Fire**: if the machine stores EU greater than 20% of capacity, it checks once every tick with a 1/1000 chance. If any side is on fire, the machine explodes.
-- **Rain or snow**: if the machine stores EU, it also checks once every tick with a 1/1000 chance. During rain, it has a 1/10 chance to explode immediately and a 9/10 chance to catch fire; during thunderstorms, it has a 1/3 chance to explode immediately.
-- An explosion releases all stored EU to every connected wire or adjacent machine as IV-tier power, which can cause chain explosions or overload nearby wires.
-- Powered hatches on [multiblock machines](../multiblocks/multiblocks_index.md) can also catch fire or explode for the same reasons.
+- **Sobretensão**: se receberem um pacote de energia acima de sua própria tensão, explodem imediatamente. Por exemplo, alimentar uma máquina LV com pacotes MV.
+- **Fogo**: se a máquina armazenar EU maior que 20% da capacidade, ela verifica uma vez por tick com chance de 1/1000. Se qualquer lado estiver pegando fogo, a máquina explode.
+- **Chuva ou neve**: se a máquina armazenar EU, ela também verifica uma vez por tick com chance de 1/1000. Durante chuva, tem chance de 1/10 de explodir imediatamente e 9/10 de pegar fogo; durante tempestades, tem chance de 1/3 de explodir imediatamente.
+- Uma explosão libera todo o EU armazenado para cada fio conectado ou máquina adjacente como energia de nível IV, o que pode causar explosões em cadeia ou sobrecarregar fios próximos.
+- Válvulas energizadas em [máquinas multibloco](../multiblocks/multiblocks_index.md) também podem pegar fogo ou explodir pelos mesmos motivos.

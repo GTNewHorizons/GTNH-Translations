@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:15513
+- gregtech:gt.blockmachines:15513
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAH9w=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAH9w=="}
 navigation:
   title: Amazon Warehousing Depot
   parent: ./multiblocks_index.md
@@ -15,24 +15,24 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:15513" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:15513" showIcon="left" />(AWD) is an IV tier multiblock for packaging and unpackaging various items.
+O <ItemLink id="gregtech:gt.blockmachines:15513" showIcon="left" /> (AWD) é um multibloco de Nível IV para embalar e desembalar diversos itens.
 
-The AWD is a direct upgrade from the singleblock packager and unpackager because it can process both types of recipes, runs up to 900% speed, only uses 75% of the EU/t normally required, and offers 16 parallels per voltage tier.
+O AWD é uma melhoria direta em relação ao embalador e ao desembalador de bloco único, pois consegue processar ambos os tipos de receitas, roda a até 900% de velocidade, usa apenas 75% do EU/t normalmente exigido e oferece 16 paralelos por nível de tensão.
 
-Input separation should be enabled on the AWD for using different schematics within the same machine.
+A separação de entrada deve ser ativada no AWD para usar diferentes esquemas (schematics) dentro da mesma máquina.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | IV |
-| Structure Size (LxWxH) | 3x5x3 |
-| Power | Regular |
-| Overclocks | Imperfect |
-| Maintenance | Need Maintenance |
-| Pollution | Produces 40 gibbl/s pollution, and require Muffler Hatch |
+| Nível de Desbloqueio | IV |
+| Tamanho da Estrutura (CxLxA) | 3x5x3 |
+| Energia | Regular |
+| Overclocks | Imperfeitos |
+| Manutenção | Exige Manutenção |
+| Poluição | Produz 40 gibbl/s de poluição e exige Escotilha de Silenciador |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 
 <RecipesFor id="gregtech:gt.blockmachines:15513" handlerBlacklist="codechicken.nei.recipe.ShapelessRecipeHandler" />
 
@@ -41,47 +41,47 @@ Input separation should be enabled on the AWD for using different schematics wit
 <RecipesFor id="gregtech:gt.blockframes:32" 
 handlerBlacklist="neicustomdiagram.diagramgroup.gregtech.materialtools, neicustomdiagram.diagramgroup.gregtech.materialparts" />
 
-### Structure
+### Estrutura
 
-The AWD has one tiered component - The item pipe casings, which determine the speed bonus of the machine.
+O AWD possui um componente escalonado por nível: os revestimentos de tubo de item (Item Pipe Casings), que determinam o bônus de velocidade da máquina.
 
-The glass can be any tier and has no effect on the operation of the machine.
+O vidro pode ser de qualquer nível e não afeta o funcionamento da máquina.
 
-AWD can be rotated or mirrored.
+O AWD pode ser girado ou espelhado.
 
-Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure with subchannels "item_pipe" and "glass" to specify the tier of those components.
+Escotilhas de energia multi-amp e a laser não são suportadas, mas pode haver múltiplas escotilhas de energia regulares para overclocking. Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura com os subcanais "item_pipe" e "glass" para especificar o nível desses componentes.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:15513" showIcon="left" /> | 1, Front right, 2nd layer |
+| <ItemLink id="gregtech:gt.blockmachines:15513" showIcon="left" /> | 1, Frente direita, 2ª camada |
 | <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> | 4-15 |
-| <ItemImage id="gregtech:gt.blockcasings11" /><Color id="blue">Tiered</Color> Item Pipe Casing | 3 |
-| <ItemImage id="bartworks:BW_TieredGlass" />Any Tiered Glass | 3 |
+| <ItemImage id="gregtech:gt.blockcasings11" /><Color id="blue">Revestimento de Tubo de Item Escalonado</Color> | 3 |
+| <ItemImage id="bartworks:BW_TieredGlass" />Qualquer Vidro Escalonado | 3 |
 | <ItemLink id="gregtech:gt.blockframes:32" showIcon="left" /> | 2 |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Only Regular Hatches allowed</Tooltip> | 1+, Can replace <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Maintenance Hatch | 1+, Can replace <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:91" noTooltip />Muffler Hatch | 1+, Can replace <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Can replace <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 1+, Can replace <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Apenas Escotilhas Regulares permitidas</Tooltip> | 1+, Pode substituir <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Escotilha de Manutenção | 1+, Pode substituir <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:91" noTooltip />Escotilha de Silenciador | 1+, Pode substituir <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 1+, Pode substituir <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 1+, Pode substituir <ItemLink id="miscutils:gtplusplus.blockcasings.3:9" showIcon="left" /> |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-AWDs may wallshare each of their sides except for the right side (controller is in the way) to save on casings, frame boxes, and buses/hatches. No recipe uses more than 1A of power so it is possible to share one energy hatch between two machines.
+AWDs podem compartilhar paredes em cada um de seus lados, exceto no lado direito (onde o controlador fica no caminho), para economizar revestimentos, caixas de estrutura e barramentos/escotilhas. Nenhuma receita usa mais de 1A de energia, então é possível compartilhar uma escotilha de energia entre duas máquinas.
 
-## Usage
+## Uso
 
-The AWD has two operating modes, listed below. Switch between modes in the GUI of the controller or by right-clicking the controller with a screwdriver. The packager mode is useful for the tiny and small piles of dust from the [<ItemLink id="gregtech:gt.blockmachines:15563" showIcon="left" />](./electric_implosion_compressor.md) and for creating scrap boxes. The unpackager mode is a nice-to-have for recycling certain items such as old [<ItemLink id="gregtech:gt.blockmachines:13106" showIcon="left" />](./lapotronic_supercapacitor.md) capacitors.
+O AWD tem dois modos de operação, listados abaixo. Alterne entre os modos na interface do controlador ou clicando com o botão direito no controlador com uma chave de fenda. O modo de embalador (Packager) é útil para as pilhas minúsculas e pequenas de pó do [<ItemLink id="gregtech:gt.blockmachines:15563" showIcon="left" />](./electric_implosion_compressor.md) e para criar caixas de sucata. O modo de desembalador (Unpackager) é um bom recurso extra para reciclar certos itens, como capacitores antigos do [<ItemLink id="gregtech:gt.blockmachines:13106" showIcon="left" />](./lapotronic_supercapacitor.md).
 
-- Packager - Runs ONLY packager recipes.
-- Unpackager - Runs ONLY unpackager recipes.
+- Embalador (Packager) - Executa APENAS receitas de embalador.
+- Desembalador (Unpackager) - Executa APENAS receitas de desembalador.
 
-Input separation<FloatingImage src="gregtech:textures/gui/overlay_button/input_separation_on.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={3.0} scaleY={3.0} /> should be enabled on the AWD to prevent SOLID ingredients in different input buses from being used in the same recipe, including any schematics. That means a single AWD with many input buses can support many different schematics simultaneously. Just don't forget to stay above the minimum number of supply depot casings.
+A separação de entrada<FloatingImage src="gregtech:textures/gui/overlay_button/input_separation_on.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={3.0} scaleY={3.0} /> deve ser ativada no AWD para impedir que ingredientes SÓLIDOS em diferentes barramentos de entrada sejam usados na mesma receita, incluindo quaisquer esquemas. Isso significa que um único AWD com vários barramentos de entrada pode suportar vários esquemas diferentes simultaneamente. Só não se esqueça de manter o número mínimo de revestimentos do depósito de suprimentos.
 
-### Speed Upgrades from Item Pipe Casing
+### Melhorias de Velocidade pelo Revestimento de Tubo de Item
 
-AWD can be upgraded by using higher-tier Item Pipe Casing. The speed bonus for each Item Pipe Casing is listed below. 
+O AWD pode ser aprimorado usando Revestimentos de Tubo de Item de nível mais alto. O bônus de velocidade para cada Revestimento de Tubo de Item está listado abaixo.
 
-| Item Pipe Casing | Speed |
+| Revestimento de Tubo de Item | Velocidade |
 | --- | --- |
 | <ItemLink id="gregtech:gt.blockcasings11" showIcon="left" /> | 200% |
 | <ItemLink id="gregtech:gt.blockcasings11:1" showIcon="left" /> | 300% |
@@ -92,6 +92,6 @@ AWD can be upgraded by using higher-tier Item Pipe Casing. The speed bonus for e
 | <ItemLink id="gregtech:gt.blockcasings11:6" showIcon="left" /> | 800% |
 | <ItemLink id="gregtech:gt.blockcasings11:7" showIcon="left" /> | 900% |
 
-## References
+## Referências
 
-- [GTNH Wiki: Amazon Warehousing Depot](https://wiki.gtnewhorizons.com/wiki/Amazon_Warehousing_Depot)
+- [Wiki do GTNH: Amazon Warehousing Depot](https://wiki.gtnewhorizons.com/wiki/Amazon_Warehousing_Depot)

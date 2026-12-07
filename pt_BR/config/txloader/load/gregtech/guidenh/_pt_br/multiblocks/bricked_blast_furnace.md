@@ -1,11 +1,11 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:140
+- gregtech:gt.blockmachines:140
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAAQQ=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAATA=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAACuQ=="}
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAACug=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAAQQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAATA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAACuQ=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAACug=="}
 navigation:
   title: Bricked Blast Furnace
   parent: ./multiblocks_index.md
@@ -17,25 +17,25 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:140" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:140" showIcon="left">Bricked Blast Furnace (BBF)</ItemLink> is a Steam tier multiblock for smelting iron into steel. 
+O <ItemLink id="gregtech:gt.blockmachines:140" showIcon="left">Bricked Blast Furnace (BBF)</ItemLink> é um multibloco de Nível Steam para fundir ferro em aço. 
 
-Crafting the necessary firebricks requires gathering gypsum dust from basaltic mineral sand veins and calcite dust from lapis veins, among other things. 
+Fabricar os firebricks necessários exige coletar gypsum dust de veios de basaltic mineral sand e calcite dust de veios de lapis, entre outras coisas. 
 
-Players commonly run 4-8 BBFs continuously to keep up with the high demand for steel in the early game. 
+Os jogadores costumam operar de 4 a 8 BBFs continuamente para acompanhar a alta demanda por aço no início do jogo. 
 
-The BBF is superseded by the [<ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" />](./electric_blast_furnace.md), but it may be useful to keep some around for cheap and easy steel production while the EBF smelts other materials.
+O BBF é substituído pelo [<ItemLink id="gregtech:gt.blockmachines:1000" showIcon="left" />](./electric_blast_furnace.md), mas pode ser útil manter alguns por perto para produção barata e fácil de aço enquanto o EBF funde outros materiais.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | Steam |
-| Structure Size (LxWxH) | 3x3x4 |
-| Power | None |
-| Overclocks | None |
-| Maintenance | No maintenance needed |
-| Pollution | Produces 200 gibbl/s pollution |
+| Nível de Desbloqueio | Steam |
+| Tamanho da Estrutura (CxLxA) | 3x3x4 |
+| Energia | Nenhuma |
+| Overclocks | Nenhum |
+| Manutenção | Não exige manutenção |
+| Poluição | Produz 200 gibbl/s de poluição |
 
-## Crafting and Construction
-### Crafting
+## Fabricação e Construção
+### Fabricação
 <RecipesFor id="gregtech:gt.blockmachines:140" />
 
 <Row>
@@ -43,44 +43,44 @@ The BBF is superseded by the [<ItemLink id="gregtech:gt.blockmachines:1000" show
 <RecipesFor id="gregtech:gt.blockcasings4:15" handlerId="gt.recipe.assembler" input="NotEnoughItems:neiFluidDisplay:224" />
 </Row>
 
-### Structure
-The BBF consists of a controller block and several layers of firebrick around a hollow interior. 
+### Estrutura
+O BBF consiste em um bloco controlador e várias camadas de firebrick ao redor de um interior oco. 
 
-There are no buses/hatches since all items are inserted and extracted manually from the controller. 
+Não há barramentos/escotilhas (buses/hatches), pois todos os itens são inseridos e extraídos manualmente pelo controlador. 
 
-Unlike other multiblocks, there is no warning message or error when unformed - The only way to tell if the BBF is formed is by starting a recipe; the controller lights up and smoke is released out of the top of the structure. 
+Diferente de outros multiblocos, não há mensagem de aviso ou erro quando não está formado - a única forma de saber se o BBF está formado é iniciando uma receita; o controlador acende e fumaça é liberada pelo topo da estrutura. 
 
-BBF cannot be rotated - The chimney must point upward.
+O BBF não pode ser girado - a chaminé deve apontar para cima.
 
-Use the extended tooltip and NEI structure preview to learn more about its structure requirements in-game, and the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure in the world.
+Use a dica estendida (extended tooltip) e a pré-visualização de estrutura no NEI para saber mais sobre seus requisitos estruturais no jogo, e o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura no mundo.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:140" showIcon="left" /> | 1, Front center, 2nd layer |
-| <ItemLink id="gregtech:gt.blockcasings4:15" showIcon="left" /> | 32, Everywhere except the controller and the hollow center of 2nd-4th layers |
+| <ItemLink id="gregtech:gt.blockmachines:140" showIcon="left" /> | 1, Centro frontal, 2ª camada |
+| <ItemLink id="gregtech:gt.blockcasings4:15" showIcon="left" /> | 32, Em todos os lugares exceto no controlador e no centro oco das 2ª a 4ª camadas |
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 <GameScene interactive={true} wrap="square" align="right" width="220" height="200">
   <ImportStructure src="/assets/structures/bbf_wallshare.snbt" />
 </GameScene>
 
-BBFs may wallshare each of their sides to save on firebricks. This is extremely valuable in the early game because firebricks are very expensive and time-consuming to craft. 
+BBFs podem compartilhar paredes em cada um de seus lados para economizar firebricks. Isso é extremamente valioso no início do jogo, pois os firebricks são muito caros e demorados de fabricar. 
 
-Note that a Controller cannot be included in Wallsharing, which usually makes BBF wallshares like 2xN column.
+Note que um Controlador não pode ser incluído no Wallsharing, o que normalmente faz com que os compartilhamentos de BBF tenham formato de coluna 2xN.
 
-See the scene on the right for an example of BBF wallsharing.
+Veja a cena à direita para um exemplo de compartilhamento de paredes de BBF.
 
-## Usage
+## Uso
 
-The BBF has many different recipes for smelting iron into steel. The only significant difference between them is their throughput. Each steel ingot takes 360s to smelt with coal or charcoal, but only 240s with coke. Compressed fuels also have slightly higher fuel efficiency because they can process 10 ingots at a time instead of 9 for the same amount of resources. 
+O BBF possui muitas receitas diferentes para fundir ferro em aço. A única diferença significativa entre elas é a vazão. Cada barra de aço leva 360s para fundir com carvão (coal) ou carvão vegetal (charcoal), mas apenas 240s com coque (coke). Combustíveis comprimidos também têm uma eficiência de combustível ligeiramente maior, pois podem processar 10 barras por vez em vez de 9 pela mesma quantidade de recursos. 
 
-Compressing iron doesn't provides any processing benefit.
+Comprimir ferro não oferece nenhum benefício de processamento.
 
-A full summary of the relevant recipes are provided below. Note that iron ingots can be replaced with iron dust if necessary.
+Um resumo completo das receitas relevantes é fornecido abaixo. Note que barras de ferro podem ser substituídas por iron dust, se necessário.
 
 <ContentTabs>
-  <Tab title="Comparison between Fuel types">
-    | Fuel Type | Amount | Processing Time |
+  <Tab title="Comparação entre tipos de Combustível">
+    | Tipo de Combustível | Quantidade | Tempo de Processamento |
     | --- | --- | --- |
     | <ItemLink id="Railcraft:fuel.coke" showIcon="left" /> | 2 | 240s |
     | <ItemLink id="miscutils:itemCactusCoke" showIcon="left" /> | 8 | 240s |
@@ -88,8 +88,8 @@ A full summary of the relevant recipes are provided below. Note that iron ingots
     | <ItemLink id="minecraft:coal" showIcon="left" /> | 4 | 360s |
     | <ItemLink id="minecraft:coal:1" showIcon="left" /> | 4 | 360s |
   </Tab>
-  <Tab title="Comparison with Compressed Fuel">
-    | Fuel Type | Amount | Iron Ingots Processed | Processing Time |
+  <Tab title="Comparação com Combustível Comprimido">
+    | Tipo de Combustível | Quantidade | Barras de Ferro Processadas | Tempo de Processamento |
     | --- | --- | --- | --- |
     | <ItemLink id="Railcraft:fuel.coke" showIcon="left" /> | 2 | 1 | 240s |
     | <ItemLink id="Railcraft:cube" showIcon="left" /> | 2(=<ItemImage id="Railcraft:fuel.coke" />18) | 10 | 2400s |
@@ -98,17 +98,17 @@ A full summary of the relevant recipes are provided below. Note that iron ingots
   </Tab>
 </ContentTabs>
 
-The BBF can also boost the output of certain metal oxide dusts (pyrite, magnetite, cassiterite, etc). More specifically, the BBF yields 3 ingots for every 2 dusts--a 50% boost compared to vanilla furnaces or the [<ItemLink id="gregtech:gt.blockmachines:31087" showIcon="left" />](./steam_hearth.md). The problem is that the recipes are 120s with coal or charcoal and 80s with coke, which delays steel production.
+O BBF também pode aumentar o rendimento de certas dusts de óxidos metálicos (pyrite, magnetite, cassiterite, etc). Mais especificamente, o BBF rende 3 barras para cada 2 dusts--um bônus de 50% em comparação às fornalhas vanilla ou ao [<ItemLink id="gregtech:gt.blockmachines:31087" showIcon="left" />](./steam_hearth.md). O problema é que as receitas levam 120s com carvão ou carvão vegetal e 80s com coque, o que atrasa a produção de aço.
 
-### Pollution
-The BBF releases 200 gibbl/s of pollution into the air while active. If left unchecked, pollution can apply significant debuffs to the player and slowly erodes the surrounding chunks. The debuffs can be avoided by wearing a full hazmat suit, but nothing can stop the effects on the world until LV. There are really three options for mitigating the effects of pollution in the steam age:
+### Poluição
+O BBF libera 200 gibbl/s de poluição no ar enquanto está ativo. Se não for controlada, a poluição pode aplicar penalidades (debuffs) significativas ao jogador e corroer lentamente os chunks ao redor. Os debuffs podem ser evitados usando um traje hazmat completo, mas nada pode impedir os efeitos no mundo até LV. Existem basicamente três opções para mitigar os efeitos da poluição na Era do Vapor:
 
-- Place BBFs far away from your base to concentrate the pollution elsewhere. <ItemLink id="gregtech:gt.blockmachines:2701" showIcon="left" /> can help transport resources.
-- Place BBFs in the nether to concentrate the pollution in an entirely other dimension. It does not travel through the nether portal.
-- Disable pollution in .minecraft\config\GregTech\Pollution.cfg.
+- Coloque os BBFs longe da sua base para concentrar a poluição em outro lugar. <ItemLink id="gregtech:gt.blockmachines:2701" showIcon="left" /> pode ajudar a transportar recursos.
+- Coloque os BBFs no Nether para concentrar a poluição em outra dimensão completamente diferente. Ela não atravessa o portal do Nether.
+- Desative a poluição em .minecraft\config\GregTech\Pollution.cfg.
 
-Later on, use pollution scrubbers and/or [<ItemImage id="gregtech:gt.blockmachines:12020" />Electric Air Filters](./electric_air_filter.md) to actually remove the pollution from chunks. Higher tier armors (ie. Nanosuit) also provide full hazmat protection. 
+Mais tarde, use pollution scrubbers e/ou [<ItemImage id="gregtech:gt.blockmachines:12020" />Electric Air Filters](./electric_air_filter.md) para remover de fato a poluição dos chunks. Armaduras de nível mais alto (ex.: Nanosuit) também fornecem proteção hazmat completa. 
 
-## References
+## Referências
 
-- [GTNH Wiki : Bricked Blast Furnace](https://wiki.gtnewhorizons.com/wiki/Bricked_Blast_Furnace)
+- [Wiki do GTNH : Bricked Blast Furnace](https://wiki.gtnewhorizons.com/wiki/Bricked_Blast_Furnace)

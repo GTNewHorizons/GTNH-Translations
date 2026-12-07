@@ -1,15 +1,15 @@
 ---
 navigation:
-  title: Effect Toggling
+  title: Alternância de Efeitos
   parent: misc.md
   icon: minecraft:potion:8197
 categories:
-    - Miscellaneous Changes
+- Mudanças Diversas
 author: Skorched
 date: 2026-05-30
 ---
 
-# Effect Toggling
-A small one, but nice nonetheless!
+# Alternância de Efeitos
+Uma mudança pequena, mas bem-vinda mesmo assim!
 
-Inventory Effect Icons can now be switched using `showInventoryEffectIcons`, located under Hodgepodge options -> tweaks! This will toggle on/off the inventory banners showing your potion effects if you find them too cluttered!
+Os Ícones de Efeito no Inventário agora podem ser alternados usando `showInventoryEffectIcons`, localizado nas opções do Hodgepodge -> tweaks! Isso ativa ou desativa os banners no inventário que mostram os seus efeitos de poção caso você os ache poluídos demais!

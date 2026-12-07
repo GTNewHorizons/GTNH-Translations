@@ -1,8 +1,8 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:810
+- gregtech:gt.blockmachines:810
 bindings:
-  - {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAFiA=="}
+- {type: "betterquesting", id: "AAAAAAAAAAAAAAAAAAAFiA=="}
 navigation:
   title: Alloy Blast Smelter
   parent: ./multiblocks_index.md
@@ -16,26 +16,26 @@ navigation:
   <ImportStructureLib controller="gregtech:gt.blockmachines:810" />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:810" showIcon="left" /> (ABS) is an IV tier multiblock for smelting dusts into molten alloys. Compared to [<ItemLink id="gregtech:gt.blockmachines:15566" showIcon="left" />](./industrial_mixing_machine.md) and [<ItemLink id="gregtech:gt.blockmachines:31023" showIcon="left" />](./zyngen.md), processing the dusts to molten alloy directly makes ABS handle basic alloy recipes faster and more efficiently. However, unlike those machines, ABS cannot tier skip - makes the ABS suited to mass production rather than tier progression.
+O <ItemLink id="gregtech:gt.blockmachines:810" showIcon="left" /> (ABS) é um multibloco de Nível IV para fundir pós em ligas derretidas. Em comparação com a [<ItemLink id="gregtech:gt.blockmachines:15566" showIcon="left" />](./industrial_mixing_machine.md) e o [<ItemLink id="gregtech:gt.blockmachines:31023" showIcon="left" />](./zyngen.md), processar os pós diretamente em liga derretida faz com que o ABS lide com receitas básicas de ligas de forma mais rápida e eficiente. No entanto, ao contrário dessas máquinas, o ABS não pode pular níveis (tier skip) — o que torna o ABS adequado para produção em massa em vez de progressão de nível.
 
-The ABS can even be used to smelt some of the tougher alloys such as Indalloy 140, which have no recipe in any other machine. 
+O ABS pode até ser usado para fundir algumas das ligas mais difíceis, como a Indalloy 140, que não possui receita em nenhuma outra máquina.
 
-There are no tiered components or any sort of bonuses and there is no tier skipping, even when overclocking with multiple energy hatches. 
+Não há componentes escalonados por nível ou qualquer tipo de bônus e não há salto de nível (tier skipping), mesmo ao fazer overclock com múltiplas escotilhas de energia.
 
-The minimum casing requirement is very low to allow for many buses/hatches since there are 12 unique programmed circuits to handle all ABS Recipes. The ABS is superseded by the [<ItemLink id="gregtech:gt.blockmachines:31150" showIcon="left" />](./mega_alloy_blast_smelter.md) in UV.
+O requisito mínimo de revestimentos é muito baixo para permitir muitos barramentos/escotilhas, já que existem 12 circuitos programados exclusivos para lidar com todas as receitas do ABS. O ABS é substituído pelo [<ItemLink id="gregtech:gt.blockmachines:31150" showIcon="left" />](./mega_alloy_blast_smelter.md) em UV.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock Tier | IV |
-| Structure Size (LxWxH) | 3x3x4 |
-| Power | Regular |
-| Overclocks | Imperfect |
-| Maintenance | Need Maintenance |
-| Pollution | Produces 200 gibbl/s pollution, and require Muffler Hatch |
+| Nível de Desbloqueio | IV |
+| Tamanho da Estrutura (CxLxA) | 3x3x4 |
+| Energia | Regular |
+| Overclocks | Imperfeitos |
+| Manutenção | Exige Manutenção |
+| Poluição | Produz 200 gibbl/s de poluição e exige Escotilha de Silenciador |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-### Crafting
+### Fabricação
 
 <RecipesFor id="gregtech:gt.blockmachines:810" />
 
@@ -43,58 +43,58 @@ The minimum casing requirement is very low to allow for many buses/hatches since
 
 <RecipesFor id="miscutils:miscutils.blockcasings:15" />
 
-### Structure
+### Estrutura
 
-The ABS has no tiered components. 
+O ABS não possui componentes escalonados por nível.
 
-ABS can be rotated or flipped.
+O ABS pode ser girado ou espelhado.
 
-Multi-amp and laser energy hatches are not supported, but there can be multiple regular energy hatches for overclocking. The only caveat is that there is NO tier skipping (ie. 2 IV energy hatches can run the ABS at LuV voltage but cannot process LuV recipes).
+Escotilhas de energia multi-amp e a laser não são suportadas, mas pode haver múltiplas escotilhas de energia regulares para overclocking. A única ressalva é que NÃO há salto de nível (tier skipping) (ou seja, 2 escotilhas de energia IV podem rodar o ABS na tensão LuV, mas não podem processar receitas LuV).
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to visualize/build the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para visualizar/construir a estrutura.
 
-| Component | Quantity and placement |
+| Componente | Quantidade e posicionamento |
 | --- | --- |
-| <ItemLink id="gregtech:gt.blockmachines:810" showIcon="left" /> | 1, Front Bottom Center |
-| <ItemLink id="miscutils:miscutils.blockcasings:14" showIcon="left" /> | 16, 2nd-3rd layer with a hole in the center  |
-| <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> | 3-12, Fills 1st and 4th layer  |
-| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Energy Hatch">Only Regular Hatches allowed</Tooltip> | 1+, Replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Maintenance Hatch | 1+, Can replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:91" noTooltip />Muffler Hatch | 1+, Can replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus | 1+, Can replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Input Hatch | 0+, Can replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Output Bus | 0+, Can replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
-| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Output Hatch | 1+, Can replace any <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemLink id="gregtech:gt.blockmachines:810" showIcon="left" /> | 1, Centro Inferior Frontal |
+| <ItemLink id="miscutils:miscutils.blockcasings:14" showIcon="left" /> | 16, 2ª-3ª camada com um buraco no centro  |
+| <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> | 3-12, Preenche a 1ª e a 4ª camada  |
+| <ItemImage id="gregtech:gt.blockmachines:41" noTooltip /><Tooltip label="Escotilha de Energia">Apenas Escotilhas Regulares permitidas</Tooltip> | 1+, Substitui qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:90" noTooltip />Escotilha de Manutenção | 1+, Pode substituir qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:91" noTooltip />Escotilha de Silenciador | 1+, Pode substituir qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramento de Entrada | 1+, Pode substituir qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:51" noTooltip />Escotilha de Entrada | 0+, Pode substituir qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:81" noTooltip />Barramento de Saída | 0+, Pode substituir qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
+| <ItemImage id="gregtech:gt.blockmachines:61" noTooltip />Escotilha de Saída | 1+, Pode substituir qualquer <ItemLink id="miscutils:miscutils.blockcasings:15" showIcon="left" /> |
 
-You can install more than one <ItemImage id="gregtech:gt.blockmachines:91" noTooltip />Muffler Hatch, but the pollution reduction is **average** of all installed mufflers, not the sum. For example, using <ItemLink id="gregtech:gt.blockmachines:96" /> and <ItemLink id="gregtech:gt.blockmachines:95" /> makes pollution decreased to 43%, which creates more pollution than using only one <ItemLink id="gregtech:gt.blockmachines:96" />.
+Você pode instalar mais de uma <ItemImage id="gregtech:gt.blockmachines:91" noTooltip />Escotilha de Silenciador, mas a redução de poluição é a **média** de todos os silenciadores instalados, não a soma. Por exemplo, usar <ItemLink id="gregtech:gt.blockmachines:96" /> e <ItemLink id="gregtech:gt.blockmachines:95" /> faz com que a poluição seja reduzida para 43%, o que gera mais poluição do que usar apenas um <ItemLink id="gregtech:gt.blockmachines:96" />.
 
-You can also add some <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Input Bus to save some casings - just take care about minimum requirements.
+Você também pode adicionar alguns <ItemImage id="gregtech:gt.blockmachines:71" noTooltip />Barramentos de Entrada para economizar alguns revestimentos — apenas tome cuidado com os requisitos mínimos.
 
-### Wallsharing
+### Compartilhamento de Paredes (Wallsharing)
 
-ABS may wallshare each of their sides to save on casings, coils, and buses/hatches. However, reducing the number of unique input buses may not be very helpful considering the sheer amount of programmed circuits in the recipes.
+Os ABS podem compartilhar paredes em cada um de seus lados para economizar revestimentos, bobinas e barramentos/escotilhas. No entanto, reduzir o número de barramentos de entrada exclusivos pode não ser muito útil considerando a enorme quantidade de circuitos programados nas receitas.
 
-## Usage
+## Uso
 
-The following tables list all 71 recipes by their voltage tier and programmed circuit (PC). In total, there are 12 unique programmed circuits to be spread out across 8 input buses if the last few are combined. Some are also not very useful until after the [<ItemLink id="gregtech:gt.blockmachines:31150" showIcon="left" />](./mega_alloy_blast_smelter.md) is unlocked.
+As tabelas a seguir listam todas as 71 receitas por seu nível de tensão e circuito programado (CP). No total, existem 12 circuitos programados exclusivos para serem distribuídos entre 8 barramentos de entrada se os últimos forem combinados. Alguns também não são muito úteis até que o [<ItemLink id="gregtech:gt.blockmachines:31150" showIcon="left" />](./mega_alloy_blast_smelter.md) seja desbloqueado.
 
-Input separation<FloatingImage src="gregtech:textures/gui/overlay_button/input_separation_on.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={3.0} scaleY={3.0} /> should be enabled on the ABS to prevent SOLID ingredients in different input buses from being used in the same recipe, including any programmed circuits. That means a single ABS with many input buses can support many different programmed circuits simultaneously. Just don't forget to stay above the minimum number of casing blocks. 
-FLUID ingredients are **always shared regardless of input separation**, unless the input hatch is colored.
+A separação de entrada<FloatingImage src="gregtech:textures/gui/overlay_button/input_separation_on.png" wrap="inline" x={0} y={0} w={16} h={16} scaleX={3.0} scaleY={3.0} /> deve ser ativada no ABS para impedir que ingredientes SÓLIDOS em diferentes barramentos de entrada sejam usados na mesma receita, incluindo quaisquer circuitos programados. Isso significa que um único ABS com vários barramentos de entrada pode suportar vários circuitos programados diferentes simultaneamente. Só não se esqueça de manter o número mínimo de blocos de revestimento. 
+Ingredientes FLUIDOS são **sempre compartilhados independentemente da separação de entrada**, a menos que a escotilha de entrada seja colorida.
 
 <ContentTabs
-  title="Organized ABS Recipes"
+  title="Receitas Organizadas do ABS"
 >
 
-<Tab title="Recipes organized by Voltage Tier">
+<Tab title="Receitas organizadas por Nível de Tensão">
 
-| Tier | PC | Molten Alloy | ABS Only |
+| Nível | CP | Liga Derretida | Apenas ABS |
 | ---- | -- | ------------ | -------- |
 | LV | 2 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1054" /> | <Color id="red">✗</Color> |
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1033" /> | <Color id="red">✗</Color> |
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1056" /> | <Color id="red">✗</Color> |
 | ^^ | 3 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1034" /> | <Color id="red">✗</Color> |
 | ^^ | 4 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1079" /> | <Color id="red">✗</Color> |
-| ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(From Base) | <Color id="red">✗</Color> |
+| ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(Da Base) | <Color id="red">✗</Color> |
 | ^^ | 8 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1096" /> | <Color id="red">✗</Color> |
 | MV | 2 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1057" /> | <Color id="red">✗</Color> |
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:346" /> | <Color id="red">✗</Color> |
@@ -104,7 +104,7 @@ FLUID ingredients are **always shared regardless of input separation**, unless t
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1040" /> | <Color id="red">✗</Color> |
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1041" /> | <Color id="green">✓</Color> |
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1042" /> | <Color id="green">✓</Color> |
-| ^^ | 6 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(Direct) | <Color id="red">✗</Color> |
+| ^^ | 6 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(Direto) | <Color id="red">✗</Color> |
 | ^^ | 7 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1043" /> | <Color id="green">✓</Color> |
 | ^^ | 11 | <ItemLink id="NotEnoughItems:neiFluidDisplay:620" /> | <Color id="red">✗</Color> |
 | HV | 2 | <ItemLink id="NotEnoughItems:neiFluidDisplay:624" /> | <Color id="red">✗</Color> |
@@ -164,9 +164,9 @@ FLUID ingredients are **always shared regardless of input separation**, unless t
 
 </Tab>
 
-<Tab title="Recipes organized by Programmed Circuit">
+<Tab title="Receitas organizadas por Circuito Programado">
 
-| Tier | PC | Molten Alloy | ABS Only |
+| Nível | CP | Liga Derretida | Apenas ABS |
 | ---- | -- | ------------ | -------- |
 | LV | 2 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1054" /> | <Color id="red">✗</Color>  |
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1033" /> | <Color id="red">✗</Color> | 
@@ -189,7 +189,7 @@ FLUID ingredients are **always shared regardless of input separation**, unless t
 | HV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1032" /> | <Color id="red">✗</Color> | 
 | LuV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1372" /> | <Color id="red">✗</Color> | 
 | LV | 4 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1079" /> | <Color id="red">✗</Color> | 
-| ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(From Base) | <Color id="red">✗</Color> | 
+| ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(Da Base) | <Color id="red">✗</Color> | 
 | HV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1050" /> | <Color id="red">✗</Color> | 
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1051" /> | <Color id="red">✗</Color> | 
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1036" /> | <Color id="red">✗</Color> | 
@@ -216,7 +216,7 @@ FLUID ingredients are **always shared regardless of input separation**, unless t
 | UHV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1077" /> | <Color id="green">✓</Color> | 
 | UEV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:826" /> | <Color id="green">✓</Color> | 
 | UIV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:172" /> | <Color id="green">✓</Color> | 
-| MV | 6 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(Direct) | <Color id="red">✗</Color> | 
+| MV | 6 | <ItemLink id="NotEnoughItems:neiFluidDisplay:1061" />(Direto) | <Color id="red">✗</Color> | 
 | HV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1047" /> | <Color id="green">✓</Color> | 
 | EV | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1059" /> | <Color id="red">✗</Color> | 
 | ^^ | ^^ | <ItemLink id="NotEnoughItems:neiFluidDisplay:1049" /> | <Color id="green">✓</Color> | 
@@ -245,6 +245,6 @@ FLUID ingredients are **always shared regardless of input separation**, unless t
 
 </ContentTabs>
 
-## References
+## Referências
 
-- [GTNH Wiki: Alloy Blast Smelter](https://wiki.gtnewhorizons.com/wiki/Alloy_Blast_Smelter)
+- [Wiki do GTNH: Alloy Blast Smelter](https://wiki.gtnewhorizons.com/wiki/Alloy_Blast_Smelter)

@@ -1,10 +1,10 @@
 ---
 navigation:
-  title: Miscellaneous Changes
+  title: Mudanças Diversas
   parent: /index.md
   icon: gregtech:gt.metaitem.01:32416
 ---
-# Miscellaneous Changes
-As with any update, 2.9 comes with many changes that don't neatly fit into a specific category, but that doesn't make them any less impactful! The following list highlights the main ones, but does ***not*** include the slew of bug fixes, minor tweaks, and general work in the background that you will experience.
+# Mudanças Diversas
+Como em qualquer atualização, a 2.9 traz muitas mudanças que não se encaixam perfeitamente em uma categoria específica, mas isso não as torna menos impactantes! A lista a seguir destaca as principais, mas ***não*** inclui a enxurrada de correções de bugs, pequenos ajustes e o trabalho geral em segundo plano que você encontrará.
 
-<Category name="Miscellaneous Changes" rows="3" />
+<Category name="Mudanças Diversas" rows="3" />

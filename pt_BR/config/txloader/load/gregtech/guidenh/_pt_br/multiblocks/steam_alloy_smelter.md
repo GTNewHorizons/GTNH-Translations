@@ -1,13 +1,13 @@
 ---
 item_ids:
-  - gregtech:gt.blockmachines:31086
+- gregtech:gt.blockmachines:31086
 navigation:
   title: Steam Fuser
   parent: ./multiblocks_index.md
   icon: gregtech:gt.blockmachines:31086
   position: 8
 quest_ids:
-  - WGhhKERfRTiJXKZEPoRf1Q
+- WGhhKERfRTiJXKZEPoRf1Q
 ---
 
 # Steam Fuser
@@ -16,26 +16,26 @@ quest_ids:
   <ImportStructureLib controller="gregtech:gt.blockmachines:31086" tier={1} />
 </GameScene>
 
-The <ItemLink id="gregtech:gt.blockmachines:31086" showIcon="left" /> is a multiblock Alloy Smelter available in the Steam age. It uses steam to make alloys in batches and process eligible molding recipes. As an upgrade to the singleblock Steam Alloy Smelter, it can process up to eight copies of the same recipe at once, producing Bronze, Red Alloy, Brass, and other materials.
+O <ItemLink id="gregtech:gt.blockmachines:31086" showIcon="left" /> é um Alloy Smelter multibloco disponível na Era do Vapor (Steam age). Ele usa vapor para produzir ligas em lotes e processar receitas elegíveis de moldagem. Como uma melhoria em relação ao Steam Alloy Smelter monobloco, ele pode processar até oito cópias da mesma receita de uma vez, produzindo Bronze, Red Alloy, Brass e outros materiais.
 
-The machine has basic bronze and high pressure steel structures that share the same controller. Upgrading to the high pressure structure increases throughput, but does not raise the maximum recipe tier. The machine runs on steam and does not need coal or other fuel, heating coils, or a furnace temperature setting.
+A máquina possui estruturas básicas de bronze e de alta pressão de aço que compartilham o mesmo controlador. Atualizar para a estrutura de alta pressão aumenta a vazão, mas não eleva o nível máximo da receita. A máquina funciona a vapor e não precisa de carvão ou outro combustível, bobinas de aquecimento (heating coils) ou ajuste de temperatura de fornalha.
 
-| Property | Details |
+| Propriedade | Detalhes |
 | --- | --- |
-| Unlock tier | Steam; the controller recipe requires a Tumbaga Frame Box, Bronze Fluid Pipes, Blast Furnaces, and other materials |
-| Dimensions | Three blocks wide, four blocks deep, and three blocks tall; controller at the front center of the second layer |
-| Power | Exactly one Steam Hatch; no Energy Hatch |
-| Recipe range | Alloy Smelter recipes at LV or below, requiring no more than 32 EU/t |
-| Item interfaces | At least one steam Input Bus and one steam Output Bus; ordinary electric machine item buses cannot replace them |
-| Fluid interfaces | Only a Steam Hatch is needed for power; ordinary Input and Output Hatches are not accepted |
-| Parallels | Up to eight copies of the same recipe; the high pressure structure does not raise this limit |
-| Processing duration | Approximately 1.6 times the duration shown in NEI for the basic structure, or 0.8 times for high pressure |
-| Upgrades and overclocking | The high pressure structure doubles speed and steam consumption rate; no voltage overclocking |
-| Maintenance and pollution | No maintenance, no pollution, and no Muffler Hatch required |
+| Nível de desbloqueio | Steam; a receita do controlador exige uma Tumbaga Frame Box, Bronze Fluid Pipes, Blast Furnaces e outros materiais |
+| Dimensões | Três blocos de largura, quatro blocos de profundidade e três blocos de altura; controlador no centro frontal da segunda camada |
+| Energia | Exatamente uma Escotilha de Vapor (Steam Hatch); sem Escotilha de Energia (Energy Hatch) |
+| Faixa de receitas | Receitas de Alloy Smelter em LV ou inferior, exigindo no máximo 32 EU/t |
+| Interfaces de itens | Pelo menos um Barramento de Entrada a vapor (Steam Input Bus) e um Barramento de Saída a vapor (Steam Output Bus); barramentos de itens de máquinas elétricas comuns não podem substituí-los |
+| Interfaces de fluidos | Apenas uma Steam Hatch é necessária para energia; Escotilhas de Entrada e Saída comuns (Input and Output Hatches) não são aceitas |
+| Paralelos | Até oito cópias da mesma receita; a estrutura de alta pressão não aumenta esse limite |
+| Duração do processamento | Aproximadamente 1,6 vezes a duração exibida no NEI para a estrutura básica, ou 0,8 vezes para alta pressão |
+| Atualizações e overclocking | A estrutura de alta pressão dobra a velocidade e a taxa de consumo de vapor; sem overclocking de tensão |
+| Manutenção e poluição | Sem manutenção, sem poluição e sem necessidade de Escotilha de Silenciador (Muffler Hatch) |
 
-## Crafting and Construction
+## Fabricação e Construção
 
-The current recipes for the controller, basic casing, and Steam Hatch are shown below. Click the items in the table to view recipes for the other components.
+As receitas atuais para o controlador, revestimento básico e Steam Hatch são exibidas abaixo. Clique nos itens da tabela para ver as receitas dos outros componentes.
 
 <RecipesFor id="gregtech:gt.blockmachines:31086" />
 
@@ -43,140 +43,140 @@ The current recipes for the controller, basic casing, and Steam Hatch are shown 
 
 <RecipesFor id="gregtech:gt.blockmachines:31040" />
 
-### Structure Materials
+### Materiais da Estrutura
 
-The following quantities assume one Steam Hatch, one Input Bus, and one Output Bus. The basic structure uses Bronze Plated Bricks and Bronze Pipe Casings, while the high pressure structure uses their steel counterparts. **The casings and Pipe Casings in one machine must all be of the same tier.**
+As quantidades a seguir pressupõem um Steam Hatch, um Input Bus e um Output Bus. A estrutura básica usa Bronze Plated Bricks e Bronze Pipe Casings, enquanto a estrutura de alta pressão usa seus equivalentes de aço. **Os revestimentos (casings) e Pipe Casings em uma mesma máquina devem ser todos do mesmo nível.**
 
-| Component | Basic structure | High pressure structure | Quantity and position |
+| Componente | Estrutura básica | Estrutura de alta pressão | Quantidade e posição |
 | --- | --- | --- | --- |
-| Casing | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 26 in the basic setup; may be replaced with the hatch or buses below, but at least 25 actual casings must remain |
-| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Two, along the center of the second layer, directly behind the controller |
-| Glass | <ItemLink id="minecraft:glass" showIcon="left" /> or other supported glass | Existing glass can be reused | Four: one on the left and one on the right of each Pipe Casing |
-| Controller | <ItemLink id="gregtech:gt.blockmachines:31086" showIcon="left" /> | Same controller | One, at the front center of the second layer |
-| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Same hatch | Exactly one, replacing a casing |
-| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Same bus | At least one, replacing a casing |
-| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Same bus | At least one, replacing a casing |
+| Revestimento (Casing) | <ItemLink id="gregtech:gt.blockcasings:10" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:0" showIcon="left" /> | 26 na configuração básica; podem ser substituídos pela escotilha ou barramentos abaixo, mas pelo menos 25 revestimentos reais devem permanecer |
+| Pipe Casing | <ItemLink id="gregtech:gt.blockcasings2:12" showIcon="left" /> | <ItemLink id="gregtech:gt.blockcasings2:13" showIcon="left" /> | Dois, ao longo do centro da segunda camada, diretamente atrás do controlador |
+| Vidro (Glass) | <ItemLink id="minecraft:glass" showIcon="left" /> ou outro vidro suportado | O vidro existente pode ser reutilizado | Quatro: um à esquerda e um à direita de cada Pipe Casing |
+| Controlador | <ItemLink id="gregtech:gt.blockmachines:31086" showIcon="left" /> | Mesmo controlador | Um, no centro frontal da segunda camada |
+| Steam Hatch | <ItemLink id="gregtech:gt.blockmachines:31040" showIcon="left" /> | Mesma escotilha | Exatamente um, substituindo um revestimento |
+| Input Bus | <ItemLink id="gregtech:gt.blockmachines:31046" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
+| Output Bus | <ItemLink id="gregtech:gt.blockmachines:31047" showIcon="left" /> | Mesmo barramento | Pelo menos um, substituindo um revestimento |
 
-The structure has 29 positions for casings or hatches. Installing the three required interfaces leaves 26 casings. At most one more casing can be replaced with an additional steam Input or Output Bus; adding more interfaces would leave fewer than 25 casings. Hatches and buses cannot replace glass or Pipe Casings.
+A estrutura tem 29 posições para revestimentos ou escotilhas. Instalar as três interfaces exigidas deixa 26 revestimentos. No máximo mais um revestimento pode ser substituído por um Steam Input ou Output Bus adicional; adicionar mais interfaces deixaria menos de 25 revestimentos. Escotilhas e barramentos não podem substituir vidro ou Pipe Casings.
 
-The bottom and top layers are complete 3×4 planes. From front to back, the second layer consists of "casing, controller, casing", "glass, pipe, glass", "glass, pipe, glass", and a row of three casings. Place the hatch and buses in casing positions.
+As camadas inferior e superior são planos completos de 3×4. Da frente para trás, a segunda camada consiste em "revestimento, controlador, revestimento", "vidro, cano, vidro", "vidro, cano, vidro" e uma fileira de três revestimentos. Posicione a escotilha e os barramentos nas posições de revestimento.
 
 > [!NOTE]
-> Ordinary Glass works in this machine. You do not need to obtain Boron just because the projection shows Borosilicate Glass. Glass does not need to match the bronze or steel structure tier, and can be kept when upgrading to high pressure.
+> Vidro comum (Glass) funciona nesta máquina. Você não precisa obter Boron só porque a projeção mostra Borosilicate Glass. O vidro não precisa corresponder ao nível de bronze ou aço da estrutura e pode ser mantido ao atualizar para alta pressão.
 
-Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> to preview and help build the structure. Master channel tier 1 selects the basic structure, and tier 2 selects the high pressure structure. After assisted construction, install the hatches and check the structure.
+Use o <ItemLink id="structurelib:item.structurelib.constructableTrigger" showIcon="left" /> para pré-visualizar e auxiliar na construção da estrutura. O canal mestre tier 1 seleciona a estrutura básica, e o tier 2 seleciona a estrutura de alta pressão. Após a construção assistida, instale as escotilhas e verifique a estrutura.
 
-## Machine Uses
+## Usos da Máquina
 
-The Steam Fuser uses the **Alloy Smelter recipe map**, shown as **Alloy Smelter** in English NEI. When checking NEI, confirm that the recipe belongs to the Alloy Smelter, then check the input forms, ratios, recipe tier, and required mold.
+O Steam Fuser usa o **mapa de receitas de Alloy Smelter**, exibido como **Alloy Smelter** no NEI em inglês. Ao verificar o NEI, confirme se a receita pertence ao Alloy Smelter e, em seguida, verifique as formas de entrada, proporções, nível da receita e molde exigido.
 
-| Use | Common recipes and considerations |
+| Uso | Receitas comuns e considerações |
 | --- | --- |
-| Common alloys | Copper and Tin make Bronze; Copper and Zinc make Brass. Use the ingot, dust, or other input forms shown in NEI. |
-| Circuit and wire materials | Copper and Redstone make Red Alloy; Silver and Electrotine make Blue Alloy |
-| Other low voltage alloys | Gold and Silver make Electrum, Lead and Antimony make Battery Alloy, and Tin and Antimony make Soldering Alloy; check NEI for the exact ratios |
-| Rubber processing | Raw Rubber Dust and Sulfur Dust make Rubber Bars for further rubber products |
-| Molding | Uses the corresponding mold in eligible recipes to make metal nuggets, ingots, gears, item casings, and other parts; check NEI for the mold and material quantities |
+| Ligas comuns | Copper e Tin fazem Bronze; Copper e Zinc fazem Brass. Use a barra (ingot), dust ou outras formas de entrada exibidas no NEI. |
+| Materiais de circuitos e fios | Copper e Redstone fazem Red Alloy; Silver e Electrotine fazem Blue Alloy |
+| Outras ligas de baixa tensão | Gold e Silver fazem Electrum, Lead e Antimony fazem Battery Alloy, e Tin e Antimony fazem Soldering Alloy; verifique o NEI para as proporções exatas |
+| Processamento de borracha | Raw Rubber Dust e Sulfur Dust fazem Rubber Bars para produtos posteriores de borracha |
+| Moldagem | Usa o molde correspondente em receitas elegíveis para fabricar pepitas (nuggets) de metal, barras, engrenagens, revestimentos de itens (item casings) e outras peças; verifique o NEI para o molde e as quantidades de material |
 
-Alloy recipes directly produce alloy ingots, without first mixing alloy dust and smelting it. However, the machine does not accept every Furnace or Electric Blast Furnace recipe. Use the [Steam Hearth](./steam_hearth.md) for ordinary smelting, and the appropriate machine for recipes requiring a blast furnace temperature or higher voltage.
+As receitas de ligas produzem diretamente barras de liga, sem misturar primeiro a dust da liga para depois fundi-la. No entanto, a máquina não aceita todas as receitas de Furnace ou Electric Blast Furnace. Use o [Steam Hearth](./steam_hearth.md) para fundição comum e a máquina apropriada para receitas que exijam temperatura de alto-forno ou tensão mais alta.
 
 > [!NOTE]
-> The machine is available in the Steam age, but only accepts recipes up to LV. The high pressure steel structure raises the machine's structure tier. It does not enable MV or higher recipes. Check the specific recipe's EU/t rather than judging compatibility by the material name alone.
+> A máquina está disponível na Era do Vapor, mas aceita apenas receitas até LV. A estrutura de alta pressão de aço eleva o nível estrutural da máquina. Ela não habilita receitas de MV ou superiores. Verifique o EU/t da receita específica em vez de julgar a compatibilidade apenas pelo nome do material.
 
-### Input Ratios and Bronze Production
+### Proporções de Entrada e Produção de Bronze
 
-A common Bronze recipe uses **three Copper Ingots and one Tin Ingot to produce four Bronze Ingots**. Recipes using the corresponding dusts or a mixture of ingots and dusts are also available. Choose input forms according to NEI; do not substitute Tiny Piles of Dust, Small Piles of Dust, or metal nuggets using the ingot quantities.
+Uma receita comum de Bronze usa **três Copper Ingots e um Tin Ingot para produzir quatro Bronze Ingots**. Receitas que usam as dusts correspondentes ou uma mistura de barras e dusts também estão disponíveis. Escolha as formas de entrada de acordo com o NEI; não substitua por Tiny Piles of Dust, Small Piles of Dust ou pepitas de metal usando as quantidades de barras.
 
-Alloys do not all use the same input ratio. For example, Red Alloy uses Copper and Redstone, while Soldering Alloy uses Tin and Antimony. Check NEI again when changing materials instead of reusing the Bronze ratio.
+Nem todas as ligas usam a mesma proporção de entrada. Por exemplo, Red Alloy usa Copper e Redstone, enquanto Soldering Alloy usa Tin e Antimony. Verifique o NEI novamente ao trocar de materiais em vez de reutilizar a proporção do Bronze.
 
-### Molds and Material Shaping
+### Moldes e Modelagem de Materiais
 
-Some Alloy Smelter recipes require a mold. Place the mold specified in NEI and the material together in the steam Input Bus. Molds marked as not consumed by the recipe remain available for reuse; eight parallels do not require eight molds.
+Algumas receitas de Alloy Smelter exigem um molde. Coloque o molde especificado no NEI e o material juntos no Steam Input Bus. Moldes marcados como não consumidos pela receita permanecem disponíveis para reutilização; oito paralelos não exigem oito moldes.
 
-Alloy Smelter molds and Extruder Shapes are different items. Even if their icons or target shapes look similar, use the mold specified by the Alloy Smelter recipe. A mold only shapes materials accepted by that recipe; it does not let the machine process higher voltage recipes.
+Moldes de Alloy Smelter e Extruder Shapes são itens diferentes. Mesmo que seus ícones ou formatos de destino pareçam semelhantes, use o molde especificado pela receita do Alloy Smelter. Um molde apenas modela os materiais aceitos por aquela receita; ele não permite que a máquina processe receitas de tensão mais alta.
 
-For continuous production of one part, reserve an input slot for the mold and configure transfer equipment to replenish only the consumed materials. Before changing molds, stop supplying materials, wait for the current operation to finish, and clear leftover inputs to avoid running another molding recipe.
+Para produção contínua de uma peça, reserve um slot de entrada para o molde e configure o equipamento de transferência para reabastecer apenas os materiais consumidos. Antes de trocar de molde, interrompa o fornecimento de materiais, aguarde a operação atual terminar e limpe as entradas restantes para evitar executar outra receita de moldagem.
 
-### First Startup
+### Primeira Inicialização
 
-1. Check the structure and confirm that the Steam Hatch, steam Input Bus, and steam Output Bus are installed.
-2. Connect the steam pipe to the Steam Hatch and confirm that steam actually enters it.
-3. Check the input forms, ratios, and recipe tier in NEI; insert the corresponding mold if required.
-4. Leave space for the output and start the machine with a small amount of material.
-5. Watch the input ratios, steam buffer, and output route. Increase parallels after confirming a continuous steam supply.
+1. Verifique a estrutura e confirme que o Steam Hatch, o Steam Input Bus e o Steam Output Bus estão instalados.
+2. Conecte o cano de vapor ao Steam Hatch e confirme que o vapor realmente entra nele.
+3. Verifique as formas de entrada, proporções e nível da receita no NEI; insira o molde correspondente, se exigido.
+4. Deixe espaço para a saída e inicie a máquina com uma pequena quantidade de material.
+5. Observe as proporções de entrada, o buffer de vapor e a rota de saída. Aumente os paralelos após confirmar um fornecimento contínuo de vapor.
 
-## Steam Supply and Throughput
+## Fornecimento de Vapor e Vazão
 
-The Steam Fuser can process up to eight copies of **the same recipe** at once. This does not mean it can run eight different alloy recipes in one cycle, or that a cycle consumes only eight items. Actual parallels also depend on the quantity of each input, output space, and the parallel limit set in the GUI.
+O Steam Fuser pode processar até oito cópias de **uma mesma receita** de uma vez. Isso não significa que ele possa executar oito receitas de ligas diferentes em um ciclo, nem que um ciclo consuma apenas oito itens. Os paralelos reais também dependem da quantidade de cada entrada, do espaço de saída e do limite de paralelos definido na interface (GUI).
 
-The basic structure takes approximately 1.6 times the recipe duration shown in NEI, while the high pressure structure takes approximately 0.8 times. For example, a Bronze recipe shown as ten seconds takes about 16 seconds in the basic structure or eight seconds at high pressure. With eight parallels, that cycle produces 32 Bronze Ingots; its duration is not divided by eight again.
+A estrutura básica leva aproximadamente 1,6 vezes a duração da receita exibida no NEI, enquanto a estrutura de alta pressão leva aproximadamente 0,8 vezes. Por exemplo, uma receita de Bronze exibida como dez segundos leva cerca de 16 segundos na estrutura básica ou oito segundos em alta pressão. Com oito paralelos, esse ciclo produz 32 Bronze Ingots; sua duração não é dividida por oito novamente.
 
-| Property | Basic structure | High pressure structure |
+| Propriedade | Estrutura básica | Estrutura de alta pressão |
 | --- | --- | --- |
-| Accepted recipe tiers | LV and below | LV and below |
-| Maximum parallels | 8 | 8 |
-| Processing duration relative to NEI | Approximately 1.6× | Approximately 0.8× |
-| Steam consumption rate for the same recipe and parallel count | 1× | 2× |
-| Total steam consumption per recipe | Baseline | Approximately the same as the basic structure |
-| Inputs and outputs per recipe | As shown in NEI | Same as the basic structure |
+| Níveis de receita aceitos | LV e inferiores | LV e inferiores |
+| Máximo de paralelos | 8 | 8 |
+| Duração do processamento em relação ao NEI | Aproximadamente 1,6× | Aproximadamente 0,8× |
+| Taxa de consumo de vapor para a mesma receita e contagem de paralelos | 1× | 2× |
+| Consumo total de vapor por receita | Base | Aproximadamente o mesmo da estrutura básica |
+| Entradas e saídas por receita | Conforme exibido no NEI | Igual à estrutura básica |
 
-The basic structure runs at 125% of a singleblock bronze Steam Alloy Smelter's speed and 62.5% of its steam consumption rate per parallel. Its total steam consumption for the same recipe is approximately 50% of the singleblock machine's. However, running more parallels still increases the whole machine's steam consumption rate, so a supply sized for one singleblock machine is not enough for production at maximum parallels.
+A estrutura básica funciona a 125% da velocidade de um Steam Alloy Smelter monobloco de bronze e a 62,5% de sua taxa de consumo de vapor por paralelo. Seu consumo total de vapor para a mesma receita é de aproximadamente 50% do consumo da máquina monobloco. No entanto, executar mais paralelos ainda aumenta a taxa de consumo de vapor de toda a máquina, portanto um suprimento dimensionado para uma máquina monobloco não é suficiente para produção com paralelos máximos.
 
-The high pressure upgrade increases speed and steam consumption rate together. It mainly improves throughput, with approximately the same total steam consumption per recipe as the basic structure. Actual duration and steam consumption are also affected by tick and integer rounding.
+A atualização para alta pressão aumenta a velocidade e a taxa de consumo de vapor em conjunto. Ela melhora principalmente a vazão, com aproximadamente o mesmo consumo total de vapor por receita que a estrutura básica. A duração real e o consumo de vapor também são afetados pelo arredondamento de ticks e números inteiros.
 
-The Steam Hatch buffers 64,000 L of steam, but this only covers temporary shortfalls and cannot replace continuous boiler production. Size boilers and pipes for the **steam consumption rate while processing**. When several machines share a pipe, also account for the actual flow reaching each machine.
+O Steam Hatch armazena em buffer 64.000 L de vapor, mas isso cobre apenas faltas temporárias e não substitui a produção contínua das caldeiras. Dimensione as caldeiras e os canos para a **taxa de consumo de vapor durante o processamento**. Quando várias máquinas compartilham um cano, considere também a vazão real que chega a cada máquina.
 
-Use Waila to check the operating steam consumption rate and watch whether the buffer keeps falling during continuous processing. If a value is shown in L/t, multiply by 20 to get L/s at the normal 20 TPS. Use matching units when comparing pipe throughput. If steam supply is insufficient, lower the parallel limit in the GUI, then increase boiler production or improve the piping.
+Use o Waila para verificar a taxa de consumo de vapor em operação e observe se o buffer continua caindo durante o processamento contínuo. Se um valor for exibido em L/t, multiplique por 20 para obter L/s a 20 TPS normais. Use unidades compatíveis ao comparar a vazão dos canos. Se o fornecimento de vapor for insuficiente, reduza o limite de paralelos na interface (GUI) e depois aumente a produção das caldeiras ou melhore a tubulação.
 
 > [!WARNING]
-> Running out of steam during processing aborts the current operation, and materials already consumed are not returned. Check steam production and pipe throughput before upgrading to high pressure or increasing the parallel limit.
+> Ficar sem vapor durante o processamento aborta a operação atual, e os materiais já consumidos não são devolvidos. Verifique a produção de vapor e a vazão dos canos antes de atualizar para alta pressão ou aumentar o limite de paralelos.
 
-## Upgrading to High Pressure
+## Atualizando para Alta Pressão
 
 <GameScene interactive={true} wrap="square" align="right" width="320" height="280">
   <ImportStructureLib controller="gregtech:gt.blockmachines:31086" tier={2} />
 </GameScene>
 
-The high pressure structure keeps the same dimensions, hatch positions, and controller. Replace **all** Bronze Plated Bricks and Bronze Pipe Casings with the Solid Steel Machine Casings and Steel Pipe Casings listed in the table. The existing glass, Steam Hatch, and steam buses can be reused.
+A estrutura de alta pressão mantém as mesmas dimensões, posições de escotilha e controlador. Substitua **todos** os Bronze Plated Bricks e Bronze Pipe Casings pelos Solid Steel Machine Casings e Steel Pipe Casings listados na tabela. O vidro, o Steam Hatch e os barramentos a vapor existentes podem ser reutilizados.
 
-Stop processing and material input before upgrading. After replacing the components, check the structure again and confirm the machine displays the high pressure tier before restoring steam, materials, and production.
+Interrompa o processamento e a entrada de materiais antes de atualizar. Após substituir os componentes, verifique a estrutura novamente e confirme se a máquina exibe o nível de alta pressão antes de restaurar o vapor, os materiais e a produção.
 
-High pressure is the machine's structure tier. It still uses ordinary steam. The upgrade doubles speed and steam consumption rate, but the maximum remains eight parallels, and MV or higher recipes are not unlocked.
+Alta pressão é o nível estrutural da máquina. Ela ainda usa vapor comum. A atualização dobra a velocidade e a taxa de consumo de vapor, mas o máximo continua sendo oito paralelos, e receitas de MV ou superiores não são desbloqueadas.
 
-## Automation and Item Routing
+## Automação e Roteamento de Itens
 
-Steam Input and Output Buses each have four item slots. They do not automatically pull from adjacent chests or push products into them; placing a chest next to a bus is not enough for automation.
+Steam Input e Output Buses possuem quatro slots de itens cada. Eles não puxam automaticamente de baús adjacentes nem empurram produtos para eles; colocar um baú ao lado de um barramento não é suficiente para automação.
 
-- **Input:** Use hoppers, GT item pipes, conveyors, or item conduits to send materials into the front face of the Input Bus. Reserve slots for each input and replenish them according to the recipe ratio.
-- **Molds:** Keep the corresponding mold for recipes that require it. Prevent extraction equipment from removing the mold, and use input filters to avoid inserting the wrong mold.
-- **Output:** Actively extract from the front face of the Output Bus with pipes, conduits, or conveyors, then route products to alloy storage, plate production, or other processing.
-- **Steam:** Connect fluid pipes from the boiler to the Steam Hatch. An ordinary Input Hatch cannot replace the Steam Hatch for power.
-- **Changing recipes:** Stop supplying materials and wait for the current operation to finish before clearing leftover inputs and molds. Avoid filling the bus with small quantities of materials for different recipes or combining them into an unintended alloy.
+- **Entrada:** Use funis (hoppers), canos de itens do GT, esteiras (conveyors) ou conduítes de itens para enviar materiais para a face frontal do Input Bus. Reserve slots para cada entrada e reabasteça-os de acordo com a proporção da receita.
+- **Moldes:** Mantenha o molde correspondente para receitas que o exijam. Impeça que o equipamento de extração remova o molde e use input filters para evitar inserir o molde errado.
+- **Saída:** Extraia ativamente da face frontal do Output Bus com canos, conduítes ou esteiras e então roteie os produtos para o armazenamento de ligas, produção de placas ou outro processamento.
+- **Vapor:** Conecte canos de fluidos da caldeira ao Steam Hatch. Uma Input Hatch comum não pode substituir o Steam Hatch para energia.
+- **Troca de receitas:** Interrompa o fornecimento de materiais e aguarde a operação atual terminar antes de limpar entradas restantes e moldes. Evite preencher o barramento com pequenas quantidades de materiais para receitas diferentes ou combiná-los em uma liga indesejada.
 
-The basic setup allows at most one additional steam Input or Output Bus. Choose between more input or output buffering according to where congestion occurs. Additional buses do not raise the parallel limit, at least 25 actual casings must remain, and a second Steam Hatch cannot be installed.
+A configuração básica permite no máximo um Steam Input ou Output Bus adicional. Escolha entre mais buffer de entrada ou de saída conforme o local onde ocorre congestionamento. Barramentos adicionais não aumentam o limite de paralelos, pelo menos 25 revestimentos reais devem permanecer e um segundo Steam Hatch não pode ser instalado.
 
 > [!WARNING]
-> Set voiding to "Void Nothing" in the GUI when all products must be collected. Clear output congestion when the Output Bus or storage is full to avoid losing alloys and molded parts through enabled voiding.
+> Defina o descarte (voiding) como "Void Nothing" na interface (GUI) quando todos os produtos precisarem ser coletados. Desobstrua o congestionamento na saída quando o Output Bus ou o armazenamento estiver cheio para evitar perder ligas e peças moldadas devido ao descarte ativado.
 
-## Troubleshooting
+## Solução de Problemas
 
-| Symptom | What to check |
+| Sintoma | O que verificar |
 | --- | --- |
-| Incomplete structure | Is the structure three blocks wide, four blocks deep, and three blocks tall? Is the controller at the front center of the second layer? Are the two Pipe Casings and four glass blocks correctly positioned? |
-| Structure tier mismatch | Are the casings and Pipe Casings all of the same tier? Were only some bronze components replaced? |
-| Glass positions fail the check | Are supported glass blocks, such as ordinary Glass, used? Were Glass Panes or unsupported decorative blocks used by mistake? |
-| Missing Steam Hatch or buses | Is there exactly one Steam Hatch and at least one steam Input Bus and Output Bus? Were ordinary electric machine item buses used by mistake? |
-| Structure fails after adding interfaces | Are at least 25 actual casings left? Were glass or Pipe Casings replaced with hatches? Were ordinary Input or Output Hatches added by mistake? |
-| Inputs present but no recipe found | Is the recipe an Alloy Smelter recipe? Do the input forms and ratios match NEI? Is the mold correct? Is there enough output space? |
-| Copper present but Bronze production stops | Is there enough Tin, or is Copper filling every input slot and blocking Tin? Were Copper Nuggets, Tiny Piles of Copper Dust, or other input forms used by mistake? |
-| Mold inserted but no shaping occurs | Was an Extruder Shape used by mistake? Does NEI show a molding recipe for that material? Are the material quantity and recipe tier requirements met? |
-| Recipe tier too high | Does the recipe shown in NEI exceed LV? The high pressure structure also cannot process MV or higher recipes. |
-| Machine stops despite steam in the hatch | Can the continuous supply keep up? Are pipes restricted or sharing steam with other machines? Do the current parallel count and high pressure tier exceed boiler capacity? |
-| Chest next to a bus does not transfer items | Steam buses do not automatically pull or push items. Check the active transfer equipment, connection face, direction, and filters. |
-| Fewer than eight recipes processed at once | Is there enough of every input for eight copies of the same recipe? Is the parallel limit set lower? Can the Output Bus hold all products? |
+| Estrutura incompleta | A estrutura tem três blocos de largura, quatro blocos de profundidade e três blocos de altura? O controlador está no centro frontal da segunda camada? Os dois Pipe Casings e os quatro blocos de vidro estão posicionados corretamente? |
+| Incompatibilidade de nível da estrutura | Os revestimentos e Pipe Casings são todos do mesmo nível? Apenas alguns componentes de bronze foram substituídos? |
+| Posições de vidro falham na verificação | Blocos de vidro suportados, como Glass comum, estão sendo usados? Vidraças (Glass Panes) ou blocos decorativos não suportados foram usados por engano? |
+| Steam Hatch ou barramentos ausentes | Há exatamente um Steam Hatch e pelo menos um Steam Input Bus e Output Bus? Barramentos de itens de máquinas elétricas comuns foram usados por engano? |
+| A estrutura falha após adicionar interfaces | Restam pelo menos 25 revestimentos reais? Algum vidro ou Pipe Casing foi substituído por escotilhas? Input ou Output Hatches comuns foram adicionadas por engano? |
+| Entradas presentes, mas nenhuma receita encontrada | A receita é de Alloy Smelter? As formas e proporções de entrada correspondem ao NEI? O molde está correto? Há espaço de saída suficiente? |
+| Cobre presente, mas a produção de Bronze para | Há Tin suficiente, ou o Copper está preenchendo todos os slots de entrada e bloqueando o Tin? Copper Nuggets, Tiny Piles of Copper Dust ou outras formas de entrada foram usadas por engano? |
+| Molde inserido, mas nenhuma modelagem ocorre | Uma Extruder Shape foi usada por engano? O NEI mostra uma receita de moldagem para aquele material? Os requisitos de quantidade de material e nível da receita são atendidos? |
+| Nível de receita alto demais | A receita exibida no NEI ultrapassa LV? A estrutura de alta pressão também não consegue processar receitas de MV ou superiores. |
+| A máquina para apesar de haver vapor na escotilha | O fornecimento contínuo acompanha? Os canos estão restritos ou dividindo vapor com outras máquinas? A contagem atual de paralelos e o nível de alta pressão excedem a capacidade da caldeira? |
+| Baú ao lado de um barramento não transfere itens | Barramentos a vapor não puxam nem empurram itens automaticamente. Verifique o equipamento de transferência ativo, a face de conexão, a direção e os filtros. |
+| Menos de oito receitas processadas de uma vez | Há quantidade suficiente de cada entrada para oito cópias da mesma receita? O limite de paralelos está definido mais baixo? O Output Bus comporta todos os produtos? |
 
-For general structure checks and tool use, see [Multiblock Machines](./multiblocks_index.md).
+Para verificações gerais de estrutura e uso de ferramentas, veja [Máquinas Multibloco](./multiblocks_index.md).
 
-## Related Pages
+## Páginas Relacionadas
 
-- [GTNH Chinese Wiki: Steam Fuser](https://gtnh.huijiwiki.com/wiki/大型蒸汽合金炉)
+- [Wiki Chinesa do GTNH: Steam Fuser](https://gtnh.huijiwiki.com/wiki/大型蒸汽合金炉)
