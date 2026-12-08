@@ -3486,10 +3486,10 @@ GT5U.gui.text.recipe_result.insufficient_startup_power_with_amperage=§7Recipe n
 GT5U.gui.text.recipe_result.internal_error=§4Recipe was found, but had internal error
 GT5U.gui.text.drill_ores_left_chunk=Minérios restantes no chunk atual: §a%s
 GT5U.gui.text.drill_ores_left_layer=Minérios restantes no nível Y %s: §a%s
-GT5U.gui.text.drill_chunks_left=Drilling chunk: §a%s / %s
+GT5U.gui.text.drill_chunks_left=Perfurando chunk: §a%s / %s
 GT5U.gui.text.drill_current_vein=Current Vein: §a%s
-GT5U.gui.text.drill_offline_reason=Drill Offline: %s
-GT5U.gui.text.drill_offline_generic=Drill Offline
+GT5U.gui.text.drill_offline_reason=Perfuradora Offline: %s
+GT5U.gui.text.drill_offline_generic=Perfuradora Offline
 GT5U.gui.text.recipe_result.drill_extracting_ores=Extracting Ores
 GT5U.gui.text.recipe_result.drill_extracting_ores_failed=Extraction Failed
 GT5U.gui.text.recipe_result.void_miner_wrong_dim=§4This dimension cannot be void mined
@@ -4699,10 +4699,10 @@ GT5U.chat.spinmatron.texture.animated=Using Animated Turbine Texture.
 # Note to translators: this translation entry is supposed to be a number indicating how many taunts you define here
 # Game will randomly display one of them
 GT5U.item.programmed_circuit.no_screwdriver.count=3
-GT5U.item.programmed_circuit.no_screwdriver.0=Trying to mangle a CIRCUIT with your bare hand again huh?
-GT5U.item.programmed_circuit.no_screwdriver.1=Your thumb is not a screwdriver. Try a real one.
-GT5U.item.programmed_circuit.no_screwdriver.2=Chuck Norris stares at the circuit until it reprograms itself. You do not.
-GT5U.item.programmed_circuit.select.header=Reprogram Circuit
+GT5U.item.programmed_circuit.no_screwdriver.0=Tentando estragar um CIRCUITO com as mãos nuas de novo, hein?
+GT5U.item.programmed_circuit.no_screwdriver.1=Seu polegar não é uma chave de fenda. Tente uma de verdade.
+GT5U.item.programmed_circuit.no_screwdriver.2=Chuck Norris encara o circuito até que ele se reprograme sozinho. Você não.
+GT5U.item.programmed_circuit.select.header=Reprogramar Circuito
 
 GT5U.item.programmed_circuit.tooltip.0=Configuration %s
 GT5U.item.programmed_circuit.tooltip.1=Clique com o botão direito para reconfigurar
@@ -4710,7 +4710,7 @@ GT5U.item.programmed_circuit.tooltip.2=Requer uma chave de fenda ou ferramenta d
 
 GT5U.item.cable.max_voltage=Máxima Voltagem
 GT5U.item.cable.max_amperage=Amperagem máxima
-GT5U.item.cable.loss=Loss/Meter/Ampere
+GT5U.item.cable.loss=Perda/Metro/Ampère
 GT5U.item.cable.loss.eu_volt=%s EU-Volt
 GT5U.item.cable.connected=Connected
 GT5U.item.cable.disconnected=Disconnected
@@ -4718,7 +4718,7 @@ GT5U.item.cable.swapped.s=Cable swapped: %s
 GT5U.item.cable.multi.infinite_loop=Error: cable traversal limit exceeded. This is probably a bug, please report it.
 GT5U.item.cable.multi.success=Found %d cables, connected %d cables and %d blocks.
 
-GT5U.item.tank.locked_to=Content locked to §e%s
+GT5U.item.tank.locked_to=Conteúdo bloqueado em §e%s
 
 GT5U.item.pipe.handles_gas.yes=Handles Gas: %sYes%s
 GT5U.item.pipe.handles_gas.no=Handles Gas: %sNo%s
@@ -4903,12 +4903,12 @@ gt.behaviour.switch_mode.tooltip=Press [%s] to change mode
 
 GT5U.hatch.disableFilter.true=Filtro de Entrada §cDesligado§r
 GT5U.hatch.disableFilter.false=Filtro de Entrada §aLigado§r
-GT5U.hatch.disableMultiStack.true=Multi Stack Input §cOff§r
-GT5U.hatch.disableMultiStack.false=Multi Stack Input §aOn§r
-GT5U.hatch.disableSort.true=Sorting mode §cOff§r
-GT5U.hatch.disableSort.false=Sorting mode §aOn§r
-GT5U.hatch.disableLimited.true=Limiting mode §cOff§r
-GT5U.hatch.disableLimited.false=Limiting mode §aOn§r
+GT5U.hatch.disableMultiStack.true=Entrada Multi-Stack §cDesativada§r
+GT5U.hatch.disableMultiStack.false=Entrada Multi-Stack §aAtivada§r
+GT5U.hatch.disableSort.true=Modo de ordenação §cDesativado§r
+GT5U.hatch.disableSort.false=Modo de ordenação §aAtivado§r
+GT5U.hatch.disableLimited.true=Modo de limitação §cDesativado§r
+GT5U.hatch.disableLimited.false=Modo de limitação §aAtivado§r
 GT5U.hatch.infiniteCache.true=ME Output bus will infinitely cache item, until you connect it to ME
 GT5U.hatch.infiniteCache.false=ME Output bus will stop accepting items when offline for more than 2 seconds
 GT5U.hatch.infiniteCacheFluid.true=ME Output hatch will infinitely cache fluid, until you connect it to ME

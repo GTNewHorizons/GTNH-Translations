@@ -2,66 +2,99 @@
 
 ## Settings
 ## Settings - General
-plannh.settings.duration_ticks=Duration
-plannh.settings.tick_modifier=Accel
-plannh.settings.machines=Mach
-plannh.settings.energy_per_tick=Energy/t
+plannh.settings.duration_ticks=Duration (ticks)
+plannh.settings.duration_ticks.desc=Ticks per operation, before tick speed
+plannh.settings.tick_modifier=Tick Speed %
+plannh.settings.tick_modifier.desc=Time acceleration\n200: half the time, double the EU/t
+plannh.settings.machines=Machines
+plannh.settings.machines.desc=Machines running this recipe
 plannh.settings.inputs_per_tick=Inputs/t
+plannh.settings.inputs_per_tick.desc=Items fed per tick\nTime = compression cost / rate
 
 ## Settings - GT
-plannh.settings.voltage=Tier
-plannh.settings.amp=Amp
-plannh.settings.speed=Speed
-plannh.settings.parallels=Par
+plannh.settings.voltage=Tier Override
+plannh.settings.voltage.desc=Machine tier for overclocks\nOff: no overclocks
+plannh.settings.voltage.off=Off
+plannh.settings.amp=Amps
+plannh.settings.amp.desc=Amps at the machine tier\nMore amps allow more overclocks
+plannh.settings.speed=Speed %
+plannh.settings.speed.desc=Machine speed bonus\n200: half the time
+plannh.settings.parallels=Parallels
+plannh.settings.parallels.desc=Recipes per machine at once\nEU/t grows with the parallels
 plannh.settings.gt_multiblock=Multiblock
-plannh.settings.machine_heat=M. Heat
-plannh.settings.recipe_heat=R. Heat
-plannh.settings.heat_discount_mult=HD Mult.%
-plannh.settings.eut_discount=EU Disc.%
-plannh.settings.eut_increase_per_oc=EU%/OC
-plannh.settings.duration_decrease_per_oc=Spd%/OC
-plannh.settings.max_overclocks=Max OC
-plannh.settings.max_regular_oc=Max Reg OC
-plannh.settings.max_tier_skips=Max Skips
-plannh.settings.fuel_efficiency=Fuel Eff.%
-plannh.settings.perfect_oc=Perfect OC
-plannh.settings.heat_oc=Heat OC
-plannh.settings.heat_discount=Heat Disc.
-plannh.settings.laser_oc=Laser OC
-plannh.settings.unlimited_skips=Unl. Skips
-plannh.settings.no_overclock=No OC
+plannh.settings.gt_multiblock.desc=Turn on for a multiblock\nShows the multiblock settings
+plannh.settings.machine_heat=Coil Heat (K)
+plannh.settings.machine_heat.desc=Heat of the multiblock coils\n0: no heat bonuses
+plannh.settings.recipe_heat=Recipe Heat (K)
+plannh.settings.recipe_heat.desc=Heat the recipe needs\n0: same as the coil heat
+plannh.settings.heat_discount_mult=Heat Discount %
+plannh.settings.heat_discount_mult.desc=Strength of the heat discount\n100: GT default
+plannh.settings.eut_discount=EU Usage %
+plannh.settings.eut_discount.desc=Share of the recipe EU/t the machine uses\n85: 15 percent less EU/t
+plannh.settings.eut_increase_per_oc=EU per OC %
+plannh.settings.eut_increase_per_oc.desc=EU/t multiplier per overclock\n400: 4x EU/t
+plannh.settings.duration_decrease_per_oc=Speed per OC %
+plannh.settings.duration_decrease_per_oc.desc=Speed multiplier per overclock\n200: 2x speed, 400: perfect
+plannh.settings.max_overclocks=Max Overclocks
+plannh.settings.max_overclocks.desc=0: no limit
+plannh.settings.max_regular_oc=Max Regular OCs
+plannh.settings.max_regular_oc.desc=Regular overclocks before laser overclocks\n0: no limit
+plannh.settings.perfect_oc=Perfect Overclock
+plannh.settings.perfect_oc.desc=Each overclock is 4x faster
+plannh.settings.heat_oc=Heat Overclock
+plannh.settings.heat_oc.desc=Perfect overclock per 1800 K above the recipe
+plannh.settings.heat_discount=Heat Discount
+plannh.settings.heat_discount.desc=5 percent less EU/t per 900 K above the recipe
+plannh.settings.laser_oc=Laser Overclock
+plannh.settings.laser_oc.desc=Overclock with the extra amps of a laser hatch
+plannh.settings.no_overclock=No Overclock
+plannh.settings.no_overclock.desc=Run at the recipe EU/t and time
 plannh.settings.catalyst_astral_arrays=Astral Arrays
-plannh.settings.catalyst_accel_card=Accel. Card
+plannh.settings.catalyst_astral_arrays.desc=Astral arrays in the Eye of Harmony\nMore arrays give more parallels
+plannh.settings.catalyst_accel_card=Acceleration Card
+plannh.settings.catalyst_accel_card.desc=Cards in the machine\nEach card: faster, more power per tick
 
 ## Settings - Botania
 plannh.settings.mana_per_tick=Mana/t
+plannh.settings.mana_per_tick.desc=Mana delivered per tick\nTime = mana cost / rate
 
 ## Settings - Thaumcraft (and friends)
 plannh.settings.vis_per_tick=Vis/t
+plannh.settings.vis_per_tick.desc=Vis supplied per tick\nTime = vis cost / rate
 plannh.settings.thaumcraft.bellows=Bellows
-plannh.settings.thaumcraft.fire_vis=Fire Vis
+plannh.settings.thaumcraft.bellows.desc=Bellows next to the furnace\nEach: -20 ticks, more bonus chance
 plannh.settings.thaumcraft.furnace_boost_source=Boost Supply
-plannh.settings.thaumcraft.vis_discount=Vis Disc.%
+plannh.settings.thaumcraft.furnace_boost_source.desc=Fire vis supply of the furnace\nSmelts faster, uses the vis or essentia
+plannh.settings.thaumcraft.vis_discount=Vis Discount %
+plannh.settings.thaumcraft.vis_discount.desc=Discount from the wand and armor\nLowers the vis cost, not the time
 plannh.settings.thaumcraft.furnace_boost_source.none=Nenhum
 plannh.settings.thaumcraft.furnace_boost_source.network_vis=Vis Network
 plannh.settings.thaumcraft.furnace_boost_source.essentia_nozzle=Essentia Nozzle
 plannh.tooltip.thaumcraft.furnace_steady_state=Assumes continuous supply; excludes startup buffers
 plannh.settings.witchinggadgets.bellows=Bellows
+plannh.settings.witchinggadgets.bellows.desc=Bellows next to the furnace\nEach: -40 ticks, more bonus output
 
 ## Settings - Furnaces
-plannh.settings.galacticraft.arc_power_tier=Power Tier
+plannh.settings.galacticraft.arc_power_tier=Arc Power Tier
+plannh.settings.galacticraft.arc_power_tier.desc=Tier of the arc furnace\nTier 2: 66 ticks in place of 100
 plannh.settings.twilightforest.cinder_log_count=Cinder Logs
+plannh.settings.twilightforest.cinder_log_count.desc=Cinder logs around the furnace\n3+: faster smelting\n11+: extra ore and log output
 
 ## Settings - Forestry
-plannh.settings.forestry_rf_per_tick=For. RF/t
 plannh.settings.bee_speed=Bee Speed
+plannh.settings.bee_speed.desc=Speed allele of the bee\nFaster: higher product chance
 plannh.settings.bee_lifespan=Bee Lifespan
+plannh.settings.bee_lifespan.desc=Lifespan allele of the bee\nLonger: more work cycles per queen
 plannh.settings.bee_frame_1=Frame 1
+plannh.settings.bee_frame_1.desc=Frames in the housing\nModifiers add up
 plannh.settings.bee_frame_2=Frame 2
 plannh.settings.bee_frame_3=Frame 3
 plannh.settings.bee_alveary_stimulator_1_board_type=Stimulator 1
+plannh.settings.bee_alveary_stimulator_1_board_type.desc=Circuit board of the stimulator\nSets the circuit sockets
 plannh.settings.bee_alveary_stimulator_2_board_type=Stimulator 2
+plannh.settings.bee_alveary_stimulator_2_board_type.desc=Circuit board of the stimulator\nSets the circuit sockets
 plannh.settings.bee_alveary_stimulator_3_board_type=Stimulator 3
+plannh.settings.bee_alveary_stimulator_3_board_type.desc=Circuit board of the stimulator\nSets the circuit sockets
 plannh.settings.bee_alveary_stimulator_1_circuit_1=Circuit 1.1
 plannh.settings.bee_alveary_stimulator_1_circuit_2=Circuit 1.2
 plannh.settings.bee_alveary_stimulator_1_circuit_3=Circuit 1.3
@@ -76,38 +109,34 @@ plannh.settings.bee_alveary_stimulator_3_circuit_3=Circuit 3.3
 plannh.settings.bee_alveary_stimulator_3_circuit_4=Circuit 3.4
 plannh.settings.bee_no_stimulator=None
 plannh.settings.bee_magic_production_aura=Production Booster
+plannh.settings.bee_magic_production_aura.desc=Production booster next to the apiary\nUses 1 charge per tick
 plannh.settings.bee_magic_lifespan_aura=Lifespan Booster
+plannh.settings.bee_magic_lifespan_aura.desc=Lifespan booster next to the apiary\nUses 1 charge per tick
 plannh.settings.bee_no_frame=None
 plannh.settings.gendustry_apiary_upgrade_1=Upgrade 1
+plannh.settings.gendustry_apiary_upgrade_1.desc=Upgrades in the industrial apiary\nChange production, lifespan and power
 plannh.settings.gendustry_apiary_upgrade_2=Upgrade 2
 plannh.settings.gendustry_apiary_upgrade_3=Upgrade 3
 plannh.settings.gendustry_apiary_upgrade_4=Upgrade 4
-plannh.settings.gendustry_apiary_upgrade_1_count=Upgrade 1 Count
-plannh.settings.gendustry_apiary_upgrade_2_count=Upgrade 2 Count
-plannh.settings.gendustry_apiary_upgrade_3_count=Upgrade 3 Count
-plannh.settings.gendustry_apiary_upgrade_4_count=Upgrade 4 Count
 plannh.gui.gendustry.upgrades=Apiary Upgrades
 plannh.gui.gendustry.installed=Installed
-plannh.settings.choice_hint=Left/Right-click to cycle; middle-click to reset
-plannh.settings.item_drop_hint=Drop from NEI to select
-plannh.settings.item_choice_hint=Click to choose; middle-click to reset
+plannh.settings.choice_hint=Click: next\nRight-click: previous
+plannh.settings.item_choice_hint=Click or drop from NEI to choose\nMiddle-click: reset
 plannh.settings.item_choice_invalid=Unavailable with these settings
-plannh.settings.middle_reset_hint=Middle-click to reset
-plannh.settings.item_count_scroll=Scroll to change count
+plannh.settings.middle_reset_hint=Middle-click: reset
+plannh.settings.item_count_scroll=Scroll: change the count
 plannh.settings.choice_auto=Recipe default
 plannh.settings.choice_manual=Custom value
-plannh.bees.genetic_speed=Genetic Speed
-plannh.bees.base_lifespan=Base Lifespan
+plannh.bees.genetic_speed=Genetic speed
+plannh.bees.base_lifespan=Base lifespan
 plannh.bees.work_cycles=%s work cycles
 plannh.bees.calculation=Production
 plannh.bees.requirements=Requirements
-plannh.bees.details_hint=Hold Shift for details
-plannh.bees.lifetime_model=One operation = queen lifetime + rebreeding
+plannh.bees.lifetime_model=One operation = one work cycle\nIncludes a share of the rebreeding time
 plannh.bees.supplied_conditions=Assumes stable breeding and all production conditions met
 plannh.bees.unmodeled_effects=Excludes world effects and bonus flower products
 plannh.bees.aura_on=Enabled
 plannh.bees.aura_off=Desativado
-plannh.bees.aura_toggle=Click to toggle booster
 plannh.bees.aura_booster_source=Requires a Vis or Mana Apiary Booster within 6 blocks
 plannh.bees.aura_cost=Booster fuel costs are not included
 plannh.bees.aura_production=Production Bonus
@@ -116,41 +145,46 @@ plannh.bees.aura_port=Booster charge: %s (not an item)
 plannh.bees.aura_renewal=Consumes 1 charge/t after the initial aura expires
 plannh.bees.aura_steady_state=Inclui a realização de nova reprodução; exclui o período de inicialização e o tempo de inatividade
 plannh.bees.aura_provider_limit=Boosters may not sustain this rate
-plannh.bees.stimulator_energy=Energy per Work Cycle
+plannh.bees.stimulator_energy=Energy per work cycle
 plannh.bees.mj_per_cycle=%s MJ/work cycle
 plannh.gui.bees.frames=Frames
-plannh.gui.bees.frame_hint=Click or drop from NEI to choose a frame
+plannh.gui.bees.frame_hint=Click or drop from NEI to choose
 plannh.gui.bees.frame_slot=Frame
 plannh.gui.bees.frame_empty=No frame
-plannh.gui.bees.frame_reset=Middle-click to clear frame
+plannh.gui.bees.frame_reset=Middle-click: clear
 plannh.gui.bees.frame_maintenance=Assumes fresh frames; replacement costs excluded
 plannh.gui.bees.frame_order=Frames apply in slot order, then boards; bonus caps apply
-plannh.gui.bees.board_hint=Click to choose a board
-plannh.gui.bees.board_drop=Drop a board to replace, or a tube to fill an empty socket
-plannh.gui.bees.board_reset=Middle-click to reset board and circuits
+plannh.gui.bees.board_hint=Click to choose
+plannh.gui.bees.board_drop=Drop a board: replace\nDrop a tube: fill an empty socket
+plannh.gui.bees.board_reset=Middle-click: reset the board and its circuits
 plannh.gui.bees.board_powered=Assumes continuous power
 plannh.gui.bees.board_caps=Bonus caps apply per board
 plannh.gui.bees.stimulator=Stimulator
 plannh.gui.bees.sockets=Circuits
-plannh.gui.bees.total_stimulator_energy=Total Stimulator Energy
-plannh.gui.bees.tube_hint=Click or drop from NEI to choose a circuit
-plannh.gui.bees.tube_reset=Middle-click to clear circuit
+plannh.gui.bees.total_stimulator_energy=Total stimulator energy
+plannh.gui.bees.tube_hint=Click or drop from NEI to choose
+plannh.gui.bees.tube_reset=Middle-click: clear
 plannh.gui.bees.circuit=Circuit
 plannh.gui.bees.circuit_empty=No circuit
-plannh.gui.bees.circuit_effects=Circuit Effects
+plannh.gui.bees.circuit_effects=Circuit effects
 
 ## Settings - Ender IO
 plannh.settings.eio_capacitor=Capacitor
+plannh.settings.eio_capacitor.desc=Capacitor in the machine\nBetter: faster
 
 ## Settings - BloodMagic
-plannh.settings.lp_per_tick=BM LP/t
+plannh.settings.lp_per_tick=LP/t
+plannh.settings.lp_per_tick.desc=LP the altar puts in per tick\nTime = LP cost / rate
 
 ## Settings - Cofh core
 plannh.settings.rf_per_tick=RF/t
+plannh.settings.rf_per_tick.desc=RF used per tick\n0: capacitor limit\nTime = RF cost / rate
 
 ## Settings - Steam
-plannh.settings.steam_eut_discount=Steam EU%
-plannh.settings.steam_duration_modifier=Steam Spd%
+plannh.settings.steam_eut_discount=Steam Usage %
+plannh.settings.steam_eut_discount.desc=Share of the recipe steam the machine uses
+plannh.settings.steam_duration_modifier=Steam Duration %
+plannh.settings.steam_duration_modifier.desc=Recipe time\n200: twice as long
 
 ## Properties
 ## Typed Magic Resources
@@ -158,15 +192,12 @@ plannh.resources.essentia=Essentia
 plannh.resources.stored_vis=Stored Vis
 plannh.resources.network_vis=Network Vis
 plannh.resources.aura_charge=Aura Charge
-plannh.resources.unit.centivis=centivis
-plannh.resources.unit.aura=aura
+plannh.resources.unit.centivis=Amounts are in centivis
 plannh.properties.thaumcraft.essentia_units=Essentia Units
 plannh.properties.thaumcraft.stored_vis_units=Stored Vis Units
-plannh.gui.node.port.inactive=Not required with these settings
-plannh.gui.arrow.remove=Click to remove this arrow
-plannh.gui.arrow.shared=%s arrows share this line. Click a branch to remove one of them.
-plannh.gui.node.port.base_amount=Base Amount
-plannh.gui.node.port.per_operation=Per Operation
+plannh.gui.node.port.inactive=Unused with these settings
+plannh.gui.arrow.remove=Click: remove
+plannh.gui.arrow.shared=%s arrows share this line. Click a branch to remove one
 ## Properties - General
 plannh.properties.duration_ticks=Duration
 plannh.properties.num_components=Components
@@ -223,13 +254,12 @@ plannh.properties.enderio.experience=Experience
 ## Share messages
 plannh.share.import_link=> PlanNH Import
 plannh.share.item_name=§bPlanNH Share
-plannh.share.item_lore=§7%s
 plannh.share.lore_shared=§7Shared flowchart
 plannh.share.click_to_import=§eClick to import
 plannh.share.import_error.missing=§cMissing NBT data
 plannh.share.import_error.invalid=§cInvalid PlanNH data
-plannh.share.import_error.decode=§cFailed to decode: %s
 plannh.share.slot_imported=Imported
+plannh.gui.toolbar.graph.default_name=Slot %s
 plannh.share.copy_to_clipboard=Plan exported to clipboard
 plannh.share.guidenh_to_clipboard=GuideNH Markdown exported to clipboard
 plannh.share.copy_from_clipboard=Plan imported from clipboard
@@ -246,76 +276,98 @@ plannh.error.import=Could not import the graph. The plan was not changed. See th
 plannh.error.export=Could not export or share the graph. See the log for details.
 plannh.error.debug_save=The plan was saved, but its diagnostic copy could not be written. See the log for details.
 plannh.error.connection=Could not create the connection. See the log for details.
+plannh.error.newer_schema=A newer version of PlanNH saved this chart (schema %s). This version reads schema %s and older.
 plannh.error.history=Could not restore undo/redo history. See the log for details.
 plannh.warning.unavailable_nodes=Loaded with %s unavailable recipes. Their nodes and connections were preserved but are excluded from all results.
 plannh.warning.malformed_entries=Removed %s malformed entries from the plan.
 plannh.warning.backup_loaded=Loaded the backup plan. The unreadable original was preserved separately.
 plannh.warning.non_atomic_save=This filesystem does not support atomic save replacement. Using a backup-protected write.
 plannh.gui.node.unavailable=Recipe unavailable. Excluded from all results.
+key.categories.neiflowchart=PlanNH
 key.neiflowchart.open=Open flowchart
 key.neiflowchart.secondscreen=Toggle second screen
 ## GUI - Node throughput
+plannh.gui.node.throughput.title=Node summary
 plannh.gui.node.throughput.duration=%s
-plannh.gui.node.throughput.copies_needed=Copies needed §7
 plannh.gui.node.throughput.unbalanced=not balanced
-plannh.gui.node.throughput.unplanned=not planned
+plannh.gui.node.throughput.idle.no_target.why=The chart doesn't have a target.
+plannh.gui.node.throughput.idle.no_target.fix=Pick %s or %s in %s.
+plannh.gui.node.throughput.idle.solve_failed.why=The chart can't be balanced.
+plannh.gui.node.throughput.idle.solve_failed.fix=Undo the last edit, or change a target.
+plannh.gui.node.throughput.idle.zero_copies.why=This machine is pinned to 0 copies.
+plannh.gui.node.throughput.idle.zero_copies.fix=Raise %s in %s.
+plannh.gui.node.throughput.idle.rate_ignored.why=%s mode ignores the %s target.
+plannh.gui.node.throughput.idle.rate_ignored.fix=Switch %s to %s.
+plannh.gui.node.throughput.idle.no_rate.why=The outputs don't have a %s.
+plannh.gui.node.throughput.idle.no_rate.fix=Right-click an output to set one.
+plannh.gui.node.throughput.idle.not_needed.why=The targets don't need this machine.
+plannh.gui.node.throughput.idle.not_needed.fix=Connect an output to a planned machine.
 plannh.gui.node.throughput.settings=Configurações
-plannh.gui.node.throughput.shift_hint=Hold §f§l[LSHIFT]§7 for every unit and setting
 ## Throughput fold, the rows of rates behind it
-plannh.gui.node.throughput.rows=Throughput rows
-plannh.gui.node.throughput.rows.hide_hint=Click to fold these rows away
-plannh.gui.node.throughput.rows.show_hint=Click to show the rows again
 
 ## GUI - Node port
 ## The rate under a port, and the rows that take it apart
 plannh.gui.node.port.rate=Rate
-plannh.gui.node.port.per_unit=Per unit
-plannh.gui.node.port.consumption=Input consumption
-plannh.gui.node.port.productivity=Output productivity
-plannh.gui.node.port.shift_hint=Hold §f§l[LSHIFT]§7 for the rate in every unit
-plannh.gui.node.port.configure_hint=Right-Click to Configure
+plannh.gui.node.port.chance.consume=Consumed
+plannh.gui.node.port.chance.produce=Produced
+plannh.gui.node.port.percent=%%
+plannh.gui.node.port.target=Target
+plannh.gui.node.port.target.met=On target
+plannh.gui.node.port.target.overshot=Overshoots target
+plannh.gui.node.port.target.missed=Off target
+plannh.gui.node.port.target.pending=Balancing...
+plannh.gui.node.badge.tier=%s%s§r
+plannh.gui.node.badge.power=%s %sA
+plannh.gui.node.port.configure_hint=Right-click: configure
 
 ## GUI - Node balancer target
-## Target selector, at the head of the target fold
-plannh.gui.node.target.label=Target
-plannh.gui.node.target.prev=Previous target
-plannh.gui.node.target.next=Next target
-## Target fold
+## Target selector button, beside the other fold toggles
+plannh.gui.node.target.button=Target
+plannh.gui.node.target.copies_hint=Scroll the machine icon: change the count\nClick the icon: type a count
 plannh.gui.node.target.title=Held by
-plannh.gui.node.target.rows=Target rows
-plannh.gui.node.target.rows.hide_hint=Click to fold these rows away
-plannh.gui.node.target.rows.show_hint=Click to show the rows again
-plannh.gui.node.target.none_hint=No target selected, so the balance picks this machine's count
+plannh.gui.node.target.none_hint=No target\nThe balance sets the machine count
 plannh.gui.node.target.copies=Copies
 plannh.gui.node.target.solved=The balance asks for
-plannh.gui.node.target.no_outputs=This recipe names no output, so there is no rate to ask for
-plannh.gui.node.target.unsupported=%s honours no target; switch the chart's balance mode to pin machines
-plannh.gui.node.target.extent=Extent pins are handed to a solve by the caller, not set on a machine
+plannh.gui.node.target.rates.hint=Right-click an output: set a rate
+plannh.gui.node.target.unsupported=%s balance ignores targets\nSwitch the balance mode to use them
+plannh.gui.node.target.extent=The solve sets extent targets\nNot editable on a machine
 
 ## GUI - Node properties
 ## The fold, and the recipe's own figures behind it
 plannh.gui.node.properties=Machine properties
-plannh.gui.node.properties.hide_hint=Click to fold these rows away
-plannh.gui.node.properties.show_hint=Click to show the rows again
 plannh.gui.node.properties.none_hint=This recipe carries no properties to show
 
 ## GUI - Node extractor
 ## The switcher on the node's option row, over how this recipe is read
 plannh.gui.node.machine=Machine
-plannh.gui.node.extractor.prev=Previous extractor
-plannh.gui.node.extractor.next=Next extractor
-plannh.gui.node.extractor.choose=Click to choose an extractor
 
 ## GUI - Node settings
 plannh.gui.node.settings=Machine settings
-plannh.gui.node.settings.hide_hint=Click to fold these rows away
-plannh.gui.node.settings.show_hint=Click to show the rows again
+plannh.gui.node.settings.changed=*
+plannh.gui.node.settings.overrides=Overrides
+plannh.gui.node.settings.overrides.hint=Computed from the recipe\nSet one only if the recipe is wrong
+plannh.gui.node.settings.overrides.hide_hint=Click: hide
+plannh.gui.node.settings.overrides.show_hint=Click: show
+plannh.gui.node.settings.reset=Reset
+plannh.gui.node.settings.copy=Copy
+plannh.gui.node.settings.copy.hint=Copy this machine's settings
+plannh.gui.node.settings.paste=Paste
+plannh.gui.node.settings.paste.hint=Paste the copied settings\nKeeps the machine count and chances
+plannh.gui.node.settings.paste.empty=Copy a machine's settings first
+plannh.gui.node.settings.paste.other=The copied settings are for another machine
+plannh.gui.node.settings.reset.hint=Reset the rows marked *\nUndo brings them back
 
 ## GUI - Groups
 plannh.gui.group.add_machine_group=Add Machine Group
+plannh.gui.header.group=Group
+plannh.gui.header.machine_group=Machine Group
+plannh.gui.header.note=Note
+plannh.gui.header.node=Node
+plannh.gui.header.summary=Summary
 plannh.gui.group.machine.title=Machine group
 plannh.gui.group.machine.empty=No recipes yet
-plannh.gui.group.machine.shared=Recipes share machine settings and their loads add up.
+plannh.gui.group.machine.shared=Recipes share the machine settings\nTheir loads add up
+plannh.gui.group.machine.join=A joining recipe takes the first recipe's settings\nIt keeps its own machine count
 plannh.gui.group.machine_capacity=Maximum machines
 plannh.gui.group.capacity.increase=Increase maximum by 1
 plannh.gui.group.capacity.decrease=Decrease maximum by 1
@@ -323,11 +375,22 @@ plannh.gui.group.load=Combined load
 plannh.gui.group.load.unbalanced=No solved load yet
 
 ## GUI - Balancer
-plannh.gui.balancer_mode=Modo: %s
 plannh.gui.balancer_mode.none=Normal
-plannh.gui.balancer_mode.input=Fixed Machines (input)
-plannh.gui.balancer_mode.output=Fixed Machines (output)
+plannh.gui.balancer_mode.none.short=Off
+plannh.gui.balancer_mode.none.explanation=Shows the set machine counts, no balancing
+plannh.gui.balancer_mode.none.pins=Needs no targets
+plannh.gui.balancer_mode.input=Fixed machines (input)
+plannh.gui.balancer_mode.input.short=In
+plannh.gui.balancer_mode.input.explanation=Whole machines\nUses the connected inputs exactly
+plannh.gui.balancer_mode.input.pins=Pin a machine count\nIgnores rate targets
+plannh.gui.balancer_mode.output=Fixed machines (output)
+plannh.gui.balancer_mode.output.short=Out
+plannh.gui.balancer_mode.output.explanation=Whole machines\nMeets the connected output demand exactly
+plannh.gui.balancer_mode.output.pins=Pin a machine count\nIgnores rate targets
 plannh.gui.balancer_mode.auto=Auto
+plannh.gui.balancer_mode.auto.short=Auto
+plannh.gui.balancer_mode.auto.explanation=Fractional machine counts\nBalances loops too
+plannh.gui.balancer_mode.auto.pins=Pin a machine count or a rate to start
 
 ## GUI - Balancer messages
 ## Failures
@@ -338,7 +401,7 @@ plannh.solver.validation_failed=Solution failed independent validation: %s
 ## Wiring diagnostics
 plannh.solver.wiring_import='%s' imports %s externally, but is produced at '%s' - missing an edge?
 plannh.solver.wiring_unlinked='%s' sources %s externally, but an unlinked part of the chart produces it at '%s' - missing an edge?
-plannh.solver.overshoots_target='%s' overshoots its %s target: %s/s produced for a target of %s/s, because another output on the same machine asks for more
+plannh.solver.overshoots_target='%s' overshoots its %s target: %s/s for a target of %s/s, because another target on the same machine asks for more
 ## Alternatives search
 plannh.solver.showing_closest=Showing the closest %d of %d workable answers
 plannh.solver.stopped_early=Stopped after %d combinations, so there may be more than the ones listed (%d not tried)
@@ -393,6 +456,7 @@ nei.options.keys.plannh.undo=Undo (Ctrl + key)
 nei.options.keys.plannh.redo=Redo (Ctrl + Shift + key)
 nei.options.keys.plannh.redo_alt=Redo alternate (Ctrl + key)
 nei.options.keys.plannh.covered_arrows=Show the arrows under the nodes
+nei.options.keys.plannh.port_display=Port slots: recipe amount or rate (Ctrl + key)
 nei.options.plannh.appearance.show_grid=Show Grid
 nei.options.plannh.appearance.show_grid.0=Off
 nei.options.plannh.appearance.show_grid.1=On
@@ -449,49 +513,36 @@ plannh.summary.title.properties=Properties
 plannh.summary.title.machine_counts=Machine Counts
 plannh.summary.title.messages=Solver Messages
 plannh.summary.title.help=Help
-plannh.summary.sections.hint=Show or hide summary sections
+plannh.summary.sections.hint=Show or hide sections
 plannh.summary.mode.title=Summary mode
-plannh.summary.mode.switch_hint=Click to switch
 plannh.summary.mode.cycles=Cycles
 plannh.summary.mode.throughput=Vazão
-plannh.summary.mode.cycles.hint=Show resource amounts per cycle.
-plannh.summary.mode.throughput.hint=Show resource rates.
+plannh.summary.mode.cycles.hint=Show amounts per cycle
+plannh.summary.mode.throughput.hint=Show rates
 plannh.summary.rate.title=Throughput unit
 plannh.summary.rate.tick=Per tick
 plannh.summary.rate.second=Per second
 plannh.summary.rate.minute=Por minuto
 plannh.summary.rate.hour=Per hour
 plannh.summary.rate.day=Per day
-plannh.summary.scope.clear_hint=Use the clear-all button to show the entire chart.
+plannh.summary.scope.clear_hint=Clear the filters to show the whole chart
 plannh.summary.scope.filter.action=Add to summary filter
 plannh.summary.scope.filter.remove=Remove from summary filter
-plannh.summary.scope.filter.ctrl_hint=Ctrl-click to add/remove this node/group.
-plannh.summary.scope.clear=Clear all summary filters
-plannh.summary.totals.cycles=Ops: %s Time: %d t (%ss/cycle)
-plannh.summary.totals.throughput=Ops: %s Cycle: %ss
+plannh.summary.scope.clear=Clear all filters
+plannh.summary.totals.cycles=Ops: %s Time: %s (%s/cycle)
+plannh.summary.totals.throughput=Ops: %s Cycle: %s
 plannh.summary.help.zoom=[Scroll] zoom
 plannh.summary.help.move=[LMB drag] move node
-plannh.summary.help.nei=[R/U] open NEI
+plannh.summary.help.nei=[%s/%s] open NEI
 plannh.summary.help.add_recipe=[+ in NEI GUI] add recipe
+plannh.summary.help.port_display=[%s] slot counts or rates
+plannh.summary.help.covered_arrows=[%s] arrows under the nodes
+plannh.summary.help.unbound=unbound
 plannh.summary.tooltip.scope=Showing
 plannh.summary.tooltip.scope.chart=Entire chart
-plannh.summary.tooltip.measure.amount=Amount
-plannh.summary.tooltip.measure.workload=Workload
-plannh.summary.tooltip.measure.per_cycle=Per cycle
-plannh.summary.tooltip.totals.title=Measured workload totals
-plannh.summary.tooltip.totals.operations=Combined workload
-plannh.summary.tooltip.totals.duration=Cycle duration
-plannh.summary.tooltip.choice.status=Status
-plannh.summary.tooltip.choice.active=Active choice
-plannh.summary.tooltip.choice.alternative=Available alternative
 plannh.summary.tooltip.choice.reason=Alternative reason
-plannh.summary.tooltip.choice.default=The solver's preferred answer for the entire chart.
-plannh.summary.tooltip.choice.click.active=This chart-wide choice is already active.
-plannh.summary.tooltip.choice.click.alternative=Click to use this chart-wide alternative.
-plannh.summary.tooltip.text.severity=Severity
-plannh.summary.tooltip.text.error=Error
-plannh.summary.tooltip.text.warn=Atenção
-plannh.summary.tooltip.text.info=Info
+plannh.summary.tooltip.choice.default=The solver's pick for the whole chart
+plannh.summary.tooltip.choice.click.alternative=Click: use for the whole chart
 
 ## GUI - Time units
 plannh.gui.rate.tick=t
@@ -504,10 +555,31 @@ plannh.gui.rate.second.suffix=/s
 plannh.gui.rate.minute.suffix=/m
 plannh.gui.rate.hour.suffix=/h
 plannh.gui.rate.day.suffix=/d
+plannh.gui.rate.tick.duration=%st
+plannh.gui.rate.second.duration=%ss
+plannh.gui.rate.minute.duration=%sm
+plannh.gui.rate.hour.duration=%sh
+plannh.gui.rate.day.duration=%sd
+plannh.gui.rate.tick.amount=%s/t
+plannh.gui.rate.second.amount=%s/s
+plannh.gui.rate.minute.amount=%s/m
+plannh.gui.rate.hour.amount=%s/h
+plannh.gui.rate.day.amount=%s/d
 
 ## GUI - Numbers
 ## How a count of something is written, beside the thing it counts
 plannh.gui.number.multiple=×%s
+plannh.gui.number.ratio=%s / %s
+plannh.gui.number.unlimited=∞
+
+## GUI - Tooltips
+plannh.gui.tooltip.shift_hint=Hold Shift for details
+plannh.gui.tooltip.per_unit=Per unit
+plannh.gui.tooltip.duration=%s (%s)
+plannh.gui.widget.delete=Delete
+plannh.gui.group.cover_children=Fit to contents
+plannh.gui.group.color=Change color
+plannh.nei.open_flowchart=Open or close the flowchart
 
 ## Unsupported pack screen
 ## FML shows this screen at startup in place of the main menu, when a mod is older than PlanNH supports
@@ -520,13 +592,13 @@ plannh.gui.toolbar.balance.label=Balance: %s
 plannh.gui.toolbar.graph.previous.title=Previous graph
 plannh.gui.toolbar.graph.next.title=Next graph
 plannh.gui.toolbar.graph.add.title=Add graph
-plannh.gui.toolbar.graph.add.shift=Shift + left-click: add a graph
+plannh.gui.toolbar.graph.add.shift=Shift-click: add
 plannh.gui.toolbar.graph.delete.title=Delete graph
-plannh.gui.toolbar.graph.delete.shift=Shift + left-click: delete this graph
-plannh.gui.toolbar.graph.delete.last=The last graph cannot be deleted.
-plannh.gui.toolbar.graph.delete.warning=Warning: this permanently removes the active graph.
+plannh.gui.toolbar.graph.delete.shift=Shift-click: delete
+plannh.gui.toolbar.graph.delete.last=Can't delete the last graph
+plannh.gui.toolbar.graph.delete.warning=Deletes this graph for good
 plannh.gui.toolbar.graph.delete.confirm=Delete graph "%s"?
-plannh.gui.toolbar.graph.delete.irreversible=This cannot be undone.
+plannh.gui.toolbar.graph.delete.irreversible=This cannot be undone
 plannh.gui.toolbar.graph.delete.button=Delete
 
 plannh.gui.toolbar.undo.title=Undo edit
@@ -536,27 +608,19 @@ plannh.gui.toolbar.alternate=Alternate: %s
 
 plannh.gui.toolbar.layout.title=Auto-layout
 plannh.gui.toolbar.snap.title=Snap to grid
-plannh.gui.toolbar.covered.title=Show the arrows under the nodes
+plannh.gui.toolbar.covered.title=Show the arrows under nodes
+plannh.gui.toolbar.port_display.title=Port slots show
+plannh.gui.toolbar.port_display.RECIPE=Recipe amount per craft
+plannh.gui.toolbar.port_display.RATE=Rate, in the summary's unit
 
 plannh.gui.toolbar.balance.title=Balance mode
-plannh.gui.toolbar.balance.cycle=Left-click: next / Right-click: previous
-plannh.gui.toolbar.balance.off=Off
-plannh.gui.toolbar.balance.input=In
-plannh.gui.toolbar.balance.output=Out
-plannh.gui.toolbar.balance.auto=Auto
-plannh.gui.toolbar.balance.mode.none=Displays configured machine counts without balancing.
-plannh.gui.toolbar.balance.mode.input=Uses whole machines; connected inputs are consumed exactly.
-plannh.gui.toolbar.balance.mode.output=Uses whole machines; connected output demand is supplied exactly.
-plannh.gui.toolbar.balance.mode.auto=Balances connected recipes and loops with fractional machine counts.
-plannh.gui.toolbar.balance.pins.none=No machine count or rate target is required.
-plannh.gui.toolbar.balance.pins.fixed=Fix at least one machine count; rate targets are ignored.
-plannh.gui.toolbar.balance.pins.auto=Fix a machine count or set a target rate to start balancing.
+plannh.gui.toolbar.balance.cycle=Click: next mode\nRight-click: previous mode
 
 plannh.gui.toolbar.add.group.title=Add group
 plannh.gui.toolbar.add.note.title=Add note
 
-plannh.gui.toolbar.share.title=Share graph
+plannh.gui.toolbar.share.title=Share graph in chat
 plannh.gui.toolbar.share.guidenh.title=Copy graph as GuideNH Markdown
-plannh.gui.toolbar.share.shift=Shift + left-click: copy for GuideNH
+plannh.gui.toolbar.share.shift=Shift-click: copy for GuideNH
 plannh.gui.toolbar.copy.title=Copy graph
 plannh.gui.toolbar.import.title=Import graph
