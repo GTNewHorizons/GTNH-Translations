@@ -10,6 +10,7 @@ key.categories.dashboard_editor=Dashboard Editor
 key.dashboard.reset=Reset
 key.dashboard.lock=Lock
 key.dashboard.attach=Attach
+key.dashboard.snap=Snap to Elements (hold)
 key.dashboard.avoid=Choose What to Avoid
 key.dashboard.avoid_direction=Change Avoid Direction
 key.dashboard.hide_menu=Hide Editor Menu
@@ -75,6 +76,7 @@ dashboard.editor.help_tooltip.opacity=§6[%s]+scroll§7 to make the background s
 dashboard.editor.help_tooltip.reset_opacity=§6[%s]+[%s]§7 to reset the see-through background
 dashboard.editor.help_tooltip.lock=§6[%s]§7 to lock, so it can not be changed by accident
 dashboard.editor.help_tooltip.attach=§6[%s]§7, then click another element to make it follow that one (§6[%s]§7 again to detach)
+dashboard.editor.help_tooltip.snap=§6Drag§7 while holding §6[%s]§7 to snap to other elements
 dashboard.editor.help_tooltip.avoid=§6[%s]§7, then click another element to make room for it (§6[%s]§7 again to stop)
 dashboard.editor.help_tooltip.avoid_direction=§6[%s]§7 to pick which way it makes room
 dashboard.editor.help_tooltip.menu=Drag this menu to move it, or press §6[%s]§7 to hide it
@@ -134,6 +136,15 @@ dashboard.preview.scoreboard=Scores
 ## Inventory (added by Dashboard)
 dashboard.element.inventory=Inventory
 dashboard.element.inventory.description=Your 27 inventory slots on a see-through background.\n§6[%s]+scroll§7 to change how see-through it is.\nHidden by default.
+dashboard.element.armor.helmet=Armor: Helmet
+dashboard.element.armor.chestplate=Armor: Chestplate
+dashboard.element.armor.leggings=Armor: Leggings
+dashboard.element.armor.boots=Armor: Boots
+dashboard.element.armor.helmet_durability=Armor: Helmet Durability
+dashboard.element.armor.chestplate_durability=Armor: Chestplate Durability
+dashboard.element.armor.leggings_durability=Armor: Leggings Durability
+dashboard.element.armor.boots_durability=Armor: Boots Durability
+dashboard.element.armor.description=\nArmor slots placed right next to each other join into one strip.\n§6Hold [%s]§7 while dragging to snap it into place.\n§6[%s]§7 to attach it to another piece, so they move together.\nHidden by default.
 
 ## Item Pickups (added by Dashboard)
 dashboard.element.pickup_feed=Item Pickups
@@ -237,16 +248,6 @@ dashboard.element.adventurebackpack.potion_icons=Backpack Potion Icons
 dashboard.element.adventurebackpack.potion_icons.own_settings=Adventure Backpack config > status
 dashboard.element.adventurebackpack.tanks=Backpack Tanks
 dashboard.element.adventurebackpack.tanks.own_settings=Adventure Backpack config > tanks
-
-## Botania
-dashboard.element.botania.mana_bar=Mana Bar
-dashboard.element.botania.mana_bar.own_settings=Botania config > manaBar.height
-dashboard.element.botania.flight_bar=Flügel Tiara Flight Bar
-dashboard.element.botania.flight_bar.own_settings=Botania config > flightBar.height
-dashboard.element.botania.boss_bar=Botania Boss Bar
-dashboard.element.botania.wand_mode=Wand Mode
-dashboard.element.botania.corporea_hint=Corporea Index Hint
-dashboard.element.botania.crosshair_info=Botania Crosshair Info
 
 ## Backhand
 dashboard.element.backhand.offhand_slot=Off-hand Slot
@@ -445,6 +446,7 @@ dashboard.customize.screen_overlays=Screen Overlays
 dashboard.customize.hotbar=Hotbar
 dashboard.customize.rendering=Rendering
 dashboard.customize.scoreboard=Scoreboard
+dashboard.customize.armor=Armor
 dashboard.customize.placement=Placement
 dashboard.customize.avoid_overlap=Avoid Overlap
 dashboard.customize.avoid_overlap.on=On: elements move aside so they don't cover each other
@@ -463,6 +465,21 @@ dashboard.rendering.unknown=Unknown item
 dashboard.scoreboard.numbers=Numbers
 dashboard.scoreboard.numbers.title=Scoreboard Numbers
 dashboard.scoreboard.numbers.tooltip=The red score next to each name.\nHidden, the scoreboard gets narrower and only fits the names
+
+# Armor section
+dashboard.armor.background=Slot Background
+dashboard.armor.background.tooltip=A hotbar slot behind each armor piece
+dashboard.armor.empty_icon=Empty Slot Icon
+dashboard.armor.empty_icon.tooltip=The outline of the missing piece, in slots without armor
+dashboard.armor.damage_bar=Damage Bar
+dashboard.armor.damage_bar.tooltip=The small bar under damaged armor, like in the inventory
+dashboard.armor.durability_style=Durability
+dashboard.armor.durability_style.tooltip=How the durability text is written
+dashboard.armor.helmet_durability=Helmet Durability
+dashboard.armor.chestplate_durability=Chestplate Durability
+dashboard.armor.leggings_durability=Leggings Durability
+dashboard.armor.boots_durability=Boots Durability
+dashboard.armor.durability.tooltip=Shows how much durability this piece has left
 
 # Hotbar section
 dashboard.hotbar.numbers=Slot Numbers
@@ -661,6 +678,14 @@ dashboard.config.editor.night_vision_flicker=Night Vision Flicker
 dashboard.config.editor.night_vision_flicker.tooltip=Flash the screen while night vision runs out
 dashboard.config.editor.scoreboard_numbers=Scoreboard Numbers
 dashboard.config.editor.scoreboard_numbers.tooltip=Show the red score numbers on the scoreboard
+dashboard.config.editor.armor_slot_background=Armor Slot Background
+dashboard.config.editor.armor_slot_background.tooltip=Draw a hotbar slot behind each armor piece
+dashboard.config.editor.armor_empty_icon=Armor Empty Slot Icon
+dashboard.config.editor.armor_empty_icon.tooltip=Show the empty slot icon in armor slots without armor
+dashboard.config.editor.armor_damage_bar=Armor Damage Bar
+dashboard.config.editor.armor_damage_bar.tooltip=Show the durability bar under damaged armor
+dashboard.config.editor.armor_durability_style=Armor Durability Style
+dashboard.config.editor.armor_durability_style.tooltip=How the armor durability text is written
 dashboard.config.editor.status_effect_sort_by_time=Sort Status Effects by Time
 dashboard.config.editor.status_effect_sort_by_time.tooltip=Sort status effects by time left instead of the order they were added
 dashboard.config.editor.status_effect_sort_by_level=Sort Status Effects by Level
