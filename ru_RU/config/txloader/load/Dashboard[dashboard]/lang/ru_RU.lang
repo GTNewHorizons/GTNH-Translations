@@ -2,141 +2,152 @@
 
 # Keys
 key.categories.dashboard=Dashboard
-key.dashboard.open_editor=Open Dashboard HUD Editor
-key.dashboard.toggle_images=Show/Hide Pictures
+key.dashboard.open_editor=Открыть редактор HUD Dashboard
+key.dashboard.toggle_images=Показать/скрыть изображения
 key.dashboard.next_layout=Next HUD Layout
 
-key.categories.dashboard_editor=Dashboard Editor
-key.dashboard.reset=Reset
-key.dashboard.lock=Lock
-key.dashboard.attach=Attach
+key.categories.dashboard_editor=Редактор Dashboard
+key.dashboard.reset=Сбросить
+key.dashboard.lock=Закрепить
+key.dashboard.attach=Прикрепить
+key.dashboard.snap=Snap to Elements (hold)
 key.dashboard.avoid=Choose What to Avoid
 key.dashboard.avoid_direction=Change Avoid Direction
-key.dashboard.hide_menu=Hide Editor Menu
-key.dashboard.size_modifier=Resize (hold)
-key.dashboard.opacity_modifier=See-through (hold)
-key.dashboard.free_move_modifier=Move Without Snapping (hold)
+key.dashboard.hide_menu=Скрыть меню редактора
+key.dashboard.size_modifier=Изменить размер (удерж.)
+key.dashboard.opacity_modifier=Прозрачность (удерж.)
+key.dashboard.free_move_modifier=Перемещать без привязки (удерж.)
 
 # Messages
-dashboard.message.images_shown=Pictures shown
-dashboard.message.images_hidden=Pictures hidden
+dashboard.message.images_shown=Изображения показаны
+dashboard.message.images_hidden=Изображения скрыты
 dashboard.message.layout=HUD layout %s
 
 # Editor gui
-dashboard.editor.title=Dashboard HUD Editor
+dashboard.editor.title=Редактор HUD Dashboard
 
 ## Buttons
-dashboard.editor.button.done=Done
-dashboard.editor.button.reset=Reset
-dashboard.editor.button.customize=Customize
-dashboard.editor.customize_tooltip=Change how the HUD looks
+dashboard.editor.button.done=Готово
+dashboard.editor.button.reset=Сброс
+dashboard.editor.button.customize=Настроить
+dashboard.editor.customize_tooltip=Изменить внешний вид HUD
 dashboard.editor.button.info_text=Info Text
 dashboard.editor.info_text_tooltip=Add your own info to the HUD
 dashboard.editor.info_text_tooltip.content=Text, live values like your position or FPS, and icons
-dashboard.editor.customize_tooltip.bars=Bars: themes, fill direction and numbers
-dashboard.editor.customize_tooltip.sections=Also the crosshair, status effects, screen overlays, hotbar and held items
-dashboard.editor.button.elements=Elements
-dashboard.editor.elements_tooltip=A list of the elements, to find hidden, small or covered ones
-dashboard.editor.elements_search.hint=Search...
-dashboard.editor.elements_tooltip.hover=§6Hover§7 over a row to light up its element
-dashboard.editor.elements_tooltip.grab=§6Left-click§7 a row to pick its element up, click again to drop it
-dashboard.editor.elements_tooltip.toggle=§6Right-click§7 a row to show or hide its element
-dashboard.editor.button.mods=Mods
-dashboard.editor.mods_tooltip=Choose which mods' elements show in the editor
-dashboard.editor.mods_tooltip.game=Unticked mods still show in game
-dashboard.editor.mods_tooltip.ctrl=§6Ctrl+click§7 a mod to switch all the others
-dashboard.editor.button.grid=Grid
-dashboard.editor.button.grid.on=Grid: ON
-dashboard.editor.button.grid.off=Grid: OFF
-dashboard.editor.button.preview=Preview
-dashboard.editor.button.preview.on=Preview: ON
-dashboard.editor.button.preview.off=Preview: OFF
-dashboard.editor.button.labels=Labels
-dashboard.editor.button.labels.on=Labels: ON
-dashboard.editor.button.labels.off=Labels: OFF
-dashboard.editor.button.positions=Position
-dashboard.editor.button.positions.on=Position: ON
-dashboard.editor.button.positions.off=Position: OFF
+dashboard.editor.customize_tooltip.bars=Шкалы: темы, направление заполнения и числа
+dashboard.editor.customize_tooltip.sections=Также прицел, эффекты зелий, экранные эффекты, панель быстрого доступа и предметы в руке
+dashboard.editor.button.elements=Элементы
+dashboard.editor.elements_tooltip=Список элементов для поиска скрытых, мелких или перекрытых
+dashboard.editor.elements_search.hint=Поиск...
+dashboard.editor.elements_tooltip.hover=§6Наведите§7 на строку, чтобы подсветить элемент
+dashboard.editor.elements_tooltip.grab=§6ЛКМ§7 по строке - взять элемент, ещё раз - отпустить
+dashboard.editor.elements_tooltip.toggle=§6ПКМ§7 по строке - показать или скрыть элемент
+dashboard.editor.button.mods=Моды
+dashboard.editor.mods_tooltip=Выберите, элементы каких модов показывать в редакторе
+dashboard.editor.mods_tooltip.game=Снятые с галочки моды всё равно отображаются в игре
+dashboard.editor.mods_tooltip.ctrl=§6Ctrl+ЛКМ§7 по моду, чтобы переключить все остальные
+dashboard.editor.button.grid=Сетка
+dashboard.editor.button.grid.on=Сетка: ВКЛ
+dashboard.editor.button.grid.off=Сетка: ВЫКЛ
+dashboard.editor.button.preview=Предпросмотр
+dashboard.editor.button.preview.on=Предпросмотр: ВКЛ
+dashboard.editor.button.preview.off=Предпросмотр: ВЫКЛ
+dashboard.editor.button.labels=Подписи
+dashboard.editor.button.labels.on=Подписи: ВКЛ
+dashboard.editor.button.labels.off=Подписи: ВЫКЛ
+dashboard.editor.button.positions=Позиция
+dashboard.editor.button.positions.on=Позиция: ВКЛ
+dashboard.editor.button.positions.off=Позиция: ВЫКЛ
 
 ## Help tooltip
-dashboard.editor.help_tooltip.title=Controls
-dashboard.editor.help_tooltip.title_3=Still need help?
-dashboard.editor.help_tooltip.title_5=Have you tried turning it off and on again?
-dashboard.editor.help_tooltip.title_7=The help is the same as 5 seconds ago
-dashboard.editor.help_tooltip.give_up=Okay, you're on your own now
-dashboard.editor.help_tooltip.point=Hover over an element, then:
-dashboard.editor.help_tooltip.move=§6Drag§7 to move (hold §6[%s]§7 to stop snapping)
-dashboard.editor.help_tooltip.nudge=§6Arrow keys§7 to move by 1 pixel
-dashboard.editor.help_tooltip.toggle=§6Right-click§7 to show or hide
-dashboard.editor.help_tooltip.reset=§6[%s]§7 to reset the position
-dashboard.editor.help_tooltip.resize=§6[%s]+scroll§7 to resize
-dashboard.editor.help_tooltip.reset_size=§6[%s]+[%s]§7 to reset the size
-dashboard.editor.help_tooltip.opacity=§6[%s]+scroll§7 to make the background see-through (some elements)
-dashboard.editor.help_tooltip.reset_opacity=§6[%s]+[%s]§7 to reset the see-through background
-dashboard.editor.help_tooltip.lock=§6[%s]§7 to lock, so it can not be changed by accident
-dashboard.editor.help_tooltip.attach=§6[%s]§7, then click another element to make it follow that one (§6[%s]§7 again to detach)
+dashboard.editor.help_tooltip.title=Управление
+dashboard.editor.help_tooltip.title_3=Всё ещё нужна помощь?
+dashboard.editor.help_tooltip.title_5=А вы пробовали выключить и снова включить?
+dashboard.editor.help_tooltip.title_7=Справка осталась такой же, как и 5 секунд назад
+dashboard.editor.help_tooltip.give_up=Ладно, дальше вы сами по себе
+dashboard.editor.help_tooltip.point=Наведите на элемент, затем:
+dashboard.editor.help_tooltip.move=§6Перетаскивайте§7 для перемещения (удерживайте §6[%s]§7, чтобы отключить привязку)
+dashboard.editor.help_tooltip.nudge=§6Стрелки§7 - сдвинуть на 1 пиксель
+dashboard.editor.help_tooltip.toggle=§6ПКМ§7 - показать или скрыть
+dashboard.editor.help_tooltip.reset=§6[%s]§7 - сбросить позицию
+dashboard.editor.help_tooltip.resize=§6[%s]+колёсико§7 - изменить размер
+dashboard.editor.help_tooltip.reset_size=§6[%s]+[%s]§7 - сбросить размер
+dashboard.editor.help_tooltip.opacity=§6[%s]+колёсико§7 - прозрачность фона (для некоторых элементов)
+dashboard.editor.help_tooltip.reset_opacity=§6[%s]+[%s]§7 - сбросить прозрачность фона
+dashboard.editor.help_tooltip.lock=§6[%s]§7 - закрепить, чтобы случайно не изменить
+dashboard.editor.help_tooltip.attach=§6[%s]§7, затем нажмите на другой элемент, чтобы привязать к нему (ещё раз §6[%s]§7 - отвязать)
+dashboard.editor.help_tooltip.snap=§6Drag§7 while holding §6[%s]§7 to snap to other elements
 dashboard.editor.help_tooltip.avoid=§6[%s]§7, then click another element to make room for it (§6[%s]§7 again to stop)
 dashboard.editor.help_tooltip.avoid_direction=§6[%s]§7 to pick which way it makes room
-dashboard.editor.help_tooltip.menu=Drag this menu to move it, or press §6[%s]§7 to hide it
-dashboard.editor.help_tooltip.change_keys=Change some of these keys in Options > Controls > Dashboard Editor
+dashboard.editor.help_tooltip.menu=Перетащите это меню для перемещения или нажмите §6[%s]§7, чтобы скрыть
+dashboard.editor.help_tooltip.change_keys=Некоторые клавиши можно изменить в Настройки > Управление > Редактор Dashboard
 dashboard.editor.help_tooltip.layout=Editing layout %s of %s, switch in game with §6[%s]§7
-dashboard.editor.help_tooltip.ingameinfo=InGameInfoXML text only shows up here after it was toggled on in game
-dashboard.editor.help_tooltip.journeymap=The JourneyMap minimap only shows up here while it is turned on in JourneyMap
+dashboard.editor.help_tooltip.ingameinfo=Текст InGameInfoXML появится здесь только после его включения в игре
+dashboard.editor.help_tooltip.journeymap=JourneyMap отображается здесь, только пока она включена в самом JourneyMap
 
 ## Element tooltip
-dashboard.editor.element_tooltip.hidden=Hidden
-dashboard.editor.element_tooltip.locked=§cLocked, press §6[%s]§c to unlock
-dashboard.editor.element_tooltip.attached=§cAttached to §7%s§c, press §6[%s]§c to detach
+dashboard.editor.element_tooltip.hidden=Скрыто
+dashboard.editor.element_tooltip.locked=§cЗакреплено, нажмите §6[%s]§c, чтобы открепить
+dashboard.editor.element_tooltip.attached=§cПрикреплено к §7%s§c, нажмите §6[%s]§c, чтобы открепить
 dashboard.editor.element_tooltip.avoids=§cMakes room for §7%s§c, press §6[%s]§c to stop
 dashboard.editor.element_tooltip.avoid_direction=§cMakes room §7%s§c first, press §6[%s]§c to change
 dashboard.editor.avoid_side.below=downward
 dashboard.editor.avoid_side.above=upward
 dashboard.editor.avoid_side.right=to the right
 dashboard.editor.avoid_side.left=to the left
-dashboard.editor.element_tooltip.not_showing=Not showing right now
-dashboard.editor.element_tooltip.size=Size: %s (drawn at %s)
-dashboard.editor.element_tooltip.size_smallest=Size: %s (drawn at %s, smallest)
-dashboard.editor.element_tooltip.size_largest=Size: %s (drawn at %s, largest)
-dashboard.editor.element_tooltip.background=Background opacity: %s%%
-dashboard.editor.element_tooltip.own_settings=Own settings: %s
-dashboard.editor.element_tooltip.own_settings_moved=Moved here, so its own position setting is ignored until Reset
-dashboard.editor.element_tooltip.key_not_set=key not set
+dashboard.editor.element_tooltip.not_showing=Сейчас не отображается
+dashboard.editor.element_tooltip.size=Размер: %s (отрисовка: %s)
+dashboard.editor.element_tooltip.size_smallest=Размер: %s (отрисовка: %s, мин.)
+dashboard.editor.element_tooltip.size_largest=Размер: %s (отрисовка: %s, макс.)
+dashboard.editor.element_tooltip.background=Непрозрачность фона: %s%%
+dashboard.editor.element_tooltip.own_settings=Свои настройки: %s
+dashboard.editor.element_tooltip.own_settings_moved=Перемещено здесь, поэтому его собственная настройка позиции игнорируется до нажатия 'Сброс'
+dashboard.editor.element_tooltip.key_not_set=клавиша не назначена
 
 # Elements
 ## Minecraft
-dashboard.element.minecraft.hotbar=Hotbar
-dashboard.element.minecraft.experience=Experience Bar
-dashboard.element.minecraft.experience_level=Experience Level
-dashboard.element.minecraft.jump_bar=Horse Jump Bar
-dashboard.element.minecraft.boss_health=Boss Health
-dashboard.element.minecraft.health=Health
-dashboard.element.minecraft.armor=Armor
-dashboard.element.minecraft.food=Food
-dashboard.element.minecraft.air=Air
-dashboard.element.minecraft.mount_health=Mount Health
-dashboard.element.minecraft.item_name=Held Item Name
-dashboard.element.minecraft.action_bar=Action Bar
+dashboard.element.minecraft.hotbar=Панель быстрого доступа
+dashboard.element.minecraft.experience=Шкала опыта
+dashboard.element.minecraft.experience_level=Уровень
+dashboard.element.minecraft.jump_bar=Шкала прыжка лошади
+dashboard.element.minecraft.boss_health=Здоровье босса
+dashboard.element.minecraft.health=Здоровье
+dashboard.element.minecraft.armor=Броня
+dashboard.element.minecraft.food=Сытость
+dashboard.element.minecraft.air=Воздух
+dashboard.element.minecraft.mount_health=Здоровье транспорта
+dashboard.element.minecraft.item_name=Название предмета в руке
+dashboard.element.minecraft.action_bar=Панель действий (над панелью быстрого доступа)
 dashboard.element.minecraft.scoreboard=Scoreboard
-dashboard.element.minecraft.achievement=Achievement Popup
+dashboard.element.minecraft.achievement=Всплывающее достижение
 dashboard.element.minecraft.chat=Chat
 dashboard.element.minecraft.chat.description=Width, height, scale and opacity: Options > Chat Settings
-dashboard.element.minecraft.health_number=Health Number
-dashboard.element.minecraft.armor_number=Armor Number
-dashboard.element.minecraft.food_number=Food Number
-dashboard.element.minecraft.saturation_number=Saturation Number
-dashboard.element.minecraft.air_number=Air Number
-dashboard.element.minecraft.mount_health_number=Mount Health Number
-dashboard.element.minecraft.boss_health_number=Boss Health Number
-dashboard.element.minecraft.status_effects=Status Effects
+dashboard.element.minecraft.health_number=Число здоровья
+dashboard.element.minecraft.armor_number=Число брони
+dashboard.element.minecraft.food_number=Число сытости
+dashboard.element.minecraft.saturation_number=Число насыщения
+dashboard.element.minecraft.air_number=Число воздуха
+dashboard.element.minecraft.mount_health_number=Число здоровья транспорта
+dashboard.element.minecraft.boss_health_number=Число здоровья босса
+dashboard.element.minecraft.status_effects=Эффекты зелий
 
 dashboard.preview.scoreboard=Scores
 
 ## Inventory (added by Dashboard)
 dashboard.element.inventory=Инвентарь
-dashboard.element.inventory.description=Your 27 inventory slots on a see-through background.\n§6[%s]+scroll§7 to change how see-through it is.\nHidden by default.
+dashboard.element.inventory.description=Ваши 27 слотов инвентаря на полупрозрачном фоне.\n§6[%s]+колёсико§7 - настроить прозрачность.\nСкрыто по умолчанию.
+dashboard.element.armor.helmet=Armor: Helmet
+dashboard.element.armor.chestplate=Armor: Chestplate
+dashboard.element.armor.leggings=Armor: Leggings
+dashboard.element.armor.boots=Armor: Boots
+dashboard.element.armor.helmet_durability=Armor: Helmet Durability
+dashboard.element.armor.chestplate_durability=Armor: Chestplate Durability
+dashboard.element.armor.leggings_durability=Armor: Leggings Durability
+dashboard.element.armor.boots_durability=Armor: Boots Durability
+dashboard.element.armor.description=\nArmor slots placed right next to each other join into one strip.\n§6Hold [%s]§7 while dragging to snap it into place.\n§6[%s]§7 to attach it to another piece, so they move together.\nHidden by default.
 
 ## Item Pickups (added by Dashboard)
-dashboard.element.pickup_feed=Item Pickups
+dashboard.element.pickup_feed=Подобранные предметы
 dashboard.element.info_text=Info Text: %s
 
 ## Info Text editor
@@ -157,7 +168,7 @@ dashboard.info_text.preview=Preview
 dashboard.info_text.panel.tags=Tags
 dashboard.info_text.panel.preset_lines=Preset Lines
 dashboard.info_text.empty=Make a block to start writing
-dashboard.element.pickup_feed.description=Shows the items you pick up for a moment.\nMore of the same item adds to its row.\nMore settings (time, slide out): Dashboard config > Other\nHidden by default.
+dashboard.element.pickup_feed.description=На мгновение показывает подобранные вами предметы.\nОдинаковые предметы складываются в одну строку.\nДоп. настройки (время, плавное скрытие): конфиг Dashboard > Другое\nСкрыто по умолчанию.
 
 dashboard.info_text.group.position=Position
 dashboard.info_text.group.world=World
@@ -192,19 +203,19 @@ dashboard.info_text.preset.fps=Frames per second
 dashboard.info_text.preset.player=Your player name
 
 ## Pictures (added by Dashboard)
-dashboard.element.image.pack=A picture from a resource pack\nHide or show all pictures with §6[%s]§7 (%s)\n§6Scroll§7 to zoom, §6middle-drag§7 to look around (in chat, just §6drag§7)
-dashboard.element.image.folder=A picture from config/dashboard/images\nHide or show all pictures with §6[%s]§7 (%s)\n§6Scroll§7 to zoom, §6middle-drag§7 to look around (in chat, just §6drag§7)
+dashboard.element.image.pack=Изображение из ресурс-пака\nСкрыть или показать все изображения: §6[%s]§7 (%s)\n§6Колёсико§7 - масштаб, §6перетаскивание СКМ§7 - обзор (в чате - просто §6перетаскивание§7)
+dashboard.element.image.folder=Изображение из папки config/dashboard/images\nСкрыть или показать все изображения: §6[%s]§7 (%s)\n§6Колёсико§7 - масштаб, §6перетаскивание СКМ§7 - обзор (в чате - просто §6перетаскивание§7)
 
 ## Tinkers' Construct (added by Dashboard)
-dashboard.element.tinkers.belt_hotbar=Belt Hotbar
-dashboard.element.tinkers.belt_hotbar.description=The items in your Traveller's Belt,\nswapped with your hotbar by pressing §6[%s]§7 (%s).\n§6[%s]+scroll§7 to change how see-through it is.\nHidden by default.
+dashboard.element.tinkers.belt_hotbar=Хотбар пояса
+dashboard.element.tinkers.belt_hotbar.description=Предметы в вашем поясе путешественника,\nменяются местами с хотбаром по нажатию §6[%s]§7 (%s).\n§6[%s]+колёсико§7 - настроить прозрачность.\nСкрыто по умолчанию.
 
 ## GraviSuite
-dashboard.element.gravisuite.status=GraviSuite Status
-dashboard.element.gravisuite.status.own_settings=GraviSuite config > hudPosition
+dashboard.element.gravisuite.status=Статус GraviSuite
+dashboard.element.gravisuite.status.own_settings=Конфиг GraviSuite > hudPosition
 
-dashboard.preview.gravisuite.mode=Gravitation Engine: ON
-dashboard.preview.gravisuite.energy=Energy Level: 100%
+dashboard.preview.gravisuite.mode=Гравитационный двигатель: ВКЛ
+dashboard.preview.gravisuite.energy=Уровень энергии: 100%
 
 ## Extra Utilities
 dashboard.element.extrautilities.tps=Server TPS
@@ -217,16 +228,16 @@ dashboard.element.hungeroverhaul.hunger_status=Hunger Status
 dashboard.element.hungeroverhaul.hunger_status.description=Shows Peckish, Hungry or Starving while your food is low
 
 ## Galacticraft
-dashboard.element.galacticraft.oxygen=Oxygen & Temperature
-dashboard.element.galacticraft.oxygen.own_settings=Galacticraft config > Minimap Left / Minimap Bottom
-dashboard.element.galacticraft.oxygen_warning=Oxygen Warning
-dashboard.element.galacticraft.launch_countdown=Launch Countdown
-dashboard.element.galacticraft.lander=Lander Warning & Speed
-dashboard.element.galacticraft.rocket_altitude=Rocket Altitude
+dashboard.element.galacticraft.oxygen=Кислород и температура
+dashboard.element.galacticraft.oxygen.own_settings=Конфиг Galacticraft > Minimap Left / Minimap Bottom
+dashboard.element.galacticraft.oxygen_warning=Предупреждение о кислороде
+dashboard.element.galacticraft.launch_countdown=Обратный отсчёт запуска
+dashboard.element.galacticraft.lander=Предупреждение и скорость посадочного модуля
+dashboard.element.galacticraft.rocket_altitude=Высота ракеты
 
 ## GalaxySpace
-dashboard.element.galaxyspace.pressure=Atmospheric Pressure
-dashboard.element.galaxyspace.pressure.own_settings=Galacticraft config > Minimap Left / Minimap Bottom
+dashboard.element.galaxyspace.pressure=Атмосферное давление
+dashboard.element.galaxyspace.pressure.own_settings=Конфиг Galacticraft > Minimap Left / Minimap Bottom
 
 ## Waila
 dashboard.element.waila.info_box=Waila
@@ -237,16 +248,6 @@ dashboard.element.adventurebackpack.potion_icons=Backpack Potion Icons
 dashboard.element.adventurebackpack.potion_icons.own_settings=Adventure Backpack config > status
 dashboard.element.adventurebackpack.tanks=Backpack Tanks
 dashboard.element.adventurebackpack.tanks.own_settings=Adventure Backpack config > tanks
-
-## Botania
-dashboard.element.botania.mana_bar=Mana Bar
-dashboard.element.botania.mana_bar.own_settings=Botania config > manaBar.height
-dashboard.element.botania.flight_bar=Flügel Tiara Flight Bar
-dashboard.element.botania.flight_bar.own_settings=Botania config > flightBar.height
-dashboard.element.botania.boss_bar=Botania Boss Bar
-dashboard.element.botania.wand_mode=Wand Mode
-dashboard.element.botania.corporea_hint=Corporea Index Hint
-dashboard.element.botania.crosshair_info=Botania Crosshair Info
 
 ## Backhand
 dashboard.element.backhand.offhand_slot=Off-hand Slot
@@ -445,6 +446,7 @@ dashboard.customize.screen_overlays=Screen Overlays
 dashboard.customize.hotbar=Hotbar
 dashboard.customize.rendering=Rendering
 dashboard.customize.scoreboard=Scoreboard
+dashboard.customize.armor=Armor
 dashboard.customize.placement=Placement
 dashboard.customize.avoid_overlap=Avoid Overlap
 dashboard.customize.avoid_overlap.on=On: elements move aside so they don't cover each other
@@ -463,6 +465,21 @@ dashboard.rendering.unknown=Unknown item
 dashboard.scoreboard.numbers=Numbers
 dashboard.scoreboard.numbers.title=Scoreboard Numbers
 dashboard.scoreboard.numbers.tooltip=The red score next to each name.\nHidden, the scoreboard gets narrower and only fits the names
+
+# Armor section
+dashboard.armor.background=Slot Background
+dashboard.armor.background.tooltip=A hotbar slot behind each armor piece
+dashboard.armor.empty_icon=Empty Slot Icon
+dashboard.armor.empty_icon.tooltip=The outline of the missing piece, in slots without armor
+dashboard.armor.damage_bar=Damage Bar
+dashboard.armor.damage_bar.tooltip=The small bar under damaged armor, like in the inventory
+dashboard.armor.durability_style=Durability
+dashboard.armor.durability_style.tooltip=How the durability text is written
+dashboard.armor.helmet_durability=Helmet Durability
+dashboard.armor.chestplate_durability=Chestplate Durability
+dashboard.armor.leggings_durability=Leggings Durability
+dashboard.armor.boots_durability=Boots Durability
+dashboard.armor.durability.tooltip=Shows how much durability this piece has left
 
 # Hotbar section
 dashboard.hotbar.numbers=Slot Numbers
@@ -661,6 +678,14 @@ dashboard.config.editor.night_vision_flicker=Night Vision Flicker
 dashboard.config.editor.night_vision_flicker.tooltip=Flash the screen while night vision runs out
 dashboard.config.editor.scoreboard_numbers=Scoreboard Numbers
 dashboard.config.editor.scoreboard_numbers.tooltip=Show the red score numbers on the scoreboard
+dashboard.config.editor.armor_slot_background=Armor Slot Background
+dashboard.config.editor.armor_slot_background.tooltip=Draw a hotbar slot behind each armor piece
+dashboard.config.editor.armor_empty_icon=Armor Empty Slot Icon
+dashboard.config.editor.armor_empty_icon.tooltip=Show the empty slot icon in armor slots without armor
+dashboard.config.editor.armor_damage_bar=Armor Damage Bar
+dashboard.config.editor.armor_damage_bar.tooltip=Show the durability bar under damaged armor
+dashboard.config.editor.armor_durability_style=Armor Durability Style
+dashboard.config.editor.armor_durability_style.tooltip=How the armor durability text is written
 dashboard.config.editor.status_effect_sort_by_time=Sort Status Effects by Time
 dashboard.config.editor.status_effect_sort_by_time.tooltip=Sort status effects by time left instead of the order they were added
 dashboard.config.editor.status_effect_sort_by_level=Sort Status Effects by Level
