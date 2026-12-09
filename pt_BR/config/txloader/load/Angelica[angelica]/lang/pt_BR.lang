@@ -250,6 +250,7 @@ options.dynamiclights.entities.disableall=Desativar tudo
 options.dynamiclights.entities.enableshown=Habilitar exibição
 options.dynamiclights.entities.disableshown=Desativar exibição
 
+options.angelica.mods.page=Mods
 options.angelica.search.no_results=Nenhuma opção correspondente
 options.angelica.fontconfig=Configuração de Fonte...
 options.angelica.fontconfig.title=Configuração de Fonte
@@ -546,6 +547,7 @@ options.angelica.texteffects.ampersand_conversion.tooltip=Converter códigos de 
 
 sodium.options.multidraw_mode.name=Modo de Múltiplos Sorteios
 sodium.options.multidraw_mode.tooltip=Controla como os comandos de desenho são enviados para a renderização de terreno. §lDirect§r utiliza glMultiDrawElementsBaseVertex (padrão, GL 3.2+). §lIndirect§r utiliza renderização indireta via GPU (GL 4.3+), o que pode reduzir a sobrecarga na CPU em alguns hardwares. §lIndividual§r realiza chamadas de desenho (draw calls) individuais.
+sodium.options.multidraw_mode.auto=Auto (%s)
 sodium.options.multidraw_mode.direct=Direto
 sodium.options.multidraw_mode.indirect=Indireto
 sodium.options.multidraw_mode.individual=Individual
