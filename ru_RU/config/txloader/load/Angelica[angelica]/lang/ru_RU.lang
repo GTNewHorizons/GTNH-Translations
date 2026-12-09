@@ -250,6 +250,7 @@ options.dynamiclights.entities.disableall=Выключить все
 options.dynamiclights.entities.enableshown=Включить показанные
 options.dynamiclights.entities.disableshown=Выключить показанные
 
+options.angelica.mods.page=Mods
 options.angelica.search.no_results=Совпадений не найдено
 options.angelica.fontconfig=Настройка шрифта...
 options.angelica.fontconfig.title=Настройка шрифта
@@ -546,6 +547,7 @@ options.angelica.texteffects.ampersand_conversion.tooltip=Преобразует
 
 sodium.options.multidraw_mode.name=Режим множественной отрисовки
 sodium.options.multidraw_mode.tooltip=Управляет способом отправки команд отрисовки при рендеринге ландшафта. §lПрямой§r использует glMultiDrawElementsBaseVertex (по умолчанию, GL 3.2+). §lКосвенный§r использует косвенную отрисовку на GPU (GL 4.3+), что может снизить нагрузку на ЦП на некоторых системах и требуется для отсечения на GPU / Hi-Z. §lИндивидуальный§r выполняет отдельный вызов отрисовки для каждого элемента.
+sodium.options.multidraw_mode.auto=Auto (%s)
 sodium.options.multidraw_mode.direct=Прямой
 sodium.options.multidraw_mode.indirect=Косвенный
 sodium.options.multidraw_mode.individual=Индивидуальный
