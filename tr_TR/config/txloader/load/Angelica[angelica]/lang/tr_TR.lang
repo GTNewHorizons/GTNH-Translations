@@ -250,6 +250,7 @@ options.dynamiclights.entities.disableall=Tümünü Devre Dışı Bırak
 options.dynamiclights.entities.enableshown=Gösterilenleri Etkinleştir
 options.dynamiclights.entities.disableshown=Gösterilenleri Devre Dışı Bırak
 
+options.angelica.mods.page=Mods
 options.angelica.search.no_results=Eşleşen seçenek yok
 options.angelica.fontconfig=Yazı Tipi Yapılandırması...
 options.angelica.fontconfig.title=Yazı Tipi Yapılandırması
@@ -546,6 +547,7 @@ options.angelica.texteffects.ampersand_conversion.tooltip=İşleme sırasında %
 
 sodium.options.multidraw_mode.name=Çoklu Çizim Modu
 sodium.options.multidraw_mode.tooltip=Çizim komutlarının arazi işlemesi için nasıl dağıtıldığını denetler. §lDirect§r glMultiDrawElementsBaseVertex kullanır (varsayılan, GL 3.2+). §lIndirect§r GPU dolaylı işlemesini kullanır (GL 4.3+), bazı donanımlarda CPU yükünü azaltabilir ve GPU / Hi-Z ayıklama için gereklidir. §lIndividual§r tek tek çizim çağrıları yayınlar.
+sodium.options.multidraw_mode.auto=Auto (%s)
 sodium.options.multidraw_mode.direct=Doğrudan
 sodium.options.multidraw_mode.indirect=Dolaylı
 sodium.options.multidraw_mode.individual=Bireysel

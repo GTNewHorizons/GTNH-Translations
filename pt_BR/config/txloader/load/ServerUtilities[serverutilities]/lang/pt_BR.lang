@@ -30,13 +30,13 @@ serverutilities.stat.last_seen=Visto por último
 serverutilities.stat.killed_by=Deaths by %s
 serverutilities.stat.entities_killed=%ss killed
 
-example=Example:
-click_here=[Click Here]
-feature_disabled_server=This feature is disabled on server!
-error=Error: %s
-owner=Owner: %s
-delete_item=Do you want to delete '%s'?
-commands=Commands
+example=Exemplo:
+click_here=[Clique Aqui]
+feature_disabled_server=Este recurso está desativado no servidor!
+error=Erro: %s
+owner=Dono:%s
+delete_item=Deseja excluir '%s'?
+commands=Comandos
 key.categories.serverutilities=Utilitários de servidor
 stand_still=Please, stand still for %d seconds.
 teleporting=Teleporting...
@@ -103,6 +103,7 @@ serverutilities.backups.retention_policy=Backup Retention Policy
 serverutilities.backups.compression_level=Compression Level
 serverutilities.backups.backup_folder_path=Backup Folder Path
 serverutilities.backups.additional_backup_files=Additional Backup Files
+serverutilities.backups.backup_buildcraft_zone_maps=Back Up BuildCraft Zone Maps
 serverutilities.backups.use_separate_thread=Use Separate Thread
 serverutilities.backups.prefer_speed_over_backup_consistency=Prefer Speed Over Backup Consistency
 serverutilities.backups.display_file_size=Display File Size
@@ -118,7 +119,7 @@ serverutilities.chat.add_nickname_tilde=Add Nickname Tilde
 serverutilities.chat.replace_tab_names=Replace Tab Names
 serverutilities.chat.format=%s
 
-serverutilities.commands=Commands
+serverutilities.commands=Comandos
 
 serverutilities.debugging=Debugging
 serverutilities.debugging.special_commands=Special Commands
@@ -131,6 +132,7 @@ serverutilities.debugging.dev_sidebar_buttons=Dev-only Sidebar Buttons
 serverutilities.debugging.gui_widget_bounds=GUI Widget Bounds
 serverutilities.debugging.log_events=Log Events
 serverutilities.debugging.log_chunkloading=Registra Carregador de Chunk
+serverutilities.debugging.log_backup_writes=Log Writes During Backups
 
 serverutilities.login=Login
 serverutilities.login.enable_motd=Enable MOTD
