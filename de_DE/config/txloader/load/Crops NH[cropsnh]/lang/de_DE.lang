@@ -168,99 +168,30 @@ cropsnh_tooltip.biomeTag.BEACH=Beach
 
 # Crop Breeder
 cropsnh.recipes.cropBreeder=Crop Breeder
-cropsnh_tooltip.cropBreeder.0=Breeds crops deterministically
-cropsnh_tooltip.cropBreeder.1=Needs %1$s of §aenriched fertilizer§7 per §ctier§7 of the output seed
-cropsnh_tooltip.cropBreeder.2=Needs %1$s of §aenriched fertilizer§7 per §cstat point§7 of the output seed
-cropsnh_tooltip.cropBreeder.3=The stats of the output seed will be the average of the parents'
-cropsnh_tooltip.cropBreeder.4=%1$s%% success chance
-cropsnh_tooltip.cropBreeder.5=Stores %1$s of fluid
 cropsnh_tooltip.cropBreeder.mv_warn=§cCannot breed high-stat seeds§7
 cropsnh_nei.cropBreeder.tooltip.fluidCost=cost = OutputTier * %1$s + (growth + gain + resistance) * %2$s
 cropsnh_nei.cropBreeder.tooltip.outputStats=The resulting stats will be an average of the parents'
 cropsnh_nei.cropBreeder.tooltip.successChance=Success chance depends on the tier of the machine
-cropsnh_tooltip.cropBreeder.name.1=Basic Crop Breeder
-cropsnh_tooltip.cropBreeder.name.2=Advanced Crop Breeder
-cropsnh_tooltip.cropBreeder.name.3=Advanced Crop Breeder II
-cropsnh_tooltip.cropBreeder.name.4=Advanced Crop Breeder III
-cropsnh_tooltip.cropBreeder.name.5=Advanced Crop Breeder IV
-cropsnh_tooltip.cropBreeder.name.6=Elite Crop Breeder
-cropsnh_tooltip.cropBreeder.name.7=Elite Crop Breeder II
-cropsnh_tooltip.cropBreeder.name.8=Ultimate Genetic Matchmaker
-cropsnh_tooltip.cropBreeder.name.9=Epic Genetic Matchmaker
-cropsnh_tooltip.cropBreeder.name.10=Epic Genetic Matchmaker II
-cropsnh_tooltip.cropBreeder.name.11=Epic Genetic Matchmaker III
-cropsnh_tooltip.cropBreeder.name.12=Epic Genetic Matchmaker IV
 
 # Crop Gene Extractor
 cropsnh.recipes.cropGeneExtractor=Crop Gene Extractor
-cropsnh_tooltip.cropGeneExtractor.0=It can extract Crop Genes
-cropsnh_tooltip.cropGeneExtractor.1=Use a programmed circuit to determine which gene to extract
-cropsnh_tooltip.cropGeneExtractor.2=1 for Specimen, 2 for Growth, 3 for Gain, 4 for Resistance
 cropsnh_nei.cropGeneExtractor.tooltip.scanSpecimen=Scanned Specimen Data
 cropsnh_nei.cropGeneExtractor.tooltip.scanGrowth=Scanned Growth Data
 cropsnh_nei.cropGeneExtractor.tooltip.scanGain=Scanned Gain Data
 cropsnh_nei.cropGeneExtractor.tooltip.scanResistance=Scanned Resistance Data
-cropsnh_tooltip.cropGeneExtractor.name.4=Basic Crop Gene Extractor
-cropsnh_tooltip.cropGeneExtractor.name.5=Advanced Crop Gene Extractor
-cropsnh_tooltip.cropGeneExtractor.name.6=Elite Crop Gene Extractor
-cropsnh_tooltip.cropGeneExtractor.name.7=Elite Crop Gene Extractor II
-cropsnh_tooltip.cropGeneExtractor.name.8=Ultimate Genome Harvester
-cropsnh_tooltip.cropGeneExtractor.name.9=Epic Genome Harvester
-cropsnh_tooltip.cropGeneExtractor.name.10=Epic Genome Harvester II
-cropsnh_tooltip.cropGeneExtractor.name.11=Epic Genome Harvester III
-cropsnh_tooltip.cropGeneExtractor.name.12=Epic Genome Harvester IV
 
 # Crop Synthesizer
 cropsnh.recipes.cropSynthesizer=Crop Synthesizer
-cropsnh_tooltip.cropSynthesizer.0=It can make Crops from Data Orbs
-cropsnh_tooltip.cropSynthesizer.1=Needs %1$s of §dUUM§7 per §ctier§7 of the output seed
-cropsnh_tooltip.cropSynthesizer.2=Needs %1$s of §dUUM§7 per §cstat point§7 of the output seed
-cropsnh_tooltip.cropSynthesizer.3=Takes in %1$s amps
 cropsnh_nei.cropSynthesizer.tooltip.fluidCost=cost = cropTier * %1$s + (growth + gain + resistance) * %2$s
 cropsnh_nei.cropSynthesizer.tooltip.output=Stat depends on the values from the data orbs
-cropsnh_tooltip.cropSynthesizer.name.4=Basic Crop Synthesizer
-cropsnh_tooltip.cropSynthesizer.name.5=Advanced Crop Synthesizer
-cropsnh_tooltip.cropSynthesizer.name.6=Elite Crop Synthesizer
-cropsnh_tooltip.cropSynthesizer.name.7=Elite Crop Synthesizer II
-cropsnh_tooltip.cropSynthesizer.name.8=Ultimate Botanical Architect
-cropsnh_tooltip.cropSynthesizer.name.9=Epic Botanical Architect
-cropsnh_tooltip.cropSynthesizer.name.10=Epic Botanical Architect II
-cropsnh_tooltip.cropSynthesizer.name.11=Epic Botanical Architect III
-cropsnh_tooltip.cropSynthesizer.name.12=Epic Botanical Architect IV
 
 # Seed Generator
 cropsnh.recipes.seedGenerator=Seed Generator
-cropsnh_tooltip.seedGenerator.0=Generates more seeds from an existing seed
-cropsnh_tooltip.seedGenerator.1=Needs %1$s of §aenriched fertilizer§7 per §cstat point§7 on the seed
-cropsnh_tooltip.seedGenerator.2=Not all crops can be replicated in this machine
-cropsnh_tooltip.seedGenerator.3=Stores %1$s of fluid
 cropsnh_tooltip.seedGenerator.mv_warn=§cCannot replicate high-stat seeds§7
 cropsnh_nei.seedGenerator.tooltip.fluidCost=cost = %1$s * (growth + gain + resistance)
-cropsnh_tooltip.seedGenerator.name.1=Basic Seed Generator
-cropsnh_tooltip.seedGenerator.name.2=Advanced Seed Generator
-cropsnh_tooltip.seedGenerator.name.3=Advanced Seed Generator II
-cropsnh_tooltip.seedGenerator.name.4=Advanced Seed Generator III
-cropsnh_tooltip.seedGenerator.name.5=Advanced Seed Generator IV
-cropsnh_tooltip.seedGenerator.name.6=Elite Seed Generator
-cropsnh_tooltip.seedGenerator.name.7=Elite Seed Generator II
-cropsnh_tooltip.seedGenerator.name.8=Ultimate Seed Replicator
-cropsnh_tooltip.seedGenerator.name.9=Epic Seed Replicator
-cropsnh_tooltip.seedGenerator.name.10=Epic Seed Replicator II
-cropsnh_tooltip.seedGenerator.name.11=Epic Seed Replicator III
-cropsnh_tooltip.seedGenerator.name.12=Epic Seed Replicator IV
 
 # Crop Manager
 cropsnh.recipes.cropManager=Crop Manager
-cropsnh_tooltip.cropManager.description=Automatically harvests and maintains crops in a large area
-cropsnh_tooltip.cropManager.tooltip.0=Hydration, fertilisation and weed-ex can be toggled independently
-cropsnh_tooltip.cropManager.tooltip.1=Consumes %1$s EU per harvest
-cropsnh_tooltip.cropManager.tooltip.2=Consumes %1$s EU per secondary operation
-cropsnh_tooltip.cropManager.tooltip.3=Can harvest %s block levels above and below itself
-cropsnh_tooltip.cropManager.tooltip.4=Range: %1$sx%2$sx%1$s blocks
-cropsnh_tooltip.cropManager.tooltip.5=Has %1$s chance for extra drops
-cropsnh_tooltip.cropManager.tooltip.6=Holds %1$s of Water
-cropsnh_tooltip.cropManager.tooltip.7=Holds %1$s of Fertilizer
-cropsnh_tooltip.cropManager.tooltip.8=Holds %1$s of Weed-EX
 cropsnh_tooltip.cropManager.toggle.water=Watering
 cropsnh_tooltip.cropManager.toggle.weedEX=Weed-EX Application
 cropsnh_tooltip.cropManager.toggle.fertilizer=Fertilization
@@ -270,26 +201,10 @@ cropsnh_tooltip.cropManager.toggle.disabled=§7Disabled§r
 cropsnh_tooltip.cropManager.waterStorage=Water: %1$s%3$s / %2$s%3$s
 cropsnh_tooltip.cropManager.weedEXStorage=Weed-EX: %1$s%3$s / %2$s%3$s
 cropsnh_tooltip.cropManager.liquidFertilizerStorage=Liquid Fertilizer: %1$s%3$s / %2$s%3$s
-cropsnh_tooltip.cropManager.name.1=Basic Crop Manager
-cropsnh_tooltip.cropManager.name.2=Advanced Crop Manager
-cropsnh_tooltip.cropManager.name.3=Advanced Crop Manager II
-cropsnh_tooltip.cropManager.name.4=Advanced Crop Manager III
-cropsnh_tooltip.cropManager.name.5=Advanced Crop Manager IV
-cropsnh_tooltip.cropManager.name.6=Elite Crop Manager
-cropsnh_tooltip.cropManager.name.7=Elite Crop Manager II
-cropsnh_tooltip.cropManager.name.8=Ultimate Eden Gardener
-cropsnh_tooltip.cropManager.name.9=Epic Eden Gardener
-cropsnh_tooltip.cropManager.name.10=Epic Eden Gardener II
-cropsnh_tooltip.cropManager.name.11=Epic Eden Gardener III
-cropsnh_tooltip.cropManager.name.12=Epic Eden Gardener IV
 
 # Industrial Farm Controller
-cropsnh_tooltip.industrialFarm.name=Industrial Farm
 cropsnh_tooltip.industrialFarm.machineType=Industrial Crop Cultivator, IF
-cropsnh_tooltip.industrialFarm.0=Grows crops at an industrial scale
 # separator
-cropsnh_tooltip.industrialFarm.1=The §blength§7 and §bbase power cost§7 of the machine depends on the §ctier§7 of the §fSeed Bed§7
-cropsnh_tooltip.industrialFarm.2=The §ctier§7 of the §fupgrades§7 must match the §ctier§7 of the §fSeed Bed§7
 cropsnh_tooltip.industrialFarm.structure.controller=Front center, 2nd layer
 cropsnh_tooltip.industrialFarm.structure.endCasing=Any center end casing
 cropsnh_tooltip.industrialFarm.structure.glass=Any Tiered Glass
@@ -470,8 +385,6 @@ cropsnh.advancedHarvestingUnit.13.name=Advanced Harvesting Unit (UXV)
 
 # MTE Machine Type Flavour Text
 # multi tooltips
-cropsnh_tooltip.MBTT.multiAmpsWithUpgrade.0=§aSupports a single Multi-Amp Energy Hatch when using an Overclocked Growth Acceleration Unit!
-cropsnh_tooltip.MBTT.multiAmpsWithUpgrade.1=§aYou cannot use regular hatches when using a Multi-Amp Energy Hatch
 # Crop Produce Flavour Text
 cropsnh_tooltip.berry.huckle.1=Huckle-dae-Duckle-dae-Doo
 cropsnh_tooltip.berry.huckle.2=A sweet treat!
@@ -950,3 +863,72 @@ cropsnh_soilList.slimyDirt.tooltip=Grows on dirt, grass or slimy dirt or slimy g
 cropsnh_soilList.slimyDirt.wrongSoil=This seed can only be planted on dirt, grass or slimy dirt or slimy grass!
 cropsnh_soilList.oil.tooltip=Grows on sand, gravel, soul sand, or oil sands
 cropsnh_soilList.oil.wrongSoil=This seed can only be planted on sand, gravel, soul sand, or oil sands!
+
+# Crop machine tooltips
+cropsnh_tooltip.cropBreeder.tooltip=Machine Type: §eCrop Breeder§r\nBreeds crops deterministically\nNeeds %1$s of §aenriched fertilizer§7 per §ctier§7 of the output seed\nNeeds %2$s of §aenriched fertilizer§7 per §cstat point§7 of the output seed\nThe stats of the output seed will be the average of the parents'\n%3$s success chance\nStores %4$s of fluid
+cropsnh_tooltip.cropManager.tooltip=Automatically harvests and maintains crops in a large area\nMachine Type: §eCrop Manager§r\nHydration, fertilisation and weed-ex can be toggled independently\nConsumes %1$s EU per harvest\nConsumes %2$s EU per secondary operation\nCan harvest §f%3$s§7 block levels above and below itself\nRange: §f%4$s§7x§f%5$s§7x§f%4$s§7 blocks\nHas §b%6$s§7 chance for extra drops\nHolds %7$s of Water\nHolds %8$s of Fertilizer\nHolds %9$s of Weed-EX
+cropsnh_tooltip.seedGenerator.tooltip=Machine Type: §eSeed Generator§r\nGenerates more seeds from an existing seed\nNeeds %1$s of §aenriched fertilizer§7 per §cstat point§7 on the seed\nNot all crops can be replicated in this machine\nStores %2$s of fluid
+cropsnh_tooltip.cropGeneExtractor.tooltip=Machine Type: §eCrop Gene Extractor§r\nIt can extract Crop Genes\nUse a programmed circuit to determine which gene to extract\n1 for Specimen, 2 for Growth, 3 for Gain, 4 for Resistance
+cropsnh_tooltip.cropSynthesizer.tooltip=Machine Type: §eCrop Synthesizer§r\nIt can make Crops from Data Orbs\nNeeds %1$s of §dUUM§7 per §ctier§7 of the output seed\nNeeds %2$s of §dUUM§7 per §cstat point§7 of the output seed\nTakes in %3$s amps
+
+# Crop machines
+gt.blockmachines.basicmachine.cropbreeder.tier.01.name=Basic Crop Breeder
+gt.blockmachines.basicmachine.cropbreeder.tier.02.name=Advanced Crop Breeder
+gt.blockmachines.basicmachine.cropbreeder.tier.03.name=Advanced Crop Breeder II
+gt.blockmachines.basicmachine.cropbreeder.tier.04.name=Advanced Crop Breeder III
+gt.blockmachines.basicmachine.cropbreeder.tier.05.name=Advanced Crop Breeder IV
+gt.blockmachines.basicmachine.cropbreeder.tier.06.name=Elite Crop Breeder
+gt.blockmachines.basicmachine.cropbreeder.tier.07.name=Elite Crop Breeder II
+gt.blockmachines.basicmachine.cropbreeder.tier.08.name=Ultimate Genetic Matchmaker
+gt.blockmachines.basicmachine.cropbreeder.tier.09.name=Epic Genetic Matchmaker
+gt.blockmachines.basicmachine.cropbreeder.tier.10.name=Epic Genetic Matchmaker II
+gt.blockmachines.basicmachine.cropbreeder.tier.11.name=Epic Genetic Matchmaker III
+gt.blockmachines.basicmachine.cropbreeder.tier.12.name=Epic Genetic Matchmaker IV
+
+gt.blockmachines.basicmachine.cropgeneextractor.tier.04.name=Basic Crop Gene Extractor
+gt.blockmachines.basicmachine.cropgeneextractor.tier.05.name=Advanced Crop Gene Extractor
+gt.blockmachines.basicmachine.cropgeneextractor.tier.06.name=Elite Crop Gene Extractor
+gt.blockmachines.basicmachine.cropgeneextractor.tier.07.name=Elite Crop Gene Extractor II
+gt.blockmachines.basicmachine.cropgeneextractor.tier.08.name=Ultimate Genome Harvester
+gt.blockmachines.basicmachine.cropgeneextractor.tier.09.name=Epic Genome Harvester
+gt.blockmachines.basicmachine.cropgeneextractor.tier.10.name=Epic Genome Harvester II
+gt.blockmachines.basicmachine.cropgeneextractor.tier.11.name=Epic Genome Harvester III
+gt.blockmachines.basicmachine.cropgeneextractor.tier.12.name=Epic Genome Harvester IV
+
+gt.blockmachines.basicmachine.cropmanager.tier.01.name=Basic Crop Manager
+gt.blockmachines.basicmachine.cropmanager.tier.02.name=Advanced Crop Manager
+gt.blockmachines.basicmachine.cropmanager.tier.03.name=Advanced Crop Manager II
+gt.blockmachines.basicmachine.cropmanager.tier.04.name=Advanced Crop Manager III
+gt.blockmachines.basicmachine.cropmanager.tier.05.name=Advanced Crop Manager IV
+gt.blockmachines.basicmachine.cropmanager.tier.06.name=Elite Crop Manager
+gt.blockmachines.basicmachine.cropmanager.tier.07.name=Elite Crop Manager II
+gt.blockmachines.basicmachine.cropmanager.tier.08.name=Ultimate Eden Gardener
+gt.blockmachines.basicmachine.cropmanager.tier.09.name=Epic Eden Gardener
+gt.blockmachines.basicmachine.cropmanager.tier.10.name=Epic Eden Gardener II
+gt.blockmachines.basicmachine.cropmanager.tier.11.name=Epic Eden Gardener III
+gt.blockmachines.basicmachine.cropmanager.tier.12.name=Epic Eden Gardener IV
+
+gt.blockmachines.basicmachine.cropsynthesizer.tier.04.name=Basic Crop Synthesizer
+gt.blockmachines.basicmachine.cropsynthesizer.tier.05.name=Advanced Crop Synthesizer
+gt.blockmachines.basicmachine.cropsynthesizer.tier.06.name=Elite Crop Synthesizer
+gt.blockmachines.basicmachine.cropsynthesizer.tier.07.name=Elite Crop Synthesizer II
+gt.blockmachines.basicmachine.cropsynthesizer.tier.08.name=Ultimate Botanical Architect
+gt.blockmachines.basicmachine.cropsynthesizer.tier.09.name=Epic Botanical Architect
+gt.blockmachines.basicmachine.cropsynthesizer.tier.10.name=Epic Botanical Architect II
+gt.blockmachines.basicmachine.cropsynthesizer.tier.11.name=Epic Botanical Architect III
+gt.blockmachines.basicmachine.cropsynthesizer.tier.12.name=Epic Botanical Architect IV
+
+gt.blockmachines.multimachine.industrialfarm.name=Industrial Farm
+
+gt.blockmachines.basicmachine.seedgenerator.tier.01.name=Basic Seed Generator
+gt.blockmachines.basicmachine.seedgenerator.tier.02.name=Advanced Seed Generator
+gt.blockmachines.basicmachine.seedgenerator.tier.03.name=Advanced Seed Generator II
+gt.blockmachines.basicmachine.seedgenerator.tier.04.name=Advanced Seed Generator III
+gt.blockmachines.basicmachine.seedgenerator.tier.05.name=Advanced Seed Generator IV
+gt.blockmachines.basicmachine.seedgenerator.tier.06.name=Elite Seed Generator
+gt.blockmachines.basicmachine.seedgenerator.tier.07.name=Elite Seed Generator II
+gt.blockmachines.basicmachine.seedgenerator.tier.08.name=Ultimate Seed Replicator
+gt.blockmachines.basicmachine.seedgenerator.tier.09.name=Epic Seed Replicator
+gt.blockmachines.basicmachine.seedgenerator.tier.10.name=Epic Seed Replicator II
+gt.blockmachines.basicmachine.seedgenerator.tier.11.name=Epic Seed Replicator III
+gt.blockmachines.basicmachine.seedgenerator.tier.12.name=Epic Seed Replicator IV

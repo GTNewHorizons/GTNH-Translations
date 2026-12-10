@@ -16,7 +16,7 @@ long as you can filter it.
 
 Here is detailed how to do it with just AE2, using ["pipe" subnets](pipe_subnet.md).
 
-Note that since this uses a <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
+Note that since this uses an <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
 setup. If you just want to automate a processor standalone, replace the ME Interface with another barrel, and directly put the ingredients in the upper barrel.
 
 This happens to be backwards-compatible

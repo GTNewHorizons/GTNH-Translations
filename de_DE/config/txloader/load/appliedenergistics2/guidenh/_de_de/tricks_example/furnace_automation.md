@@ -7,14 +7,14 @@ navigation:
 
 # Furnace Automation
 
-Note that since this uses a <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
+Note that since this uses an <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
 setup. If you just want to automate a furnace standalone, use hoppers and chests and stuff.
 
 Automation of a <ItemLink id="minecraft:furnace" /> is a bit more complex than automation of simpler machines like a [charger](charger_automation.md).
 A furnace requires input from two separate sides, and extraction from a third. The item to be smelted must be pushed in the top face,
 the fuel must be pushed in a side face, and the result must be pulled out the bottom. 
 
-This could be done via a <ItemLink id="appliedenergistics2:tile.BlockInterface" />
+This could be done via an <ItemLink id="appliedenergistics2:tile.BlockInterface" />
 on the top, an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> on the side to constantly push in fuel, and an <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> on
 the bottom to import the results into the network. However, this uses 3 [channels](../ae2_mechanics/channels.md).
 
