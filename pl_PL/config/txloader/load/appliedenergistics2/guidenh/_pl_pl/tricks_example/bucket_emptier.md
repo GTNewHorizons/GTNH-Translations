@@ -9,7 +9,7 @@ navigation:
 
 Also see [Bucket Filler](bucket_filler.md).
 
-Note that since this uses a <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
+Note that since this uses an <ItemLink id="appliedenergistics2:tile.BlockInterface" />, it is meant to integrate into your [autocrafting](../ae2_mechanics/autocrafting.md)
 setup.
 
 Sometimes, life is inconvenient and you need the fluid itself but you can only make the fluid in a bucket. Sometimes a machine might do this for you
@@ -74,7 +74,7 @@ vanilla Minecraft has a slightly-less-convenient way, the <ItemLink id="minecraf
 ## How It Works
 
 1. The <ItemLink id="appliedenergistics2:tile.BlockInterface" /> pushes the ingredients into the interface.
-   (Actually, as an optimization, it pushes directly through the storage bus asi fit was an extension of the provider's faces. The items never actually enter the interface.)
+   (Actually, as an optimization, it pushes directly through the storage bus as if it was an extension of the provider's faces. The items never actually enter the interface.)
 2. Through mechanisms described in [pipe subnets](pipe_subnet.md#providing-to-multiple-places),
    the bucket ends up in the <ItemLink id="minecraft:dispenser" />.
 3. The <ItemLink id="minecraft:comparator" /> detects the bucket in the dispenser and thus simultaneously powers the dispenser and locks

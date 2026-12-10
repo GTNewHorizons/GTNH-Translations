@@ -8,7 +8,7 @@ navigation:
 # Item/Fluid "Pipe" Subnet
 
 A simple method of emulating an item and/or fluid pipe with AE2 [devices](../ae2_mechanics/devices.md), useful for, well, anything you'd use an item or fluid pipe for.
-This includes returning the result of a craft to a <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
+This includes returning the result of a craft to an <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
 
 There are generally two different methods of achieving this:
 

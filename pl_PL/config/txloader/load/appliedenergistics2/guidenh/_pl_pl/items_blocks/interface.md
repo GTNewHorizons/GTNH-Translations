@@ -38,7 +38,7 @@ An interface is essentially a chest/tank with <ItemLink id="appliedenergistics2:
 
 ## Special Interactions
 
-Connecting a <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> to an unconfigured interface exposes the entire [network storage](../ae2_mechanics/import_export_storage.md) of the interface's network to the storage-bus network. The interface network behaves like one large chest. Setting an item in an interface request slot disables this behavior.
+Connecting an <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> to an unconfigured interface exposes the entire [network storage](../ae2_mechanics/import_export_storage.md) of the interface's network to the storage-bus network. The interface network behaves like one large chest. Setting an item in an interface request slot disables this behavior.
 
 An interface connected to another interface can form a [subnetwork](../ae2_mechanics/subnetworks.md): when the source interface has no request, it skips its own inventory and sends items directly to storage on the destination subnetwork, waiting if that storage cannot accept the next batch.
 

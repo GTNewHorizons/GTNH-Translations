@@ -82,7 +82,7 @@ The standard level emitter can then be used to start a small setup that crafts c
 
 ## How It Works
 
-1. Because it contains an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> and is set to “emit a redstone signal to craft the item”, the <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> acts as a [pattern](../items_blocks/patterns.md). “<ItemLink id="witchery:ingredient:130" />” appears in the [terminal](../items_blocks/terminals.md) as an item that can be [autocrafted](../ae2_mechanics/autocrafting.md).
+1. Because it contains a <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" /> and is set to “emit a redstone signal to craft the item”, the <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> acts as a [pattern](../items_blocks/patterns.md). “<ItemLink id="witchery:ingredient:130" />” appears in the [terminal](../items_blocks/terminals.md) as an item that can be [autocrafted](../ae2_mechanics/autocrafting.md).
 2. When a crafting request is received from a player or the system, the standard level emitter turns on.
 3. The first <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" /> is activated by the standard level emitter and extracts the materials from the <ItemLink id="appliedenergistics2:tile.BlockInterface" />.
 4. The only <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> in the network that can store these materials is the one on the assembler.
