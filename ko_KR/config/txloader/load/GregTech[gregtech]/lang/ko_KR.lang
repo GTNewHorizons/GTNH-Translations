@@ -4328,9 +4328,17 @@ GT5U.chat.aspects.dump_wait=Please do not close your game during this process, y
 GT5U.chat.asteroid.no_spawn=This chunk cannot spawn asteroids
 GT5U.chat.asteroid.seed=found asteroid seed at %s, %s
 GT5U.chat.asteroid.spawns=spawns: %s
-GT5U.chat.cape.available=Available capes: %s
 GT5U.chat.cape.current=Current cape: %s
-GT5U.chat.cape.not_owned=You do not own "%s"!
+GT5U.chat.cape.current_none=Current cape: none
+GT5U.chat.cape.list=Your capes:
+GT5U.chat.cape.none=You don't have any capes.
+GT5U.chat.cape.hover_wear=Click to wear
+GT5U.chat.cape.hover_worn=Click to remove
+GT5U.chat.cape.locked=Unknown or locked cape: %s. Use /cape to see yours.
+GT5U.chat.cape.now_wearing=Now wearing %s.
+GT5U.chat.cape.removed=Cape removed.
+GT5U.options.animated_capes=Animated Capes
+GT5U.options.animated_capes.tooltip=If enabled, animated capes play their animation. If disabled, they show a still frame.
 GT5U.chat.circuit_programmer.mode=Now configuring units for type %s.
 GT5U.chat.circuit.configure_error=Error while trying to configure circuit: %s
 GT5U.chat.circuit.translation_error=Error in translation %s: %s
@@ -4732,6 +4740,7 @@ GT5U.armor.part.tooltip.Living=기계 갑옷용 최상급 코어
 GT5U.armor.part.tooltip.Singularity=기계 갑옷용 완성된 코어
 
 GT5U.armor.part.name.NightVision=증강: 광학 밝기 조정기
+GT5U.armor.part.name.Haste=Augment: Kinetic Actuators
 GT5U.armor.part.name.CreativeFlight=증강 장치: 중력 제어 모듈
 GT5U.armor.part.name.Jetpack=증강: 전기 제트팩
 GT5U.armor.part.name.VectoredJetpack=증강: 추력 편향 제트팩
@@ -4761,6 +4770,7 @@ GT5U.armor.part.name.ArchmageStriders=증강: 대마법사의 보행기
 GT5U.armor.part.name.EldritchStriders=증강: 이계의 보행기
 
 GT5U.armor.part.tooltip.NightVision=밤이나 어둠 속에서도 선명하게 볼 수 있게 합니다.
+GT5U.armor.part.tooltip.Haste=Speeds up mining while active
 GT5U.armor.part.tooltip.CreativeFlight=사용자에게 크리에이티브 비행 능력을 부여합니다.
 GT5U.armor.part.tooltip.Jetpack=사용자가 위로 분사하여 공중에 떠 있을 수 있게 합니다.
 GT5U.armor.part.tooltip.VectoredJetpack=비행 능력치가 향상된 업그레이드 제트팩입니다.
@@ -4790,6 +4800,7 @@ GT5U.armor.part.tooltip.ArchmageStriders=사용자가 더 빠르게 달리고 �
 GT5U.armor.part.tooltip.EldritchStriders=더 빠르게 달리고 더 높이 점프할 수 있게 하며, 계단 오르기 보조 기능과 비스 할인 효과를 제공합니다.
 
 GT5U.armor.behavior.NightVision=야간 투시
+GT5U.armor.behavior.Haste=Haste
 GT5U.armor.behavior.GogglesOfRevealing=태움적 시야
 GT5U.armor.behavior.CreativeFlight=중력 조작
 GT5U.armor.behavior.Jetpack=제트팩
@@ -8450,6 +8461,7 @@ gt.time.second.plural=초
 
 #Armor keybinds
 key.gt.toggle_night_vision=야간 투시 전환
+key.gt.toggle_haste=Toggle Haste
 key.gt.toggle_jetpack_hover=제트팩 호버 전환
 key.gt.toggle_jetpack=제트팩 엔진 켜기/끄기
 key.gt.toggle_goggles_of_revealing=밝힘의 고글 전환

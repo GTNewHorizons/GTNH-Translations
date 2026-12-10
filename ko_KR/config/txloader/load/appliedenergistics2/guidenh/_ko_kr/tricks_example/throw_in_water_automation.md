@@ -9,7 +9,7 @@ navigation:
 
 This setup uses an <ItemLink id="appliedenergistics2:tile.BlockInterface" />, so it is intended to work with an [autocrafting](../ae2_mechanics/autocrafting.md) system.
 
-Some recipes require an item to be thrown into water. The same design can handle other recipes that require dropping an item at a location. It uses a <ItemLink id="appliedenergistics2:item.ItemMultiPart:320" />, a <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" />, and two modified [pipe subnets](pipe_subnet.md).
+Some recipes require an item to be thrown into water. The same design can handle other recipes that require dropping an item at a location. It uses an <ItemLink id="appliedenergistics2:item.ItemMultiPart:320" />, an <ItemLink id="appliedenergistics2:item.ItemMultiPart:300" />, and two modified [pipe subnets](pipe_subnet.md).
 
 This setup can be combined with [charger automation](charger_automation.md) to produce <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:1" />.
 

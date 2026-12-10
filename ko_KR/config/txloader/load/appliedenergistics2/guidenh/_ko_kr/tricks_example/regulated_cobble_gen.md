@@ -11,7 +11,7 @@ Automation of a cobblestone generator is simple, just face an <ItemLink id="appl
 manual cobblestone generator. However, doing this will eventually jam your network full of cobblestone, so some regulation
 is desired.
 
-Due to how annihilation planes work (they act like <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />s), we cannot simply put a <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />
+Due to how annihilation planes work (they act like <ItemLink id="appliedenergistics2:item.ItemMultiPart:240" />s), we cannot simply put an <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" />
 facing an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> with a redstone card (since you cannot go directly import to export
 with no storage in between). We have to be a bit more roundabout.
 
