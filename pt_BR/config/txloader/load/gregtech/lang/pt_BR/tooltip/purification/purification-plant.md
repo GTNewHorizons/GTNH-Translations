@@ -1,23 +1,23 @@
-Main controller block for the Water Purification Plant
-Freely place {color_name:Purification Units} within {color_range:{var:distance}} blocks along each axis
-Left click this controller with a {color_name:{item:gregtech:gt.metaitem.01:32708}}, then right click a purification unit to link
-Supplies power to linked purification units
+Bloco controlador principal para a Usina de Purificação de Água
+Posicione livremente {color_name:Unidades de Purificação} em um raio de {color_range:{var:distance}} blocos ao longo de cada eixo
+Clique com o botão esquerdo neste controlador com um {color_name:{item:gregtech:gt.metaitem.01:32708}} e, em seguida, clique com o botão direito em uma unidade de purificação para vincular
+Fornece energia às unidades de purificação vinculadas
 {hr}
-Works in fixed time processing cycles of {color_time:{var:cycle} seconds}
-All linked units follow this cycle
+Funciona em ciclos fixos de processamento de {color_time:{var:cycle} segundos}
+Todas as unidades vinculadas seguem este ciclo
 {hr}
-Every recipe has a base chance of success. Success rate can be boosted
-by using a portion of the target output as a secondary input
-{color_amount:{var:boost_fluid}%} of output yield will be consumed in exchange for an
-additive {color_misc:{var:boost_chance}%} increase to success
-On recipe failure, each purification unit has a {color_misc:50%} chance
-to return water of the same quality as the input or lower
+Toda receita tem uma chance base de sucesso. A taxa de sucesso pode ser aumentada
+usando uma parcela da saída alvo como entrada secundária
+{color_amount:{var:boost_fluid}%} da produção de saída será consumido em troca de um
+aumento aditivo de {color_misc:{var:boost_chance}%} na chance de sucesso
+Em caso de falha na receita, cada unidade de purificação tem {color_misc:50%} de chance
+de retornar água da mesma qualidade da entrada ou inferior
 {hr}
-Every purification unit has a configuration window to configure maximum parallel amount
-This will only scale purified water input, ALL fluid output and power usage. Other catalysts and outputs are unchanged
-Toggle debug mode to reduce cycle time to {color_time:{var:debug_cycle} seconds} but disable water I/O
+Toda unidade de purificação possui uma janela de configuração para definir a quantidade paralela máxima
+Isso escalonará apenas a entrada de água purificada, TODA a saída de fluido e o uso de energia. Outros catalisadores e saídas permanecem inalterados
+Alterne o modo de depuração para reduzir o tempo de ciclo para {color_time:{var:debug_cycle} segundos}, mas desative a E/S de água
 {hr}
-{aqua:{italic:Contaminants and ionized particles in water can cause significant imperfections in delicate}}
-{aqua:{italic:processes related to the cutting and engraving of silicon wafers and chips. It is crucial that}}
-{aqua:{italic:the water is systematically purified through a series of increasingly precise and complex}}
-{aqua:{italic:purification processes, and this multiblock is the heart of the operation}}
+{aqua:{italic:Contaminantes e partículas ionizadas na água podem causar imperfeições significativas em processos}}
+{aqua:{italic:delicados relacionados ao corte e à gravação de wafers e chips de silício. É fundamental que}}
+{aqua:{italic:a água seja purificada sistematicamente por meio de uma série de processos de purificação cada vez}}
+{aqua:{italic:mais precisos e complexos, e este multibloco é o coração da operação}}

@@ -1,1 +1,1 @@
-Machine Type: {color_machine_type:BEC Hatch}
+Tipo de Máquina: {color_machine_type:Escotilha BEC}

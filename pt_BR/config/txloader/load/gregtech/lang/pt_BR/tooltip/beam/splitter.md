@@ -1,2 +1,2 @@
-Select which particles to blacklist in the output hatches
-Input particles are split evenly among all valid output hatches
+Selecione quais partículas colocar na lista negra nas escotilhas de saída
+As partículas de entrada são divididas igualmente entre todas as escotilhas de saída válidas

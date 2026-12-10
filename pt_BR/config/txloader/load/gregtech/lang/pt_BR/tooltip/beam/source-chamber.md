@@ -1,15 +1,15 @@
-Generates particle beams from specific {color_mechanic:source materials}
+Gera feixes de partículas a partir de {color_mechanic:materiais de origem} específicos
 {lang:gtnhlanth.tt.beaminfo}
 {hr}
-NEI has the list of {color_mechanic:source materials} and their stats
-Recipes are all one second long and output a single beam packet
-Increasing the power above the {color_eu_usage:{EU/t} Required} asymptotically approaches the {light_purple:Max Material Energy}
+O NEI tem a lista de {color_mechanic:materiais de origem} e suas estatísticas
+As receitas têm todas um segundo de duração e produzem um único pacote de feixe
+Aumentar a potência acima do {color_eu_usage:{EU/t} Exigido} aproxima-se assintoticamente da {light_purple:Energia Máxima do Material}
 {hr}
-Particle beams have a {dark_purple:particle type}, {blue:energy}, {dark_green:focus}, and {gold:rate}
-{dark_purple:Type} determines the charge, rest mass, and §9Max Particle Energy
-{blue:Energy} is the energy of the particle beam in electron volts (eV)
-{dark_green:Focus} is the width of the particle beam
-{gold:Rate} is the amount of particles per packet
+Feixes de partículas têm um {dark_purple:tipo de partícula}, {blue:energia}, {dark_green:foco} e {gold:taxa}
+{dark_purple:Tipo} determina a carga, a massa de repouso e a §9Energia Máxima da Partícula
+{blue:Energia} é a energia do feixe de partículas em elétron-volts (eV)
+{dark_green:Foco} é a largura do feixe de partículas
+{gold:Taxa} é a quantidade de partículas por pacote
 {hr}
-{blue:Output Beam Energy}{color_formula: = min({blue:Max Particle Energy}, {color_note:aeV})}
-where {color_note:aeV}{color_formula: = {light_purple:Max Material Energy} * (1 - 1.001^({blue:-Energy Ratio} * ({color_eu_usage:{EU/t} Provided} - {color_eu_usage:{EU/t} Required})))}
+{blue:Energia do Feixe de Saída}{color_formula: = min({blue:Energia Máxima da Partícula}, {color_note:aeV})}
+onde {color_note:aeV}{color_formula: = {light_purple:Energia Máxima do Material} * (1 - 1.001^({blue:-Taxa de Energia} * ({color_eu_usage:{EU/t} Fornecidos} - {color_eu_usage:{EU/t} Exigido})))}

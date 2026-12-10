@@ -1,7 +1,7 @@
-Converts fluids into entangled condensate
-Entangled condensate can only be transferred via a {gold:{item:gregtech:gt.blockmachines:15475}}
-Condensate is always processed even if there is no space in the network
-Condensate can only be stored in a {gold:{item:gregtech:gt.blockmachines:15755}}
+Converte fluidos em condensado entrelaçado
+O condensado entrelaçado só pode ser transferido por meio de um {gold:{item:gregtech:gt.blockmachines:15475}}
+O condensado é sempre processado mesmo se não houver espaço na rede
+O condensado só pode ser armazenado em um {gold:{item:gregtech:gt.blockmachines:15755}}
 {dark_gray:{hr}}
-Consumes as much fluid as possible, depending on how much {EU/t} is supplied
-Machine processing time is the max duration of all active recipes
+Consome o máximo de fluido possível, dependendo de quanto {EU/t} é fornecido
+O tempo de processamento da máquina é a duração máxima de todas as receitas ativas

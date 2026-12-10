@@ -1,34 +1,34 @@
-Accelerates particles to high energies and then collides them to generate new particles
-Electrically neutral particles are unaffected
-Set the {color_electron_volt:Target Beam Energy} (up to {color_electron_volt:{var:max_energy} {TeV}}) and the {light_purple:maximum number of cycles}
-Cycles every second
+Acelera partículas a altas energias e então as colide para gerar novas partículas
+Partículas eletricamente neutras não são afetadas
+Defina a {color_electron_volt:Energia Alvo do Feixe} (até {color_electron_volt:{var:max_energy} {TeV}}) e o {light_purple:número máximo de ciclos}
+Cicla a cada segundo
 {hr}
-{color_mode:Accelerator mode}
-Accelerates the beam in the smaller LHC ring
-Each cycle increases the {color_electron_volt:Beam Energy} by {color_eu_usage:{EU} consumed in cycle} * {color_electron_volt:{var:ev_per_eu} {eV}} / {gold:Beam Rate}
-until the {color_electron_volt:Target Beam Energy} or the {light_purple:maximum number of cycles} is reached
-If the {color_electron_volt:Target Beam Energy} is reached, adds {color_formula:{var:rate_gain}} * {gold:Beam Rate} to the current {gold:Beam Rate}
-Above a {gold:Beam Rate} of {color_formula:{var:nerf_cutoff}}, adds ({color_formula:{var:rate_gain}} * {gold:Beam Rate})^{dark_red:{var:nerf_power}} instead
-{color_eu_usage:Power} cost starts at {color_amperage:1A} of {VNF:tier} per {gold:Beam Rate} and grows quadratically with the {light_purple:number of completed cycles}
+{color_mode:Modo Acelerador}
+Acelera o feixe no anel menor do LHC
+Cada ciclo aumenta a {color_electron_volt:Energia do Feixe} em {color_eu_usage:{EU} consumido no ciclo} * {color_electron_volt:{var:ev_per_eu} {eV}} / {gold:Taxa do Feixe}
+até que a {color_electron_volt:Energia Alvo do Feixe} ou o {light_purple:número máximo de ciclos} seja atingido
+Se a {color_electron_volt:Energia Alvo do Feixe} for atingida, adiciona {color_formula:{var:rate_gain}} * {gold:Taxa do Feixe} à {gold:Taxa do Feixe} atual
+Acima de uma {gold:Taxa do Feixe} de {color_formula:{var:nerf_cutoff}}, adiciona ({color_formula:{var:rate_gain}} * {gold:Taxa do Feixe})^{dark_red:{var:nerf_power}} em vez disso
+O custo de {color_eu_usage:Energia} começa em {color_amperage:1A} de {VNF:tier} por {gold:Taxa do Feixe} e cresce quadraticamente com o {light_purple:número de ciclos concluídos}
 {color_eu_usage:P} = ({color_amperage:1A} {VNF:tier}) * {gold:R} * ({light_purple:N}+1)^2
-Switches to Collider mode automatically when the {light_purple:maximum number of cycles} is reached
+Alterna automaticamente para o modo Colisor quando o {light_purple:número máximo de ciclos} é atingido
 {hr}
-{color_mode:Collider mode}
-Splits the beam into {color_formula:two} beams that go in opposite directions in the larger LHC ring and collide to generate new particles
-The {color_electron_volt:Collision Energy} is {color_formula:{var:collision_multiplier}} times the {color_electron_volt:Beam Energy}
-A particle appears in the outputs once the {color_electron_volt:Collision Energy} exceeds its rest mass
-{color_name:Filtered Beam Output Hatches} and the Probability Table show the list of possible outputs and let you filter them
+{color_mode:Modo Colisor}
+Divide o feixe em {color_formula:dois} feixes que vão em direções opostas no anel maior do LHC e colidem para gerar novas partículas
+A {color_electron_volt:Energia de Colisão} é {color_formula:{var:collision_multiplier}} vezes a {color_electron_volt:Energia do Feixe}
+Uma partícula aparece nas saídas assim que a {color_electron_volt:Energia de Colisão} excede sua massa de repouso
+{color_name:Escotilhas de Saída de Feixe Filtradas} e a Tabela de Probabilidades mostram a lista de saídas possíveis e permitem filtrá-las
 {hr}
-{color_mode:Booster Fluids}
-{color_name:Booster Fluids} raise the {dark_red:scaling exponent} for {gold:Beam Rates} above {color_formula:{var:nerf_cutoff}}
-{color_name:No fluid}: {dark_red:{var:nerf_power}}
+{color_mode:Fluidos Impulsionadores}
+{color_name:Fluidos Impulsionadores} aumentam o {dark_red:expoente de escalonamento} para {gold:Taxas do Feixe} acima de {color_formula:{var:nerf_cutoff}}
+{color_name:Sem fluido}: {dark_red:{var:nerf_power}}
 {color_name:{fluid:quarkgluonplasma}}: {dark_red:{var:nerf_power_qgp}}
 {color_name:{fluid:molten.magmatter}}: {dark_red:{var:nerf_power_magmatter}}
-With a booster, the {color_electron_volt:Beam Energy} is set to {color_electron_volt:{var:max_energy} {TeV}} at once, and {gold:Beam Rate {L}} of fluid is consumed every cycle
-If the supplied {color_name:Booster Fluid} changes, the beam must be re-accelerated from scratch
+Com um impulsionador, a {color_electron_volt:Energia do Feixe} é definida como {color_electron_volt:{var:max_energy} {TeV}} imediatamente, e {gold:Taxa do Feixe {L}} de fluido é consumido a cada ciclo
+Se o {color_name:Fluido Impulsionador} fornecido mudar, o feixe deve ser reacelerado do zero
 {hr}
-There are four LHC modules, marked by the letter on top of the module:
-{aqua:E - Electromagnetism}: Charged Matter Sensor ({aqua:CMS})
-{dark_green:W - Weak Interaction}: Advanced Total Lepton Assimilation Snare ({dark_green:ATLAS})
-{white:S - Strong Force}: Absolute Lattice Integrated Chromodynamic Encapsulator ({white:ALICE})
-{dark_purple:G - Gravity}: Localized Horizon Curvature Binder ({dark_purple:LHCb})
+Existem quatro módulos do LHC, marcados pela letra no topo do módulo:
+{aqua:E - Eletromagnetismo}: Sensor de Matéria Carregada ({aqua:CMS})
+{dark_green:W - Interação Fraca}: Armadilha Avançada de Assimilação Total de Léptons ({dark_green:ATLAS})
+{white:S - Força Forte}: Encapsulador Cromodinâmico Integrado de Rede Absoluta ({white:ALICE})
+{dark_purple:G - Gravidade}: Ligante de Curvatura de Horizonte Localizado ({dark_purple:LHCb})

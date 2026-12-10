@@ -1,21 +1,21 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Nível de Água: }}{color_tier:{var:tier}}
+Deve ser vinculada a uma Usina de Purificação usando um {color_name:{item:gregtech:gt.metaitem.01:32708}} para funcionar
 {hr}
-Insert {color_key:Quark Releasing Catalysts} into the input bus while running
-Every recipe cycle, a different combination of {color_amount:2} different {color_key:Quark Releasing Catalysts}
-will correctly identify the lone quark and succeed the recipe
-The order of catalysts in the combination does not matter, so {blue:Up}/{light_purple:Down} can be identified by inserting {light_purple:Down}/{blue:Up}
+Insira {color_key:Catalisadores de Liberação de Quarks} no barramento de entrada enquanto estiver em funcionamento
+A cada ciclo de receita, uma combinação diferente de {color_amount:2} {color_key:Catalisadores de Liberação de Quarks} diferentes
+identificará corretamente o quark solitário e fará a receita ter sucesso
+A ordem dos catalisadores na combinação não importa, então {blue:Up}/{light_purple:Down} pode ser identificado inserindo {light_purple:Down}/{blue:Up}
 {hr}
-Every {color_time:{var:interval}} ticks, consumes ALL catalysts in the input bus
-The base cost of inserting a catalyst is {color_name:{var:catalyst_cost} {L}} of {color_name:{var:catalyst_fluid}}
-For every duplicate occurrence of an inserted catalyst in the sequence, this cost is doubled
+A cada {color_time:{var:interval}} ticks, consome TODOS os catalisadores no barramento de entrada
+O custo base de inserir um catalisador é de {color_name:{var:catalyst_cost} {L}} de {color_name:{var:catalyst_fluid}}
+Para cada ocorrência duplicada de um catalisador inserido na sequência, esse custo é dobrado
 {hr}
-Keeps track of the entire sequence of catalysts inserted this recipe
-If the correct catalyst combination is in the sequence of inserted catalysts, immediately outputs {color_name:{var:output} {L}} of {color_name:{var:output_fluid}}
-At the end of a successful recipe, outputs additional {color_name:{var:extra_output} {L}} of {color_name:{var:output_fluid}} per parallel
-At the end of the recipe, returns all incorrectly inserted catalysts in the output bus
+Acompanha toda a sequência de catalisadores inseridos nesta receita
+Se a combinação correta de catalisadores estiver na sequência de catalisadores inseridos, produz imediatamente {color_name:{var:output} {L}} de {color_name:{var:output_fluid}}
+Ao final de uma receita bem-sucedida, produz {color_name:{var:extra_output} {L}} adicionais de {color_name:{var:output_fluid}} por paralelo
+Ao final da receita, devolve todos os catalisadores inseridos incorretamente no barramento de saída
 {hr}
-{aqua:{italic:The final stage of water purification goes beyond subatomic particles and identifies the smallest}}
-{aqua:{italic:possible imperfections within the baryons themselves. By correctly identifying which pairs of quark}}
-{aqua:{italic:flavors are required, the unit will activate the catalysts, stabilizing the errant particles.}}
-{aqua:{italic:This ultimately creates both Stabilised Baryonic Matter and, most importantly, absolutely perfectly purified water.}}
+{aqua:{italic:O estágio final da purificação da água vai além das partículas subatômicas e identifica as menores}}
+{aqua:{italic:imperfeições possíveis dentro dos próprios bárions. Ao identificar corretamente quais pares de sabores}}
+{aqua:{italic:de quark são necessários, a unidade ativará os catalisadores, estabilizando as partículas errantes.}}
+{aqua:{italic:Isso acaba criando tanto Matéria Bariônica Estabilizada quanto, o mais importante, água perfeitamente purificada.}}

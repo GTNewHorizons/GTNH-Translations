@@ -1,24 +1,24 @@
-Accelerates particle beams until they produce a photon beam from the relativistic Larmor effect
-Electrically neutral {dark_purple:particles} and beams with less than 25 {dark_green:Focus} are therefore unaffected
+Acelera feixes de partículas até produzirem um feixe de fótons a partir do efeito Larmor relativístico
+{dark_purple:Partículas} eletricamente neutras e feixes com menos de 25 de {dark_green:Foco}, portanto, não são afetados
 {lang:gtnhlanth.tt.beaminfo}
 {hr}
-Requires {color_amount:32,000 {var:fluidUnit}/s} of {color_cold:coolant} to run, returns as {color_hot:hot coolant}
+Exige {color_amount:32,000 {var:fluidUnit}/s} de {color_cold:refrigerante} para funcionar, retornando como {color_hot:refrigerante quente}
 {lang:gtnhlanth.tt.coolant.oxygen}
 {lang:gtnhlanth.tt.coolant.nitrogen}
 {lang:gtnhlanth.tt.coolant.coolant}
 {lang:gtnhlanth.tt.coolant.Scoolant}
 {hr}
-Increasing power increases the §6Output Beam Rate
-Preserve {dark_green:Beam Focus} more effectively with lower temperature §bcoolant
-Increasing the tier of the {light_purple:Antenna Casings} improves the efficiency of the machine
-The {blue:energies} in the following formulae must all be in keV
+Aumentar a potência aumenta a §6Taxa do Feixe de Saída
+Preserve o {dark_green:Foco do Feixe} de forma mais eficaz com §brefrigerante de menor temperatura
+Aumentar o nível das {light_purple:Carcaças de Antena} melhora a eficiência da máquina
+As {blue:energias} nas fórmulas a seguir devem estar todas em keV
 {hr}
-{blue:Output Beam Energy}{color_formula: = {color_note:IR} * {color_note:Power Scale Factor}}
-where {color_note:IR}{color_formula: = ({blue:Input Beam Energy})^(1.13 * ({light_purple:Antenna Tier})^(4/9)) / 40,000,000}
-and {color_note:Power Scale Factor}{color_formula: = 1 - 0.15^({color_eu_usage:Total {EU/t} Provided} / (30,384 * ({light_purple:Antenna Tier})^2.5))}
+{blue:Energia do Feixe de Saída}{color_formula: = {color_note:IR} * {color_note:Fator de Escala de Potência}}
+onde {color_note:IR}{color_formula: = ({blue:Energia do Feixe de Entrada})^(1.13 * ({light_purple:Nível da Antena})^(4/9)) / 40,000,000}
+e {color_note:Fator de Escala de Potência}{color_formula: = 1 - 0.15^({color_eu_usage:Total de {EU/t} Fornecidos} / (30,384 * ({light_purple:Nível da Antena})^2.5))}
 {hr}
-{dark_green:Output Beam Focus}{color_formula: = ({dark_green:Input Beam Focus} + {color_note:Machine Focus})/2.5} if {dark_green:Input Beam Focus} > {color_note:Machine Focus}
-{dark_green:Output Beam Focus}{color_formula: = {dark_green:Input Beam Focus} * {color_note:Machine Focus}/100} if {dark_green:Input Beam Focus} <= {color_note:Machine Focus}
-where {color_note:Machine Focus}{color_formula: = max(10, min(90, 1.5^(12 - {color_cold:Coolant Temperature}/40)))}
+{dark_green:Foco do Feixe de Saída}{color_formula: = ({dark_green:Foco do Feixe de Entrada} + {color_note:Foco da Máquina})/2.5} se {dark_green:Foco do Feixe de Entrada} > {color_note:Foco da Máquina}
+{dark_green:Foco do Feixe de Saída}{color_formula: = {dark_green:Foco do Feixe de Entrada} * {color_note:Foco da Máquina}/100} se {dark_green:Foco do Feixe de Entrada} <= {color_note:Foco da Máquina}
+onde {color_note:Foco da Máquina}{color_formula: = max(10, min(90, 1.5^(12 - {color_cold:Temperatura do Refrigerante}/40)))}
 {hr}
-{gold:Output Beam Rate}{color_formula: = floor(2.5^({light_purple:Antenna Tier}) * sqrt({color_eu_usage:Total {EU/t} Provided}) * {gold:Input Beam Rate}/15,000)}
+{gold:Taxa do Feixe de Saída}{color_formula: = floor(2.5^({light_purple:Nível da Antena}) * sqrt({color_eu_usage:Total de {EU/t} Fornecidos}) * {gold:Taxa do Feixe de Entrada}/15,000)}

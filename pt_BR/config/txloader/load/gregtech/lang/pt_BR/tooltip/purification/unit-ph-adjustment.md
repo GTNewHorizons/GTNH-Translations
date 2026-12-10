@@ -1,17 +1,17 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Nível de Água: }}{color_tier:{var:tier}}
+Deve ser vinculada a uma Usina de Purificação usando um {color_name:{item:gregtech:gt.metaitem.01:32708}} para funcionar
 {hr}
-Initial pH value every cycle varies from {color_misc:{var:ph_min}} - {color_misc:{var:ph_max} pH}
-If the pH value is within {color_misc:{var:ph_deviation} pH} of {var:ph_neutral} pH at the end of the cycle, the recipe always succeeds
-Otherwise, the recipe always fails
-Use a {color_name:{var:sensor}} to read the current pH value
-For safety, the machine will shut down if the pH goes below 0 or exceeds 14
+O valor inicial de pH a cada ciclo varia de {color_misc:{var:ph_min}} a {color_misc:{var:ph_max} pH}
+Se o valor de pH estiver dentro de {color_misc:{var:ph_deviation} pH} de {var:ph_neutral} pH ao final do ciclo, a receita sempre será bem-sucedida
+Caso contrário, a receita sempre falhará
+Use um {color_name:{var:sensor}} para ler o valor atual de pH
+Por segurança, a máquina desligará se o pH cair abaixo de 0 ou ultrapassar 14
 {hr}
-Every {color_time:{var:interval}} ticks, consumes ALL {color_name:{var:alkaline}} and {color_name:{var:acid}} in the special hatches
-{color_mechanic:Raises} the pH value by {color_amount:{var:ph_per_dust} pH} per {color_name:{var:dust}}
-{color_mechanic:Lowers} the pH value by {color_amount:{var:ph_per_acid} pH} per {white:10 {L}} of {white:{var:acid}}
+A cada {color_time:{var:interval}} ticks, consome TODO {color_name:{var:alkaline}} e {color_name:{var:acid}} nas escotilhas especiais
+{color_mechanic:Aumenta} o valor de pH em {color_amount:{var:ph_per_dust} pH} por {color_name:{var:dust}}
+{color_mechanic:Reduz} o valor de pH em {color_amount:{var:ph_per_acid} pH} por {white:10 {L}} de {white:{var:acid}}
 {hr}
-{aqua:{italic:The fourth step of water purification is to neutralize the solution and bring its pH to exactly 7, rendering}}
-{aqua:{italic:the solution inert with no hydrogen ion activity beyond water's natural amphiproticity. Acids and bases from soils}}
-{aqua:{italic:and geology cause natural alkalinity variations in water which can cause corrosive reactions with sensitive}}
-{aqua:{italic:materials. This necessitates the use of the corresponding neutralizing agents to pH balance the water.}}
+{aqua:{italic:A quarta etapa da purificação da água é neutralizar a solução e levar seu pH a exatamente 7, tornando}}
+{aqua:{italic:a solução inerte, sem atividade de íons de hidrogênio além da anfotericidade natural da água. Ácidos e bases dos solos}}
+{aqua:{italic:e da geologia causam variações naturais de alcalinidade na água, o que pode provocar reações corrosivas em materiais}}
+{aqua:{italic:sensíveis. Isso torna necessário o uso dos respectivos agentes neutralizantes para equilibrar o pH da água.}}

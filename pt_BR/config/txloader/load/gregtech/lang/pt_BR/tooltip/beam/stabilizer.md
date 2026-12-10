@@ -1,4 +1,4 @@
-Accepts and stores up to {color_amount:{var:max_particles}} {green:Particles} from potentially intermittent high {red:Rate} beam packets
-Re-releases those particles as a stable beam at a {red:Rate} of your choosing
+Aceita e armazena até {color_amount:{var:max_particles}} {green:Partículas} de pacotes de feixe com {red:Taxa} alta potencialmente intermitente
+Re-libera essas partículas como um feixe estável com uma {red:Taxa} de sua escolha
 {hr}
-If a beam with a different {green:Particle}, {blue:Energy} or {aqua:Focus} arrives during operation, it is ignored unless no {green:Particles} are stored
+Se chegar um feixe com {green:Partícula}, {blue:Energia} ou {aqua:Foco} diferente durante a operação, ele será ignorado a menos que não haja {green:Partículas} armazenadas

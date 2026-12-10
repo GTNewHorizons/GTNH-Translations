@@ -1,8 +1,8 @@
-Engraves wafers with a photon beam and distinct {color_mechanic:Masks} or templates
+Grava wafers com um feixe de fótons e {color_mechanic:Máscaras} ou modelos distintos
 {lang:gtnhlanth.tt.beaminfo}
 {hr}
-Engraving recipes all have their own suitable {blue:Beam Energy} range,
-minimum {dark_green:Beam Focus}, minimum {gold:Beam Rate}, and minimum {color_eu_usage:{EU/t} Requirement}
+As receitas de gravação têm cada uma sua própria faixa adequada de {blue:Energia do Feixe},
+{dark_green:Foco do Feixe} mínimo, {gold:Taxa do Feixe} mínima e {color_eu_usage:Requisito de {EU/t}} mínimo
 {hr}
-Processing speed is determined solely by the {gold:Beam Rate}, not the {color_eu_usage:{EU/t} Provided}
-{color_time:Recipe Duration}{color_formula: = 5 seconds * {gold:Required Beam Rate} / {gold:Input Beam Rate}}
+A velocidade de processamento é determinada exclusivamente pela {gold:Taxa do Feixe}, e não pelo {color_eu_usage:{EU/t} Fornecido}
+{color_time:Duração da Receita}{color_formula: = 5 segundos * {gold:Taxa do Feixe Exigida} / {gold:Taxa do Feixe de Entrada}}

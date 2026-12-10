@@ -1,2 +1,2 @@
-Takes in particle beams and sends them back out
-{color_note:That's literally it.}
+Recebe feixes de partículas e os envia de volta para fora
+{color_note:É literalmente só isso.}

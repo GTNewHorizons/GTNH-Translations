@@ -1,5 +1,5 @@
-Machine Type: {color_machine_type:BEC Hatch}
-Checks the nanite tier requested by a {color_key:{item:gregtech:gt.blockmachines:15757}}
-Emits a redstone signal if the set condition is true
-Condition is configurable in the UI
-{color_mode:Analog mode} ignores the threshold and emits an analog redstone signal
+Tipo de Máquina: {color_machine_type:Escotilha BEC}
+Verifica o nível de nanite solicitado por um {color_key:{item:gregtech:gt.blockmachines:15757}}
+Emite um sinal de redstone se a condição definida for verdadeira
+A condição é configurável na interface
+O {color_mode:Modo analógico} ignora o limite e emite um sinal de redstone analógico

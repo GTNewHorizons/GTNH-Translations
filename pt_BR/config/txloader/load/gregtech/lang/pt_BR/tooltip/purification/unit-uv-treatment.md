@@ -1,18 +1,18 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Nível de Água: }}{color_tier:{var:tier}}
+Deve ser vinculada a uma Usina de Purificação usando um {color_name:{item:gregtech:gt.metaitem.01:32708}} para funcionar
 {hr}
-During operation, swap the lens in the {color_name:{var:housing}}
-The multiblock will output a signal through the {color_name:{var:indicator}}
-when the current lens must be swapped
-Lens swaps will be requested in random intervals of {color_time:{var:min_swap}} to {color_time:{var:max_swap} seconds}
+Durante a operação, troque a lente no {color_name:{var:housing}}
+O multibloco emitirá um sinal através do {color_name:{var:indicator}}
+quando a lente atual precisar ser trocada
+As trocas de lente serão solicitadas em intervalos aleatórios de {color_time:{var:min_swap}} a {color_time:{var:max_swap} segundos}
 {hr}
-Success chance is boosted by {color_misc:{var:success}%} for each successful swap performed
-Removing a lens too early will fail the recipe
-Find the order of lenses in the recipe in NEI,
-or use a portable scanner to view the currently requested lens
-The recipe always starts at the {color_key:{var:first_lens}}
+A chance de sucesso aumenta em {color_misc:{var:success}%} para cada troca bem-sucedida realizada
+Remover uma lente cedo demais fará a receita falhar
+Encontre a ordem das lentes na receita no NEI,
+ou use um scanner portátil para ver a lente solicitada no momento
+A receita sempre começa na {color_key:{var:first_lens}}
 {hr}
-{aqua:{italic:The sixth step of water purification involves identifying any remaining negatively charged ions within}}
-{aqua:{italic:the water which may cause electrical faults in future wafer manufacturing. Bombarding the water with varying}}
-{aqua:{italic:wavelengths of photon beams will impart energy into outer-shell electrons, causing them to detach from the}}
-{aqua:{italic:atoms themselves and pass through the walls of the tank, ensuring the water is perfectly electrically polar.}}
+{aqua:{italic:A sexta etapa da purificação da água envolve identificar quaisquer íons carregados negativamente restantes na}}
+{aqua:{italic:água que possam causar falhas elétricas na futura fabricação de wafers. Bombardeá-la com diferentes}}
+{aqua:{italic:comprimentos de onda de feixes de fótons transferirá energia aos elétrons das camadas externas, fazendo com que se}}
+{aqua:{italic:desprendam dos próprios átomos e atravessem as paredes do tanque, garantindo que a água fique perfeitamente polar.}}

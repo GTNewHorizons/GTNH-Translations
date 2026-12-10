@@ -1,13 +1,13 @@
-{aqua:{bold:Maxwell's Demon's Big Brother}}
-Controls the visibility and flow of condensate in the network
-Condensate on the left hatch's network is exposed to the right hatch's network, but not the other way around:
-A {gold:{item:gregtech:gt.blockmachines:15754}} can only push condensate from the right hatch to the left hatch
-A {gold:{item:gregtech:gt.blockmachines:15756}} can only pull condensate from the left hatch to the right hatch
+{aqua:{bold:O Irmão Mais Velho do Demônio de Maxwell}}
+Controla a visibilidade e o fluxo de condensado na rede
+O condensado na rede da escotilha esquerda fica exposto à rede da escotilha direita, mas não o contrário:
+Um {gold:{item:gregtech:gt.blockmachines:15754}} só pode empurrar condensado da escotilha direita para a escotilha esquerda
+Um {gold:{item:gregtech:gt.blockmachines:15756}} só pode puxar condensado da escotilha esquerda para a escotilha direita
 {dark_gray:{hr}}
-Condensate can be filtered in the parameters window, with one filter slot per condensate type
-When no filters are set, all condensate is allowed through
-Attaching fluid input hatches overrides the filters, mapping each contained fluid to its condensate
-Stocking input hatches use their configured fluids
+O condensado pode ser filtrado na janela de parâmetros, com um espaço de filtro por tipo de condensado
+Quando nenhum filtro está definido, todo o condensado é permitido
+Conectar escotilhas de entrada de fluido substitui os filtros, mapeando cada fluido contido ao seu condensado
+Escotilhas de entrada de estoque (stocking) usam seus fluidos configurados
 {dark_gray:{hr}}
-Use a {white:{item:gregtech:gt.metaitem.01:32730}} to toggle the controller and therefore the flow
-Consumes {green:1A UIV} while active, regardless of either network's status
+Use um {white:{item:gregtech:gt.metaitem.01:32730}} para alternar o controlador e, consequentemente, o fluxo
+Consome {green:1A UIV} enquanto ativo, independentemente do status de qualquer uma das redes

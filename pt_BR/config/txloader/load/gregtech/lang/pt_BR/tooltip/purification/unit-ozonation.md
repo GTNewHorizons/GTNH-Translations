@@ -1,9 +1,9 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Nível de Água: }}{color_tier:{var:tier}}
+Deve ser vinculada a uma Usina de Purificação usando um {color_name:{item:gregtech:gt.metaitem.01:32708}} para funcionar
 {hr}
-{color_danger:Will explode} if the input hatch contains more than {white:{var:max_ozone} {L}} of {white:{var:ozone}}
-Receives a {color_misc:{var:bonus}%} bonus to success chance for every doubling of {color_name:{var:ozone}}
+{color_danger:Explodirá} se a escotilha de entrada contiver mais de {white:{var:max_ozone} {L}} de {white:{var:ozone}}
+Recebe um bônus de {color_misc:{var:bonus}%} na chance de sucesso a cada dobra de {color_name:{var:ozone}}
 {hr}
-{aqua:{italic:The second step in water purification is ozonation, which involves injecting large quantities of small}}
-{aqua:{italic:bubbles of highly reactive ozone gas into the water. This removes trace element contaminants like}}
-{aqua:{italic:sulfur, iron and manganese, creating insoluble oxide compounds which are then filtered out.}}
+{aqua:{italic:A segunda etapa na purificação da água é a ozonização, que envolve injetar grandes quantidades de pequenas}}
+{aqua:{italic:bolhas de gás ozônio altamente reativo na água. Isso remove contaminantes de elementos-traço como}}
+{aqua:{italic:enxofre, ferro e manganês, criando compostos de óxido insolúveis que são então filtrados.}}

@@ -1,12 +1,12 @@
-Contained condensate is exposed to all Observation Arrays on the current network
-Condensate routing can be controlled by using a {gold:{item:gregtech:gt.blockmachines:15760}}
+O condensado contido fica exposto a todos os Observation Arrays na rede atual
+O roteamento de condensado pode ser controlado usando um {gold:{item:gregtech:gt.blockmachines:15760}}
 {dark_gray:{hr}}
-Storage capacity is controlled by the field strength
-The field strength is configurable in the UI and can also be set by a computer
-{gold:1} unit of field strength can store {gold:1 {L}} of condensate, and consumes {gold:1} {EU/t}
-When multiple Containment Fields are present on a network, injected condensate is split proportionally to their field strengths
+A capacidade de armazenamento é controlada pela intensidade do campo
+A intensidade do campo é configurável na interface e também pode ser definida por um computador
+{gold:1} unidade de intensidade de campo pode armazenar {gold:1 {L}} de condensado e consome {gold:1} {EU/t}
+Quando múltiplos Campos de Contenção estão presentes em uma rede, o condensado injetado é dividido proporcionalmente às suas intensidades de campo
 {dark_gray:{hr}}
-When a Containment Field is overfilled, {red:{underline:11%}} of every condensate is deleted each second
-If a Containment Field shuts down at any point, its contents are {red:{underline:immediately voided}}
+Quando um Campo de Contenção fica sobrecarregado, {red:{underline:11%}} de cada condensado é apagado a cada segundo
+Se um Campo de Contenção desligar em qualquer momento, seu conteúdo é {red:{underline:imediatamente anulado}}
 {dark_gray:{hr}}
-The {gold:{item:gregtech:gt.blockmachines:15761}} can be used to detect stored condensate levels
+O {gold:{item:gregtech:gt.blockmachines:15761}} pode ser usado para detectar os níveis de condensado armazenados

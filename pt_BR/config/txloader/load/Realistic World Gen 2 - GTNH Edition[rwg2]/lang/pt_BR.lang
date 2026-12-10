@@ -1,11 +1,11 @@
-generator.RWG2=Realistic RC1
-generator.RWG2_CONTINENTS=RWG2 Smooth
-rwg2.buginfo.line1=A bug in the RWG version shipped with GTNH 2.2.0.0 caused the world to be generated differently than previous versions.
-rwg2.buginfo.line2=The bug has since been fixed, reverting future generation to pre-2.2.0.0 style.
-rwg2.buginfo.line3=Unfortunately, what version was used when this world was created can't be automatically detected.
-rwg2.buginfo.line4=To allow players from both versions to continue playing on their world without making new ugly chunk borders,
-rwg2.buginfo.line5=this version of RWG supports both but requires you to select which one to use when upgrading worlds.
-rwg2.buginfo.perlin= is the version used in all versions except 2.2.0.0
+generator.RWG2=RC1 Realista
+generator.RWG2_CONTINENTS=RWG2 Suave
+rwg2.buginfo.line1=Um bug na versão do RWG incluída no GTNH 2.2.0.0 fez com que o mundo fosse gerado de forma diferente das versões anteriores.
+rwg2.buginfo.line2=O bug já foi corrigido desde então, revertendo a geração futura para o estilo anterior à 2.2.0.0.
+rwg2.buginfo.line3=Infelizmente, não é possível detectar automaticamente qual versão foi usada quando este mundo foi criado.
+rwg2.buginfo.line4=Para permitir que jogadores de ambas as versões continuem jogando em seus mundos sem criar novas bordas feias de chunks,
+rwg2.buginfo.line5=esta versão do RWG oferece suporte a ambos, mas exige que você selecione qual deles usar ao atualizar mundos.
+rwg2.buginfo.perlin=É a versão usada em todas as versões, exceto a 2.2.0.0
 rwg2.buginfo.opensimplex= is the version used in 2.2.0.0
 
 rwg2.noise.current_type=Current noise type is %s

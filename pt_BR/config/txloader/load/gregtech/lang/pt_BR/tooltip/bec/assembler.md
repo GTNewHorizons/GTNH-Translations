@@ -1,10 +1,10 @@
-Supplies nanites, power, and condensate to {gold:{item:gregtech:gt.blockmachines:15757}s}
-Nanites must be stored in a {gold:{item:gregtech:gt.blockmachines:9415}}
-Different types of nanites can be mixed, but the effective tier is the {underline:lowest} of all provided nanites
-Only {gold:{var:max-nanites}} nanites can be provided at once - any additional nanites are ignored
+Fornece nanites, energia e condensado para {gold:{item:gregtech:gt.blockmachines:15757}s}
+Os nanites devem ser armazenados em um {gold:{item:gregtech:gt.blockmachines:9415}}
+Diferentes tipos de nanites podem ser misturados, mas o nível efetivo é o {underline:menor} entre todos os nanites fornecidos
+Apenas {gold:{var:max-nanites}} nanites podem ser fornecidos por vez — quaisquer nanites adicionais são ignorados
 {dark_gray:{hr}}
-{gold:{item:gregtech:gt.blockmachines:15757}s} stall if they request more power than the Observation Array can provide
-A recipe's condensate can be supplied at any time during its crafting
-The recipe fails and voids if condensate is not supplied by the end
-Crafting speed is reduced if the network contains condensate that is not requested by the recipe
-If there are more than {red:3} unrequested condensates in the network while a teleportation node is running, then the craft {red:{underline:immediately fails}}
+{gold:{item:gregtech:gt.blockmachines:15757}s} travam se solicitarem mais energia do que o Observation Array pode fornecer
+O condensado de uma receita pode ser fornecido a qualquer momento durante a fabricação
+A receita falha e é anulada se o condensado não for fornecido até o fim
+A velocidade de fabricação é reduzida se a rede contiver condensado que não foi solicitado pela receita
+Se houver mais de {red:3} condensados não solicitados na rede enquanto um nó de teletransporte estiver em execução, a fabricação {red:{underline:falha imediatamente}}

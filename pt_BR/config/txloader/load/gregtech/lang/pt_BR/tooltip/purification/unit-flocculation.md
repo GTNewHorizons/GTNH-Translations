@@ -1,15 +1,15 @@
-{aqua:{bold:Water Tier: }}{color_tier:{var:tier}}
-Must be linked to a Purification Plant using a {color_name:{item:gregtech:gt.metaitem.01:32708}} to work
+{aqua:{bold:Nível de Água: }}{color_tier:{var:tier}}
+Deve ser vinculada a uma Usina de Purificação usando um {color_name:{item:gregtech:gt.metaitem.01:32708}} para funcionar
 {hr}
-Supply with {color_name:{var:input}} to operate
-Outputs {color_name:{var:waste}} that can be recycled
+Abasteça com {color_name:{var:input}} para operar
+Produz {color_name:{var:waste}} que pode ser reciclado
 {hr}
-During operation, will consume ALL {color_name:{var:input}} in the input hatch
-At the end of the recipe, for every {white:{var:per_level} {L}} of {white:{var:input}} consumed
-gain an additive {color_misc:{var:success}%} increase to success. If total fluid supplied is not
-a multiple of {color_amount:{var:per_level} {L}}, a penalty to success is applied using the following formula:
-{color_misc:Success}{color_formula: = Success * 2^(-10 * Overflow ratio)}
+Durante a operação, consumirá TODO o {color_name:{var:input}} na escotilha de entrada
+Ao final da receita, para cada {white:{var:per_level} {L}} de {white:{var:input}} consumido
+ganhe um aumento aditivo de {color_misc:{var:success}%} na chance de sucesso. Se o total de fluido fornecido não
+for um múltiplo de {color_amount:{var:per_level} {L}}, uma penalidade ao sucesso é aplicada usando a fórmula a seguir:
+{color_misc:Sucesso}{color_formula: = Sucesso * 2^(-10 * Razão de Excesso)}
 {hr}
-{aqua:{italic:Step three in purifying water is to remove microscopic contaminants such as dusts, microplastics and other}}
-{aqua:{italic:pollutants using a clarifying agent (In this case, polyaluminium chloride) to cause flocculation - the process}}
-{aqua:{italic:of aggregating dispersed suspended particles from a solution into larger clumps for further filtration.}}
+{aqua:{italic:A terceira etapa na purificação da água é remover contaminantes microscópicos, como poeiras, microplásticos e outros}}
+{aqua:{italic:poluentes usando um agente clarificante (neste caso, cloreto de polialumínio) para causar floculação - o processo}}
+{aqua:{italic:de agregar partículas suspensas dispersas de uma solução em aglomerados maiores para filtragem posterior.}}
