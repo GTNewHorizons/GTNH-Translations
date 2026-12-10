@@ -41,7 +41,7 @@ Here is what happens:
     In the case of a non-crafting recipe (a "processing pattern") this will be some other block or machine or elaborate redstone-controlled setup.
 
 4.  The result of the craft is returned to the system somehow, be it by import bus, interface, or pushing the result back into an interface.
-    **Note that an "item entering system" event must occur, you can't just pipe the result into a chest with a <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> on it.**
+    **Note that an "item entering system" event must occur, you can't just pipe the result into a chest with an <ItemLink id="appliedenergistics2:item.ItemMultiPart:220" /> on it.**
 
 5.  If that craft is a prerequisite for another craft in the request, the items are stored in that crafting CPU and then used in that craft.
 
@@ -54,12 +54,12 @@ One thing the autocrafting algorithm *cannot* handle is recursive recipes. For e
 
 <ItemImage id="appliedenergistics2:item.ItemEncodedPattern" scale="4" />
 
-Patterns are made in a <ItemLink id="appliedenergistics2:item.ItemMultiPart:340" /> out of blank patterns.
+Patterns are made in an <ItemLink id="appliedenergistics2:item.ItemMultiPart:340" /> out of blank patterns.
 
 There are several different types of pattern for different things:
 
 *   <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />s encode recipes made by a crafting table. They can be put directly in a <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> to make it
-    craft the result whenever given the ingredients, but their main use is in a <ItemLink id="appliedenergistics2:tile.BlockInterface" /> next to a molecular assembler.
+    craft the result whenever given the ingredients, but their main use is in an <ItemLink id="appliedenergistics2:tile.BlockInterface" /> next to a molecular assembler.
     ME Interfaces have special behavior in this case, and will send the relevant pattern along with the ingredients to adjacent assemblers.
     Since assemblers auto-eject the results of crafts to adjacent inventories, an assembler on an interface is all that is needed to automate crafting patterns.
 
@@ -84,7 +84,7 @@ With a [Pattern Optimization Matrix](../items_blocks/pattern_optimization_matrix
 
 ## The Most General Form of "Pattern"
 
-There is actually an even more "general" form of "pattern" than a processing pattern. A <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> with a crafting card can be set
+There is actually an even more "general" form of "pattern" than a processing pattern. An <ItemLink id="appliedenergistics2:item.ItemMultiPart:280" /> with a crafting card can be set
 to emit a redstone signal in order to craft something. This "pattern" does not define, or even care about ingredients.
 All it says is "If you emit redstone from this level emitter, the ME system will receive this item at some point in the
 near or distant future". This is usually used to activate and deactivate infinite farms which require no input ingredients,
@@ -176,7 +176,7 @@ The <ItemLink id="appliedenergistics2:tile.BlockMolecularAssembler" /> takes ite
 or the inserted <ItemLink id="appliedenergistics2:item.ItemEncodedPattern" />,
 then pushes the result to adjacent inventories.
 
-Their main use is next to a <ItemLink id="appliedenergistics2:tile.BlockInterface" />. ME Interfaces have special behavior in this case,
+Their main use is next to an <ItemLink id="appliedenergistics2:tile.BlockInterface" />. ME Interfaces have special behavior in this case,
 and will send information about the relevant pattern along with the ingredients to adjacent assemblers. Since assemblers auto-eject the results of
 crafts to adjacent inventories (and thus into the return slots of the interface), an assembler on an interface
 is all that is needed to automate crafting patterns.

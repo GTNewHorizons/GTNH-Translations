@@ -49,7 +49,7 @@ Right-click a Crafting CPU to open the crafting status UI and check the progress
 
 ## Settings
 
-*   A Crafting CPU can accept requests from players only, automation only (such as an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> with an <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" />), or both.
+*   A Crafting CPU can accept requests from players only, automation only (such as an <ItemLink id="appliedenergistics2:item.ItemMultiPart:260" /> with a <ItemLink id="appliedenergistics2:item.ItemMultiMaterial:53" />), or both.
 
 ## Construction
 

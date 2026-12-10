@@ -26,7 +26,7 @@ The four circuit presses craft [processors](processors.md):
   <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:19" scale="4" />
 </Row>
 
-The name press can name items like an anvil, which is useful for labeling things in a <ItemLink id="appliedenergistics2:item.ItemMultiPart:500" />.
+The name press can name items like an anvil, which is useful for labeling things in an <ItemLink id="appliedenergistics2:item.ItemMultiPart:500" />.
 
 <ItemImage id="appliedenergistics2:item.ItemMultiMaterial:21" scale="4" />
 
