@@ -4328,9 +4328,17 @@ GT5U.chat.aspects.dump_wait=Не закрывайте игру. По завер�
 GT5U.chat.asteroid.no_spawn=В этом чанке астероиды не генерируются
 GT5U.chat.asteroid.seed=Найдена точка генерации астероида: %s, %s
 GT5U.chat.asteroid.spawns=Точек генерации: %s
-GT5U.chat.cape.available=Доступные плащи: %s
 GT5U.chat.cape.current=Текущий плащ: %s
-GT5U.chat.cape.not_owned=У вас нет плаща «%s»!
+GT5U.chat.cape.current_none=Current cape: none
+GT5U.chat.cape.list=Your capes:
+GT5U.chat.cape.none=You don't have any capes.
+GT5U.chat.cape.hover_wear=Click to wear
+GT5U.chat.cape.hover_worn=Click to remove
+GT5U.chat.cape.locked=Unknown or locked cape: %s. Use /cape to see yours.
+GT5U.chat.cape.now_wearing=Now wearing %s.
+GT5U.chat.cape.removed=Cape removed.
+GT5U.options.animated_capes=Animated Capes
+GT5U.options.animated_capes.tooltip=If enabled, animated capes play their animation. If disabled, they show a still frame.
 GT5U.chat.circuit_programmer.mode=Выбран тип схемы %s.
 GT5U.chat.circuit.configure_error=Ошибка при настройке схемы: %s
 GT5U.chat.circuit.translation_error=Ошибка в переводе %s: %s
@@ -4732,6 +4740,7 @@ GT5U.armor.part.tooltip.Living=Суприм ядро для механическ
 GT5U.armor.part.tooltip.Singularity=Совершенное ядро для механической брони
 
 GT5U.armor.part.name.NightVision=Аугмент: регулировка яркости оптики
+GT5U.armor.part.name.Haste=Augment: Kinetic Actuators
 GT5U.armor.part.name.CreativeFlight=Аугмент: модуль управления гравитацией
 GT5U.armor.part.name.Jetpack=Аугмент: электрический джетпак
 GT5U.armor.part.name.VectoredJetpack=Аугмент: реактивный ранец с векторной тягой
@@ -4761,6 +4770,7 @@ GT5U.armor.part.name.ArchmageStriders=Аугмент: скороходы арх�
 GT5U.armor.part.name.EldritchStriders=Аугмент: скороходы Древних
 
 GT5U.armor.part.tooltip.NightVision=Позволяет видеть чётко ночью и в темноте
+GT5U.armor.part.tooltip.Haste=Speeds up mining while active
 GT5U.armor.part.tooltip.CreativeFlight=Даёт возможность летать как в творческом режиме
 GT5U.armor.part.tooltip.Jetpack=Позволяет взлетать вверх и зависать в воздухе
 GT5U.armor.part.tooltip.VectoredJetpack=An upgraded jetpack with improved flight stats
@@ -4790,6 +4800,7 @@ GT5U.armor.part.tooltip.ArchmageStriders=Allows the user to run faster, jump hig
 GT5U.armor.part.tooltip.EldritchStriders=Allows the user to run faster, jump higher, grants step assist and a vis discount
 
 GT5U.armor.behavior.NightVision=Ночное зрение
+GT5U.armor.behavior.Haste=Haste
 GT5U.armor.behavior.GogglesOfRevealing=Таумический взор
 GT5U.armor.behavior.CreativeFlight=Манипулирование гравитацией
 GT5U.armor.behavior.Jetpack=Джетпак
@@ -8450,6 +8461,7 @@ gt.time.second.plural=секунды
 
 #Armor keybinds
 key.gt.toggle_night_vision=Переключить ночное зрение
+key.gt.toggle_haste=Toggle Haste
 key.gt.toggle_jetpack_hover=Переключить зависание джетпака
 key.gt.toggle_jetpack=Переключить двигатель джетпака
 key.gt.toggle_goggles_of_revealing=Переключить очки открытия
