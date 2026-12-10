@@ -168,99 +168,30 @@ cropsnh_tooltip.biomeTag.BEACH=Kumsal
 
 # Crop Breeder
 cropsnh.recipes.cropBreeder=Ekin Yetiştirici
-cropsnh_tooltip.cropBreeder.0=Mahsulleri kesin sonuçla melezler
-cropsnh_tooltip.cropBreeder.1=Çıktı tohumunun her §akademesi§7 için %1$s §czenginleştirilmiş gübre§7 gerekir
-cropsnh_tooltip.cropBreeder.2=Çıktı tohumunun her §aistatistik puanı§7 için %1$s §czenginleştirilmiş gübre§7 gerekir
-cropsnh_tooltip.cropBreeder.3=Çıktı tohumunun istatistikleri ebeveynlerin ortalaması olacaktır
-cropsnh_tooltip.cropBreeder.4=%1$s%% başarı şansı
-cropsnh_tooltip.cropBreeder.5=%1$s sıvı depolar
 cropsnh_tooltip.cropBreeder.mv_warn=§cYüksek istatistikli tohumlar üretilemez§7
 cropsnh_nei.cropBreeder.tooltip.fluidCost=maliyet = Çıktı Kademesi * %1$s + (büyüme + kazanç + direnç) * %2$s
 cropsnh_nei.cropBreeder.tooltip.outputStats=Ortaya çıkan istatistikler, ebeveynlerinkilerin ortalaması olur
 cropsnh_nei.cropBreeder.tooltip.successChance=Başarı şansı makinenin kademesine bağlıdır
-cropsnh_tooltip.cropBreeder.name.1=Basit Ekin Yetiştirici
-cropsnh_tooltip.cropBreeder.name.2=Gelişmiş Ekin Yetiştirici
-cropsnh_tooltip.cropBreeder.name.3=Gelişmiş Ekin Besicisi II
-cropsnh_tooltip.cropBreeder.name.4=Gelişmiş Ekin Besicisi III
-cropsnh_tooltip.cropBreeder.name.5=Gelişmiş Ekin Besicisi IV
-cropsnh_tooltip.cropBreeder.name.6=Seçkin Ekin Besicisi
-cropsnh_tooltip.cropBreeder.name.7=Seçkin Ekin Besicisi II
-cropsnh_tooltip.cropBreeder.name.8=Nihai Genetik Eşleştirici
-cropsnh_tooltip.cropBreeder.name.9=Epik Genetik Eşleştirici
-cropsnh_tooltip.cropBreeder.name.10=Epik Genetik Eşleştirici II
-cropsnh_tooltip.cropBreeder.name.11=Epik Genetik Eşleştirici III
-cropsnh_tooltip.cropBreeder.name.12=Epik Genetik Eşleştirici IV
 
 # Crop Gene Extractor
 cropsnh.recipes.cropGeneExtractor=Mahsul Gen Ekstraktörü
-cropsnh_tooltip.cropGeneExtractor.0=Mahsul Genlerini çıkarabilir
-cropsnh_tooltip.cropGeneExtractor.1=Hangi genin çıkarılacağını belirlemek için programlanmış devre kullan
-cropsnh_tooltip.cropGeneExtractor.2=Numune için 1, Büyüme için 2, Verim için 3, Direnç için 4
 cropsnh_nei.cropGeneExtractor.tooltip.scanSpecimen=Taranmış Numune Verisi
 cropsnh_nei.cropGeneExtractor.tooltip.scanGrowth=Taranmış Büyüme Verisi
 cropsnh_nei.cropGeneExtractor.tooltip.scanGain=Taranmış Kazanç Verisi
 cropsnh_nei.cropGeneExtractor.tooltip.scanResistance=Taranmış Direnç Verisi
-cropsnh_tooltip.cropGeneExtractor.name.4=Mahsul Gen Ekstraktörü
-cropsnh_tooltip.cropGeneExtractor.name.5=Gelişmiş Mahsul Gen Ekstraktörü
-cropsnh_tooltip.cropGeneExtractor.name.6=Elit Mahsul Gen Ekstraktörü
-cropsnh_tooltip.cropGeneExtractor.name.7=Elit Mahsul Gen Ekstraktörü II
-cropsnh_tooltip.cropGeneExtractor.name.8=Nihai Genom Hasatçısı
-cropsnh_tooltip.cropGeneExtractor.name.9=Epik Genom Hasatçısı
-cropsnh_tooltip.cropGeneExtractor.name.10=Epik Genom Hasatçısı II
-cropsnh_tooltip.cropGeneExtractor.name.11=Epik Genom Hasatçısı III
-cropsnh_tooltip.cropGeneExtractor.name.12=Epik Genom Hasatçısı IV
 
 # Crop Synthesizer
 cropsnh.recipes.cropSynthesizer=Ekin Sentezleyici
-cropsnh_tooltip.cropSynthesizer.0=Veri Kürelerinden Mahsul üretebilir
-cropsnh_tooltip.cropSynthesizer.1=Çıktı tohumunun her §dkademesi§7 için %1$s §cUUM§7 gerekir
-cropsnh_tooltip.cropSynthesizer.2=Çıktı tohumunun her §distatistik puanı§7 için %1$s §cUUM§7 gerekir
-cropsnh_tooltip.cropSynthesizer.3=%1$s amper çeker
 cropsnh_nei.cropSynthesizer.tooltip.fluidCost=maliyet = cropTier * %1$s + (growth + gain + resistance) * %2$s
 cropsnh_nei.cropSynthesizer.tooltip.output=İstatistik, veri kürelerindeki değerlere bağlıdır
-cropsnh_tooltip.cropSynthesizer.name.4=Ekin Sentezleyici
-cropsnh_tooltip.cropSynthesizer.name.5=Gelişmiş Ekin Sentezleyici
-cropsnh_tooltip.cropSynthesizer.name.6=Seçkin Ekin Sentezleyici
-cropsnh_tooltip.cropSynthesizer.name.7=Seçkin Ekin Sentezleyici II
-cropsnh_tooltip.cropSynthesizer.name.8=Nihai Botanik Mimar
-cropsnh_tooltip.cropSynthesizer.name.9=Destansı Botanik Mimar
-cropsnh_tooltip.cropSynthesizer.name.10=Destansı Botanik Mimar II
-cropsnh_tooltip.cropSynthesizer.name.11=Destansı Botanik Mimar III
-cropsnh_tooltip.cropSynthesizer.name.12=Destansı Botanik Mimar IV
 
 # Seed Generator
 cropsnh.recipes.seedGenerator=Tohum Üretici
-cropsnh_tooltip.seedGenerator.0=Mevcut bir tohumdan daha fazla tohum üretir
-cropsnh_tooltip.seedGenerator.1=Tohumdaki her §aistatistik puanı§7 için %1$s §czenginleştirilmiş gübre§7 gerekir
-cropsnh_tooltip.seedGenerator.2=Mahsullerin tamamı bu makinede çoğaltılamaz
-cropsnh_tooltip.seedGenerator.3=%1$s sıvı depolar
 cropsnh_tooltip.seedGenerator.mv_warn=§cYüksek istatistikli tohumlar çoğaltılamaz§7
 cropsnh_nei.seedGenerator.tooltip.fluidCost=maliyet = %1$s * (büyüme + kazanç + direnç)
-cropsnh_tooltip.seedGenerator.name.1=Temel Tohum Jeneratörü
-cropsnh_tooltip.seedGenerator.name.2=Gelişmiş Tohum Jeneratörü
-cropsnh_tooltip.seedGenerator.name.3=Gelişmiş Tohum Jeneratörü II
-cropsnh_tooltip.seedGenerator.name.4=Gelişmiş Tohum Jeneratörü III
-cropsnh_tooltip.seedGenerator.name.5=Gelişmiş Tohum Jeneratörü IV
-cropsnh_tooltip.seedGenerator.name.6=Seçkin Tohum Jeneratörü
-cropsnh_tooltip.seedGenerator.name.7=Seçkin Tohum Jeneratörü II
-cropsnh_tooltip.seedGenerator.name.8=Nihai Tohum Kopyalayıcı
-cropsnh_tooltip.seedGenerator.name.9=Destansı Tohum Kopyalayıcı
-cropsnh_tooltip.seedGenerator.name.10=Destansı Tohum Kopyalayıcı II
-cropsnh_tooltip.seedGenerator.name.11=Destansı Tohum Kopyalayıcı III
-cropsnh_tooltip.seedGenerator.name.12=Destansı Tohum Kopyalayıcı IV
 
 # Crop Manager
 cropsnh.recipes.cropManager=Mahsul Yöneticisi
-cropsnh_tooltip.cropManager.description=Geniş bir alandaki mahsulleri otomatik olarak hasat eder ve bakımını yapar
-cropsnh_tooltip.cropManager.tooltip.0=Sulama, gübreleme ve Weed-EX bağımsız olarak açılıp kapatılabilir
-cropsnh_tooltip.cropManager.tooltip.1=Hasat başına %1$s EU tüketir
-cropsnh_tooltip.cropManager.tooltip.2=İkincil işlem başına %1$s EU tüketir
-cropsnh_tooltip.cropManager.tooltip.3=Kendisinin %s blok üstündeki ve altındaki katmanları hasat edebilir
-cropsnh_tooltip.cropManager.tooltip.4=Menzil: %1$sx%2$sx%1$s blok
-cropsnh_tooltip.cropManager.tooltip.5=Fazladan düşen eşya için %1$s şansı var
-cropsnh_tooltip.cropManager.tooltip.6=%1$s Su tutar
-cropsnh_tooltip.cropManager.tooltip.7=%1$s Gübre tutar
-cropsnh_tooltip.cropManager.tooltip.8=%1$s Weed-EX tutar
 cropsnh_tooltip.cropManager.toggle.water=Sulama
 cropsnh_tooltip.cropManager.toggle.weedEX=Weed-EX Uygulaması
 cropsnh_tooltip.cropManager.toggle.fertilizer=Gübreleme
@@ -270,26 +201,10 @@ cropsnh_tooltip.cropManager.toggle.disabled=§7Devre Dışı§r
 cropsnh_tooltip.cropManager.waterStorage=Su: %1$s%3$s / %2$s%3$s
 cropsnh_tooltip.cropManager.weedEXStorage=Weed-EX: %1$s%3$s / %2$s%3$s
 cropsnh_tooltip.cropManager.liquidFertilizerStorage=Sıvı Gübre: %1$s%3$s / %2$s%3$s
-cropsnh_tooltip.cropManager.name.1=Temel Mahsul Yöneticisi
-cropsnh_tooltip.cropManager.name.2=Gelişmiş Mahsul Yöneticisi
-cropsnh_tooltip.cropManager.name.3=Gelişmiş Mahsul Yöneticisi II
-cropsnh_tooltip.cropManager.name.4=Gelişmiş Ekin Yöneticisi III
-cropsnh_tooltip.cropManager.name.5=Gelişmiş Ekin Yöneticisi IV
-cropsnh_tooltip.cropManager.name.6=Seçkin Ekin Yöneticisi
-cropsnh_tooltip.cropManager.name.7=Seçkin Ekin Yöneticisi II
-cropsnh_tooltip.cropManager.name.8=Nihai Eden Bahçıvanı
-cropsnh_tooltip.cropManager.name.9=Destansı Eden Bahçıvanı
-cropsnh_tooltip.cropManager.name.10=Destansı Eden Bahçıvanı II
-cropsnh_tooltip.cropManager.name.11=Destansı Eden Bahçıvanı III
-cropsnh_tooltip.cropManager.name.12=Destansı Eden Bahçıvanı IV
 
 # Industrial Farm Controller
-cropsnh_tooltip.industrialFarm.name=Endüstriyel Çiftlik
 cropsnh_tooltip.industrialFarm.machineType=Endüstriyel Mahsul Yetiştirici, IF
-cropsnh_tooltip.industrialFarm.0=Mahsulleri endüstriyel ölçekte yetiştirir
 # separator
-cropsnh_tooltip.industrialFarm.1=§bTohum Yatağı§7 §bkademesi§7, makinenin §cuzunluğunu§7 ve §ftemel güç maliyetini§7 belirler
-cropsnh_tooltip.industrialFarm.2=§cYükseltmelerin§7 §fkademesi§7, §cTohum Yatağı§7nın §fkademesi§7 ile aynı olmalı
 cropsnh_tooltip.industrialFarm.structure.controller=Ön orta, 2. katman
 cropsnh_tooltip.industrialFarm.structure.endCasing=Herhangi bir orta uç kasa
 cropsnh_tooltip.industrialFarm.structure.glass=Herhangi bir Kademeli Cam
@@ -470,8 +385,6 @@ cropsnh.advancedHarvestingUnit.13.name=Gelişmiş Hasat Ünitesi (UXV)
 
 # MTE Machine Type Flavour Text
 # multi tooltips
-cropsnh_tooltip.MBTT.multiAmpsWithUpgrade.0=§aHız Aşırtmalı Büyüme Hızlandırma Birimi kullanıldığında tek bir Çok Amperli Enerji Kapağı desteklenir!
-cropsnh_tooltip.MBTT.multiAmpsWithUpgrade.1=§aÇok Amperli Enerji Kapağı kullanırken normal kapakları kullanamazsın
 # Crop Produce Flavour Text
 cropsnh_tooltip.berry.huckle.1=Huckle-dae-Duckle-dae-Doo
 cropsnh_tooltip.berry.huckle.2=Tatlı bir ikram!
@@ -950,3 +863,72 @@ cropsnh_soilList.slimyDirt.tooltip=Toprak, çim, yapışkan toprak veya yapışk
 cropsnh_soilList.slimyDirt.wrongSoil=Bu tohum yalnızca toprak, çim, yapışkan toprak veya yapışkan çime ekilebilir!
 cropsnh_soilList.oil.tooltip=Kum, çakıl, ruh kumu veya petrol kumlarında yetişir
 cropsnh_soilList.oil.wrongSoil=Bu tohum yalnızca kum, çakıl, ruh kumu veya petrol kumlarına ekilebilir!
+
+# Crop machine tooltips
+cropsnh_tooltip.cropBreeder.tooltip=Machine Type: §eCrop Breeder§r\nBreeds crops deterministically\nNeeds %1$s of §aenriched fertilizer§7 per §ctier§7 of the output seed\nNeeds %2$s of §aenriched fertilizer§7 per §cstat point§7 of the output seed\nThe stats of the output seed will be the average of the parents'\n%3$s success chance\nStores %4$s of fluid
+cropsnh_tooltip.cropManager.tooltip=Automatically harvests and maintains crops in a large area\nMachine Type: §eCrop Manager§r\nHydration, fertilisation and weed-ex can be toggled independently\nConsumes %1$s EU per harvest\nConsumes %2$s EU per secondary operation\nCan harvest §f%3$s§7 block levels above and below itself\nRange: §f%4$s§7x§f%5$s§7x§f%4$s§7 blocks\nHas §b%6$s§7 chance for extra drops\nHolds %7$s of Water\nHolds %8$s of Fertilizer\nHolds %9$s of Weed-EX
+cropsnh_tooltip.seedGenerator.tooltip=Machine Type: §eSeed Generator§r\nGenerates more seeds from an existing seed\nNeeds %1$s of §aenriched fertilizer§7 per §cstat point§7 on the seed\nNot all crops can be replicated in this machine\nStores %2$s of fluid
+cropsnh_tooltip.cropGeneExtractor.tooltip=Machine Type: §eCrop Gene Extractor§r\nIt can extract Crop Genes\nUse a programmed circuit to determine which gene to extract\n1 for Specimen, 2 for Growth, 3 for Gain, 4 for Resistance
+cropsnh_tooltip.cropSynthesizer.tooltip=Machine Type: §eCrop Synthesizer§r\nIt can make Crops from Data Orbs\nNeeds %1$s of §dUUM§7 per §ctier§7 of the output seed\nNeeds %2$s of §dUUM§7 per §cstat point§7 of the output seed\nTakes in %3$s amps
+
+# Crop machines
+gt.blockmachines.basicmachine.cropbreeder.tier.01.name=Basic Crop Breeder
+gt.blockmachines.basicmachine.cropbreeder.tier.02.name=Advanced Crop Breeder
+gt.blockmachines.basicmachine.cropbreeder.tier.03.name=Advanced Crop Breeder II
+gt.blockmachines.basicmachine.cropbreeder.tier.04.name=Advanced Crop Breeder III
+gt.blockmachines.basicmachine.cropbreeder.tier.05.name=Advanced Crop Breeder IV
+gt.blockmachines.basicmachine.cropbreeder.tier.06.name=Elite Crop Breeder
+gt.blockmachines.basicmachine.cropbreeder.tier.07.name=Elite Crop Breeder II
+gt.blockmachines.basicmachine.cropbreeder.tier.08.name=Ultimate Genetic Matchmaker
+gt.blockmachines.basicmachine.cropbreeder.tier.09.name=Epic Genetic Matchmaker
+gt.blockmachines.basicmachine.cropbreeder.tier.10.name=Epic Genetic Matchmaker II
+gt.blockmachines.basicmachine.cropbreeder.tier.11.name=Epic Genetic Matchmaker III
+gt.blockmachines.basicmachine.cropbreeder.tier.12.name=Epic Genetic Matchmaker IV
+
+gt.blockmachines.basicmachine.cropgeneextractor.tier.04.name=Basic Crop Gene Extractor
+gt.blockmachines.basicmachine.cropgeneextractor.tier.05.name=Advanced Crop Gene Extractor
+gt.blockmachines.basicmachine.cropgeneextractor.tier.06.name=Elite Crop Gene Extractor
+gt.blockmachines.basicmachine.cropgeneextractor.tier.07.name=Elite Crop Gene Extractor II
+gt.blockmachines.basicmachine.cropgeneextractor.tier.08.name=Ultimate Genome Harvester
+gt.blockmachines.basicmachine.cropgeneextractor.tier.09.name=Epic Genome Harvester
+gt.blockmachines.basicmachine.cropgeneextractor.tier.10.name=Epic Genome Harvester II
+gt.blockmachines.basicmachine.cropgeneextractor.tier.11.name=Epic Genome Harvester III
+gt.blockmachines.basicmachine.cropgeneextractor.tier.12.name=Epic Genome Harvester IV
+
+gt.blockmachines.basicmachine.cropmanager.tier.01.name=Basic Crop Manager
+gt.blockmachines.basicmachine.cropmanager.tier.02.name=Advanced Crop Manager
+gt.blockmachines.basicmachine.cropmanager.tier.03.name=Advanced Crop Manager II
+gt.blockmachines.basicmachine.cropmanager.tier.04.name=Advanced Crop Manager III
+gt.blockmachines.basicmachine.cropmanager.tier.05.name=Advanced Crop Manager IV
+gt.blockmachines.basicmachine.cropmanager.tier.06.name=Elite Crop Manager
+gt.blockmachines.basicmachine.cropmanager.tier.07.name=Elite Crop Manager II
+gt.blockmachines.basicmachine.cropmanager.tier.08.name=Ultimate Eden Gardener
+gt.blockmachines.basicmachine.cropmanager.tier.09.name=Epic Eden Gardener
+gt.blockmachines.basicmachine.cropmanager.tier.10.name=Epic Eden Gardener II
+gt.blockmachines.basicmachine.cropmanager.tier.11.name=Epic Eden Gardener III
+gt.blockmachines.basicmachine.cropmanager.tier.12.name=Epic Eden Gardener IV
+
+gt.blockmachines.basicmachine.cropsynthesizer.tier.04.name=Basic Crop Synthesizer
+gt.blockmachines.basicmachine.cropsynthesizer.tier.05.name=Advanced Crop Synthesizer
+gt.blockmachines.basicmachine.cropsynthesizer.tier.06.name=Elite Crop Synthesizer
+gt.blockmachines.basicmachine.cropsynthesizer.tier.07.name=Elite Crop Synthesizer II
+gt.blockmachines.basicmachine.cropsynthesizer.tier.08.name=Ultimate Botanical Architect
+gt.blockmachines.basicmachine.cropsynthesizer.tier.09.name=Epic Botanical Architect
+gt.blockmachines.basicmachine.cropsynthesizer.tier.10.name=Epic Botanical Architect II
+gt.blockmachines.basicmachine.cropsynthesizer.tier.11.name=Epic Botanical Architect III
+gt.blockmachines.basicmachine.cropsynthesizer.tier.12.name=Epic Botanical Architect IV
+
+gt.blockmachines.multimachine.industrialfarm.name=Industrial Farm
+
+gt.blockmachines.basicmachine.seedgenerator.tier.01.name=Basic Seed Generator
+gt.blockmachines.basicmachine.seedgenerator.tier.02.name=Advanced Seed Generator
+gt.blockmachines.basicmachine.seedgenerator.tier.03.name=Advanced Seed Generator II
+gt.blockmachines.basicmachine.seedgenerator.tier.04.name=Advanced Seed Generator III
+gt.blockmachines.basicmachine.seedgenerator.tier.05.name=Advanced Seed Generator IV
+gt.blockmachines.basicmachine.seedgenerator.tier.06.name=Elite Seed Generator
+gt.blockmachines.basicmachine.seedgenerator.tier.07.name=Elite Seed Generator II
+gt.blockmachines.basicmachine.seedgenerator.tier.08.name=Ultimate Seed Replicator
+gt.blockmachines.basicmachine.seedgenerator.tier.09.name=Epic Seed Replicator
+gt.blockmachines.basicmachine.seedgenerator.tier.10.name=Epic Seed Replicator II
+gt.blockmachines.basicmachine.seedgenerator.tier.11.name=Epic Seed Replicator III
+gt.blockmachines.basicmachine.seedgenerator.tier.12.name=Epic Seed Replicator IV

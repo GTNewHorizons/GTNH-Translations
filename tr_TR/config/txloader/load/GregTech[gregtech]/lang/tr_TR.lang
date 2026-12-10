@@ -4328,9 +4328,17 @@ GT5U.chat.aspects.dump_wait=Please do not close your game during this process, y
 GT5U.chat.asteroid.no_spawn=This chunk cannot spawn asteroids
 GT5U.chat.asteroid.seed=found asteroid seed at %s, %s
 GT5U.chat.asteroid.spawns=spawns: %s
-GT5U.chat.cape.available=Available capes: %s
 GT5U.chat.cape.current=Current cape: %s
-GT5U.chat.cape.not_owned=You do not own "%s"!
+GT5U.chat.cape.current_none=Current cape: none
+GT5U.chat.cape.list=Your capes:
+GT5U.chat.cape.none=You don't have any capes.
+GT5U.chat.cape.hover_wear=Click to wear
+GT5U.chat.cape.hover_worn=Click to remove
+GT5U.chat.cape.locked=Unknown or locked cape: %s. Use /cape to see yours.
+GT5U.chat.cape.now_wearing=Now wearing %s.
+GT5U.chat.cape.removed=Cape removed.
+GT5U.options.animated_capes=Animated Capes
+GT5U.options.animated_capes.tooltip=If enabled, animated capes play their animation. If disabled, they show a still frame.
 GT5U.chat.circuit_programmer.mode=Now configuring units for type %s.
 GT5U.chat.circuit.configure_error=Error while trying to configure circuit: %s
 GT5U.chat.circuit.translation_error=Error in translation %s: %s
@@ -4732,6 +4740,7 @@ GT5U.armor.part.tooltip.Living=Mekanik Zırh için üstün çekirdek
 GT5U.armor.part.tooltip.Singularity=Mekanik Zırh için mükemmelleştirilmiş çekirdek
 
 GT5U.armor.part.name.NightVision=Yükseltme: Optik Parlaklık Ayarlayıcısı
+GT5U.armor.part.name.Haste=Augment: Kinetic Actuators
 GT5U.armor.part.name.CreativeFlight=Yükseltme: Yerçekimi Kontrol Modülü
 GT5U.armor.part.name.Jetpack=Yükseltme: Elektrikli Jetpaketi
 GT5U.armor.part.name.VectoredJetpack=Yükseltme: Vektörlü Jetpaketi
@@ -4761,6 +4770,7 @@ GT5U.armor.part.name.ArchmageStriders=Yükseltme: Başbüyücü Adımlayıcılar
 GT5U.armor.part.name.EldritchStriders=Yükseltme: Eldritch Adımlayıcıları
 
 GT5U.armor.part.tooltip.NightVision=Geceleri ve karanlıkta net görmeni sağlar
+GT5U.armor.part.tooltip.Haste=Speeds up mining while active
 GT5U.armor.part.tooltip.CreativeFlight=Sana yaratıcı uçuş kazandırır
 GT5U.armor.part.tooltip.Jetpack=Yukarı doğru jetle uçmanı ve havada asılı kalmanı sağlar
 GT5U.armor.part.tooltip.VectoredJetpack=Gelişmiş uçuş istatistiklerine sahip, yükseltilmiş bir jetpaketi
@@ -4790,6 +4800,7 @@ GT5U.armor.part.tooltip.ArchmageStriders=Daha hızlı koşmanı ve daha yükseğ
 GT5U.armor.part.tooltip.EldritchStriders=Daha hızlı koşmanı ve daha yükseğe zıplamanı sağlar; basamak desteği ve vis indirimi kazandırır
 
 GT5U.armor.behavior.NightVision=Gece Görüşü
+GT5U.armor.behavior.Haste=Haste
 GT5U.armor.behavior.GogglesOfRevealing=Büyüsel Görüş
 GT5U.armor.behavior.CreativeFlight=Yerçekimi Manipülasyonu
 GT5U.armor.behavior.Jetpack=Jetpaketi
@@ -8450,6 +8461,7 @@ gt.time.second.plural=saniye
 
 #Armor keybinds
 key.gt.toggle_night_vision=Gece Görüşünü Aç/Kapat
+key.gt.toggle_haste=Toggle Haste
 key.gt.toggle_jetpack_hover=Jetpaketi Havada Durmayı Aç/Kapat
 key.gt.toggle_jetpack=Jetpaketi Motorunu Aç/Kapat
 key.gt.toggle_goggles_of_revealing=Açığa Çıkarma Gözlüğünü Aç/Kapat
