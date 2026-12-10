@@ -546,7 +546,7 @@ options.angelica.texteffects.ampersand_conversion=アンパサンドの変換
 options.angelica.texteffects.ampersand_conversion.tooltip=レンダリング時に %s プレフィックスコードをフォーマットコードに変換します
 
 sodium.options.multidraw_mode.name=マルチドローのモード
-sodium.options.multidraw_mode.tooltip=地形の描画において描画コマンドのディスパッチをどのように行うか制御します。§l直接§rではglMultiDrawElementsBaseVertexを使用します(デフォルト、GL 3.2+)。§l間接§rではGPU間接レンダリング(GL 4.3+)を使用し、一部ハードウェアにおいてCPUのオーバーヘッドを低減する可能性があり、GPU / Hi-Z カリングを使用するには必須です。§l個別§rでは個別のドローコールを送信します。
+sodium.options.multidraw_mode.tooltip=地形の描画において描画コマンドのディスパッチをどのように行うか制御します。§l自動§r (デフォルト) ではあなたのドライバに合ったモードを選びます。§l直接§rではglMultiDrawElementsBaseVertexを使用します(GL 3.2+)。§l間接§rではGPU間接レンダリング(GL 4.3+)を使用し、一部ハードウェアにおいてCPUのオーバーヘッドを低減する可能性があり、GPU / Hi-Z カリングを使用するには必須です。§l個別§rでは個別のドローコールを送信します。
 sodium.options.multidraw_mode.auto=Auto (%s)
 sodium.options.multidraw_mode.direct=直接
 sodium.options.multidraw_mode.indirect=間接
