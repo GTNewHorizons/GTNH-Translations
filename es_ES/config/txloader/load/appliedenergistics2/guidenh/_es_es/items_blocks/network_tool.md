@@ -18,7 +18,7 @@ The Network Tool is a modified [wrench](wrench.md) that shows network diagnostic
 
 It has nine upgrade-card slots; cards are available in AE2 device UIs while the tool is anywhere in your inventory.
 
-Right-clicking any part of a network opens a diagnostic window, similar to right-clicking a <ItemLink id="appliedenergistics2:tile.BlockController" />. It shows channel usage, energy storage and flow, and a list of network devices. This is useful when working with [subnetworks](../ae2_mechanics/subnetworks.md).
+Right-clicking any part of a network opens a diagnostic window, similar to right-clicking an <ItemLink id="appliedenergistics2:tile.BlockController" />. It shows channel usage, energy storage and flow, and a list of network devices. This is useful when working with [subnetworks](../ae2_mechanics/subnetworks.md).
 
 ## Hiding Facades
 
