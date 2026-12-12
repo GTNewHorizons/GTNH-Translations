@@ -9948,53 +9948,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=Pekala, bilgisayarın hazır ve
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=Temel Güç Göstergesi
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=Bu bölümde adaptörümüzü nasıl kullanacağımızı öğreneceğiz; hadi onu, diyelim ki EBF'nin pil tamponunun yanına koy ve kablolarla bilgisayara bağla.%nŞimdi bilgisayarın başında lua yazarak LUA ortamını açalım; burada programımızı kaydetme ve deneme derdi olmadan bir şeyleri test edebiliriz.%n%n'component.list()' yaz; bu, component'teki tüm .list'in bir tablosunu gösterir. Bizim aradığımız gt_batterybuffer.%nYakında çok fazla şey varsa görünmeyebilir ve tüm bileşen listesinde arama yapmak yeni başlayanlar için fazla ileri seviye.%n%nŞimdi ona bir değişken ata; örneğin 'a = component.gt_batterybuffer'; artık 'a' diyerek batteryBuffer'ın hangi metotlara sahip olduğunu görebiliriz.%nBu örnekte 'getBatteryCharge' metodunu kullanacağız. Yani 'a.getBatteryCharge(1)' yaz; bu, component içindeki gt_batterybuffer'ın ilk envanter yuvasındaki getBatteryCharge metodunu çağırır.%n%nYani 2x2 bir pil tamponu kullanıyorsak şöyle bir şey yazabiliriz: 'for i=1, 4 do print(a.getBatteryCharge(i)) end'%nHop, artık tüm pillerin EU değerlerini görüyorsun. Peki bununla ne yapabiliriz?%n%n'batteryCharge = 0' adında bir değişken oluşturmayı dene, sonra 'for i=1, 4 do batteryCharge = batteryCharge + a.getBatteryCharge(i) end' yap.%n%nŞimdi print(batteryCharge) toplam şarjı gösterecek. İşte bunun kullanıldığı bir program örneği.%n%nTeyp sürücüsüne yerleştir ve 'install' yaz, ardından C'ye kurmak için yönergeleri takip et. Sonra düzenle, test et, nasıl çalıştığını anla.%n%nSanırım şimdilik bu kadar yeter; tebrikler! Deney yap ve öğren, Google'a olabildiğince sık bakmayı da unutma!%nBu görev serisi gelecekte tekrar güncellenecek; ama bence şimdilik iyi bir bitiş noktası.
 
-# Quest: Online Shopping - Tier 1
+# Quest: Online Shopping?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=Online Alışveriş - Kademe 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=Hey, bitcoinler için bir kullanım!
-
-# Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=Ağ Kartı Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=Sana altı Bitcoin karşılığında bir Ağ Kartı satayım.
-
-# Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=Kademe 1 Kablosuz Ağ Kartı Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=Sana 12 Bitcoin karşılığında bir Kademe 1 Kablosuz Ağ Kartı satarım.
-
-# Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Kademe 1 Bellek Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=Sana dört Bitcoin karşılığında bir çift Kademe 1 Bellek Yongası satayım.
-
-# Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=Kademe 1 Ekran Kartı Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=Sana dört Bitcoin karşılığında bir Kademe 1 Ekran Kartı satarım.
-
-# Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=Kablo Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=Sana iki bitcoin karşılığında 16 kablo satayım.
-
-# Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=1. Kademe Ekran Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=Sana üç Bitcoin karşılığında 1. Kademe bir Ekran satarım.
-
-# Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=Kademe 1 Sabit Disk Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=Sana bir Kademe 1 Sabit Diski sekiz Bitcoin'e satarım.
-
-# Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=Disket Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=Sana bir Bitcoin karşılığında bir Disket satarım.
-
-# Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=Klavye Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=Sana iki Bitcoin'e bir Klavye satarım.
-
-# Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=1. Kademe Mikroçip Satın Al
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=Sana iki Bitcoin karşılığında bir 1. Kademe Mikroçip satarım.
-
-# Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=Madeni Para Dönüşümü
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=O Dogecoin'lerden 32 tanesini bir Bitcoin'e sat.
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=Kablo Kamuflajı
