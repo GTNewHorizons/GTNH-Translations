@@ -1,8 +1,8 @@
-Interdimensional and infinite range uplink for matter manipulators.
-Allows manipulators to convert plans into AE patterns.
-Connects directly to an ME system via a {gold:{var:hatch}}.
+차원을 넘나들며 무한한 범위를 제공하는 물질 조작기용 업링크입니다.
+조작기가 설계도를 AE 패턴으로 변환할 수 있게 합니다.
+{gold:{var:hatch}}를 통해 ME 시스템에 직접 연결합니다.
 {hr}
-Consumes 1A ZPM while active.
-Must be fed with plasma via an input hatch.
-Transfers to/from the manipulator cost {var:transfer_cost} {EU} in plasma per item or per bucket.
-Insert a compatible manipulator in the controller slot while the machine is running to bind it to the uplink.
+작동 중 1A ZPM을 소비합니다.
+입력 해치를 통해 플라즈마를 공급해야 합니다.
+조작기로 보내거나 조작기에서 가져오는 전송에는 아이템당 또는 버킷당 플라즈마 {var:transfer_cost} {EU}가 소모됩니다.
+기계가 작동하는 동안 호환되는 조작기를 컨트롤러 슬롯에 넣어 업링크에 연결하십시오.

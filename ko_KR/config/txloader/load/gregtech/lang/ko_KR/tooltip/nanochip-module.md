@@ -1,1 +1,1 @@
-Module of the {green:Nanochip Assembly Complex}
+{green:나노칩 조립 단지}의 모듈

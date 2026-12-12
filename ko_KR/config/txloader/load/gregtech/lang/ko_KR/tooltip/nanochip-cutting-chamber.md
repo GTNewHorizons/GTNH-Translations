@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Cuts your Wafer {yellow:CCs}
+웨이퍼 {yellow:CCs}를 절단합니다
 {hr}
-{light_purple:{italic:Measure once, cut twice.}}
+{light_purple:{italic:한 번 재고 두 번 자릅니다.}}

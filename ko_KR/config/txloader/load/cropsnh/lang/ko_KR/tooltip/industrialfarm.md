@@ -1,7 +1,7 @@
-Grows crops at an industrial scale
+산업 규모로 작물을 재배합니다.
 {hr:41}
-The {aqua:length} and {aqua:base power cost} of the machine depends on the {red:tier} of the {white:Seed Bed}
-The {red:tier} of the {white:upgrades} must match the {red:tier} of the {white:Seed Bed}
+기계의 {aqua:길이} 및 {aqua:기본 전력 비용}은 {white:모판}의 {red:티어}에 따라 달라집니다.
+{white:업그레이드}의 {red:티어}는 {white:모판}의 {red:티어}와 일치해야 합니다.
 {hr:41}
-{green:Supports a single Multi-Amp Energy Hatch when using an Overclocked Growth Acceleration Unit!}
-{green:You cannot use regular hatches when using a Multi-Amp Energy Hatch}
+{green:오버클럭 성장 가속 장치를 사용하면 단일 다중 전류 에너지 해치를 지원합니다!}
+{green:다중 전류 에너지 해치를 사용할 때는 일반 해치를 사용할 수 없습니다.}

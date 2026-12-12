@@ -9948,53 +9948,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=좋습니다, 컴퓨터를 갖�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=기본 전력 표시기
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=이번 단계에서는 어댑터 사용법을 배워보겠습니다. 예를 들어 EBF의 배터리 버퍼 옆에 어댑터를 설치하고 케이블로 컴퓨터에 연결해 주십시오.%n이제 컴퓨터에서 lua를 입력하여 LUA 환경을 열어보십시오. 여기서는 저장이나 프로그램 실행에 대한 걱정 없이 테스트를 진행할 수 있습니다.%n%n'component.list()'를 입력하면 component의 .list 전체 테이블이 표시됩니다. 우리가 찾는 것은 gt_batterybuffer입니다.%n주변에 장치가 너무 많으면 표시되지 않을 수 있으며, 전체 component 목록을 검색하는 방법은 초보자에게는 너무 고급 과정입니다.%n%n이제 변수를 할당해 보십시오. 예를 들어 'a = component.gt_batterybuffer'라고 입력하면, 'a'를 호출하여 batteryBuffer가 가진 메서드를 확인할 수 있습니다.%n이 예제에서 사용할 메서드는 'getBatteryCharge'입니다. 'a.getBatteryCharge(1)'을 입력하면 component의 gt_batterybuffer 첫 번째 인벤토리 슬롯에서 getBatteryCharge 메서드를 호출합니다.%n%n2x2 배터리 버퍼를 사용하는 경우, 'for i=1, 4 do print(a.getBatteryCharge(i)) end'와 같이 입력할 수 있습니다.%n그러면 모든 배터리의 EU 값이 표시됩니다. 이제 이 값을 어떻게 활용할 수 있을까요?%n%n'batteryCharge = 0'이라는 변수를 만든 다음, 'for i=1, 4 do batteryCharge = batteryCharge + a.getBatteryCharge(i) end'를 실행해 보십시오.%n%n이제 print(batteryCharge)를 입력하면 총 충전량이 표시됩니다. 다음은 이를 활용한 프로그램 예시입니다.%n%n테이프 드라이브에 넣고 'install'을 입력한 후 안내에 따라 C에 설치하십시오. 그런 다음 편집하고 테스트하여 작동 방식을 이해해 보십시오.%n%n이쯤이면 충분할 것 같습니다. 축하합니다! 실험하고 배우되, 가능한 한 구글 검색도 잊지 마십시오!%n이 퀘스트 라인은 앞으로도 업데이트될 예정이지만, 지금이 좋은 마무리 지점이라고 생각합니다.
 
-# Quest: Online Shopping - Tier 1
+# Quest: Online Shopping?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=온라인 쇼핑 - 1단계
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=비트코인을 사용할 곳이 생겼군요!
-
-# Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=네트워크 카드 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=네트워크 카드를 비트코인 여섯 개에 팔겠습니다.
-
-# Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=1단계 무선 네트워크 카드 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=티어 1 무선 네트워크 카드를 12 비트코인에 팔겠습니다.
-
-# Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=1단계 메모리 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=티어 1 메모리 칩 한 쌍을 비트코인 4개에 팔겠습니다.
-
-# Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=1단계 그래픽 카드 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=1단계 그래픽 카드를 비트코인 4개에 팔아 드리겠습니다.
-
-# Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=케이블 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=케이블 16개를 비트코인 2개에 팔겠습니다.
-
-# Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=1단계 스크린 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=티어 1 스크린을 비트코인 세 개에 팔아 드리겠습니다.
-
-# Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=1단계 하드 드라이브 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=티어 1 하드 드라이브를 비트코인 8개에 팔아 드리겠습니다.
-
-# Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=플로피 디스크 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=비트코인 하나면 플로피 디스크를 팔아 드리겠습니다.
-
-# Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=키보드 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=키보드를 비트코인 두 개에 팔겠습니다.
-
-# Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=1단계 마이크로칩 구매
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=티어 1 마이크로칩을 비트코인 두 개에 팔아 드리겠습니다.
-
-# Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=코인 변환
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=도지코인 32개를 판매하여 비트코인 1개를 획득하십시오.
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=케이블 위장
