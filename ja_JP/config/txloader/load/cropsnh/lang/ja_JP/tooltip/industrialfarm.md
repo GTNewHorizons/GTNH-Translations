@@ -1,7 +1,7 @@
-Grows crops at an industrial scale
+工業規模で作物を栽培
 {hr:41}
-The {aqua:length} and {aqua:base power cost} of the machine depends on the {red:tier} of the {white:Seed Bed}
-The {red:tier} of the {white:upgrades} must match the {red:tier} of the {white:Seed Bed}
+機械の{aqua:奥行}と{aqua:基本電力消費量}は{white:苗床}の{red:Tier}依存
+{white:ｱｯﾌﾟｸﾞﾚｰﾄﾞ}の{red:Tier}は{white:苗床}の{red:Tier}と一致させる
 {hr:41}
-{green:Supports a single Multi-Amp Energy Hatch when using an Overclocked Growth Acceleration Unit!}
-{green:You cannot use regular hatches when using a Multi-Amp Energy Hatch}
+{green:オーバークロック成長加速ユニット使用時、複数アンペアハッチ1台を組み込み可能!}
+{green:複数アンペアハッチ使用時、通常のエネルギーハッチは使用不可能}
