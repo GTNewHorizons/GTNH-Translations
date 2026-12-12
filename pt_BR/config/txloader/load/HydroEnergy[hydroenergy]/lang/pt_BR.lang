@@ -1,8 +1,5 @@
 fluid.Pressurized Water=Água Pressurizada
 
-gt.blockmachines.he_pump.name=Bomba Hidráulica %s
-gt.blockmachines.he_turbine.name=Turbina Hidráulica %s
-
 tile.water0.name=Água
 tile.water1.name=Água
 tile.water2.name=Água
@@ -19,3 +16,15 @@ tile.water12.name=Água
 tile.water13.name=Água
 tile.water14.name=Água
 tile.water15.name=Água
+
+gt.blockmachines.he_dam.name=Barragem Hidrelétrica
+gt.blockmachines.he_dam.tooltip.casing=Fill the rest with Light Concrete
+gt.blockmachines.he_dam.tooltip.maintenance=No Maintenance Hatch required!
+
+gt.blockmachines.he_pump.name=Bomba Hidráulica %s
+gt.blockmachines.he_pump.tooltip.type=Hydro Pump
+
+gt.blockmachines.he_turbine.name=Turbina Hidráulica %s
+gt.blockmachines.he_turbine.tooltip.type=Hydro Turbine
+
+gt.blockmachines.he_tooltip.casing=Fill the rest with %s

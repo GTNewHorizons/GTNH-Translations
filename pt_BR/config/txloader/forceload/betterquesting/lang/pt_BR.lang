@@ -9949,53 +9949,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=Muito bem, você tem seu comput
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=Monitor Básico de Energia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=Para esta parte aprenderemos como usar nosso adaptador; coloque-o ao lado de, digamos, o buffer de bateria do seu EBF e conecte-o ao computador com cabos.%nAgora vamos digitar lua enquanto estiver no computador para abrir o ambiente LUA onde podemos testar coisas sem nos preocupar em salvar e testar nosso programa.%n%nDigite 'component.list()'; isso exibirá uma tabela de tudo de .list em component. O que estamos procurando é gt_batterybuffer.%nSe você tiver coisas demais por perto, ele pode não aparecer e a forma de pesquisar a lista inteira de componentes é avançada demais para iniciantes.%n%nEntão agora atribua uma variável a ele; por exemplo 'a = component.gt_batterybuffer'; agora podemos chamar 'a' para ver quais métodos o batteryBuffer possui.%nO que usaremos neste exemplo é o método 'getBatteryCharge'. Então digite 'a.getBatteryCharge(1)'; isso chamará o método getBatteryCharge do primeiro slot de inventário no gt_batterybuffer em component.%n%nEntão se estivermos usando um buffer de bateria 2x2; podemos digitar algo como, 'for i=1, 4 do print(a.getBatteryCharge(i)) end'%nPuf, você agora vê todos os valores de EU das baterias. Agora o que podemos fazer com isso?%n%nTente criar uma variável chamada 'batteryCharge = 0', agora faça 'for i=1, 4 do batteryCharge = batteryCharge + a.getBatteryCharge(i) end'%n%nAgora print(batteryCharge) exibirá a carga total. Aqui está um exemplo de programa usando isso.%n%nColoque na sua unidade de fita e digite 'install', e siga as instruções para instalá-lo em C. Depois edite-o, teste-o, descubra como funciona.%n%nAcho que isso é o suficiente por enquanto; parabéns! Experimente e aprenda, e não se esqueça de consultar o google o máximo possível!%nEsta linha de missões será atualizada novamente no futuro; mas acho que este é um bom ponto final por enquanto.
 
-# Quest: Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=Compras Online - Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=Ei, um uso para bitcoins!
-
-# Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=Comprar Placa de Rede
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=Eu te vendo uma Placa de Rede por seis Bitcoins.
-
-# Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=Comprar Placa de Rede Sem Fio Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=Eu te vendo uma Placa de Rede Sem Fio Nível 1 por 12 Bitcoins.
-
-# Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Comprar Memória Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=Eu te vendo um par de Chips de Memória Nível 1 por quatro Bitcoins.
-
-# Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=Comprar Placa de Vídeo Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=Eu te vendo uma Placa de Vídeo Nível 1 por quatro Bitcoins.
-
-# Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=Comprar Cabos
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=Eu te vendo 16 cabos por dois bitcoins.
-
-# Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=Comprar Tela Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=Eu te vendo uma Tela Nível 1 por três Bitcoins.
-
-# Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=Comprar Disco Rígido Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=Eu te vendo um Disco Rígido Nível 1 por oito Bitcoins.
-
-# Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=Comprar Disquete
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=Eu te vendo um Disquete por um Bitcoin.
-
-# Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=Comprar Teclado
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=Eu te vendo um Teclado por dois Bitcoins.
-
-# Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=Comprar Microchip Nível 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=Eu te vendo um Microchip Nível 1 por dois Bitcoins.
-
-# Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=Conversão de Moedas
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=Venda 32 daqueles Dogecoins por um Bitcoin.
+# Quest: Online Shopping?
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=Compras Online?
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=Para que eu uso todos esses bitcoins??%n%nComplete esta missão para desbloquear trocas de OpenComputers na Máquina de Vendas. %n%nColoque Bitcoins na entrada da máquina para comprar peças, ou troque 32 Dogecoins por 1 Bitcoin se ficar sem.
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=Camuflagem de Cabo

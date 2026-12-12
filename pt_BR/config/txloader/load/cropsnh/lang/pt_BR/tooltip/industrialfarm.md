@@ -1,7 +1,7 @@
-Grows crops at an industrial scale
+Cultiva plantações em escala industrial
 {hr:41}
-The {aqua:length} and {aqua:base power cost} of the machine depends on the {red:tier} of the {white:Seed Bed}
-The {red:tier} of the {white:upgrades} must match the {red:tier} of the {white:Seed Bed}
+O {aqua:comprimento} e o {aqua:custo base de energia} da máquina dependem do {red:nível} do {white:Canteiro de Sementes}
+O {red:nível} das {white:melhorias} deve corresponder ao {red:nível} do {white:Canteiro de Sementes}
 {hr:41}
-{green:Supports a single Multi-Amp Energy Hatch when using an Overclocked Growth Acceleration Unit!}
-{green:You cannot use regular hatches when using a Multi-Amp Energy Hatch}
+{green:Suporta uma única Escotilha de Energia Multi-Amp ao usar uma Unidade de Aceleração de Crescimento em Overclock!}
+{green:Você não pode usar escotilhas comuns ao usar uma Escotilha de Energia Multi-Amp}

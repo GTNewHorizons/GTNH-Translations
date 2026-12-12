@@ -1,8 +1,8 @@
-Interdimensional and infinite range uplink for matter manipulators.
-Allows manipulators to convert plans into AE patterns.
-Connects directly to an ME system via a {gold:{var:hatch}}.
+Uplink interdimensional e de alcance infinito para manipuladores de matéria.
+Permite que manipuladores convertam planos em padrões AE.
+Conecta-se diretamente a um sistema ME através de uma {gold:{var:hatch}}.
 {hr}
-Consumes 1A ZPM while active.
-Must be fed with plasma via an input hatch.
-Transfers to/from the manipulator cost {var:transfer_cost} {EU} in plasma per item or per bucket.
-Insert a compatible manipulator in the controller slot while the machine is running to bind it to the uplink.
+Consome 1A ZPM enquanto ativo.
+Deve ser alimentado com plasma através de uma escotilha de entrada.
+Transferências de/para o manipulador custam {var:transfer_cost} {EU} em plasma por item ou por balde.
+Insira um manipulador compatível no espaço do controlador enquanto a máquina estiver funcionando para vinculá-lo ao uplink.

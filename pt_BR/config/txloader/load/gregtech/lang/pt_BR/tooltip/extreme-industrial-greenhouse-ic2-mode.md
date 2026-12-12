@@ -1,13 +1,13 @@
 {gray:{hr}}
-{red:DEPRECATED}
-{gold:IC2 Crops:}
-Minimal voltage tier: {var:minVoltageTier}
-Minimal glass tier: {var:minGlassTier}
-Starting with {var:startingSlotCount} slot
-Every tier past {var:minVoltageTier}, slots are multiplied by {var:slotPerTierMultiplier}
-Every slot adds {var:seedCapacityPerSlot} seed to the total seed capacity
-Process time: 5 sec
-All crops are accelerated by x{var:acceleration} times
-Can consume up to {var:maxFertilizerUsagePerSeed} fertilizer per seed per cycle
-Boost per fertilizer: {var:fertilizerBonus}
-Weed-EX 9000 consumption is multiplied by {var:weedExMultiplier}
+{red:OBSOLETO}
+{gold:Plantações do IC2:}
+Nível mínimo de tensão: {var:minVoltageTier}
+Nível mínimo de vidro: {var:minGlassTier}
+Começa com {var:startingSlotCount} slot
+A cada nível acima de {var:minVoltageTier}, os slots são multiplicados por {var:slotPerTierMultiplier}
+Cada slot adiciona {var:seedCapacityPerSlot} semente à capacidade total de sementes
+Tempo de processo: 5 seg
+Todas as plantações são aceleradas em x{var:acceleration} vezes
+Pode consumir até {var:maxFertilizerUsagePerSeed} fertilizante por semente por ciclo
+Bônus por fertilizante: {var:fertilizerBonus}
+O consumo de Weed-EX 9000 é multiplicado por {var:weedExMultiplier}
