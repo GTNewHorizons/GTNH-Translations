@@ -1,8 +1,8 @@
-Recipe Tier is limited by the lowest {color_name:Energy Hatch} Tier
+O Nível da Receita é limitado pelo menor Nível de {color_name:Válvula de Energia}
 {hr}
-Runs imperfect overclocks until {color_name:Energy Hatch} Tier
-{color_efficiency:Multiplier}{color_formula: = 4^(Regular Overclocks) × 4.3 * 4.6 * ... * (4 + 0.3 * Extra Overclocks)}
-{color_eu_usage:Power usage}{color_formula: = Multiplier * (Active Slices) * (Recipe {EU/t})}
-{color_note:Additional overclocks are increasingly more expensive}
-{color_note:Overclocking assumes all recipe slices are active}
+Executa overclocks imperfeitos até o Nível da {color_name:Válvula de Energia}
+{color_efficiency:Multiplicador}{color_formula: = 4^(Overclocks Regulares) × 4,3 * 4,6 * ... * (4 + 0,3 * Overclocks Extras)}
+{color_eu_usage:Consumo de energia}{color_formula: = Multiplicador * (Fatias Ativas) * ({EU/t} da Receita)}
+{color_note:Overclocks adicionais ficam cada vez mais caros}
+{color_note:O overclocking presume que todas as fatias da receita estão ativas}
 {hr}
