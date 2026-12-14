@@ -73,7 +73,7 @@ Check NEI to see all recipes that the Coke Oven processes.
 
 ### Creosote Oil
 <ItemLink id="NotEnoughItems:neiFluidDisplay:68" showIcon="left" /> is a byproduct of nearly all Coke Oven recipes.  
-Extract creosote oil manually with buckets, fluid cells, seared tanks, and super tanks or automatically with fluid pipes attached to a <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" />.
+Extract creosote oil manually with buckets, fluid cells, seared tanks, and super tanks or automatically with a fluid pipe connected to the front of a <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> in Fluid Output mode.
 
 Creosote oil can be used as fuel in a variety of places including vanilla furnaces, the [<ItemLink id="Railcraft:machine.beta:5" showIcon="left" >Railcraft Boiler</ItemLink>](./railcraft_boiler.md), and the [<ItemLink id="gregtech:gt.blockmachines:15529" showIcon="left">Large Boiler</ItemLink>](./large_boiler.md).  
 It can also be used to craft torches very efficiently and make lubricant in a distillery, brewery, or [<ItemLink id="gregtech:gt.blockmachines:1126" showIcon="left" />](./distillation_tower.md).
@@ -81,11 +81,13 @@ It can also be used to craft torches very efficiently and make lubricant in a di
 The Coke Oven automatically stops processing when there is no more room for creosote oil or charcoal/coke. Therefore, it needs to be emptied every so often to continue working. This can be done manually or automatically--see the following section for a guide on the latter. Creosote oil can also be immediately voided by breaking and replacing the controller.
 
 ### Coke Oven Hatch
-The <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> is required for automating the Coke Oven. The coke oven hatch does not have its own internal inventory and therefore does not drop items or void fluids when broken--only the controller does that.
+The <ItemLink id="gregtech:gt.blockmachines:237" showIcon="left" /> has its own GUI. Right-click the hatch to access its single item slot in Item Input or Item Output mode, or its 8,000 L buffer in Fluid Output mode.
 
-The Coke Oven Hatch functions in one of three available modes: input, output (items), and output (fluids). Switch modes by right-clicking the hatch with a screwdriver and rotate the hatch by right-clicking it with a wrench.
+Right-click with a screwdriver to cycle modes. Each mode change drops stored items and voids stored fluid. Use a wrench to change the hatch's facing.
 
-Coke oven hatches cannot auto-pull from adjacent inventories but they can auto-push, which means a hopper or [conveyor module](/misc/covers.md#conveyor-module) is all that is really required.
+- **Item Input** accepts items through the front face. Feed it with a hopper or a [conveyor module](/misc/covers.md#conveyor-module).
+- **Item Output** requires an extractor at the front face. Place the hatch in the bottom layer of the oven and use a wrench to face it downward. Place a hopper directly below the hatch, pointing into a chest.
+- **Fluid Output** pushes creosote oil through the front face into a connected fluid pipe or tank at up to 1,000 L/s.
 
 ### Troubleshooting
 1. **Multiblock does not form.** The structure is not built correctly, most likely because a block is occupying the mandatory air at the very center of the structure. The Coke Oven must be hollow to form.

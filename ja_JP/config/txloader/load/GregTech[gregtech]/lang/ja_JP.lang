@@ -538,6 +538,7 @@ gt.blockmachines.pollutioncreator.01.tier.single.tooltip=Polluting the skies.\nA
 gt.blockmachines.pollutiondetector.01.tier.single.name=汚染検出デバイス
 gt.blockmachines.pollutiondetector.01.tier.single.tooltip=Tells you if you're living in Gwalior yet.\nRight click to check pollution levels.\nConfigure with screwdriver to set redstone output amount.\nDoes not use power.
 
+gt.blockmachines.quantum.chest.debug.name=Debug Chest
 gt.blockmachines.quantum.tank.debug.name=デバッグ用流体タンク
 
 gt.blockmachines.redstone.lamp.name=レッドストーン制御ランプ
@@ -4064,6 +4065,9 @@ gt.circuitcomponent.primedunattunedcircuitry=Primed Unattuned Circuitry
 
 # NAC Machines
 gt.blockmachines.vacuum.pipe.name=Vacuum Conveyor Pipe
+gt.blockmachines.vacuum.pipe.desc.paint=Must be §cc§eo§al§3o§br§de§5d§7 to work
+gt.blockmachines.vacuum.pipe.desc.transport=Transports §e%s§7 between Vacuum Conveyor Hatches
+gt.blockmachines.vacuum.pipe.desc.components=Circuit Components
 
 GT5U.gui.hoverable.runningfine=動作は良好です。
 GT5U.gui.hoverable.incomplete=構造体が未完成です。
@@ -4333,7 +4337,6 @@ GT5U.chat.cape.current_none=現在のケープ: なし
 GT5U.chat.cape.list=自分のケープ:
 GT5U.chat.cape.none=ケープを持っていません
 GT5U.chat.cape.hover_wear=クリックして着用
-GT5U.chat.cape.hover_worn=クリックして削除
 GT5U.chat.cape.locked=未知またはロックされたケープ: %s、/capeで自分のケープを確認してください
 GT5U.chat.cape.now_wearing=%sを着用中
 GT5U.chat.cape.removed=ケープを削除しました
@@ -8126,6 +8129,8 @@ entity.gregtech.GTDrone.name=ドローン
 
 # Fluids
 fluid.aniline=アニリン
+fluid.barnadafisarboriatorisfluid=Barnadafis Arboriatoris Fluid
+fluid.binnibacteriafluid=Binni Bacteria Fluid
 fluid.bioethanol=エタノール
 fluid.biomass=バイオマス
 fluid.biogas=バイオガス
@@ -8365,6 +8370,7 @@ fluid.steam=蒸気
 fluid.sulfuricapatite=硫酸燐灰石混合物
 fluid.sulfuriclithium=硫酸リチウム混合物
 fluid.sulfurousacid=亜硫酸
+fluid.tcetieisfucusserratusfluid=TCetiEis Fucus Serratus Fluid
 fluid.ureamix=尿素混合液
 fluid.uuamplifier=UU増幅剤
 fluid.wet.concrete=液体コンクリート
@@ -10764,7 +10770,7 @@ gt.blockmachines.multimachine.nanochipmodule.cuttingchamber.name=Nanoprecision C
 gt.blockmachines.multimachine.nanochipmodule.encasementwrapper.name=Nanometer Encasement Wrapper
 gt.blockmachines.multimachine.nanochipmodule.etchingarray.name=Ultra-high Energy Etching Array
 gt.blockmachines.multimachine.nanochipmodule.opticalorganizer.name=Optically Optimized Organizer
-gt.blockmachines.multimachine.nanochipmodule.part_processor.name=Part Processing Apparatus
+gt.blockmachines.multimachine.nanochipmodule.smdprocessor.name=Part Processing Apparatus
 gt.blockmachines.multimachine.nanochipmodule.splitter.name=Nanopart Splitter
 gt.blockmachines.multimachine.nanochipmodule.superconductorsplitter.name=Superconductive Strand Splitter
 gt.blockmachines.multimachine.nanochipmodule.wiretracer.name=Nanoprecision Wire Tracer
@@ -10794,6 +10800,7 @@ gt.blockmachines.multimachine.purificationunitphadjustment.name=pH中和処理�
 gt.blockmachines.multimachine.purificationunitplasmaheater.name=超高温温度変動処理水精製装置
 gt.blockmachines.multimachine.purificationunituvtreatment.name=高エネルギーレーザー処理水精製装置
 gt.blockmachines.multimachine.pyro.name=熱分解炉
+gt.blockmachines.multimachine.quadcell_plasma_collider.name=Quad-Cell Plasma Collider
 gt.blockmachines.multimachine.solarfactory.name=ソーラーファクトリー
 gt.blockmachines.multimachine.spinmatron.name=スピンマトロン-2737
 gt.blockmachines.multimachine.transcendentplasmamixer.name=超越したプラズマミキサー
