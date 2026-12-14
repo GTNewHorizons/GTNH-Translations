@@ -1,6 +1,6 @@
-Consumes {EU} to pressurize water
-Output is pressurized water for Hydro Dams
-Requires a Energy, Input, Output and Maintenance Hatch anywhere!
-Requires {var:rate} {L} Water per Tick
-Efficiency: {var:efficiency}
-Use Redstone to automate!
+Расходует {EU} для создания давления воды
+На выходе получается вода под давлением для гидроплотины
+Требуется Энерговвод, Входной, Выходной шлюз и Люк техобслуживания в любом месте!
+Требуется {var:rate} {L} воды за тик
+Эффективность: {var:efficiency}
+Используйте редстоун для автоматизации!

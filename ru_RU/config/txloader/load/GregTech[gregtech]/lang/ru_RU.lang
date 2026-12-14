@@ -538,6 +538,7 @@ gt.blockmachines.pollutioncreator.01.tier.single.tooltip=Загрязнение 
 gt.blockmachines.pollutiondetector.01.tier.single.name=Устройство обнаружения загрязнения
 gt.blockmachines.pollutiondetector.01.tier.single.tooltip=Сообщает вам, живете ли вы уже в Гвалиоре.\nПКМ для проверки уровня загрязнения.\nНастройте с помощью отвёртки количество выходного редстоун сигнала.\nНе потребляет энергию.
 
+gt.blockmachines.quantum.chest.debug.name=Debug Chest
 gt.blockmachines.quantum.tank.debug.name=Отладочный жидкостный резервуар
 
 gt.blockmachines.redstone.lamp.name=Лампа управляемая красным камнем
@@ -4064,6 +4065,9 @@ gt.circuitcomponent.primedunattunedcircuitry=Подготовленная нен
 
 # NAC Machines
 gt.blockmachines.vacuum.pipe.name=Труба вакуумного конвейера
+gt.blockmachines.vacuum.pipe.desc.paint=Must be §cc§eo§al§3o§br§de§5d§7 to work
+gt.blockmachines.vacuum.pipe.desc.transport=Transports §e%s§7 between Vacuum Conveyor Hatches
+gt.blockmachines.vacuum.pipe.desc.components=Circuit Components
 
 GT5U.gui.hoverable.runningfine=Работает отлично.
 GT5U.gui.hoverable.incomplete=Незавершённая структура.
@@ -4333,7 +4337,6 @@ GT5U.chat.cape.current_none=Текущий плащ: нет
 GT5U.chat.cape.list=Твои плащи:
 GT5U.chat.cape.none=У тебя нет плащей.
 GT5U.chat.cape.hover_wear=Нажми, чтобы надеть
-GT5U.chat.cape.hover_worn=Нажми, чтобы снять
 GT5U.chat.cape.locked=Плащ %s неизвестен или заблокирован. Введи /cape, чтобы увидеть свои плащи.
 GT5U.chat.cape.now_wearing=Теперь на тебе плащ %s.
 GT5U.chat.cape.removed=Плащ снят.
@@ -8126,6 +8129,8 @@ entity.gregtech.GTDrone.name=Дрон
 
 # Fluids
 fluid.aniline=Анилин
+fluid.barnadafisarboriatorisfluid=Barnadafis Arboriatoris Fluid
+fluid.binnibacteriafluid=Binni Bacteria Fluid
 fluid.bioethanol=Этанол
 fluid.biomass=Биомасса
 fluid.biogas=Биогаз
@@ -8365,6 +8370,7 @@ fluid.steam=Пар
 fluid.sulfuricapatite=Апатит-сульфатная смесь
 fluid.sulfuriclithium=Литий-сульфатная смесь
 fluid.sulfurousacid=Сернистая кислота
+fluid.tcetieisfucusserratusfluid=TCetiEis Fucus Serratus Fluid
 fluid.ureamix=Смесь мочевины
 fluid.uuamplifier=Катализатор материи
 fluid.wet.concrete=Жидкий бетон
@@ -10764,7 +10770,7 @@ gt.blockmachines.multimachine.nanochipmodule.cuttingchamber.name=Камера д
 gt.blockmachines.multimachine.nanochipmodule.encasementwrapper.name=Упаковщик в нанометровую оболочку
 gt.blockmachines.multimachine.nanochipmodule.etchingarray.name=Массив сверхвысокоэнергетического травления
 gt.blockmachines.multimachine.nanochipmodule.opticalorganizer.name=Оптически оптимизированный органайзер
-gt.blockmachines.multimachine.nanochipmodule.part_processor.name=Оборудование для обработки деталей
+gt.blockmachines.multimachine.nanochipmodule.smdprocessor.name=Part Processing Apparatus
 gt.blockmachines.multimachine.nanochipmodule.splitter.name=Разветвитель нанодеталей
 gt.blockmachines.multimachine.nanochipmodule.superconductorsplitter.name=Разветвитель жил сверхпроводников
 gt.blockmachines.multimachine.nanochipmodule.wiretracer.name=Нанопрецизионный трассировщик дорожек
@@ -10794,6 +10800,7 @@ gt.blockmachines.multimachine.purificationunitphadjustment.name=Установк
 gt.blockmachines.multimachine.purificationunitplasmaheater.name=Установка циклической термической очистки воды
 gt.blockmachines.multimachine.purificationunituvtreatment.name=Установка высокоэнергетической лазерной очистки воды
 gt.blockmachines.multimachine.pyro.name=Пиролизная печь
+gt.blockmachines.multimachine.quadcell_plasma_collider.name=Quad-Cell Plasma Collider
 gt.blockmachines.multimachine.solarfactory.name=Солнечная фабрика
 gt.blockmachines.multimachine.spinmatron.name=Спинматрон-2737
 gt.blockmachines.multimachine.transcendentplasmamixer.name=Трансцендентный плазма миксер

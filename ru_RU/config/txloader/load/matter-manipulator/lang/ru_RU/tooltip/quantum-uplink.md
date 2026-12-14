@@ -1,8 +1,8 @@
-Interdimensional and infinite range uplink for matter manipulators.
-Allows manipulators to convert plans into AE patterns.
-Connects directly to an ME system via a {gold:{var:hatch}}.
+Межпространственный и бесконечный канал связи для манипулятора материи.
+Позволяет манипуляторам преобразовывать планы в АЭ шаблоны.
+Подключается непосредственно к МЭ-системе через {gold:{var:hatch}}.
 {hr}
-Consumes 1A ZPM while active.
-Must be fed with plasma via an input hatch.
-Transfers to/from the manipulator cost {var:transfer_cost} {EU} in plasma per item or per bucket.
-Insert a compatible manipulator in the controller slot while the machine is running to bind it to the uplink.
+В активном состоянии расходует 1A ZPM.
+Должен получать плазму через входной шлюз.
+Перемещение в/из манипулятор(а) стоит {var:transfer_cost} {EU} в плазме за предмет или за ведро.
+Вставьте совместимый манипулятор в слот контроллера во время работы механизма, чтобы привязать его к каналу.

@@ -1,7 +1,7 @@
-Grows crops at an industrial scale
+Выращивает культуры в промышленном масштабе
 {hr:41}
-The {aqua:length} and {aqua:base power cost} of the machine depends on the {red:tier} of the {white:Seed Bed}
-The {red:tier} of the {white:upgrades} must match the {red:tier} of the {white:Seed Bed}
+{aqua:Длина} и {aqua:базовая стоимость энергии} механизма зависят от {red:тира} {white:Грядки}
+{red:Тир} {white:улучшений} должен соответствовать {red:тиру} {white:Грядки}
 {hr:41}
-{green:Supports a single Multi-Amp Energy Hatch when using an Overclocked Growth Acceleration Unit!}
-{green:You cannot use regular hatches when using a Multi-Amp Energy Hatch}
+{green:Поддерживает один мультиамперный энерговвод при использовании разогнанного блока ускорения роста!}
+{green:Нельзя использовать обычные люки при использовании мультиамперного энерговвода}

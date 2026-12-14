@@ -1,6 +1,6 @@
-Consumes pressurized water to produce {EU}
-Input is pressurized water from Hydro Dams
-Requires a Dynamo, Input, Output and Maintenance Hatch anywhere!
-Produces up to {var:rate} {L} Water per Tick
-Efficiency: {var:efficiency}
-Use Redstone to automate!
+Расходует воду под давлением для производства {EU}
+На входе подается вода под давлением из гидроплотины
+Требуется Энерговывод, Входной, Выходной шлюз и Люк техобслуживания в любом месте!
+Производит до {var:rate} {L} воды за тик
+Эффективность: {var:efficiency}
+Используйте редстоун для автоматизации!

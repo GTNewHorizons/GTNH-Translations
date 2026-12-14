@@ -1,3 +1,3 @@
-Input is pressurized water from Hydro Pumps
-Output is pressurized water for Hydro Turbines
-Requires an Input and Output Hatch on the front!
+На входе подается вода под давлением из гидронасосов
+На выходе получается вода под давлением для гидротурбин
+Требуется Входной и Выходной шлюз спереди!
