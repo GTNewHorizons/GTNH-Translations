@@ -538,6 +538,7 @@ gt.blockmachines.pollutioncreator.01.tier.single.tooltip=Gökyüzünü kirletiyo
 gt.blockmachines.pollutiondetector.01.tier.single.name=Kirlilik Tespit Cihazı
 gt.blockmachines.pollutiondetector.01.tier.single.tooltip=Gwalior'da yaşayıp yaşamadığını sana söyler.\nKirlilik seviyelerini kontrol etmek için sağ tıkla.\nKızıltaş çıktı miktarını ayarlamak için tornavidayla yapılandır.\nElektrik kullanmaz.
 
+gt.blockmachines.quantum.chest.debug.name=Debug Chest
 gt.blockmachines.quantum.tank.debug.name=Hata Ayıklama Sıvı Tankı
 
 gt.blockmachines.redstone.lamp.name=Kızıltaş Kontrollü Lamba
@@ -4064,6 +4065,9 @@ gt.circuitcomponent.primedunattunedcircuitry=Hazırlanmış Ayarlanmamış Devre
 
 # NAC Machines
 gt.blockmachines.vacuum.pipe.name=Vakum Konveyör Borusu
+gt.blockmachines.vacuum.pipe.desc.paint=Must be §cc§eo§al§3o§br§de§5d§7 to work
+gt.blockmachines.vacuum.pipe.desc.transport=Transports §e%s§7 between Vacuum Conveyor Hatches
+gt.blockmachines.vacuum.pipe.desc.components=Circuit Components
 
 GT5U.gui.hoverable.runningfine=Sorunsuz çalışıyor.
 GT5U.gui.hoverable.incomplete=Yapı tamamlanmadı.
@@ -4333,7 +4337,6 @@ GT5U.chat.cape.current_none=Current cape: none
 GT5U.chat.cape.list=Your capes:
 GT5U.chat.cape.none=You don't have any capes.
 GT5U.chat.cape.hover_wear=Click to wear
-GT5U.chat.cape.hover_worn=Click to remove
 GT5U.chat.cape.locked=Unknown or locked cape: %s. Use /cape to see yours.
 GT5U.chat.cape.now_wearing=Now wearing %s.
 GT5U.chat.cape.removed=Cape removed.
@@ -8126,6 +8129,8 @@ entity.gregtech.GTDrone.name=Dron
 
 # Fluids
 fluid.aniline=Anilin
+fluid.barnadafisarboriatorisfluid=Barnadafis Arboriatoris Fluid
+fluid.binnibacteriafluid=Binni Bacteria Fluid
 fluid.bioethanol=Etanol
 fluid.biomass=Biyokütle
 fluid.biogas=Biogas
@@ -8365,6 +8370,7 @@ fluid.steam=Buhar
 fluid.sulfuricapatite=Sülfürik Apatit Karışımı
 fluid.sulfuriclithium=Sülfürik Lityum Karışımı
 fluid.sulfurousacid=Sülfüroz Asit
+fluid.tcetieisfucusserratusfluid=TCetiEis Fucus Serratus Fluid
 fluid.ureamix=Üre Karışımı
 fluid.uuamplifier=UU Yükseltici
 fluid.wet.concrete=Islak Beton
@@ -10764,7 +10770,7 @@ gt.blockmachines.multimachine.nanochipmodule.cuttingchamber.name=Nano Hassasiyet
 gt.blockmachines.multimachine.nanochipmodule.encasementwrapper.name=Nanometre Kaplama Sarıcısı
 gt.blockmachines.multimachine.nanochipmodule.etchingarray.name=Ultra Yüksek Enerjili Aşındırma Dizisi
 gt.blockmachines.multimachine.nanochipmodule.opticalorganizer.name=Optik Olarak Optimize Edilmiş Düzenleyici
-gt.blockmachines.multimachine.nanochipmodule.part_processor.name=Parça İşleme Cihazı
+gt.blockmachines.multimachine.nanochipmodule.smdprocessor.name=Part Processing Apparatus
 gt.blockmachines.multimachine.nanochipmodule.splitter.name=Nanopart Ayrıştırıcı
 gt.blockmachines.multimachine.nanochipmodule.superconductorsplitter.name=Süper İletken Şerit Ayırıcı
 gt.blockmachines.multimachine.nanochipmodule.wiretracer.name=Nano Hassasiyetli Tel İzleyici
@@ -10794,6 +10800,7 @@ gt.blockmachines.multimachine.purificationunitphadjustment.name=pH Nötrleştirm
 gt.blockmachines.multimachine.purificationunitplasmaheater.name=Aşırı Sıcaklık Dalgalanması Arıtma Ünitesi
 gt.blockmachines.multimachine.purificationunituvtreatment.name=Yüksek Enerjili Lazer Arıtma Ünitesi
 gt.blockmachines.multimachine.pyro.name=Piroliz Fırını
+gt.blockmachines.multimachine.quadcell_plasma_collider.name=Quad-Cell Plasma Collider
 gt.blockmachines.multimachine.solarfactory.name=Güneş Fabrikası
 gt.blockmachines.multimachine.spinmatron.name=Spinmatron-2737
 gt.blockmachines.multimachine.transcendentplasmamixer.name=Aşkın Plazma Karıştırıcısı
