@@ -27,7 +27,9 @@ The <Color id="GREEN">Coke Oven</Color> is a Stone tier multiblock for burning l
 > Wallsharing: Since they are now GT multiblocks, they can be wallshared!
 
 ## Construction
-The <Color id="GREEN">Coke Oven</Color> is a hollow cube surrounded by coke oven bricks and a controller on one side. Interact with the <Color id="GREEN">Coke Oven</Color> manually through the GUI of the controller, or use <Color id="RED">Coke Oven Hatches</Color> <ItemImage id="gregtech:gt.blockmachines:237"/> to automate inserting inputs and extracting outputs. <Color id="RED">Coke oven hatch(es)</Color> may replace any brick anywhere on the structure and functions in one of three available modes: input, output (items), and output (fluids). Switch modes by right-clicking the hatch with a screwdriver and rotate the hatch by right-clicking it with a wrench. The coke oven hatch does not have its own internal inventory and therefore does not drop items or void fluids when broken--only the controller does that. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
+The <Color id="GREEN">Coke Oven</Color> is a hollow cube surrounded by coke oven bricks and a controller on one side. Interact with the <Color id="GREEN">Coke Oven</Color> manually through the GUI of the controller, or use <Color id="RED">Coke Oven Hatches</Color> <ItemImage id="gregtech:gt.blockmachines:237"/> to automate inserting inputs and extracting outputs. A hatch may replace any brick in the structure. Use the <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> to visualize/build the structure.
+
+Right-click a hatch to open its own GUI. Item Input and Item Output modes expose one item slot, and Fluid Output mode exposes an 8,000 L buffer. Right-click with a screwdriver to cycle modes. Each mode change drops stored items and voids stored fluid. Use a wrench to change the hatch's facing.
 
 A <Color id="GREEN">Coke Oven</Color> with three hatches requires 114 coke oven bricks (ingots), 54 iron, and 18 bronze to build. The bricks cost 190 sand, 114 clay, and 38 uses of the wooden form. However, it is highly recommended to collect much more than this in the early game to build additional Coke Ovens.
 
@@ -61,12 +63,14 @@ The <Color id="GREEN">Coke Oven</Color> is also used to refine coal into coal co
 
 
 ## Creosote Oil
-<Color id="GREEN">Creosote Oil</Color> is a byproduct of nearly all Coke Oven recipes. Extract creosote oil manually with buckets, fluid cells, seared tanks, and super tanks or automatically with fluid pipes attached to a coke oven hatch. Store the creosote oil in a Railcraft Tank, super tank, or any other fluid tank. Creosote oil can be used as fuel in a variety of places including vanilla furnaces, the Railcraft Boiler, and the Large Boiler. It can also be used to craft torches very efficiently and make lubricant in a distillery, brewery, or Distillation Tower.
+<Color id="GREEN">Creosote Oil</Color> is a byproduct of nearly all Coke Oven recipes. Extract creosote oil manually with buckets, fluid cells, seared tanks, and super tanks or automatically with a fluid pipe connected to the front of a hatch in Fluid Output mode. Store the creosote oil in a Railcraft Tank, super tank, or any other fluid tank. Creosote oil can be used as fuel in a variety of places including vanilla furnaces, the Railcraft Boiler, and the Large Boiler. It can also be used to craft torches very efficiently and make lubricant in a distillery, brewery, or Distillation Tower.
 
 The Coke Oven automatically stops processing when there is no more room for creosote oil or charcoal/coke. Therefore, it needs to be emptied every so often to continue working. This can be done manually or automatically--see the following section for a guide on the latter. Creosote oil can also be immediately voided by breaking and replacing the controller. 
 
 # Automation
-The Coke Oven can be fully automated with coke oven hatches, as seen in the following video. Coke oven hatches cannot auto-pull from adjacent inventories but they can auto-push, which means a hopper or conveyor module is all that is really required. If using the latter, set the conveyor module to IMPORT because it is probably attached to the item pipe rather than the inventory itself. 
+- **Item Input** accepts items through the front face. Feed it with a hopper or conveyor module.
+- **Item Output** requires an extractor at the front face. In the example below, the hatch faces down from the bottom layer of the oven. The hopper directly beneath it pulls items into the chest.
+- **Fluid Output** pushes creosote oil through the front face into a connected fluid pipe or tank at up to 1,000 L/s.
 
 <GameScene width="420" height="280" zoom={3} interactive={true}>
   <ImportStructure src="../assets/reworks/coke_oven.snbt" />
