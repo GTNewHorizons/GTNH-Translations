@@ -43,26 +43,26 @@ customtooltip.marshmallow_wired=§6Estou com uma sensação bem estranha.
 ## Gregtech
 customtooltip.deprecated_furnace=§4Esta fornalha está obsoleta, use a alto-forno de tijolos
 customtooltip.coolant_steam_5x=§4A produção de vapor de líquido de arrefecimento quente aumenta em 5x
-customtooltip.black_gold_rip=§bMay you have all the black gold you want, RIP Cerulean
-customtooltip.crystallized_shards=§b§lCrystallized shards stabilized by a maximized Godforge
+customtooltip.black_gold_rip=§bQue você tenha todo o ouro negro que desejar, RIP Cerulean
+customtooltip.crystallized_shards=§b§lFragmentos cristalizados estabilizados por uma Forja Divina maximizada
 
 ## IC2
-customtooltip.battery_tier=%s-tier
+customtooltip.battery_tier=Nível %s
 
 ## OMT
 customtooltip.omt_hardness_resistance=Dureza: %s - Resistência a explosões: %s
 
 ## Tinkers Construct
-customtooltip.smeltery_purity_warning=§3Some metals processed in smeltery don't meet the purity requirement for GregTech processing.
-customtooltip.crops_nh_oreberries=Can be placed on empty Crop Sticks. See their growth requirements in NEI.
+customtooltip.smeltery_purity_warning=§3Alguns metais processados na fundição não atendem ao requisito de pureza para o processamento do GregTech.
+customtooltip.crops_nh_oreberries=Pode ser colocado em Estacas de Cultivo vazias. Veja seus requisitos de crescimento no NEI.
 
 ## GG
-customtooltip.check_ebf_recipe=§3Check Flawed Crystal recipe in EBF
-customtooltip.check_press_recipe=§3Check Plate recipe in Forming Press
+customtooltip.check_ebf_recipe=§3Verifique a receita de Cristal Imperfeito no EBF
+customtooltip.check_press_recipe=§3Verifique a receita de Placa na Prensa Formadora
 
 ## Bee Housings
-customtooltip.bee_apiary=Effective production chance as a percent is\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nwhere b is the base production chance as a percent,\np is the production modifier (additive, starts at -0.9 for the apiary),\nt is 1 for the apiary, and\ns is the speed value for the bee\nOutputs are generated at the end of every bee tick (27.5 seconds)\nPrimary outputs are rolled once with base chance, once with half base
-customtooltip.bee_house=Effective production chance as a percent is\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nwhere b is the base production chance as a percent,\np is the production modifier (always -0.75 for the bee house),\nt is 1 for the bee house, and\ns is the speed value for the bee\nOutputs are generated at the end of every bee tick (27.5 seconds)\nPrimary outputs are rolled once with base chance, once with half\nBees cannot mutate in the bee house
-customtooltip.bee_alveary=Effective production chance as a percent is\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nwhere b is the base production chance as a percent,\np is the production modifier (additive, starts at 0 for the alveary),\nt is 1 for the alveary, and\ns is the speed value for the bee\nOutputs are generated at the end of every bee tick (27.5 seconds)\nPrimary outputs are rolled once with base chance, once with half
-customtooltip.bee_magic_apiary=Effective production chance as a percent is\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nwhere b is the base production chance as a percent,\np is the production modifier (additive, starts at -0.1 for the magic apiary),\nt is 1 for the magic apiary, and\ns is the speed value for the bee\nOutputs are generated at the end of every bee tick (27.5 seconds)\nPrimary outputs are rolled once with base chance, once with half\nWhen boosted, base p becomes 0.8, Mutation: 2x, Lifespan: 0.5x
-customtooltip.magic_aura_range=Must be within 6 blocks of magic apiary
+customtooltip.bee_apiary=A chance efetiva de produção em porcentagem é\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nonde b é a chance base de produção em porcentagem,\np é o modificador de produção (aditivo, começa em -0.9 para o apiário),\nt é 1 para o apiário, e\ns é o valor de velocidade da abelha\nAs saídas são geradas ao final de cada tick de abelha (27.5 segundos)\nAs saídas primárias são sorteadas uma vez com a chance base e uma vez com metade da base
+customtooltip.bee_house=A chance efetiva de produção em porcentagem é\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nonde b é a chance base de produção em porcentagem,\np é o modificador de produção (sempre -0.75 para a casa de abelhas),\nt é 1 para a casa de abelhas, e\ns é o valor de velocidade da abelha\nAs saídas são geradas ao final de cada tick de abelha (27.5 segundos)\nAs saídas primárias são sorteadas uma vez com a chance base e uma vez com a metade\nAs abelhas não podem sofrer mutação na casa de abelhas
+customtooltip.bee_alveary=A chance efetiva de produção em porcentagem é\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nonde b é a chance base de produção em porcentagem,\np é o modificador de produção (aditivo, começa em 0 para o alveário),\nt é 1 para o alveário, e\ns é o valor de velocidade da abelha\nAs saídas são geradas ao final de cada tick de abelha (27.5 segundos)\nAs saídas primárias são sorteadas uma vez com a chance base e uma vez com a metade
+customtooltip.bee_magic_apiary=A chance efetiva de produção em porcentagem é\n2.8 * b^0.52 * (p + t)^0.52 * s^0.37\nonde b é a chance base de produção em porcentagem,\np é o modificador de produção (aditivo, começa em -0.1 para o apiário mágico),\nt é 1 para o apiário mágico, e\ns é o valor de velocidade da abelha\nAs saídas são geradas ao final de cada tick de abelha (27.5 segundos)\nAs saídas primárias são sorteadas uma vez com a chance base e uma vez com a metade\nQuando impulsionado, o p base passa a ser 0.8, Mutação: 2x, Tempo de Vida: 0.5x
+customtooltip.magic_aura_range=Deve estar a até 6 blocos de distância do apiário mágico

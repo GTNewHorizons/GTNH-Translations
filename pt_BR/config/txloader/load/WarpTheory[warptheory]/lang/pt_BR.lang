@@ -12,9 +12,9 @@ chat.warptheory.minorwarp=Não há reação
 chat.warptheory.averagewarp=O papel adquire uma cor doentia
 chat.warptheory.majorwarp=O papel vira pó
 chat.warptheory.deadlywarp=O papel se incendeia
-chat.warptheory.warpcounts=(%s Permanent Warp, %s Normal Warp, %s Temporary Warp)
-chat.warptheory.potionwarning.1=§c§l§nWARNING§r§c: drinking this potion will reset §lALL warp, research, scanned items, and discovered aspects§r§c!
-chat.warptheory.potionwarning.2=§cContinue drinking for §l10 seconds§r§c if you are absolutely certain you want to reset everything.
+chat.warptheory.warpcounts=(%s Distorção Permanente, %s Distorção Normal, %s Distorção Temporária)
+chat.warptheory.potionwarning.1=§c§l§nAVISO§r§c: beber esta poção redefinirá §lTODA a distorção, pesquisas, itens escaneados e aspectos descobertos§r§c!
+chat.warptheory.potionwarning.2=§cContinue bebendo por §l10 segundos§r§c se tiver certeza absoluta de que deseja redefinir tudo.
 
 # << Item names >>
 item.warptheory.cleanserminor.name=Lágrima Impura
@@ -22,7 +22,7 @@ item.warptheory.cleanser.name=Lágrima Pura
 item.warptheory.amulet.name=Talismã de Purificação
 item.warptheory.something.name=Pedaço de Algo
 item.warptheory.paper.name=Papel de Tornassol Arcano
-item.warptheory.oblivionpotion.name=Potion of Blissful Oblivion
+item.warptheory.oblivionpotion.name=Poção do Doce Esquecimento
 
 # << entity names >>
 entity.WarpTheory.taintSheepSafe.name=Ovelha Maculada
@@ -34,11 +34,11 @@ entity.WarpTheory.phantom.name=Fantasma
 # << tooltips >>
 tooltip.warptheory.cleanserminor=Está faltando algo...
 tooltip.warptheory.cleanser=Crocante
-tooltip.warptheory.amulet=Purges Warp
+tooltip.warptheory.amulet=Expurga Distorção
 tooltip.warptheory.something=Provavelmente comestível...
-tooltip.warptheory.paper=Reacts to Warp
+tooltip.warptheory.paper=Reage à Distorção
 tooltip.warptheory.portableshower=Remove a sua sujeira
-tooltip.warptheory.oblivionpotion=§c§l§nThe ultimate contingency plan§r
+tooltip.warptheory.oblivionpotion=§c§l§nO plano de contingência definitivo§r
 
 # << portable shower >>
 tc.research_name.warptheory.portableshower=Chuveiro Portátil
@@ -53,17 +53,17 @@ research.warptheory.warpsomething=Você percebeu por acaso que vários tipos de 
 # << Impure tear >>
 tc.research_name.warptheory.cleanserminor=Lágrima Impura
 tc.research_text.warptheory.cleanserminor=Medicina (Quase) Mágica
-research.warptheory.warpcleanserminor=You've dealt with warp long enough, time to try to find a way to get rid of it. You decide to try mixing together some cleansing type items you've found.<BR>You succeeded, but the effect only works when you have a decent amount of it, so you can't get rid of it all. But at least you can avoid the worst effects, unlike Bob who had a wither spawn and blow up his base. Poor Bob. (You need 50+ warp for it to work, and it removes 5 warp)<BR>You suspect that if you had better materials, you could make a better version.
+research.warptheory.warpcleanserminor=Você já lidou com distorção por tempo demais; é hora de tentar encontrar um jeito de se livrar dela. Você decide tentar misturar alguns itens de limpeza que encontrou.<BR>Você conseguiu, mas o efeito só funciona quando você tem uma quantidade considerável dela, então não dá para se livrar de tudo. Mas pelo menos você consegue evitar os piores efeitos, ao contrário do Bob, que teve um Wither invocado explodindo a base dele. Pobre Bob. (Você precisa de 50+ de distorção para funcionar, e isso remove 5 de distorção)<BR>Você suspeita que, se tivesse materiais melhores, poderia fazer uma versão melhor.
 
 # << pure tear >>
 tc.research_name.warptheory.cleanser=Lágrima Pura
 tc.research_text.warptheory.cleanser=Medicina Mágica
-research.warptheory.warpcleanser=By combining the curative properties of Ghast Tears, the magical energy of Salis Mundus, and the stabilizing properties of crystals, you've discovered a means of purging negative magical energy from the body.<BR>The process is not without drawbacks, though, as all that energy has to go somewhere.
+research.warptheory.warpcleanser=Ao combinar as propriedades curativas das Lágrimas de Ghast, a energia mágica do Salis Mundus e as propriedades estabilizadoras dos cristais, você descobriu uma forma de expurgar a energia mágica negativa do corpo.<BR>O processo não é livre de desvantagens, porém, já que toda essa energia precisa ir para algum lugar.
 
 # << purification talisman >>
 tc.research_name.warptheory.amulet=Talismã de Purificação
 tc.research_text.warptheory.amulet=Mais do que apenas um amuleto de boa sorte
-research.warptheory.amulet=You've discovered a process by which the purifying properties of Pure Tears can be channeled over time without the requisite indigestion they cause.<BR>By simply setting two tears into an amulet and imbuing it with certain magic, an accessory which continuously siphons off negative magical energy into the environment is produced.
+research.warptheory.amulet=Você descobriu um processo pelo qual as propriedades purificadoras das Lágrimas Puras podem ser canalizadas ao longo do tempo sem a indigestão obrigatória que elas causam.<BR>Simplesmente encaixando duas lágrimas em um amuleto e imbuindo-o com certa magia, produz-se um acessório que continuamente drena energia mágica negativa para o ambiente.
 
 # << litmus paper >>
 tc.research_name.warptheory.paper=Papel de Tornassol Arcano
@@ -71,10 +71,10 @@ tc.research_text.warptheory.paper=Quase científico
 research.warptheory.paper=Você decidiu que irá precisar de algo um pouco mais preciso do que contar os eventos que acontecem à sua volta para medir o acúmulo de energia mágica negativa no seu corpo.<BR>Ao imbuir um pouco de papel com Salis Mundus e a essência da água, você criou um meio de verificar o nível de perigo ao qual você tem se exposto.
 
 # << Oblivion Potion >>
-tc.research_name.warptheory.oblivionpotion=Potion of Blissful Oblivion
-tc.research_text.warptheory.oblivionpotion=Uncork in case of emergency
-research.warptheory.oblivionpotion.1=Knowledge may be power, but some say that ignorance is bliss. Should you find yourself at a true dead end, your mind burdened beyond recovery by warp, you have devised a final contingency: the Potion of Blissful Oblivion.<BR>Upon drinking this concoction, your warp is purged entirely. Yet such peace comes at a terrible cost: your knowledge of all research, every object scanned with the thaumometer, and every aspect you have discovered will be lost.
-research.warptheory.oblivionpotion.2=This loss is absolute and irreversible. You will be forced to begin your pursuit of knowledge from the very beginning. Though more refined methods of cleansing the mind may exist, this potion remains a desperate, but reliable, last resort.
+tc.research_name.warptheory.oblivionpotion=Poção do Doce Esquecimento
+tc.research_text.warptheory.oblivionpotion=Destampe em caso de emergência
+research.warptheory.oblivionpotion.1=O conhecimento pode ser poder, mas alguns dizem que a ignorância é uma bênção. Caso você se encontre em um verdadeiro beco sem saída, com a mente sobrecarregada além da recuperação pela distorção, você concebeu uma contingência final: a Poção do Doce Esquecimento.<BR>Ao beber esta mistura, sua distorção é completamente expurgada. Contudo, tal paz tem um custo terrível: seu conhecimento de todas as pesquisas, cada objeto escaneado com o taumômetro e cada aspecto que você descobriu serão perdidos.
+research.warptheory.oblivionpotion.2=Esta perda é absoluta e irreversível. Você será forçado a recomeçar sua busca pelo conhecimento do zero. Embora possam existir métodos mais refinados de purificar a mente, esta poção continua sendo um último recurso desesperado, porém confiável.
 
 # << chat warp effects >>
 chat.warptheory.bats=O som de batidas de asas preenche o ar
@@ -84,22 +84,22 @@ chat.warptheory.nausea=Você está com dor de estômago
 chat.warptheory.jump=Você se sente muito leve
 chat.warptheory.blind=Tudo fica escuro...
 chat.warptheory.biomeDecay=Você se sente muito mais velho...
-chat.warptheory.ears=Your ears start to ring...
-chat.warptheory.biomeSwamp=You feel revitalized...
-chat.warptheory.tongue=Your tongue goes numb...
+chat.warptheory.ears=Seus ouvidos começam a zunir...
+chat.warptheory.biomeSwamp=Você se sente revitalizado...
+chat.warptheory.tongue=Sua língua fica dormente...
 chat.warptheory.friend=Você se sente sozinho(a)
 chat.warptheory.livestock=Você está com um pouco de fome...
-chat.warptheory.wind=A strange wind picks up...
-chat.warptheory.chests=A chill runs down your spine...
+chat.warptheory.wind=Um vento estranho começa a soprar...
+chat.warptheory.chests=Um arrepio percorre sua espinha...
 chat.warptheory.blood=Você sente o cheiro de vísceras
-chat.warptheory.acceleration=Something seems faster...
-chat.warptheory.lightning=Your hair stands on end...
-chat.warptheory.rain=You hear a rumble in the distance...
-chat.warptheory.wither=You feel overwhelmed with dread...
+chat.warptheory.acceleration=Algo parece mais rápido...
+chat.warptheory.lightning=Seus cabelos ficam arrepiados...
+chat.warptheory.rain=Você ouve um estrondo à distância...
+chat.warptheory.wither=Você se sente tomado pelo pavor...
 
 # << GTNH new warp effects >>
-chat.warptheory.blazefireball=You feel a searing pain in your throat
-chat.warptheory.coin=You spot something shiny at your feet!
+chat.warptheory.blazefireball=Você sente uma dor lancinante na garganta
+chat.warptheory.coin=Você avista algo brilhante aos seus pés!
 chat.warptheory.countdownbomb.10=10
 chat.warptheory.countdownbomb.9=9
 chat.warptheory.countdownbomb.8=8
@@ -129,7 +129,7 @@ chat.warptheory.message.2=Você se sente exausto
 chat.warptheory.message.3=Você se arrepia por um instante
 chat.warptheory.message.4=Você tem um mau pressentimento sobre isso...
 chat.warptheory.message.5=Você se sente um pouco nervoso(a)
-chat.warptheory.message.6=You thought you saw something out of the corner of your eye
+chat.warptheory.message.6=Você achou ter visto algo pelo canto do olho
 chat.warptheory.message.7=Visões sombrias invadem a sua mente
 chat.warptheory.message.8=Talvez seja a hora de parar de jogar e fazer uma pausa?
 chat.warptheory.biomeMushrooms=O aroma terreno de esporos e mofo invade as suas narinas
@@ -140,13 +140,13 @@ chat.warptheory.wanddrain=A sua varinha está um pouco quente...
 chat.warptheory.witherpotion=Você se sente absolutamente terrível
 
 # << /warptheory command >>
-commands.warptheory.usage=/warptheory <event> [player]
-commands.warptheory.events=Invalid Syntax, available events are: %s
-commands.warptheory.additional=Additional commands: print purge
-commands.warptheory.noeffects=No active warp effects!
-commands.warptheory.purged=Purged %s!
-commands.warptheory.notfound=Could not find warp event: %s
-commands.warptheory.triggered=Triggered warp event: %s
+commands.warptheory.usage=/warptheory <evento> [jogador]
+commands.warptheory.events=Sintaxe inválida, os eventos disponíveis são: %s
+commands.warptheory.additional=Comandos adicionais: print purge
+commands.warptheory.noeffects=Nenhum efeito de distorção ativo!
+commands.warptheory.purged=Expurgou %s!
+commands.warptheory.notfound=Não foi possível encontrar o evento de distorção: %s
+commands.warptheory.triggered=Evento de distorção acionado: %s
 
 # << Research stuff >>
-tc.research_category.WT_Category=Warp Theory
+tc.research_category.WT_Category=Teoria da Distorção

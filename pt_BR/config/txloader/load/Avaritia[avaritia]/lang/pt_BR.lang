@@ -1,6 +1,6 @@
 #
 # Items
-item.avaritia_resource.name=Resource
+item.avaritia_resource.name=Recurso
 item.avaritia_resource.diamond_lattice.name=Malha de Diamante 
 item.avaritia_resource.crystal_matrix_ingot.name=Lingote de Matriz Cristalina
 item.avaritia_resource.neutron_pile.name=Pilha de Nêutrons Cósmicos
@@ -43,7 +43,7 @@ item.avaritia_fracturedore.name=Minério Fraturado Desconhecido
 item.avaritia_fracturedore.prefix=Fraturado 
 item.avaritia_mattercluster.name=Aglomerado de Matéria 
 item.avaritia_mattercluster.full.name=Aglomerado de Matéria Crítico
-item.avaritia_mattercluster.veryfull.name=Super-Critical Matter Cluster
+item.avaritia_mattercluster.veryfull.name=Aglomerado de Matéria Supercrítica
 item.morvinabox.name=Morv-numa-Caixa (TEP)(IRÁ TE ATEAR FOGO)
 item.avaritia.comb.nerfed.name=Favo Nerfado
 item.avaritia.comb.cosmic.name=Favo Cósmico
@@ -54,7 +54,7 @@ item.extremely_primordial_pearl.name=Pérola Extremamente Primordial
 # Blocks
 tile.compressed_workbench.name=Bancada de Trabalho Compactada
 tile.very_compressed_workbench.name=Bancada de Trabalho Duplamente Compactada
-tile.avaritia_resource.name=Resource Block
+tile.avaritia_resource.name=Bloco de Recurso
 tile.block_crystal_matrix.name=Matriz Cristalina
 tile.block_neutronium.name=Bloco de Neutrônio Cósmico
 tile.block_infinity.name=Bloco do Infinito
@@ -68,7 +68,7 @@ tile.alfheim_deadrock1.name=Tilojo de Pedra Morta
 tile.alfheim_deadrock2.name=Tijolo de Pedra Morta Musgosa
 tile.alfheim_deadrock3.name=Tijolo de Pedra Morta Rachada
 tile.alfheim_deadrock4.name=Pedra Morta Cinzelada
-tile.cluster_opener.name=Matter Cluster Decompressor
+tile.cluster_opener.name=Descompressor de Aglomerado de Matéria
 #
 # Tooltips
 tooltip.armok.desc=Sempre contém Essência Vital máxima
@@ -85,14 +85,14 @@ tooltip.starfuel.desc=A luz do cosmos numa conveniente parte de terra
 tooltip.skullfire_sword.desc=Decapita esqueletos e queima-os em carvão.
 tooltip.matter_cluster.desc=Clique Direito para desconstruir.
 tooltip.matter_cluster.desc2=Segure SHIFT para o conteúdo.
-tooltip.matter_cluster.desc3=Use a Matter Cluster Decompressor for large clusters.
+tooltip.matter_cluster.desc3=Use um Descompressor de Aglomerado de Matéria para aglomerados grandes.
 tooltip.matter_cluster.counter=itens
 tooltip.morvinabox.desc=Moradia instantânea
 tooltip.morvinabox.subdesc=No Canadá, Morvy vem em sacos.
 tooltip.claybalance.desc=BALANCEAMENTO INFINITO!!!!!
-tooltip.matter-cluster-decompressor.line1=Extracts items from Matter Clusters.
-tooltip.matter-cluster-decompressor.line2=Only GT and AE can pull items from decompressors.
-tooltip.matter-cluster-decompressor.line3=Fluid drops will be converted to fluids automatically.
+tooltip.matter-cluster-decompressor.line1=Extrai itens de Aglomerados de Matéria.
+tooltip.matter-cluster-decompressor.line2=Apenas GT e AE podem puxar itens de descompressores.
+tooltip.matter-cluster-decompressor.line3=Gotas de fluido serão convertidas em fluidos automaticamente.
 #
 # Achievements
 achievement.avaritia:crystal_matrix=O Primeiro Selo
@@ -121,7 +121,7 @@ itemGroup.avaritia=Avaritia
 container.neutron_collector=Coletor de Nêutrons
 container.neutronium_compressor=Compressor de Neutrônio
 tc.aspect.terminus=O Fim de Jogos, Apocalipse, Mós
-tc.aspect.help.terminus=the culmination of all things
+tc.aspect.help.terminus=a culminação de todas as coisas
 crafting.extreme=Criação Xtrema
 crafting.extreme.shapeless=Xtrema sem-forma
 crafting.extreme_compression=Compressor de Nêutronio
@@ -138,43 +138,43 @@ avaritia.flower.asgardandelion.name=Asgardandelião
 tile.botania:flower.asgardandelion.name=Asgardandelião
 tile.avaritia.flower.asgardandelion.lore=Regado com as lágrimas do Vazkii :c
 avaritia.lexicon.asgardandelion=Asgardandelião
-avaritia.lexicon.asgardandelion.0=Rumors abound about some kind of godlike flower that can produce a never-ending torrent of mana. If such a mythical flower were to exist, it would probably require wealth and resources beyond mortal reckoning.<BR>&oStill not a SAO reference.&r
+avaritia.lexicon.asgardandelion.0=Correm rumores sobre algum tipo de flor divina capaz de produzir uma torrente interminável de mana. Se tal flor mítica existisse, ela provavelmente exigiria riquezas e recursos além da compreensão mortal.<BR>&oAinda não é uma referência a SAO.&r
 avaritia.lexicon.infinitato=Infinitata
-avaritia.lexicon.infinitato.0=Imprinting the essence of everything onto objects can have interesting results, and the Infinitato is no exception.<BR>Somewhat larger than its tiny sibling, and infused with the can-do attitude of a whole crowd of &1Tiny Potatoes&0 plus an &1Infinity Catalyst&0, the &1Infinitato&0 believes that you can do all the things, forever.
+avaritia.lexicon.infinitato.0=Imprimir a essência de tudo em objetos pode ter resultados interessantes, e a Infinitata não é exceção.<BR>Um pouco maior do que sua irmãzinha e infundida com a determinação de toda uma multidão de &1Batatinhas&0 mais um &1Catalisador do Infinito&0, a &1Infinitata&0 acredita que você consegue fazer todas as coisas, para sempre.
 avaritia.lexicon.infinitato.1=Confia, &ovai caber.&r
 avaritia.flower.soarleander.name=Soarleander
 tile.botania:flower.soarleander.name=Soarleander
-tile.avaritia.flower.soarleander.lore=Just hook it up to my &oveeeeins!&r
+tile.avaritia.flower.soarleander.lore=Apenas injete direto nas minhas &oveeeeias!&r
 avaritia.lexicon.soarleander=Soarleander
-avaritia.lexicon.soarleander.0=If you have a surfeit of chicken or chicken by-products, look no further!<BR>The Soarleander will devour any and all things chicken in the vicinity (chickens themselves included) while remaining totally disinterested in everything else.
+avaritia.lexicon.soarleander.0=Se você tem um excesso de frango ou subprodutos de galinha, não procure mais!<BR>A Soarleander devorará toda e qualquer coisa de galinha nas proximidades (incluindo as próprias galinhas) enquanto permanece totalmente desinteressada em todo o resto.
 avaritia.lexicon.soarleander.1=&oQualquer baú aleatório é um efeiro colateral.&r
 #
 # Thaumcraft
 item.Wand.infinity.rod=Nêutronio Cósmico
-item.Wand.matrix.cap=Crystal Studded
+item.Wand.matrix.cap=Cravejado de Cristais
 #
 # Tinkers Construct
 material.avaritia_neutronium=Neutrônio
 material.avaritia_neutronium.ability=Supermassivo
 material.avaritia_infinitymetal=Infinito
 material.avaritia_infinitymetal.ability=Cósmico
-button.de.AvaritiaArmorAutoFeed.name=Auto Feed
-button.de.AvaritiaArmorDamageImmunity.name=Damage Immunity
-button.de.AvaritiaArmorDeathImmunity.name=Death Immunity
-button.de.AvaritiaArmorExtinguish.name=Auto Extinguish
-button.de.AvaritiaArmorRemoveNegative.name=Remove Negative Effects
-button.de.AvaritiaArmorWaterBreathing.name=Water Breathing
-button.de.AvaritiaSwordExecutionEnabled.name=Sword Execution Enabled
-button.de.AvaritiaSwordCreativeBypassEnabled.name=Sword Creative Bypass Enabled
+button.de.AvaritiaArmorAutoFeed.name=Alimentação Automática
+button.de.AvaritiaArmorDamageImmunity.name=Imunidade a Dano
+button.de.AvaritiaArmorDeathImmunity.name=Imunidade à Morte
+button.de.AvaritiaArmorExtinguish.name=Autoextinção
+button.de.AvaritiaArmorRemoveNegative.name=Remover Efeitos Negativos
+button.de.AvaritiaArmorWaterBreathing.name=Respiração Aquática
+button.de.AvaritiaSwordExecutionEnabled.name=Execução da Espada Ativada
+button.de.AvaritiaSwordCreativeBypassEnabled.name=Ignorar Criativo da Espada Ativado
 button.de.AvaritiaSwordAttackDamage.name=Dano de ataque com espada
-button.de.AvaritiaPickaxeHammerEnabled.name=Pickaxe Hammer Enabled
-button.de.AvaritiaPickaxeHammerRange.name=Pickaxe Hammer Range
-button.de.AvaritiaAxeVeinEnabled.name=Axe Vein Enabled
-button.de.AvaritiaAxeCleaveRange.name=Axe Cleave Range
-button.de.AvaritiaShovelDestroyerEnabled.name=Shovel Destroyer Enabled
-button.de.AvaritiaShovelDestroyerRange.name=Shovel Destroyer Range
-button.de.AvaritiaBowRapidFireEnabled.name=Bow Rapid Fire Enabled
-button.de.AvaritiaBowSwordRainEnabled.name=Bow Sword Rain Enabled
+button.de.AvaritiaPickaxeHammerEnabled.name=Martelo da Picareta Ativado
+button.de.AvaritiaPickaxeHammerRange.name=Alcance do Martelo da Picareta
+button.de.AvaritiaAxeVeinEnabled.name=Corte em Veio do Machado Ativado
+button.de.AvaritiaAxeCleaveRange.name=Alcance do Corte do Machado
+button.de.AvaritiaShovelDestroyerEnabled.name=Destruidor da Pá Ativado
+button.de.AvaritiaShovelDestroyerRange.name=Alcance do Destruidor da Pá
+button.de.AvaritiaBowRapidFireEnabled.name=Disparo Rápido do Arco Ativado
+button.de.AvaritiaBowSwordRainEnabled.name=Chuva de Espadas do Arco Ativada
 #
 # Beeeeeeeeeeeees
 avaritia.bee.annoying=Irritante
@@ -195,7 +195,7 @@ avaritia.bee.infinite.desc=
 classification.balanced=Balanceada
 classification.balanced.desc=Essas abelhas se entendiam e morrem no instante em que completando o que estejam fazendo. Usam os métodos mais longos e complicados para se manterem entretidas.
 classification.infinite=Infinito 
-classification.infinite.desc=They gather pranic energy from the hidden ley-lines and arcane geometries of the universe itself.
+classification.infinite.desc=Eles coletam energia prânica das linhas ley ocultas e geometrias arcanas do próprio universo.
 
 avaritia.allele.speedNerfed=Nerfado
 avaritia.allele.lifespanArtificial=Artificial
@@ -203,7 +203,7 @@ avaritia.allele.lifespanArtificial=Artificial
 # Research
 avaritia.research_name.BIG_PEARL=Pérola Extremamente Primordial 
 avaritia.research_text.BIG_PEARL=Porque você sempre pode ter mais
-avaritia.research_page.BIG_PEARL.1=Sure, the Primordial Pearl is pretty potent, but you think it could be even MORE potent.<BR><BR>By smashing several primordial pearls together in an arcane infusion, you create an even more potent item: The Extremely Primordial Pearl.<BR><BR>It's guaranteed to be even more primordial than a regular primordial pearl!
+avaritia.research_page.BIG_PEARL.1=Claro, a Pérola Primordial é bem potente, mas você acha que ela poderia ser ainda MAIS potente.<BR><BR>Ao esmagar várias pérolas primordiais juntas em uma infusão arcana, você cria um item ainda mais potente: A Pérola Extremamente Primordial.<BR><BR>É garantido que seja ainda mais primordial do que uma pérola primordial comum!
 avaritia.research_name.AKASHIC=Registros Akáshicos
 avaritia.research_text.AKASHIC=Mais conhecimento do que você precisa 
-avaritia.research_page.AKASHIC.1=You've researched enough of the world to crack the fabric of reality and enter the Outer Realms, but surely there's always room for MORE research, right?<BR><BR>The Akashic Records will give you all the research points in the world and then a little more.
+avaritia.research_page.AKASHIC.1=Você pesquisou o suficiente do mundo para rasgar o tecido da realidade e entrar nos Reinos Exteriores, mas certamente sempre há espaço para MAIS pesquisa, certo?<BR><BR>Os Registros Akáshicos darão a você todos os pontos de pesquisa do mundo e um pouco mais.
