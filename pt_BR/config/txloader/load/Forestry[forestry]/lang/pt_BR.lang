@@ -52,10 +52,10 @@ for.circuit.electric.choke.1.description.1=Reduz a saída em 10 RF/t
 for.circuit.electric.choke.1.description.2=Reduz o consumo em 2 EU/t
 for.circuit.electric.efficiency.1=Eficiência Elétrica
 for.circuit.electric.efficiency.1.description.1=Reduz o consumo em 1 EU/t
-for.circuit.machine.speed.boost.1=Speed Boost I
+for.circuit.machine.speed.boost.1=Impulso de Velocidade I
 for.circuit.machine.speed.boost.1.description.1=Aumenta a Velocidade em 12.5%
 for.circuit.machine.speed.boost.1.description.2=Aumenta Consumo de Energia em 5%
-for.circuit.machine.speed.boost.2=Speed Boost II
+for.circuit.machine.speed.boost.2=Impulso de Velocidade II
 for.circuit.machine.speed.boost.2.description.1=Aumenta a Velocidade em 25%
 for.circuit.machine.speed.boost.2.description.2=Aumenta Consumo de Energia em 10%
 for.circuit.machine.efficiency.1=Eficiência da Máquina
@@ -74,7 +74,7 @@ for.circuit.layout.farms.manual.name=Fazenda Manual
 for.circuit.layout.farms.manual.usage=Fazendas Manuais
 
 for.circuit.layout.machine.upgrade.name=Upgrade de Máquina
-for.circuit.layout.machine.upgrade.usage=Socketed Machines
+for.circuit.layout.machine.upgrade.usage=Máquinas com Soquete
 
 for.flowers.cacti=Cactos
 for.flowers.end=´End´
@@ -173,11 +173,11 @@ for.gui.life=Vida
 for.gui.lifespan=Vida Útil
 for.gui.none=Nenhum
 for.gui.normal=Normal
-for.gui.jubilance=Jubilance: %s
+for.gui.jubilance=Júbilo: %s
 
 for.gui.escritoire.probe=Examinar Espécimes
 for.gui.escritoire.instructions=Coloca uma amostra genética no centro para começar. Coloque mais nas ranhuras (slots) a esquerda para examiná-los e obter ajuda.
-for.gui.escritoire.attempt.number=Attempt No. %s
+for.gui.escritoire.attempt.number=Tentativa Nº %s
 
 # Write as many notes as you like, just set the count correctly.
 
@@ -227,9 +227,9 @@ for.gui.mail.nametrader=O nome de seu posto de troca
 for.gui.mail.nothingtotrade=O posto de troca não tem nada para trocar.
 for.gui.mail.notrader=Nenhuma posto de troca de mesmo nome disponível.
 for.gui.mail.pleasesend=Por favor envie
-for.gui.mail.order.attached=Please find your order attached.
-for.gui.mail.order.filled.one=1 order from %SENDER was filled.
-for.gui.mail.order.filled.multiple=%COUNT orders from %SENDER were filled.
+for.gui.mail.order.attached=Segue seu pedido em anexo.
+for.gui.mail.order.filled.one=1 pedido de %SENDER foi atendido.
+for.gui.mail.order.filled.multiple=%COUNT pedidos de %SENDER foram atendidos.
 for.gui.mail.to=Para
 for.gui.mail.receive=Receber
 for.gui.mail.send=Enviar
@@ -278,7 +278,7 @@ for.gui.solder.south=S
 for.gui.solder.east=L
 for.gui.solder.west=O
 
-forestry.allele.average=Average
+forestry.allele.average=Médio
 forestry.allele.gigantic=Gigantesco
 forestry.allele.normal=Normal
 
@@ -288,7 +288,7 @@ forestry.allele.slow=Devagar
 forestry.allele.fast=Rápido
 forestry.allele.faster=Rapidamente
 forestry.allele.fastest=Mais Rápido
-forestry.allele.maximum=Maximum
+forestry.allele.maximum=Máximo
 
 forestry.allele.smallest=Pequeníssima
 forestry.allele.smaller=Pequena
@@ -339,7 +339,7 @@ for.gui.speed=Vel. de Produção
 for.gui.pollination=Vel. de Polinização
 for.gui.stored=Armazenado
 for.gui.temperature=Temperatura
-for.gui.tolerance=Tolerance
+for.gui.tolerance=Tolerância
 for.gui.temptol=Temp. Tolerante
 for.gui.tooltip.tmi=Segure a tecla ´SHIFT´ para mais detalhes
 for.gui.tooltip.tml=Hold ctrl for lore
@@ -397,8 +397,8 @@ for.hints.forcedcooldown.desc=Motores podem superaquecer se a energia que eles p
 for.hints.forcedcooldown.tag=Cuidado com superaquecimento!
 for.hints.generatorfuels.desc=Bio Geradores aceitam tanto biomassa quanto biocombustíveis. Eles são mais eficiente com biocombustível.
 for.hints.generatorfuels.tag=Use todos os combustíveis!
-for.hints.habitatlocatoruse.desc=After some time, the Habitat Locator will point straight to the nearest suitable biome. When found, the indicator will spin.
-for.hints.habitatlocatoruse.tag=Habitat Locator 101!
+for.hints.habitatlocatoruse.desc=Após algum tempo, o Localizador de Habitat apontará diretamente para o bioma adequado mais próximo. Quando encontrado, o indicador girará.
+for.hints.habitatlocatoruse.tag=Noções Básicas do Localizador de Habitat!
 for.hints.honeyfood.desc=Muitos tipos diferentes de alimentos podem ser feitos a partir do mel e de outros produtos das abelhas.
 for.hints.honeyfood.tag=Pegue gêneros alimentícios!
 for.hints.manualpeat.desc=A turfa podem ser cultivada em turfeiras automáticas, mas quando você começar, você pode querer tentar colher um pouco de turfa com a mão.
@@ -558,16 +558,16 @@ for.researchNote.discovery.1=§e'%SPEC1'§7 e §e'%SPEC2'§7.
 for.researchNote.discovery.2=Chance de sucesso §9%s§7.
 for.researchNote.discovery.3=Nova espécie é §d'%s'§7.
 
-for.mutation.condition.biome.single=Occurs within a %s biome.
-for.mutation.condition.biome.multiple=Occurs within biomes like: %s
+for.mutation.condition.biome.single=Ocorre em um bioma %s.
+for.mutation.condition.biome.multiple=Ocorre em biomas como: %s
 for.mutation.condition.daytime.day=Durante o dia.
 for.mutation.condition.daytime.night=Durante a noite.
-for.mutation.condition.humidity.range=Requires humidity between %LOW and %HIGH.
+for.mutation.condition.humidity.range=Requer umidade entre %LOW e %HIGH.
 for.mutation.condition.humidity.single=Requer %s de humidade.
-for.mutation.condition.temperature.range=Requires temperature between %LOW and %HIGH.
-for.mutation.condition.temperature.single=Requires %s temperature.
-for.mutation.condition.resource=Requires %s as a foundation.
-for.mutation.condition.date=Occurs between %START and %END.
+for.mutation.condition.temperature.range=Requer temperatura entre %LOW e %HIGH.
+for.mutation.condition.temperature.single=Requer temperatura %s.
+for.mutation.condition.resource=Requer %s como base.
+for.mutation.condition.date=Ocorre entre %START e %END.
 
 for.storage.backpack.mode.locked=(FECHADO)
 for.storage.backpack.mode.receiving=(RECEBENDO)
@@ -590,7 +590,7 @@ for.yes=Sim
 
 item.for.adventurerBag.name=Bolsa do Aventureiro
 item.for.adventurerBagT2.name=Mochila do Aventureiro
-item.for.ambrosia.name=Ambrosia
+item.for.ambrosia.name=Ambrósia
 item.for.apatite.name=Apatita
 
 item.for.coinBag.name=Coiner's Backpack
@@ -607,8 +607,8 @@ item.for.ash.name=Cinzas
 item.for.beealyzer.name=Abelhanalizador
 item.for.habitatLocator.name=Localizador de Habitats
 
-item.for.cart.beehouse.name=Minecart with Bee House
-item.for.cart.apiary.name=Minecart with Apiary
+item.for.cart.beehouse.name=Carrinho com Casa de Abelhas
+item.for.cart.apiary.name=Carrinho com Apiário
 
 item.for.beeCombs.name=Comb
 item.for.beeCombs.cocoa.name=Favo de Cacau
@@ -631,10 +631,10 @@ item.for.beeCombs.wheaten.name=Favo de Trigo
 
 item.for.beeswax.name=Cera de Abelha
 
-item.for.beverage.name=Mead
+item.for.beverage.name=Hidromel
 item.for.beverage.meadCurative.name=Hidromel Curativo
 item.for.beverage.meadShort.name=Hidromel
-item.for.beverage.mead.name=Mead
+item.for.beverage.mead.name=Hidromel
 
 item.for.biomeFinder.name=Localizador de Habitates
 item.for.bituminousPeat.name=Turfa Betuminosa
@@ -653,7 +653,7 @@ item.for.bucketJuice.name=Balde de Suco
 item.for.bucketSeedOil.name=Balde de Óleo Vegetal
 item.for.bucketGlass.name=Balde de Vidro Líquido
 item.for.bucketShortMead.name=Balde de Hidromel
-item.for.bucketMead.name=Mead Bucket
+item.for.bucketMead.name=Balde de Hidromel
 
 item.for.canEmpty.name=Lata
 item.for.canEthanol.name=Lata de Etanol
@@ -663,10 +663,10 @@ item.for.canHoney.name=Lata Mel
 item.for.canIce.name=Lata de Gelo
 item.for.canJuice.name=Lata de Suco
 item.for.canLava.name=Lata de Lava
-item.for.canMead.name=Mead Can
+item.for.canMead.name=Lata de Hidromel
 item.for.canOil.name=Lata de Óleo
 item.for.canSeedOil.name=Lata de Óleo Vegetal
-item.for.canShortMead.name=Short Mead Can
+item.for.canShortMead.name=Lata de Hidromel Jovem
 item.for.carton.name=Cartão
 
 item.for.chipsets.name=Placa de Circuito
@@ -699,12 +699,12 @@ item.for.frameProven.name=Quadro Comprovado
 item.for.frameUntreated.name=Quadro Não Tratado
 
 for.frame.tooltip.durability=Durabilidade:
-for.frame.tooltip.territory=Territory:
-for.frame.tooltip.mutationRate=Mutation Rate:
-for.frame.tooltip.lifespan=Lifespan:
-for.frame.tooltip.production=Production:
-for.frame.tooltip.flowering=Flowering:
-for.frame.tooltip.geneticDecay=Genetic Decay:
+for.frame.tooltip.territory=Território:
+for.frame.tooltip.mutationRate=Taxa de Mutação:
+for.frame.tooltip.lifespan=Tempo de Vida:
+for.frame.tooltip.production=Produção:
+for.frame.tooltip.flowering=Floração:
+for.frame.tooltip.geneticDecay=Decaimento Genético:
 
 item.for.fruits.name=Fruit
 item.for.fruits.cherry.name=Cereja
@@ -777,10 +777,10 @@ item.for.refractoryHoney.name=Cápsula de Mel
 item.for.refractoryIce.name=Cápsula de Gelo
 item.for.refractoryJuice.name=Cápsula de Suco
 item.for.refractoryLava.name=Cápsula de Lava
-item.for.refractoryMead.name=Mead Capsule
+item.for.refractoryMead.name=Cápsula de Hidromel
 item.for.refractoryOil.name=Cápsula de Óleo
 item.for.refractorySeedOil.name=Cápsula de Óleo Vegatal
-item.for.refractoryShortMead.name=Short Mead Capsule
+item.for.refractoryShortMead.name=Cápsula de Hidromel Jovem
 item.for.refractoryWater.name=Cápsula D'água
 item.for.refractoryWax.name=Cera em Pó
 
@@ -815,7 +815,7 @@ item.for.thermionicTubes.ex-9.name=Válvula Eletrónica de Esmeralda
 item.for.thermionicTubes.ex-10.name=Válvula Eletrónica de Apatita
 item.for.thermionicTubes.ex-11.name=Válvula Eletrónica de Lápis-lazúli
 item.for.thermionicTubes.ex-12.name=Válvula Eletrónica de Ender
-item.for.thermionicTubes.ex-13.name=Uranium238 Electron Tube
+item.for.thermionicTubes.ex-13.name=Tubo de Elétrons de Urânio-238
 
 item.for.treealyzer.name=Arvoranalizador
 
@@ -828,10 +828,10 @@ item.for.waxCapsuleFuel.name=Cápsula de Combustível
 item.for.waxCapsuleHoney.name=Cápsula de Mel
 item.for.waxCapsuleIce.name=Cápsula de Gelo
 item.for.waxCapsuleJuice.name=Cápsula de Suco
-item.for.waxCapsuleMead.name=Mead Capsule
+item.for.waxCapsuleMead.name=Cápsula de Hidromel
 item.for.waxCapsuleOil.name=Cápsula de Óleo
 item.for.waxCapsuleSeedOil.name=Cápsula de Óleo Vegetal
-item.for.waxCapsuleShortMead.name=Short Mead Capsule
+item.for.waxCapsuleShortMead.name=Cápsula de Hidromel Jovem
 item.for.waxCapsuleWater.name=Cápsula de D'água
 item.for.waxCast.name=Molde de Cera
 
@@ -909,17 +909,17 @@ tile.for.stained.15.name=Vitral Preto
 neiintegration.chance=Chance: %s
 neiintegration.chance.never=Nunca
 neiintegration.chance.lessThan1=<1%
-neiintegration.handler.forestry.shaped=Forestry Shaped
-neiintegration.handler.forestry.shapeless=Forestry Shapeless
-neiintegration.handler.forestry.fabricator.worth=Worth:
+neiintegration.handler.forestry.shaped=Forestry Com Forma
+neiintegration.handler.forestry.shapeless=Forestry Sem Forma
+neiintegration.handler.forestry.fabricator.worth=Valor:
 
 ################
 # JUBILANCE
 ################
 
-for.jubilance.climate=Needs preferred climate
-for.jubilance.hermit=Will not produce if there are any other living creatures nearby
-for.jubilance.resource=Requires %s as foundation
+for.jubilance.climate=Precisa do clima preferido
+for.jubilance.hermit=Não produzirá se houver outras criaturas vivas por perto
+for.jubilance.resource=Requer %s como base
 
 ################
 # ERRORS
@@ -944,44 +944,44 @@ for.errors.notLucid.desc=Sem Luz Suficiente
 for.errors.notLucid.help=Um maior nível de luz é necessário para a operação.
 for.errors.notNight.desc=Só à Noite
 for.errors.notNight.help=O funcionamento só é possível durante a noite.
-for.errors.tooHot.desc=Too Hot
-for.errors.tooHot.help=The bees are melting in the heat here and unable to work. Use a Habitat Locator to find a cooler climate.
-for.errors.tooCold.desc=Too Cold
-for.errors.tooCold.help=The bees are huddled together to survive the freezing cold here. Use a Habitat Locator to find a warmer climate.
-for.errors.tooHumid.desc=Too Humid
-for.errors.tooHumid.help=The climate here has made the bees' wings too damp to fly. Use a Habitat Locator to find a dryer climate.
-for.errors.tooArid.desc=Too Dry
-for.errors.tooArid.help=The dry climate here has made the bees parched and unable to work. Use a Habitat Locator to find a wetter climate.
+for.errors.tooHot.desc=Quente Demais
+for.errors.tooHot.help=As abelhas estão derretendo no calor daqui e não conseguem trabalhar. Use um Localizador de Habitat para encontrar um clima mais frio.
+for.errors.tooCold.desc=Frio Demais
+for.errors.tooCold.help=As abelhas estão amontoadas para sobreviver ao frio congelante daqui. Use um Localizador de Habitat para encontrar um clima mais quente.
+for.errors.tooHumid.desc=Úmido Demais
+for.errors.tooHumid.help=O clima daqui deixou as asas das abelhas úmidas demais para voar. Use um Localizador de Habitat para encontrar um clima mais seco.
+for.errors.tooArid.desc=Seco Demais
+for.errors.tooArid.help=O clima seco daqui deixou as abelhas ressecadas e incapazes de trabalhar. Use um Localizador de Habitat para encontrar um clima mais úmido.
 
 # MACHINES
 for.errors.noPower.desc=Sem Energia
 for.errors.noPower.help=Esta máquina requer energia de RF para trabalhar.
-for.errors.noRedstone.desc=Requires Redstone
-for.errors.noRedstone.help=This machine requires a redstone signal to activate it.
-for.errors.disabledRedstone.desc=Disabled by Redstone
-for.errors.disabledRedstone.help=This machine is being disabled by a redstone signal.
+for.errors.noRedstone.desc=Requer Redstone
+for.errors.noRedstone.help=Esta máquina requer um sinal de redstone para ser ativada.
+for.errors.disabledRedstone.desc=Desativada por Redstone
+for.errors.disabledRedstone.help=Esta máquina está sendo desativada por um sinal de redstone.
 for.errors.noRecipe.desc=Sem Receita
 for.errors.noRecipe.help=Nenhuma receita correspondente foi encontrada para os recursos fornecidos.
 for.errors.noResource.desc=Falta Recursos
 for.errors.noResource.help=Mais recursos precisam ser fornecidos para esta operação.
-for.errors.noResourceInventory.desc=Inventory needs resources
-for.errors.noResourceInventory.help=Resources need to be added to the machine's inventory to begin crafting this recipe.
-for.errors.noResourceLiquid.desc=Missing liquid resources
-for.errors.noResourceLiquid.help=More liquid resources need to be supplied for operation.
+for.errors.noResourceInventory.desc=O inventário precisa de recursos
+for.errors.noResourceInventory.help=Recursos precisam ser adicionados ao inventário da máquina para começar a fabricar esta receita.
+for.errors.noResourceLiquid.desc=Faltam recursos líquidos
+for.errors.noResourceLiquid.help=Mais recursos líquidos precisam ser fornecidos para o funcionamento.
 for.errors.noSpace.desc=Sem Espaço no Inventário
 for.errors.noSpace.help=Esvazie o inventário desta máquina.
 for.errors.noSpaceTank.desc=Sem espaço no tanque
 for.errors.noSpaceTank.help=Esvazie o tanque de líquidos desta máquina.
-for.errors.notDark.desc=Not dark enough
-for.errors.notDark.help=A lower light level is required for operation.
+for.errors.notDark.desc=Não está escuro o suficiente
+for.errors.notDark.help=Um nível de luz menor é necessário para o funcionamento.
 
 # RAIN TANK
 for.errors.notRaining.desc=Sem Chuva
 for.errors.notRaining.help=O funcionamento só é possível quando está chovendo.
 for.errors.noRainBiome.desc=Nunca chove
-for.errors.noRainBiome.help=This location never receives rain.
-for.errors.noSkyRainTank.desc=Sky obstructed
-for.errors.noSkyRainTank.help=Clear the area above this machine so it can gather rain.
+for.errors.noRainBiome.help=Este local nunca recebe chuva.
+for.errors.noSkyRainTank.desc=Céu obstruído
+for.errors.noSkyRainTank.help=Limpe a área acima desta máquina para que ela possa coletar chuva.
 
 # ALYZERS
 for.errors.noHoney.desc=Mel Mecessário
@@ -1053,7 +1053,7 @@ for.errors.wrongStacksize.help=Somente itens individuais podem ser usados aqui.
 
 item.for.beeLarvaeGE.name=Larvae
 
-entity.Villager.apiarist=Apiarist
+entity.Villager.apiarist=Apicultor
 
 death.bee.aggressive.player=%1$s encontrou um enxame de abelhas. %2$s roubou a roupa de apicultor.
 death.bee.aggressive=%1$s encontrou um enxame de abelhas. Isso tinha que ferroar.
@@ -1061,8 +1061,8 @@ death.bee.end.player=%1$s terminou com uma ferroada hostil enquanto lutava com %
 death.bee.end=%1$s terminou com uma ferroada hostil.
 death.bee.radioactive.player=%1$s entrou em Chernobyl sem seu capacete. %2$s assistiu e gargalhou.
 death.bee.radioactive=%1$s entrou em Chernobyl sem seu capacete.
-death.bee.heroic.player=%1$s was slain by heroic bees! %2$s is forever in their debt.
-death.bee.heroic=%1$s was slain by heroic bees!
+death.bee.heroic.player=%1$s foi abatido por abelhas heroicas! %2$s está em dívida eterna com elas.
+death.bee.heroic=%1$s foi abatido por abelhas heroicas!
 
 forestry.allele.effect.aggressive=Agressivo
 forestry.allele.effect.beatific=Beatífico
@@ -1071,7 +1071,7 @@ forestry.allele.effect.drunkard=Bêbado
 forestry.allele.effect.exploration=Explorador
 forestry.allele.effect.glacial=Congelante
 forestry.allele.effect.fertile=Fértilizante
-forestry.allele.effect.festiveEaster=Festive
+forestry.allele.effect.festiveEaster=Festivo
 forestry.allele.effect.heroic=Heróico
 forestry.allele.effect.ignition=Inflamável
 forestry.allele.effect.misanthrope=´Ends´
@@ -1199,53 +1199,53 @@ for.chat.command.forestry.stats.save.key.notCounted=Não contado para as espéci
 for.chat.command.forestry.stats.save.key.notCounted.symbol=NC
 for.chat.command.forestry.stats.save.mode=Modo: %s
 
-for.description.speciesAgrarian="Doesn't reek as much as the alternative. Gets the job done, eh?"|Myrathi, Cannie Beekeeper
-for.description.speciesAustere=Dangerous and volatile; Beekeepers are advised to stay in full suit whenever near.|Beekeeping 101
-for.description.speciesAvenging="The walls of my house began to crumble and I heard the roof creaking over my head, but I cared not! I felt the stabs of a thousand little insects on my glove as I grabbed the new queen."|Anonymous
-for.description.speciesBoggy="I saw a cow get stung by one of these once. Seconds later, it started sprouting mushrooms all over! ... A photo? Uh, didn't take one."|"Sir" Sengir, madman
-for.description.speciesCommon=Considered the beginner apiarist's badge of participation.|Beekeeping 101
-for.description.speciesCultivated=Fast working bee; Thinks anything but opera is beneath it.|Beekeeping 101
-for.description.speciesDarkened=Attracted by the power of alchemically bound matter, this species was a powerful source of energy.|Beekeeper's Lexicon
-for.description.speciesDemonic=Born in the fires of the nether and being a descendant of generations of nether bees has caused this species to turn into a true demon.|Beekeeping 101
-for.description.speciesDiligent=Mostly noted as a stepping stone for the industrious line of bees.|Beekeeping 101
-for.description.speciesEdenic="I furiously scribbled in my notebook, drawing sketches of the images I felt seeping into my brain while I was watching the insects perform their strange little dance."|Beekeeping 101
-for.description.speciesEnded="I found one of these seemingly hermitical insects in a villager's apiary. It was torpid, obviously ripped from its world and longing for a fragment from it."|Beekeeping 101
-for.description.speciesExotic="The fever shook me and my apiarist's suit was drenched with cold sweat, but with trembling hands I finally managed to pull one of these from my apiary."|Beekeeping 101
-for.description.speciesFarmerly=Commonly seen in large expanses of prairie, the breadbasket of nations.|Beekeeping 101
-for.description.speciesFiendish=Experienced nether apiarist's have been reporting severe attacks by their bees. Caution is advised.|Beekeeping 101
-for.description.speciesForest=One of the most common pests in forests; Mostly docile.|Beekeeping 101
-for.description.speciesFrugal=Generations of bees baked in the sun to produce this species.|Beekeeping 101
-for.description.speciesGlacial="Winter is coming!"|E. Stark, beekeeper
-for.description.speciesHermitic="My dear colleague! I noticed the bees you sent me refuse to wash and are growing full beards. Care to explain?"|Binnie, Apiarist
-for.description.speciesHeroic=Elaborate legends have surrounded this species. Will defend its hive to its death against any hostiles.|Apiarist's Grimoire
-for.description.speciesIcy=Temperatures inside hives inhabited by this species will drop until ice shards form.|Beekeeping 101
-for.description.speciesImperial=Highly sought after bee; Specialises in the production of precious royal jelly.|Beekeeping 101
-for.description.speciesIndustrious=Highly sought after bee; Specialises in the production of exquisite pollen.|Beekeeping 101
-for.description.speciesLeporine="I swear! It was tiny, had wings and I definitely saw fluffy little rabbit ears! ... No! I am not drunk!"|"Sir" Sengir, madman
-for.description.speciesMajestic="Off with their heads!"|Queen of Hearts
+for.description.speciesAgrarian="Não fede tanto quanto a alternativa. Dá conta do recado, né?"|Myrathi, Apicultor Astuto
+for.description.speciesAustere=Perigosa e volátil; recomenda-se que os apicultores permaneçam com traje completo sempre que estiverem por perto.|Apicultura Básica
+for.description.speciesAvenging="As paredes da minha casa começaram a desmoronar e ouvi o telhado rangendo sobre minha cabeça, mas não me importei! Senti as ferroadas de mil pequenos insetos na minha luva enquanto agarrava a nova rainha."|Anônimo
+for.description.speciesBoggy="Vi uma vaca ser ferroada por uma dessas uma vez. Segundos depois, começaram a brotar cogumelos por toda parte dela! ... Uma foto? Er, não tirei nenhuma."|"Sir" Sengir, louco
+for.description.speciesCommon=Considerada a medalha de participação do apicultor iniciante.|Apicultura Básica
+for.description.speciesCultivated=Abelha trabalhadora rápida; acha que qualquer coisa além de ópera está abaixo de seu nível.|Apicultura Básica
+for.description.speciesDarkened=Atraída pelo poder da matéria ligada alquimicamente, esta espécie era uma poderosa fonte de energia.|Léxico do Apicultor
+for.description.speciesDemonic=Nascer nos fogos do Nether e ser descendente de gerações de abelhas do Nether fez com que esta espécie se tornasse um verdadeiro demônio.|Apicultura Básica
+for.description.speciesDiligent=Mais conhecida como um trampolim para a linhagem industriosa de abelhas.|Apicultura Básica
+for.description.speciesEdenic="Rabiscava furiosamente em meu caderno, desenhando esboços das imagens que sentia infiltrarem-se em meu cérebro enquanto observava os insetos executarem sua pequena dança estranha."|Apicultura Básica
+for.description.speciesEnded="Encontrei um desses insetos aparentemente eremitas no apiário de um aldeão. Estava entorpecido, obviamente arrancado de seu mundo e ansiando por um fragmento dele."|Apicultura Básica
+for.description.speciesExotic="A febre me sacudia e meu traje de apicultor estava encharcado de suor frio, mas com mãos trêmulas finalmente consegui retirar uma dessas do meu apiário."|Apicultura Básica
+for.description.speciesFarmerly=Comumente vista em grandes extensões de pradaria, o celeiro das nações.|Apicultura Básica
+for.description.speciesFiendish=Apicultores experientes do Nether têm relatado ataques severos de suas abelhas. Recomenda-se cautela.|Apicultura Básica
+for.description.speciesForest=Uma das pragas mais comuns em florestas; em sua maioria dócil.|Apicultura Básica
+for.description.speciesFrugal=Gerações de abelhas torraram ao sol para produzir esta espécie.|Apicultura Básica
+for.description.speciesGlacial="O inverno está chegando!"|E. Stark, apicultor
+for.description.speciesHermitic="Meu caro colega! Notei que as abelhas que você me enviou se recusam a se lavar e estão deixando crescer barbas cheias. Poderia explicar?"|Binnie, Apicultor
+for.description.speciesHeroic=Lendas elaboradas cercam esta espécie. Defenderá sua colmeia até a morte contra quaisquer hostis.|Grimório do Apicultor
+for.description.speciesIcy=As temperaturas dentro das colmeias habitadas por esta espécie cairão até que fragmentos de gelo se formem.|Apicultura Básica
+for.description.speciesImperial=Abelha muito procurada; especializa-se na produção de preciosa geleia real.|Apicultura Básica
+for.description.speciesIndustrious=Abelha muito procurada; especializa-se na produção de pólen requintado.|Apicultura Básica
+for.description.speciesLeporine="Eu juro! Era minúscula, tinha asas e eu definitivamente vi pequenas orelhas felpudas de coelho! ... Não! Eu não estou bêbado!"|"Sir" Sengir, louco
+for.description.speciesMajestic="Cortem-lhes as cabeças!"|Rainha de Copas
 for.description.speciesMarshy="Sério? Cogumelos? Não acredito!" | Apicultura: Noções Básicas
-for.description.speciesMeadows=Infests mostly plains in temperate climates; Mostly docile.|Beekeeping 101
-for.description.speciesMerry="Hohoho!"|Merry bee
-for.description.speciesMiry="How do bees even pollinate fungi?"|Mezz, Junior Apiarist
-for.description.speciesModest=Hot and arid climates have forced this species to adapt to a degree which will not allow it to survive in significantly friendlier climates.|Beekeeping 101
-for.description.speciesMonastic="I remained austere and said to him: 'Not only a princess, but also a whole pile of emeralds for a measly drone? That's extortion!'|Beekeeping 101
-for.description.speciesNoble="There is no more noble occupation in the world than to breed another bee."|Binnie, Apiarist
-for.description.speciesOmega="I am Alpha and Omega, the beginning and the end, the first and the last."|Pahimar, beekeeper
-for.description.speciesPhantasmal="Whatever you do, do not, I repeat, DO NOT drop the dragon e..."|"Sir" Sengir, Last Words
-for.description.speciesReddened=Requiring massive amounts of alchemically bound matter, these little fellows could flood a world in energy.|Beekeeper's Lexicon
-for.description.speciesRural="Rain in May promises much hay."|M. Ages, Rural Beekeeper
-for.description.speciesSecluded="Crossbreeding with the desert kind was a mistake. My bees withdrew more and more from the outside world."|Beekeeping 101
-for.description.speciesSinister=Not many bee species are able to survive in the nether. And even those are severly affected by their hellish environment.|Beekeeping 101
-for.description.speciesSpectral="I was unsure whether it was alive as it lay there in the palm of my hand, glimmering and pulsating, oozing a coldness I never felt before. Then I heard the pile of bones behind me rattle..."|Beekeeping 101
-for.description.speciesSteadfast=Considered extinct until some were found by adventurers in a deep dungeon.|Apiarist's Grimoire
-for.description.speciesTipsy="Dance my pretties! Dance!"|Tipsy Witch of the East
-for.description.speciesTricky="Trick or Tricky Treat!"|Tricky Bee
-for.description.speciesTropical="My travels along the jungle river allowed me to catch many of these poisonous specimen. Unfortunately I had lost my only austere branch to crocodiles a while back."|Beekeeping 101
-for.description.speciesUnweary=Unweary. Then they die.|Beekeeping 101
-for.description.speciesValiant=A rare subspecies rarely seen cohabiting in mundane hives.|Apiarist's Grimoire
-for.description.speciesVengeful="Veni, vidi, vici!"|Apinus Julius Caesar
-for.description.speciesVindictive="It ate my face! It ate my face!"|K.M.
-for.description.speciesWintry=Common, but winter-hardened bee tribe; Cultivation in warmer climates is a challenge.|Beekeeping 101
+for.description.speciesMeadows=Infesta principalmente planícies em climas temperados; em sua maioria dócil.|Apicultura Básica
+for.description.speciesMerry="Hohoho!"|Abelha Alegre
+for.description.speciesMiry="Como é que abelhas sequer polinizam fungos?"|Mezz, Apicultor Júnior
+for.description.speciesModest=Climas quentes e áridos forçaram esta espécie a se adaptar a um grau que não lhe permite sobreviver em climas significativamente mais amenos.|Apicultura Básica
+for.description.speciesMonastic="Permaneci austero e disse a ele: 'Não apenas uma princesa, mas também uma pilha inteira de esmeraldas por um mísero zangão? Isso é extorsão!'"|Apicultura Básica
+for.description.speciesNoble="Não há ocupação mais nobre no mundo do que criar outra abelha."|Binnie, Apicultor
+for.description.speciesOmega="Eu sou o Alfa e o Ômega, o princípio e o fim, o primeiro e o último."|Pahimar, apicultor
+for.description.speciesPhantasmal="Faça o que fizer, não, eu repito, NÃO deixe cair o ovo de drag..."|"Sir" Sengir, Últimas Palavras
+for.description.speciesReddened=Exigindo quantidades massivas de matéria ligada alquimicamente, esses pequeninos poderiam inundar um mundo de energia.|Léxico do Apicultor
+for.description.speciesRural="Chuva em maio promete muito feno."|M. Ages, Apicultor Rural
+for.description.speciesSecluded="Cruzar com a espécie do deserto foi um erro. Minhas abelhas se afastaram cada vez mais do mundo exterior."|Apicultura Básica
+for.description.speciesSinister=Não são muitas as espécies de abelhas capazes de sobreviver no Nether. E mesmo essas são severamente afetadas por seu ambiente infernal.|Apicultura Básica
+for.description.speciesSpectral="Eu não tinha certeza se estava viva enquanto jazia na palma da minha mão, cintilando e pulsando, exalando uma frieza que eu nunca havia sentido antes. Então ouvi a pilha de ossos atrás de mim chacoalhar..."|Apicultura Básica
+for.description.speciesSteadfast=Considerada extinta até que algumas foram encontradas por aventureiros em uma masmorra profunda.|Grimório do Apicultor
+for.description.speciesTipsy="Dancem, minhas belezinhas! Dancem!"|Bruxa Embriagada do Leste
+for.description.speciesTricky="Doces ou Travessuras Traiçoeiras!"|Abelha Travessa
+for.description.speciesTropical="Minhas viagens ao longo do rio da selva me permitiram capturar muitos desses espécimes venenosos. Infelizmente, eu havia perdido minha única linhagem austera para crocodilos há algum tempo."|Apicultura Básica
+for.description.speciesUnweary=Incansáveis. Então elas morrem.|Apicultura Básica
+for.description.speciesValiant=Uma subespécie rara raramente vista coabitando em colmeias comuns.|Grimório do Apicultor
+for.description.speciesVengeful="Veni, vidi, vici!"|Apinus Júlio César
+for.description.speciesVindictive="Ela comeu meu rosto! Ela comeu meu rosto!"|K.M.
+for.description.speciesWintry=Tribo de abelhas comum, mas resistente ao inverno; o cultivo em climas mais quentes é um desafio.|Apicultura Básica
 
 for.genus.bees.agrarian=Agrária
 for.genus.bees.austere=Austera
@@ -1265,7 +1265,7 @@ for.genus.bees.vengeful=Vingativa
 
 item.for.beePrincessGE.name=Princesa
 item.for.beeQueenGE.name=Rainha
-item.for.beeDroneGE.name=Drone
+item.for.beeDroneGE.name=Zangão
 
 tile.for.alveary.name=Alveary Part
 tile.for.alveary.0.name=Apiaryum
@@ -1306,31 +1306,31 @@ tile.for.stump.0.name=Toco de Vela
 # MULTIBLOCK
 ####################
 
-for.multiblock.error.notConnected=The MultiBlock is not connected to a controller. This could be due to lag, or a bug. If the problem persists, try breaking and re-placing the block.
-for.multiblock.error.invalid.interior=%d, %d, %d - (%s) Block is not valid for use in the machine's interior.
-for.multiblock.error.invalid.part=The multiblock part @ %d, %d, %d is incompatible with machines of type %s.
-for.multiblock.error.small=The multiblock is too small. It must be at least %d X, %d Y, %d Z.
-for.multiblock.error.large.x=The multiblock is too large, it may be at most %d blocks in the X dimension.
-for.multiblock.error.large.y=The multiblock is too large, it may be at most %d blocks in the Y dimension.
-for.multiblock.error.large.z=The multiblock is too large, it may be at most %d blocks in the Z dimension.
-for.multiblock.error.small.x=The multiblock is too small, it must be at least %d blocks in the X dimension.
-for.multiblock.error.small.y=The multiblock is too small, it must be at least %d blocks in the Y dimension.
-for.multiblock.error.small.z=The multiblock is too small, it must be at least %d blocks in the Z dimension.
+for.multiblock.error.notConnected=O Multibloco não está conectado a um controlador. Isso pode ser devido a lag ou a um bug. Se o problema persistir, tente quebrar e recolocar o bloco.
+for.multiblock.error.invalid.interior=%d, %d, %d - (%s) Bloco não é válido para uso no interior da máquina.
+for.multiblock.error.invalid.part=A parte de multibloco em %d, %d, %d é incompatível com máquinas do tipo %s.
+for.multiblock.error.small=O multibloco é pequeno demais. Ele deve ter pelo menos %d X, %d Y, %d Z.
+for.multiblock.error.large.x=O multibloco é grande demais, ele pode ter no máximo %d blocos na dimensão X.
+for.multiblock.error.large.y=O multibloco é grande demais, ele pode ter no máximo %d blocos na dimensão Y.
+for.multiblock.error.large.z=O multibloco é grande demais, ele pode ter no máximo %d blocos na dimensão Z.
+for.multiblock.error.small.x=O multibloco é pequeno demais, ele deve ter pelo menos %d blocos na dimensão X.
+for.multiblock.error.small.y=O multibloco é pequeno demais, ele deve ter pelo menos %d blocos na dimensão Y.
+for.multiblock.error.small.z=O multibloco é pequeno demais, ele deve ter pelo menos %d blocos na dimensão Z.
 
-for.multiblock.alveary.error.needSlabs=The Alveary must have wooden slabs on top.
-for.multiblock.alveary.error.needSpace=The alveary needs space around the top for the bees to enter and exit.
-for.multiblock.alveary.error.needPlainOnTop=The Alveary must have plain alveary blocks for the top level.
-for.multiblock.alveary.error.needPlainInterior=The Alveary must have plain alveary blocks for the interior.
+for.multiblock.alveary.error.needSlabs=O Alveário deve ter lajes de madeira no topo.
+for.multiblock.alveary.error.needSpace=O alveário precisa de espaço ao redor do topo para que as abelhas entrem e saiam.
+for.multiblock.alveary.error.needPlainOnTop=O Alveário deve ter blocos de alveário comuns na camada superior.
+for.multiblock.alveary.error.needPlainInterior=O Alveário deve ter blocos de alveário comuns no interior.
 
-for.multiblock.farm.error.needPlainBand=The Farm must have plain farm blocks for the third level.
-for.multiblock.farm.error.needPlainInterior=The Farm must have plain farm blocks for the interior.
-for.multiblock.farm.error.needGearbox=The farm must have a gearbox to accept power and do work.
+for.multiblock.farm.error.needPlainBand=A Fazenda deve ter blocos de fazenda comuns na terceira camada.
+for.multiblock.farm.error.needPlainInterior=A Fazenda deve ter blocos de fazenda comuns no interior.
+for.multiblock.farm.error.needGearbox=A fazenda deve ter uma caixa de engrenagens para receber energia e funcionar.
 
 ####################
 # ARBORICULTURE
 ####################
 
-entity.Villager.arborist=Arborist
+entity.Villager.arborist=Arboricultor
 
 for.arboriculture.effect.none=Nenhum
 
@@ -1423,7 +1423,7 @@ for.trees.grammar.leaves=%TYPE %SPECIES
 
 for.trees.hybrid=%PRIMARY-%SECONDARY Híbrido
 
-for.trees.species.acacia=Acacia
+for.trees.species.acacia=Acácia
 for.trees.species.appleOak=Carvalho Maçã
 for.trees.species.balsa=Balsa
 for.trees.species.blueMahoe=Pau-de-Sebo
@@ -1525,7 +1525,7 @@ tile.for.pods.0.name=Vagem
 # FARMING
 ####################
 
-for.circuit.managedArboreal=Arboretum
+for.circuit.managedArboreal=Arboreto
 for.circuit.managedCereal=Colheita da Fazenda
 for.circuit.managedInfernal=Fazenda Infernal
 for.circuit.managedPeat=Turfeira
@@ -1542,7 +1542,7 @@ for.circuit.manualRubber=Plantação de Seringueira
 for.circuit.manualShroom=Fazenda de Cogumelos
 for.circuit.manualSucculent=Fazenda de Suculentas
 for.circuit.manualVegetable=Fazenda de Vegetais
-for.circuit.manualIC2Crop=IC2 Crop Farm
+for.circuit.manualIC2Crop=Fazenda de Cultivos do IC2
 
 for.gui.farm.title=Fazenda
 for.gui.hydr.heat=Pelo Calor
@@ -1589,8 +1589,8 @@ tile.for.mushroom.1.name=Cogumelo
 
 item.for.serumGE.name=Serum
 item.for.caterpillarGE.name=Caterpillar
-item.for.butterflyGE.name=Butterfly
-entity.Forestry.butterflyGE.name=Butterfly
+item.for.butterflyGE.name=Borboleta
+entity.Forestry.butterflyGE.name=Borboleta
 
 for.chat.command.forestry.butterfly.desc=- %s : Comandos de Borboleta
 for.chat.command.forestry.butterfly.help=Vários comandos relacionados à Borboletas
@@ -1603,7 +1603,7 @@ for.chat.command.forestry.butterfly.kill.format=Formato: /%s [<dimension#>]
 for.butterflies.hybrid=Híbrido: %PRIMARY-%SECONDARY
 
 for.butterflies.species.geometridae.brimstone=Opisthograptis luteolata
-for.butterflies.species.geometridae.latticeHeath=Latticed Heath
+for.butterflies.species.geometridae.latticeHeath=Urze Quadriculada
 for.butterflies.species.nymphalidae.blueDuke=Bassarona daraxa
 for.butterflies.species.nymphalidae.blueMorphoM=Morpho menelaus
 for.butterflies.species.nymphalidae.blueMorphoP=Morpho peleides
@@ -1722,51 +1722,51 @@ for.plugin.pipes.description=Adiciona a tubulação do apicultor para apicultura
 for.plugin.ic2.description=Plugin de compatibilidade para o IC2. Adiciona o motor elétrico e gerador para a conversão de energia.
 for.plugin.natura.description=Plugin de compatibilidade para o 'Natura'. Permite o cultivo de mudas do 'Natura'.
 for.plugin.ee2.description=Plugin de compatibilidade para o 'Equivalent Exchange 2'. Permite o ramo Omega de abelhas. Requer que a apicultura esteja habilitado.
-for.plugin.ee3.description=Compatibility plugin for Equivalent Exchange 3.
+for.plugin.ee3.description=Plugin de compatibilidade para Equivalent Exchange 3.
 for.plugin.farmcraftory.description=Permite a compatibilidade com o 'FarmCraftory'. Adiciona colheitas e legumes às fazendas.
 for.plugin.biomesoplenty.description=Plugin de compatibilidade para o 'Biomes O Plenty'. Permite o cultivo de mudas do BoP.
 for.plugin.extrautilities.description=Plugin de compatibilidade para o 'Extra Utilities'. Permite o cultivo de 'Ender Lilies'.
 for.plugin.harvestcraft.description=Plugin de compatibilidade para o 'HarvestCraft'. Permite o cultivo de árvores e plantas do 'HarvestCraft'.
 for.plugin.magicalcrops.description=Plugin de compatibilidade para o 'Magical Crops'.
-for.plugin.chisel.description=Compatibility plugin for Chisel. Adds worldgen blocks to Backpacks.
-for.plugin.plantmegapack.description=Compatibility plugin for Plant Mega Pack.
-for.plugin.witchery.description=Compatibility plugin for Witchery.
-for.plugin.agricraft.description=Compatibility plugin for AgriCraft.
-for.plugin.enderIO.description=Compatibility plugin for EnderIO.
-for.plugin.immersiveengineering.description=Compatibility plugin for Immersive Engineering.
-for.plugin.growthcraft.description=Compatibility plugin for GrowthCraft
-for.plugin.erebus.description=Compatibility plugin for Erebus
-for.plugin.rotarycraft.description=Compatibility plugin for RotaryCraft
-for.plugin.minefactoryreloaded.description=Compatibility plugin for MineFactoryReloaded
+for.plugin.chisel.description=Plugin de compatibilidade para Chisel. Adiciona blocos de geração de mundo às Mochilas.
+for.plugin.plantmegapack.description=Plugin de compatibilidade para Plant Mega Pack.
+for.plugin.witchery.description=Plugin de compatibilidade para Witchery.
+for.plugin.agricraft.description=Plugin de compatibilidade para AgriCraft.
+for.plugin.enderIO.description=Plugin de compatibilidade para EnderIO.
+for.plugin.immersiveengineering.description=Plugin de compatibilidade para Immersive Engineering.
+for.plugin.growthcraft.description=Plugin de compatibilidade para GrowthCraft
+for.plugin.erebus.description=Plugin de compatibilidade para Erebus
+for.plugin.rotarycraft.description=Plugin de compatibilidade para RotaryCraft
+for.plugin.minefactoryreloaded.description=Plugin de compatibilidade para MineFactoryReloaded
 for.plugin.etfuturum.description=Compatibility plugin for EtFuturumRequiem
 
 ####################
 # CONFIG FILES
 ####################
 
-for.config.performance=Performance
-for.config.performance.particleFX=Particle Effects
-for.config.performance.particleFX.comment=Enables particle effects. Note that Forestry respects Minecraft's reduced particle video settings.
-for.config.performance.backpacks.resupply=Backpack Resupply
-for.config.performance.backpacks.resupply.comment=Enable backpack resupply. You may want to set this to false on busy servers.
+for.config.performance=Desempenho
+for.config.performance.particleFX=Efeitos de Partículas
+for.config.performance.particleFX.comment=Ativa efeitos de partículas. Observe que o Forestry respeita as configurações de vídeo de partículas reduzidas do Minecraft.
+for.config.performance.backpacks.resupply=Reabastecimento de Mochila
+for.config.performance.backpacks.resupply.comment=Ativa o reabastecimento de mochila. Pode ser recomendável definir isso como falso em servidores movimentados.
 
-for.config.world.generate=World Generation
+for.config.world.generate=Geração de Mundo
 
-for.config.world.generate.retrogen.normal=Retrogen
-for.config.world.generate.retrogen.normal.comment=Creates Forestry world generation in chunks that were created before the mod was added.
-for.config.world.generate.retrogen.forced=Forced Retrogen
-for.config.world.generate.retrogen.forced.comment=Creates Forestry world generation in all chunks, even if they were generated there before.
+for.config.world.generate.retrogen.normal=Retrogeração
+for.config.world.generate.retrogen.normal.comment=Cria a geração de mundo do Forestry em chunks que foram criados antes da adição do mod.
+for.config.world.generate.retrogen.forced=Retrogeração Forçada
+for.config.world.generate.retrogen.forced.comment=Cria a geração de mundo do Forestry em todos os chunks, mesmo que já tenham sido gerados antes.
 
-for.config.world.generate.ore.apatite=Generate Apatite
-for.config.world.generate.ore.apatite.comment=Generates apatite ore blocks in the world.
-for.config.world.generate.ore.copper=Generate Copper
-for.config.world.generate.ore.copper.comment=Generates copper ore blocks in the world.
-for.config.world.generate.ore.tin=Generate Tin
-for.config.world.generate.ore.tin.comment=Generates tin ore blocks in the world.
+for.config.world.generate.ore.apatite=Gerar Apatita
+for.config.world.generate.ore.apatite.comment=Gera blocos de minério de apatita no mundo.
+for.config.world.generate.ore.copper=Gerar Cobre
+for.config.world.generate.ore.copper.comment=Gera blocos de minério de cobre no mundo.
+for.config.world.generate.ore.tin=Gerar Estanho
+for.config.world.generate.ore.tin.comment=Gera blocos de minério de estanho no mundo.
 
-for.config.world.generate.beehives.amount=Beehives Generation Amount
-for.config.world.generate.beehives.amount.comment=Sets how many beehives spawn in the world.
-for.config.world.generate.beehives.debug=Debug Beehive Generation
+for.config.world.generate.beehives.amount=Quantidade de Geração de Colmeias
+for.config.world.generate.beehives.amount.comment=Define quantas colmeias surgem no mundo.
+for.config.world.generate.beehives.debug=Depurar Geração de Colmeias
 for.config.world.generate.beehives.debug.comment=Force Forestry to generate a beehive at every possible location. (This will break your world. Only useful to developers)
 
 for.config.world.generate.villagers=Generate Villagers
