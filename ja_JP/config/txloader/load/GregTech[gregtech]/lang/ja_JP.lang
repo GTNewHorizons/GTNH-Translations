@@ -4236,6 +4236,11 @@ GT5U.gui.text.hour=%s時間
 GT5U.gui.text.hour.plural=%s時間
 GT5U.gui.text.day=%s日
 GT5U.gui.text.day.plural=%s日
+GT5U.gui.text.year=%s year
+GT5U.gui.text.year.plural=%s years
+GT5U.infodata.time.completely_full=Completely full
+GT5U.infodata.time.completely_empty=Completely empty
+GT5U.infodata.time.over_9000=It's over 9000 years!!
 
 GT5U.gui.text.show-powerfail-layer=パワーフェイルを表示
 GT5U.gui.chat.powerfail=%s(%s、%s)に%s回パワーフェイルが発生(%s前)
@@ -8894,6 +8899,16 @@ GT5U.infodata.dimension.registered.yes=Dimension Registered: §aYes§r
 GT5U.infodata.dimension.registered.no=Dimension Registered: §cNo§r
 GT5U.infodata.yes=あり
 GT5U.infodata.no=なし
+GT5U.infodata.none=None
+GT5U.infodata.decay_warehouse.isotope=Isotope: %s
+GT5U.infodata.decay_warehouse.product=Product: %s
+GT5U.infodata.decay_warehouse.isotope_amount=Isotope Amount: %s
+GT5U.infodata.decay_warehouse.product_amount=Product Amount: %s
+GT5U.infodata.decay_warehouse.decay_rate=Decay Rate: %s
+GT5U.infodata.decay_warehouse.capacity=Capacity: %s
+GT5U.infodata.vacuum_conveyor.contents=Contents:
+GT5U.infodata.vacuum_conveyor.hatch_id=Hatch ID: %s
+GT5U.infodata.vacuum_conveyor.renamed=(Renamed to: %s)
 
 
 GT5U.infodata.world_accelerator.mode=加速器は%sモードで稼働中
@@ -8928,7 +8943,8 @@ GT5U.infodata.naquadah_refinery.coil_tier=コイルTier: %s
 
 GT5U.infodata.turbine.output=%s: %s EU/t
 GT5U.infodata.turbine.efficiency=現在の速度: %s %%
-GT5U.infodata.turbine.flow=最適な流量: %s L/%s (%s)
+GT5U.infodata.turbine.flow.t=Optimal Flow: %s/t (%s)
+GT5U.infodata.turbine.flow.s=Optimal Flow: %s/s (%s)
 GT5U.infodata.turbine.fuel=燃料の残量: %s L
 GT5U.infodata.turbine.dmg=タービンの損傷: %s %%
 GT5U.infodata.turbine.pollution=除去後の汚染排出率: %s %%
@@ -8954,6 +8970,7 @@ GT5U.infodata.integrated_ore_factory.parallelism=最大並列数: §9%s§r
 GT5U.infodata.pcb_factory.mei=最大エネルギー入力量: §e%s§r EU/t(*%s A) Tier: §e%s§r
 GT5U.infodata.pcb_factory.parallel=最大並列数: §a%s§r, 現在の並列数: §a%s§r
 GT5U.infodata.pcb_factory.upgrades=Upgrades: %s
+GT5U.infodata.pcb_factory.cooling_tower=%s Tier %s
 
 GT5U.infodata.pcb_upgrade_base.linked_at=Linked at: %s, %s, %s
 GT5U.infodata.pcb_upgrade_base.not_linked=Not linked
@@ -8979,8 +8996,8 @@ GT5U.infodata.wormhole_generator.status.inactive=ワームホールの状態: §
 GT5U.infodata.wormhole_generator.status.no_energy=ワームホールの状態: §7ハッチにエネルギー入力なし§f
 GT5U.infodata.wormhole_generator.diameter=ワームホールの直径: §b%s§r オングストローム
 GT5U.infodata.wormhole_generator.optimal_transfer_speed=最適な転送速度: §b%s§r EU/t
-GT5U.infodata.wormhole_generator.transferred=%s hatch (%sA %s) transferred §b%s§f EU (equivalent to %sA) with an efficiency of %s%% in the last %s seconds
-GT5U.infodata.wormhole_generator.received=%s hatch (%sA %s) received §b%s§f EU (equivalent to %sA) with an efficiency of %s%% in the last %s seconds
+GT5U.infodata.wormhole_generator.transferred=%s hatch (%sA %s) transferred §b%s§f EU (equivalent to %s§fA) with an efficiency of %s%% in the last %s§f seconds
+GT5U.infodata.wormhole_generator.received=%s hatch (%sA %s) received §b%s§f EU (equivalent to %s§fA) with an efficiency of %s%% in the last %s§f seconds
 GT5U.infodata.wormhole_generator.not_present=%sのハッチがありません
 
 GT5U.infodata.wormhole_generator.hatch.top=上面
@@ -9018,17 +9035,17 @@ GT5U.infodata.pubp.catalyst_history=Catalyst insertion history for this recipe c
 GT5U.infodata.pubp.catalyst_entry=%s: %s
 GT5U.infodata.pubp.quark_combination=Quark Combination correctly identified: %s
 
-GT5U.infodata.purification_unit_base.linked_at=This Purification Unit is linked to the Water Purification Plant at %d, %d, %d.
+GT5U.infodata.purification_unit_base.linked_at=This Purification Unit is linked to the Water Purification Plant at %s, %s, %s.
 GT5U.infodata.purification_unit_base.success_chance=Success chance: %s
 GT5U.infodata.purification_unit_base.not_linked=This Purification Unit is not linked to any Water Purification Plant.
 
 GT5U.infodata.purification_unit_degasser.control_signal=Current control signal (binary): 0b%s
 GT5U.infodata.purification_unit_degasser.output_multiplier=Current output multiplier: %s
-GT5U.infodata.purification_unit_degasser.fluid_inserted=Fluid inserted this cycle: %sL %s
-GT5U.infodata.purification_unit_degasser.bit=Bit %d status: %s
+GT5U.infodata.purification_unit_degasser.fluid_inserted=Fluid inserted this cycle: %s %s
+GT5U.infodata.purification_unit_degasser.bit=Bit %s status: %s
 GT5U.infodata.purification_unit_degasser.bit.ok=OK
 GT5U.infodata.purification_unit_degasser.bit.not_ok=NOT OK
-GT5U.infodata.purification_unit_flocculation.consumed=%s consumed this cycle: %sL
+GT5U.infodata.purification_unit_flocculation.consumed=%s consumed this cycle: %s
 GT5U.infodata.purification_unit_ph_adjustment.ph=Current pH Value: %s pH
 GT5U.infodata.purification_unit_plasma_heater.temperature=Current temperature: %sK
 GT5U.infodata.purification_unit_plasma_heater.heating_cycles=Heating cycles completed this run: %s
