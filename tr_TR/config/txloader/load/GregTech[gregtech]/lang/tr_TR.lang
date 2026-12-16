@@ -4236,6 +4236,11 @@ GT5U.gui.text.hour=%s saat
 GT5U.gui.text.hour.plural=%s saat
 GT5U.gui.text.day=%s gün
 GT5U.gui.text.day.plural=%s gün
+GT5U.gui.text.year=%s year
+GT5U.gui.text.year.plural=%s years
+GT5U.infodata.time.completely_full=Completely full
+GT5U.infodata.time.completely_empty=Completely empty
+GT5U.infodata.time.over_9000=It's over 9000 years!!
 
 GT5U.gui.text.show-powerfail-layer=Güç Kesintilerini Göster
 GT5U.gui.chat.powerfail=%s, %s konumunda, %s boyutunda %s kez güç kesintisi yaşadı, %s önce
@@ -8894,6 +8899,16 @@ GT5U.infodata.dimension.registered.yes=Boyut Kayıtlı: §aEvet§r
 GT5U.infodata.dimension.registered.no=Boyut Kayıtlı: §cHayır§r
 GT5U.infodata.yes=Evet
 GT5U.infodata.no=Hayır
+GT5U.infodata.none=None
+GT5U.infodata.decay_warehouse.isotope=Isotope: %s
+GT5U.infodata.decay_warehouse.product=Product: %s
+GT5U.infodata.decay_warehouse.isotope_amount=Isotope Amount: %s
+GT5U.infodata.decay_warehouse.product_amount=Product Amount: %s
+GT5U.infodata.decay_warehouse.decay_rate=Decay Rate: %s
+GT5U.infodata.decay_warehouse.capacity=Capacity: %s
+GT5U.infodata.vacuum_conveyor.contents=Contents:
+GT5U.infodata.vacuum_conveyor.hatch_id=Hatch ID: %s
+GT5U.infodata.vacuum_conveyor.renamed=(Renamed to: %s)
 
 
 GT5U.infodata.world_accelerator.mode=Hızlandırıcı %s modunda çalışıyor
@@ -8928,7 +8943,8 @@ GT5U.infodata.naquadah_refinery.coil_tier=Bobin Kademesi: %s
 
 GT5U.infodata.turbine.output=%s: %s EU/t
 GT5U.infodata.turbine.efficiency=Mevcut Hız: %s %%
-GT5U.infodata.turbine.flow=Optimal Akış: %s L/%s (%s)
+GT5U.infodata.turbine.flow.t=Optimal Flow: %s/t (%s)
+GT5U.infodata.turbine.flow.s=Optimal Flow: %s/s (%s)
 GT5U.infodata.turbine.fuel=Kalan Yakıt: %s L
 GT5U.infodata.turbine.dmg=Türbin Hasarı: %s %%
 GT5U.infodata.turbine.pollution=Kirlilik azaltıldı: %s %%
@@ -8954,6 +8970,7 @@ GT5U.infodata.integrated_ore_factory.parallelism=Maks Paralel: §9%s§r
 GT5U.infodata.pcb_factory.mei=Maks Enerji Kazancı: §e%s§r EU/t(*%s A) Kademe: §e%s§r
 GT5U.infodata.pcb_factory.parallel=Maks Paralel: §a%s§r, Mevcut Paralel: §a%s§r
 GT5U.infodata.pcb_factory.upgrades=Yükseltmeler: %s
+GT5U.infodata.pcb_factory.cooling_tower=%s Tier %s
 
 GT5U.infodata.pcb_upgrade_base.linked_at=Bağlı konum: %s, %s, %s
 GT5U.infodata.pcb_upgrade_base.not_linked=Bağlı değil
