@@ -3,33 +3,33 @@
 //**************************//
 
 //Items
-item.wirelessCraftingTerminal.name=Wireless Crafting Terminal
-item.infinityBoosterCard.name=Infinity Booster Card
-item.magnetCard.name=Magnet Card
-itemGroup.ae2wct=§9AE2 Wireless Crafting Terminal
+item.wirelessCraftingTerminal.name=Drahtlose Fertigungskonsole
+item.infinityBoosterCard.name=Unendliche Drahtlosverstärkerkarte
+item.magnetCard.name=Magnetkarte
+itemGroup.ae2wct=§9AE2 Drahtloses Werkbank-Terminal
 
 //Tooltips
 gui.tooltips.ae2wct.PressShift=Hold Shift for Info
-gui.tooltips.ae2wct.OnlyWorks=Only works when in Wireless Crafting Terminal slot!
-gui.tooltips.ae2wct.TitleDesc=Description
-gui.tooltips.ae2wct.InfinityBoosterDesc=Allows a linked AE2 Wireless Crafting Terminal to be used at any distance and across dimensions.
+gui.tooltips.ae2wct.OnlyWorks=Funktioniert nur im Slot der drahtlosen Fertigungskonsole
+gui.tooltips.ae2wct.TitleDesc=Beschreibung
+gui.tooltips.ae2wct.InfinityBoosterDesc=Ermöglicht es, eine verbundene AE2 Drahtlosfertigungskonsole über Dimensionen hinweg in jeder Distanz zu nutzen.
 gui.tooltips.ae2wct.MagnetDesc=A magnet that automagically inserts items into the AE network.
-gui.tooltips.ae2wct.MagnetDesc2=Right-click to set filter
+gui.tooltips.ae2wct.MagnetDesc2=Rechtsklick, um den Filter zu setzen
 gui.tooltips.ae2wct.LinkStatus=Link Status
 gui.tooltips.ae2wct.Installed=Installed
-gui.tooltips.ae2wct.NotInstalled=Not Installed
-gui.tooltips.ae2wct.Active=Active
-gui.tooltips.ae2wct.Inactive=Inactive
+gui.tooltips.ae2wct.NotInstalled=Nicht installiert
+gui.tooltips.ae2wct.Active=Aktiv
+gui.tooltips.ae2wct.Inactive=Inaktiv
 gui.tooltips.ae2wct.Status=Status
 gui.tooltips.ae2wct.EmptyTrash=Empty Trash
-gui.tooltips.ae2wct.EmptyTrashDesc=Delete contents of the Trash slot
-gui.tooltips.ae2wct.MagnetFilterTitle=Magnet Filter
-gui.tooltips.ae2wct.FilterMode=Filter Mode
+gui.tooltips.ae2wct.EmptyTrashDesc=Leere den Müll-Slot
+gui.tooltips.ae2wct.MagnetFilterTitle=Magnetfilter
+gui.tooltips.ae2wct.FilterMode=Filter-Modus
 gui.tooltips.ae2wct.Whitelisting=Whitelisting
 gui.tooltips.ae2wct.Blacklisting=Blacklisting
 gui.tooltips.ae2wct.MagnetActiveDesc1=Extra items added to inventory
 gui.tooltips.ae2wct.MagnetActiveDesc2=Extra items left on ground
-gui.tooltips.ae2wct.Not=Not
+gui.tooltips.ae2wct.Not=Nicht
 gui.tooltips.ae2wct.Using=Using
 gui.tooltips.ae2wct.Ignore=Ignore
 gui.tooltips.ae2wct.Ignoring=Ignoring
@@ -39,7 +39,7 @@ gui.tooltips.ae2wct.OreDict=Ore Dictionary
 gui.tooltips.ae2wct.FilteredItems=Filtered Items
 gui.tooltips.ae2wct.OrPress=or press
 gui.tooltips.ae2wct.Press=Press
-gui.tooltips.ae2wct.ToSwitchMode=to switch magnet mode
+gui.tooltips.ae2wct.ToSwitchMode=um zum Magnet-Modus zu wechseln
 
 //Labels
 gui.labels.ae2wct.WirelessTermLabel=Wireless Term
@@ -54,21 +54,21 @@ config.ae2wct.MineTweakerOverride=Enable MineTweaker Override (true=disables all
 
 //Achievements
 achievement.wctAchievement=Digital Crafting Over WiFi
-achievement.wctAchievement.desc=Craft a Wireless Crafting Terminal
+achievement.wctAchievement.desc=Fertige eine drahtlose Fertigungskonsole
 achievement.boosterAchievement=Interdimensional Crafting Sack
-achievement.boosterAchievement.desc=Aquire an Infinity Booster Card
+achievement.boosterAchievement.desc=Erwerbe eine unendliche Drahtlosverstärkerkarte
 achievement.magnetAchievement=Digital Hoover
-achievement.magnetAchievement.desc=Craft a Magnet Card
+achievement.magnetAchievement.desc=Fertige eine Magnetkarte
 
 //Chat Messages
-chatmessages.ae2wct.NoNetworkPower=Network has no power!
+chatmessages.ae2wct.NoNetworkPower=Netzwerk hat keine Energie!
 chatmessages.ae2wct.MagnetMode1=Magnet Card Deactivated
 chatmessages.ae2wct.MagnetMode2=Magnet Card Activated - Items not stored in AE network will be placed in inventory
 chatmessages.ae2wct.MagnetMode3=Magnet Card Activated - Items not stored in AE network will be left on ground
 chatmessages.ae2wct.InitializeMagnet=You must first right-click with the Magnet Card in hand before using the keybind!
 
 //Keybindings
-ae2wct.OpenTerminal=Open Wireless Crafting Terminal
-ae2wct.OpenMagnetFilter=Open Magnet Card Filter GUI
-ae2wct.SwitchMagnetMode=Activate/Deactivate Magnet Card
-key.categories.ae2wct=Wireless Crafting Terminal
+ae2wct.OpenTerminal=Öffne drahtlose Fertigungskonsole
+ae2wct.OpenMagnetFilter=Öffne Magnetkartenfilter-GUI
+ae2wct.SwitchMagnetMode=Aktiviere/Deaktiviere Magnetkarte
+key.categories.ae2wct=Drahtlose Fertigungskonsole
