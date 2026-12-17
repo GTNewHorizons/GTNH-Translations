@@ -20,6 +20,7 @@ detrav.scanner.found.texts.4= §ebüyük örnek§r.
 detrav.scanner.found.texts.5= §dçok büyük örnek§r.
 detrav.scanner.found.texts.6=%s bulundu
 detrav.scanner.found.fluid=Sıvı
+detrav.scanner.found.fluid_per_operation=Found %s %s/Op
 
 detrav.scanner.success=Tüm yığınlar başarıyla tarandı!
 detrav.scanner.fail.chunks=%s chunk üzerinde başarısız olundu. Bir dahaki sefere daha iyi şanslar!
@@ -43,7 +44,7 @@ gui.detrav.scanner.gibbl=gibbl
 gui.detrav.scanner.unknown_fluid=Bilinmeyen Sıvı adı!
 
 gui.detrav.scanner.tooltip.fluid_name=Sıvı Adı: %s
-gui.detrav.scanner.tooltip.fluid_amount=Sıvı Miktarı: %s L
+gui.detrav.scanner.tooltip.fluid_amount_per_operation=Fluid Amount: %s/Op
 gui.detrav.scanner.tooltip.no_fluid=Boş
 gui.detrav.scanner.tooltip.ore_pos=X: %d, Z: %d
 gui.detrav.scanner.tooltip.ore_depth=Y: %d
