@@ -20,6 +20,7 @@ detrav.scanner.found.texts.4= §eбольшой образец§r.
 detrav.scanner.found.texts.5= §dочень большой образец§r.
 detrav.scanner.found.texts.6=Найдено %s
 detrav.scanner.found.fluid=Жидкость
+detrav.scanner.found.fluid_per_operation=Found %s %s/Op
 
 detrav.scanner.success=Все чанки успешно просканированы!
 detrav.scanner.fail.chunks=Не удалось просканировать чанков: %s. Удачи в следующий раз!
@@ -43,7 +44,7 @@ gui.detrav.scanner.gibbl=gibbl
 gui.detrav.scanner.unknown_fluid=Неизвестное название жидкости!
 
 gui.detrav.scanner.tooltip.fluid_name=Название жидкости: %s
-gui.detrav.scanner.tooltip.fluid_amount=Количество жидкости: %s
+gui.detrav.scanner.tooltip.fluid_amount_per_operation=Fluid Amount: %s/Op
 gui.detrav.scanner.tooltip.no_fluid=Пусто
 gui.detrav.scanner.tooltip.ore_pos=X: %d, Z: %d
 gui.detrav.scanner.tooltip.ore_depth=Y: %d
