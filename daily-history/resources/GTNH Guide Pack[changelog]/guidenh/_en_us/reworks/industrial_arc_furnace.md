@@ -16,7 +16,7 @@ date: 2026-05-31
 <GameScene wrap="square" align="right">
   <ImportStructureLib controller="gregtech:gt.blockmachines:15548"/>
 </GameScene>
-The <Color id="GREEN">Industrial Arc Furnace (IAF)</Color> is an IV tier multiblock for extreme heating and disassembling of materials with an electric arc. The <Color id="GREEN">IAF</Color> is a direct upgrade from the singleblock arc furnace because it can run a variety of modes for different purposes and offers up to <Color id="RED">10x</Color> the speed, doubly perfect (8/4) overclocks, and <Color id="BLUE">1024</Color> parallels. <Color id="GREEN">Multi-Amp and Laser Energy Hatches</Color> are supported for serious overclocking. The <Color id="GREEN">IAF</Color> can also use plasma for most recipes, which is no longer available in singleblock arc furnaces.
+The <Color id="GREEN">Industrial Arc Furnace (IAF)</Color> is an IV tier multiblock for extreme heating and disassembling of materials with an electric arc. The <Color id="GREEN">IAF</Color> is a direct upgrade from the singleblock arc furnace because it can run a variety of modes for different purposes and offers up to <Color id="RED">10x</Color> the speed, doubly perfect (8/4) overclocks, and <Color id="BLUE">1024</Color> parallels. <Color id="GREEN">Laser energy hatches</Color> are not supported, but there can be several <Color id="GREEN">multi-amp or regular energy hatches</Color> for overclocking. The <Color id="GREEN">IAF</Color> can also use plasma for most recipes, which is no longer available in singleblock arc furnaces.
 <br clear="all"/>
 
 > [!NOTE]
