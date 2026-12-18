@@ -6791,7 +6791,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACRg.desc=建立一个最小的农场需�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.name=农场逻辑电路
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.desc=此芯片可以使你能够选择农场模式（与正确的电子管结合），不止是默认的林场。不过要是你只要木材的话，当我没说。 %n%n每个电子管可指定1/4的农场模式。
 
-# Quest: Changing Your Foresty Circuit Configuration
+# Quest: Changing Your Forestry Circuit Configuration
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.name=更改你的农场电路配置
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=林业MOD里面的电烙铁是用来将电子管连接到电路板上面的一种工具，电路板除了能放入林业榨汁机和离心机外，还可以通过在电路板上配置不同的电子管可以改变林业引擎的工作方式或者农场的工作模式。不过老实说，一般也就用来改改农场模式了。%n%n一旦电子管被焊接到电路板上后就就只能被更换而无法被移除。一旦放入电烙铁中的配方满足要求电路板就会自动焊接完毕，因此最好先放入电子管，检查确认无误后再放入电路板。%n%n电烙铁还可以将放入引擎、农场、榨汁机和离心机中的电路板拆卸下来。具体操作方法是打开机器的GUI，拿着电烙铁点击电路板。
 
@@ -9148,7 +9148,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhg.desc=聚变处在游戏后期，但�
 
 # Quest: A Second Reactor?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.name=第二座反应堆？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.desc=现在，为什么不呢？你现在应该更有能力负担起它了，而且3级聚变解锁了一个更简单的镅配方，这可以让你能够更轻松地制造第二座3级聚变。你可能不想等那么久，也许你已经熔炼了大量的锭，或是用上了世界加速器？%n%n无论如何，无论你在做什么，在目前，两座氦等离子体聚变肯定足够了。当然，锡等离子体更强，不过将锡转化为银的分子重组仪配方，现在无法在单方块机器中使用了，所以你应该想要更简单的选择（有了两座聚变选择范围大大拓展）。2x的超频，只要准备好不错的等离子涡轮，你就能获得百万EU/t的发电功率。%n%n如果你想继续扩展，你可以看看终止于虚恩等离子体的MK-II聚变反应链。此过程使用MK-I聚变反应链中的力量等离子体，因此需要这5个聚变配方，再加上另外5个。尽管这是一个极其强大的发电选项，但你现在不太可能需要这种规模的东西。但请记住，你可能在UHV或UEV阶段中需要它。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhw.desc=现在，为什么不呢？你现在应该更有能力负担起它了，而且3级聚变解锁了一个更简单的镅配方，这可以让你能够更轻松地制造第二座3级聚变。你可能不想等那么久，也许你已经熔炼了大量的锭，或是用上了世界加速器？%n%n无论如何，无论你在做什么，在目前，两座氦等离子体聚变肯定足够了。当然，锡等离子体更强，不过将产出的锡转化为银的分子重组仪配方，现在无法在单方块机器中使用了，所以你应该想要更简单的选择（有了两座聚变选择范围大大拓展）。2x的超频，只要准备好不错的等离子涡轮，你就能获得百万EU/t的发电功率。%n%n如果你想继续扩展，你可以看看终止于虚恩等离子体的MK-II聚变反应链。此过程使用MK-I聚变反应链中的力量等离子体，因此需要这5个聚变配方，再加上另外5个。尽管这是一个极其强大的发电选项，但你现在不太可能需要这种规模的东西。但请记住，你可能在UHV或UEV阶段中需要它。
 
 
 ## Quest Line: Space Race
@@ -9945,53 +9945,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=好吧，你有了台电脑，�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=基础能量显示
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=在这一部分，我们将学习如何使用适配器。将它放在你工业高炉连着的电池箱旁边，并用线缆将它连接到计算机。%n现在让我们在计算机上键入“lua”以打开LUA环境，在LUA环境中可以直接进行测试，不需要担心反复保存调试程序的麻烦。%n%n键入“component.list()”，会显示一个包含组件中所有.list的表。我们正在寻找的是gt_batterybuffer。%n如果附近有太多东西，可能无法显示完全，而搜索整个组件列表的方式对于初学者来说太高级了。%n%n现在为它分配一个变量，例如“a = component.gt_batterybuffer”。现在我们可以调用“a”来查看batteryBuffer有哪些方法。%n我们在这个例子中将使用的是“getBatteryCharge”方法。因此输入“a.getBatteryCharge(1)”，就会从组件gt_batterybuffer存储空间的第一格调用方法getBatteryCharge。%n%n因此，如果我们使用的是2x2电池箱，就可以键入“for i=1, 4 do print(a.getBatteryCharge(i)) end”%n现在你就能看到所有电池的EU值了。那我们可以做些什么呢？%n%n试着定义变量“batteryCharge = 0”，然后执行“for i = 1,4 for batteryCharge = batteryCharge + a.getBatteryCharge(i) end”%n%n现在键入“print(batteryCharge)”就会显示总电量。%n%n这儿有一个使用它的程序示例。把它放入磁盘驱动器，然后键入“install”，然后按照提示将其安装到C:中。然后编辑、测试，确定它是如何工作的。%n%n我想这就足够了。恭喜！多多实验学习，不要忘记尽可能多地查查谷歌（或是别的搜索引擎）！%n这个任务线将来会再次更新，但我想目前为止这是一个很好的结束点。
 
-# Quest: Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物-第一阶
+# Quest: Online Shopping?
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物？
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=嘿，用比特币！
-
-# Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=购买网卡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=我会卖给你一个6比特币的网卡。
-
-# Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=购买第一阶无线网卡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=我会卖给你一个12比特币的一阶无线网卡。
-
-# Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=购买第一阶内存
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=我会卖给你一对4比特币的一阶内存。
-
-# Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=购买第一阶显卡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=我会卖给你一个4比特币的一阶显卡。
-
-# Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=购买线缆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=我会卖给你2比特币的16根线缆。
-
-# Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=购买第一阶显示屏
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=我会卖给你一个3比特币的一阶显示屏。
-
-# Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=购买第一阶硬盘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=我会卖给你一个8比特币的一阶硬盘。
-
-# Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=购买软盘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=我会卖给你一个1比特币的软盘。
-
-# Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=购买键盘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=我会卖给你一个2比特币的键盘。
-
-# Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=购买第一阶简易微芯片
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=我会卖给你一个2比特币的第一阶简易微芯片。
-
-# Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=硬币转换
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=用32个Doge币换1个比特币。
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=伪装方块
@@ -11343,7 +11299,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABag.desc=一只非同寻常的蜜蜂。�
 
 # Quest: Gassy Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.name=气体蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=这有一大群的产气蜜蜂，让我们先来培育其中的一种吧。%n%n§3这是许多与气体相关的蜜蜂的起点。查查NEI吧，也许你能找到些目标。%n%n[note]氙蜂也许是最有用的一个，你可以把它用于虚空采矿机，或者工业高炉的保护气以减少烧制时间。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=这有一大群的产气蜜蜂，让我们先来培育其中的一种吧。查查NEI吧，也许你能找到些目标。%n%n[note]氙蜂也许是最有用的一个，你可以把它用于虚空采矿机，或者工业高炉的保护气以减少烧制时间。[/note]
 
 # Quest: Naga
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.name=娜迦
