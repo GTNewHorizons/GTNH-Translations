@@ -155,35 +155,35 @@ gt.ore.stone.netherrack=Nether
 gt.ore.stone.endstone=End
 gt.ore.stone.blackgranite=Black Granite
 gt.ore.stone.redgranite=Red Granite
-gt.ore.stone.marble=Marble
-gt.ore.stone.basalt=Basalt
+gt.ore.stone.marble=Mármore
+gt.ore.stone.basalt=Basalto
 gt.ore.stone.moon=Lua
 gt.ore.stone.mars=Marte
-gt.ore.stone.asteroid=Asteroid
-gt.ore.stone.phobos=Phobos
+gt.ore.stone.asteroid=Asteroide
+gt.ore.stone.phobos=Fobos
 gt.ore.stone.deimos=Deimos
 gt.ore.stone.ceres=Ceres
 gt.ore.stone.io=Io
 gt.ore.stone.europa=Europa
-gt.ore.stone.ganymede=Ganymede
-gt.ore.stone.callisto=Callisto
-gt.ore.stone.enceladus=Enceladus
-gt.ore.stone.titan=Titan
+gt.ore.stone.ganymede=Ganímedes
+gt.ore.stone.callisto=Calisto
+gt.ore.stone.enceladus=Encélado
+gt.ore.stone.titan=Titã
 gt.ore.stone.miranda=Miranda
 gt.ore.stone.oberon=Oberon
-gt.ore.stone.proteus=Proteus
-gt.ore.stone.triton=Triton
-gt.ore.stone.pluto=Pluto
+gt.ore.stone.proteus=Proteu
+gt.ore.stone.triton=Tritão
+gt.ore.stone.pluto=Plutão
 gt.ore.stone.haumea=Haumea
 gt.ore.stone.makemake=Makemake
-gt.ore.stone.venus=Venus
-gt.ore.stone.mercury=Mercury
+gt.ore.stone.venus=Vênus
+gt.ore.stone.mercury=Mercúrio
 gt.ore.stone.alphacentauri=Alpha Centauri
 gt.ore.stone.tcetie=T Ceti E
 gt.ore.stone.vegab=Vega B
 gt.ore.stone.barnardae=Barnarda E
 gt.ore.stone.barnardaf=Barnarda F
-gt.ore.stone.horus=Horus
+gt.ore.stone.horus=Hórus
 gt.ore.stone.anubisandmaahes=Anubis And Maahes
 gt.ore.stone.packedice=Packed Ice
 gt.ore.stone.sethice=Seth Ice
@@ -3145,6 +3145,9 @@ GT5U.machines.item_distributor.distribution.tooltip=Itens por lado
 GT5U.machines.item_distributor.open_config_panel.tooltip=Items/Side Configuration
 GT5U.machines.item_distributor.config_panel=Set Items/Side
 GT5U.machines.stocking_bus.cannot_set_slot=§8Não é possível definir o slot enquanto o modo de puxar automático estiver ativado
+GT5U.machines.stocking_bus.middle_click_rename=§8Ctrl + Middle-click to rename
+GT5U.machines.stocking_bus.rename_item=Rename Item
+GT5U.machines.stocking_bus.rename_item.hint=§8Leave empty to reset
 GT5U.machines.stocking_bus.auto_pull.tooltip.1=Clique para alternar o puxamento automático de itens do ME.
 GT5U.machines.stocking_bus.auto_pull.tooltip.2=Clique com o botão direito para editar parâmetros adicionais.
 GT5U.machines.stocking_bus.min_stack_size=Tamanho Mínimo da Pilha
@@ -3239,6 +3242,7 @@ channels.gregtech.solenoid=Define o nível da Bobina Supercondutora Solenoide. C
 channels.gregtech.capacitor=Define o nível do Capacitor Lapotrônico. Começa em §6Vazio§r no valor 1 e termina em §6UMV§r no valor 10.
 channels.gregtech.height=Define a altura das fatias repetíveis. O intervalo válido varia de multibloco para multibloco.
 channels.gregtech.length=Define o comprimento das fatias repetíveis. O intervalo válido varia de multibloco para multibloco.
+channels.gregtech.width=Decides the width of repeatable slices. Valid range varies from multi to multi.
 channels.gregtech.pipe=Define o nível do Revestimento de Tubo. Começa em §6Revestimento de Tubo de Bronze§r no valor 1 e termina em §6Revestimento de Tubo de Aço de Tungstênio§r no valor 4.
 channels.gregtech.item_pipe=Define o nível do Revestimento de Tubo de Itens. Começa em §6Revestimento de Tubo de Itens de Estanho§r no valor 1 e termina em §6Revestimento de Tubo de Itens de Plutônio Negro§r no valor 8.
 channels.gregtech.cell=Define o nível da Célula de Energia Redox de Vanádio. Começa em §6EV§r no valor 1 e termina em §6UHV§r no valor 6.
@@ -3279,6 +3283,7 @@ channels.gregtech.subchannel.solenoid=Solenoid Tier
 channels.gregtech.subchannel.lsc_capacitor=Capacitor Tier
 channels.gregtech.subchannel.structure_height=Structure Height
 channels.gregtech.subchannel.structure_length=Structure Length
+channels.gregtech.subchannel.structure_width=Structure Width
 channels.gregtech.subchannel.pipe_casing=Pipe Casing Tier
 channels.gregtech.subchannel.item_pipe_casing=Item Pipe Casing Tier
 channels.gregtech.subchannel.pss_cell=Vanadium Redox Power Cell Tier
@@ -4148,45 +4153,45 @@ GT5U.gui.text.fusion_computer.hit_to_start=Bata com um Martelo Macio para (re)in
 GT5U.gui.text.fusion_computer.running_perfectly=Funcionando perfeitamente.
 
 GT5U.gui.text.structure_error.large_fluid_extractor_not_enough_casings=Not enough casings: need %d, but\nhave %d.
-GT5U.gui.text.wormhole_generator.missing_entangled_singularity=§7Missing Entangled Singularity§f
-GT5U.gui.text.wormhole_generator.status.no_destination=§7Wormhole status: §cNo destination§f
-GT5U.gui.text.wormhole_generator.status.decaying=§7Wormhole status: §6Decaying§f
-GT5U.gui.text.wormhole_generator.status.active=§7Wormhole status: §bActive§f
-GT5U.gui.text.wormhole_generator.status.inactive=§7Wormhole status: Inactive§f
-GT5U.gui.text.wormhole_generator.diameter=§7Wormhole diameter: §b%s§7 Å§f
-GT5U.gui.text.wormhole_generator.max_io=§7Max I/O per hatch:\n§b%s§7 EU/t§f
+GT5U.gui.text.wormhole_generator.missing_entangled_singularity=§7Singularidade Entrelaçada Ausente§f
+GT5U.gui.text.wormhole_generator.status.no_destination=§7Status do buraco de minhoca: §cSem destino§f
+GT5U.gui.text.wormhole_generator.status.decaying=§7Status do buraco de minhoca: §6Decaindo§f
+GT5U.gui.text.wormhole_generator.status.active=§7Status do buraco de minhoca: §bAtivo§f
+GT5U.gui.text.wormhole_generator.status.inactive=§7Status do buraco de minhoca: Inativo§f
+GT5U.gui.text.wormhole_generator.diameter=§7Diâmetro do buraco de minhoca: §b%s§7 Å§f
+GT5U.gui.text.wormhole_generator.max_io=§7E/S Máx. por válvula:\n§b%s§7 EU/t§f
 
 GT5U.gui.text.status.active=Ativo
 GT5U.gui.text.status.online=On-line
 GT5U.gui.text.status.offline=Desconectado
 GT5U.gui.text.status.disabled=Desativado
-GT5U.gui.text.status.incomplete=Incomplete Structure
+GT5U.gui.text.status.incomplete=Estrutura Incompleta
 GT5U.gui.text.x=X:
 GT5U.gui.text.y=Y:
 GT5U.gui.text.z=Z:
-GT5U.gui.text.dim=Dim:
-GT5U.gui.text.dim.valid=Dim Valid: Yes
-GT5U.gui.text.dim.invalid=Dim Valid: No
+GT5U.gui.text.dim=Dimensão:
+GT5U.gui.text.dim.valid=Dim Válida: Sim
+GT5U.gui.text.dim.invalid=Dim Válida: Não
 
 GT5U.gui.title.unknown=Desconhecido
-GT5U.gui.text.item_amount=Item Amount
+GT5U.gui.text.item_amount=Quantidade de Itens
 
 GT5U.gui.circuit.generic.data_display.off=Desligado
 GT5U.gui.circuit.generic.data_display.on=Ligado
 GT5U.gui.circuit.data_description.delay=Atraso
-GT5U.gui.circuit.data_description.length=Length
-GT5U.gui.circuit.data_description.rs_on=RS => ON
-GT5U.gui.circuit.data_description.rs_off=RS => OFF
+GT5U.gui.circuit.data_description.length=Comprimento
+GT5U.gui.circuit.data_description.rs_on=RS => LIGADO
+GT5U.gui.circuit.data_description.rs_off=RS => DESLIGADO
 
-GT5U.gui.circuit.basic.name=Basic Logic
-GT5U.gui.circuit.basic.description=Regular Logic Gates
+GT5U.gui.circuit.basic.name=Lógica Básica
+GT5U.gui.circuit.basic.description=Portas Lógicas Comuns
 GT5U.gui.circuit.data_description.or=OR
 GT5U.gui.circuit.data_description.nor=NOR
 GT5U.gui.circuit.data_description.xor=XOR
 GT5U.gui.circuit.data_description.xnor=XNOR
 GT5U.gui.circuit.data_description.and=AND
 GT5U.gui.circuit.data_description.nand=NAND
-GT5U.gui.circuit.data_description.invert=INVERT
+GT5U.gui.circuit.data_description.invert=INVERTER
 GT5U.gui.circuit.data_description.bit_or=BIT_OR
 GT5U.gui.circuit.data_description.bit_nor=BIT_NOR
 GT5U.gui.circuit.data_description.bit_xor=BIT_XOR
@@ -4194,48 +4199,48 @@ GT5U.gui.circuit.data_description.bit_xnor=BIT_XNOR
 GT5U.gui.circuit.data_description.bit_and=BIT_AND
 GT5U.gui.circuit.data_description.bit_nand=BIT_NAND
 GT5U.gui.circuit.data_description.bit_invert=BIT_INVERT
-GT5U.gui.circuit.bit_and.name=Hardcode Bit-AND
-GT5U.gui.circuit.bit_and.description=( signal & this ) != 0
+GT5U.gui.circuit.bit_and.name=Bit-AND Fixo
+GT5U.gui.circuit.bit_and.description=( sinal & este ) != 0
 GT5U.gui.circuit.bit_and.data_description=Bit %d:
-GT5U.gui.circuit.combination_lock.name=Combination Lock
-GT5U.gui.circuit.combination_lock.description=Checks Combinations
-GT5U.gui.circuit.combination_lock.data_description=Power %d
-GT5U.gui.circuit.equals.name=Equals
-GT5U.gui.circuit.equals.description=signal == this
-GT5U.gui.circuit.equals.data_description.signal=Signal
-GT5U.gui.circuit.equals.data_description.equal=Equal
-GT5U.gui.circuit.equals.data_description.unequal=Unequal
-GT5U.gui.circuit.pulser.name=Pulser
-GT5U.gui.circuit.pulser.description=Limits & Lengthens
-GT5U.gui.circuit.pulser.data_description.rs_out=RS Out
-GT5U.gui.circuit.pulser.data_display.highest=HIGHEST
-GT5U.gui.circuit.pulser.data_display.lowest=LOWEST
-GT5U.gui.circuit.randomizer.name=Randomizer
-GT5U.gui.circuit.randomizer.description=Randomizes Redstone
+GT5U.gui.circuit.combination_lock.name=Trava de Combinação
+GT5U.gui.circuit.combination_lock.description=Verifica Combinações
+GT5U.gui.circuit.combination_lock.data_description=Energia %d
+GT5U.gui.circuit.equals.name=Igual a
+GT5U.gui.circuit.equals.description=sinal == este
+GT5U.gui.circuit.equals.data_description.signal=Sinal
+GT5U.gui.circuit.equals.data_description.equal=Igual
+GT5U.gui.circuit.equals.data_description.unequal=Desigual
+GT5U.gui.circuit.pulser.name=Pulsador
+GT5U.gui.circuit.pulser.description=Limita e Prolonga
+GT5U.gui.circuit.pulser.data_description.rs_out=Saída RS
+GT5U.gui.circuit.pulser.data_display.highest=MAIS ALTO
+GT5U.gui.circuit.pulser.data_display.lowest=MAIS BAIXO
+GT5U.gui.circuit.randomizer.name=Randomizador
+GT5U.gui.circuit.randomizer.description=Randomiza Redstone
 GT5U.gui.circuit.randomizer.data_description.status=Status
-GT5U.gui.circuit.redstone_meter.name=Redstone Meter
-GT5U.gui.circuit.redstone_meter.description=Checks Boundaries
-GT5U.gui.circuit.redstone_meter.data_description.lower=Lower
-GT5U.gui.circuit.redstone_meter.data_description.upper=Upper
-GT5U.gui.circuit.redstone_meter.data_description.invert=Invert:
-GT5U.gui.circuit.redstone_meter.data_description.rs_out=RS Out:
-GT5U.gui.circuit.repeater.name=Repeater
-GT5U.gui.circuit.repeater.description=Delays RS-Signal
+GT5U.gui.circuit.redstone_meter.name=Medidor de Redstone
+GT5U.gui.circuit.redstone_meter.description=Verifica Limites
+GT5U.gui.circuit.redstone_meter.data_description.lower=Inferior
+GT5U.gui.circuit.redstone_meter.data_description.upper=Superior
+GT5U.gui.circuit.redstone_meter.data_description.invert=Inverter:
+GT5U.gui.circuit.redstone_meter.data_description.rs_out=Saída RS:
+GT5U.gui.circuit.repeater.name=Repetidor
+GT5U.gui.circuit.repeater.description=Atrasa Sinal RS
 GT5U.gui.circuit.timer.name=Temporizador
-GT5U.gui.circuit.timer.description=Pulses Redstone
-GT5U.gui.circuit.timer.data_description.pulses=Pulses
+GT5U.gui.circuit.timer.description=Pulsa Redstone
+GT5U.gui.circuit.timer.data_description.pulses=Pulsos
 GT5U.gui.circuit.timer.data_description.time=Tempo
 
 GT5U.gui.text.tick=%s tick
 GT5U.gui.text.tick.plural=%s ticks
-GT5U.gui.text.second=%s second
+GT5U.gui.text.second=%s segundo
 GT5U.gui.text.second.plural=%s segundos
 GT5U.gui.text.minute=%s minuto
 GT5U.gui.text.minute.plural=%s minutos
-GT5U.gui.text.hour=%s hour
-GT5U.gui.text.hour.plural=%s hours
-GT5U.gui.text.day=%s day
-GT5U.gui.text.day.plural=%s days
+GT5U.gui.text.hour=%s hora
+GT5U.gui.text.hour.plural=%s horas
+GT5U.gui.text.day=%s dia
+GT5U.gui.text.day.plural=%s dias
 GT5U.gui.text.year=%s year
 GT5U.gui.text.year.plural=%s years
 GT5U.infodata.time.completely_full=Completely full
@@ -4243,44 +4248,44 @@ GT5U.infodata.time.completely_empty=Completely empty
 GT5U.infodata.time.over_9000=It's over 9000 years!!
 
 GT5U.gui.text.show-powerfail-layer=Mostrar falhas de energia
-GT5U.gui.chat.powerfail=%s at %s in %s powerfailed %s time %s ago
-GT5U.gui.chat.powerfail.plural=%s at %s in %s powerfailed %s times %s ago
-GT5U.gui.chat.powerfail.waypoint=%s (%s time, %s ago)
-GT5U.gui.chat.powerfail.waypoint.plural=%s (%s times, %s ago)
+GT5U.gui.chat.powerfail=%s em %s na %s teve queda de energia %s vez há %s
+GT5U.gui.chat.powerfail.plural=%s em %s na %s teve queda de energia %s vezes há %s
+GT5U.gui.chat.powerfail.waypoint=%s (%s vez, há %s)
+GT5U.gui.chat.powerfail.waypoint.plural=%s (%s vezes, há %s)
 
-GT5U.gui.chat.powerfail.waypoint.tooltip=Machine: %s\nLocation: %s\nCount: %s\nLast Occurrence: %s\nPress %s to clear
+GT5U.gui.chat.powerfail.waypoint.tooltip=Máquina: %s\nLocalização: %s\nContagem: %s\nÚltima Ocorrência: %s\nPressione %s para limpar
 
-GT5U.gui.chat.powerfail.hint=§7Use /powerfails help for more info.
+GT5U.gui.chat.powerfail.hint=§7Use /powerfails help para mais informações.
 
-GT5U.gui.chat.powerfail.login=You have %s uncleared powerfail.
-GT5U.gui.chat.powerfail.login.plural=You have %s uncleared powerfails.
+GT5U.gui.chat.powerfail.login=Você tem %s queda de energia não limpa.
+GT5U.gui.chat.powerfail.login.plural=Você tem %s quedas de energia não limpas.
 
-GT5U.gui.chat.powerfail.cleared=Cleared all of your powerfails.
-GT5U.gui.chat.powerfail.cleared-dim=Cleared all of your powerfails in the current dimension.
+GT5U.gui.chat.powerfail.cleared=Todas as suas quedas de energia foram limpas.
+GT5U.gui.chat.powerfail.cleared-dim=Todas as suas quedas de energia na dimensão atual foram limpas.
 
-GT5U.gui.chat.powerfail.list.none=No powerfails have occurred.
-GT5U.gui.chat.powerfail.list.uncleared-header=Uncleared powerfails:
+GT5U.gui.chat.powerfail.list.none=Nenhuma queda de energia ocorreu.
+GT5U.gui.chat.powerfail.list.uncleared-header=Quedas de energia não limpas:
 GT5U.gui.chat.powerfail.list.entry=- %s
-GT5U.gui.chat.powerfail.list.truncated=%s additional powerfails truncated
+GT5U.gui.chat.powerfail.list.truncated=%s quedas de energia adicionais omitidas
 
-GT5U.gui.chat.powerfail.shown=Enabled powerfail overlay rendering.
-GT5U.gui.chat.powerfail.hidden=Disabled powerfail overlay rendering.
+GT5U.gui.chat.powerfail.shown=Renderização de sobreposição de quedas de energia ativada.
+GT5U.gui.chat.powerfail.hidden=Renderização de sobreposição de quedas de energia desativada.
 
-GT5U.gui.text.BeamlineHatch.blacklist=Blacklist Selection
-GT5U.gui.text.BeamlineHatch.emptylist=No list to choose from
+GT5U.gui.text.BeamlineHatch.blacklist=Seleção de Lista Negra
+GT5U.gui.text.BeamlineHatch.emptylist=Nenhuma lista para escolher
 
 # LHC and beamcrafting
 
-GT5U.gui.text.LHC.beamenergykeV=Current Beam Energy %seV
-GT5U.gui.text.LHC.beamrate=Current Beam Rate
-GT5U.gui.text.LHC.powercost=Current Power Draw: %s EU/t
+GT5U.gui.text.LHC.beamenergykeV=Energia Atual do Feixe %seV
+GT5U.gui.text.LHC.beamrate=Taxa Atual do Feixe
+GT5U.gui.text.LHC.powercost=Consumo Atual de Energia: %s EU/t
 GT5U.gui.text.LHC.status=Status: %s
 GT5U.gui.text.LHC.off=Desligado
-GT5U.gui.text.LHC.acceleratormode=Accelerating beam...
-GT5U.gui.text.LHC.collidermode=Colliding beam...
-GT5U.gui.text.LHC.completedcycles=Completed Cycles
-GT5U.gui.text.LHC.targetbeamenergyeV=Target Beam Energy (eV)
-GT5U.gui.text.LHC.maxaccelerationcycles=Max Acceleration Cycles
+GT5U.gui.text.LHC.acceleratormode=Acelerando feixe...
+GT5U.gui.text.LHC.collidermode=Colidindo feixe...
+GT5U.gui.text.LHC.completedcycles=Ciclos Concluídos
+GT5U.gui.text.LHC.targetbeamenergyeV=Energia Alvo do Feixe (eV)
+GT5U.gui.text.LHC.maxaccelerationcycles=Máx. de Ciclos de Aceleração
 GT5U.gui.text.LHC.calc.title=Calculator
 GT5U.gui.text.LHC.calc.inputbeamenergyeV=Input Beam Energy (eV)
 GT5U.gui.text.LHC.calc.inputbeamrate=Input Beam Rate
@@ -4292,34 +4297,34 @@ GT5U.gui.text.LHC.boostmode=Beam Booster
 GT5U.gui.text.LHC.boostmode.none=Booster Fluid: None
 GT5U.gui.text.LHC.boostmode.fluid=Booster Fluid: %s
 GT5U.gui.text.LHC.boostmode.restart=Restart machine to apply
-GT5U.gui.text.beamcrafter.guiheadercrafting=Current Particles Required
-GT5U.gui.text.beamcrafter.guiheaderbuffer=Current Particle Buffer
+GT5U.gui.text.beamcrafter.guiheadercrafting=Partículas Atuais Necessárias
+GT5U.gui.text.beamcrafter.guiheaderbuffer=Buffer Atual de Partículas
 
-gt.blockmachines.multimachine.beamcrafting.beamcrafter.dumpbuffer=Click to dump
-gt.blockmachines.multimachine.beamcrafting.beamsplitter.machinetypefake=Beam Splitter, Bean Splitter
+gt.blockmachines.multimachine.beamcrafting.beamcrafter.dumpbuffer=Clique para descartar
+gt.blockmachines.multimachine.beamcrafting.beamsplitter.machinetypefake=Divisor de Feixe, Divisor de Feijão
 
-gt.blockmachines.multimachine.beamcrafting.ttcasing=Collider Casing
-gt.blockmachines.multimachine.beamcrafting.ttshieldacccasing=Shielded Accelerator Casing
-gt.blockmachines.multimachine.beamcrafting.ttshieldaccglass=Shielded Accelerator Glass
+gt.blockmachines.multimachine.beamcrafting.ttcasing=Revestimento do Colisor
+gt.blockmachines.multimachine.beamcrafting.ttshieldacccasing=Revestimento de Acelerador Blindado
+gt.blockmachines.multimachine.beamcrafting.ttshieldaccglass=Vidro de Acelerador Blindado
 gt.blockmachines.multimachine.beamcrafting.ttgratecasing=Grate Machine Casing
-gt.blockmachines.multimachine.beamcrafting.ttanyneonite=Neonite (any color)
-gt.blockmachines.multimachine.beamcrafting.ttbeamouthatchfiltered.description1=Allows blacklisting of specific particle types in the Large Hadron Collider (LHC)
-gt.blockmachines.multimachine.beamcrafting.ttbeamouthatchfiltered.description2=Right click to open the GUI and change selections
-gt.blockmachines.multimachine.beamcrafting.beamstabilizer.gui.targetbeamrate=Target Beam Rate:
-gt.blockmachines.multimachine.beamcrafting.machineoff=Machine is off
+gt.blockmachines.multimachine.beamcrafting.ttanyneonite=Neonita (qualquer cor)
+gt.blockmachines.multimachine.beamcrafting.ttbeamouthatchfiltered.description1=Permite colocar tipos específicos de partículas na lista negra no Grande Colisor de Hádrons (LHC)
+gt.blockmachines.multimachine.beamcrafting.ttbeamouthatchfiltered.description2=Clique direito para abrir a interface e alterar as seleções
+gt.blockmachines.multimachine.beamcrafting.beamstabilizer.gui.targetbeamrate=Taxa Alvo do Feixe:
+gt.blockmachines.multimachine.beamcrafting.machineoff=A máquina está desligada
 
-GT5U.gui.text.contributors.panel.open=Open Contributor List
-GT5U.gui.text.contributors.header=Contributors
-GT5U.gui.text.contributors.projectlead=Project Lead
-GT5U.gui.text.contributors.programming=Programming
+GT5U.gui.text.contributors.panel.open=Abrir Lista de Contribuidores
+GT5U.gui.text.contributors.header=Contribuidores
+GT5U.gui.text.contributors.projectlead=Líder do Projeto
+GT5U.gui.text.contributors.programming=Programação
 GT5U.gui.text.contributors.textures=Texturas
 GT5U.gui.text.contributors.rendering=Renderização
 GT5U.gui.text.contributors.structure=Estrutura
-GT5U.gui.text.contributors.playtesting=Playtesting
-GT5U.gui.tooltip.behaviour.cover_tool.data=Stored Cover Data:
-GT5U.gui.tooltip.behaviour.cover_tool.cover_copy_paste=Can copy/paste cover data.
+GT5U.gui.text.contributors.playtesting=Testes de Jogo
+GT5U.gui.tooltip.behaviour.cover_tool.data=Dados de Tampa Armazenados:
+GT5U.gui.tooltip.behaviour.cover_tool.cover_copy_paste=Pode copiar/colar dados de tampa.
 
-GT5U.gui.chat.bindcentre=Successfully bound to Drone Centre.
+GT5U.gui.chat.bindcentre=Vinculado ao Centro de Drones com sucesso.
 
 # Chat messages
 GT5U.chat.air_filter.area=O filtro de ar elétrico agora está funcionando em uma área de %sx%s
@@ -4513,169 +4518,169 @@ GT5U.chat.wireless.negative_balance=Cannot set a users energy network to a negat
 GT5U.chat.wireless.no_network=User %s has no global energy network.
 GT5U.chat.wireless.rejoined=User %s rejoined their own global energy network.
 GT5U.chat.wireless.same_network=They are already in the same network!
-GT5U.gui.chat.drone_level_low=Upgrade to a T4 drone to activate the teleport function
+GT5U.gui.chat.drone_level_low=Atualize para um drone T4 para ativar a função de teleporte
 # chats
-GT5U.chat.dragon_blood_shards_dropped=%s Shards of Dragons Blood have crystallized into a metallic form.
-GT5U.chat.void_miner.mode.black_list=Mode: Blacklist
-GT5U.chat.void_miner.mode.white_list=Mode: Whitelist
-GT5U.chat.machine.batch_mode.enable=Batch Mode: Enabled
-GT5U.chat.machine.batch_mode.disable=Batch Mode: Disabled
-GT5U.chat.turbine.fitting.loose=Fitting: Loose - More Flow
-GT5U.chat.turbine.fitting.tight=Fitting: Tight - More Efficiency
-GT5U.chat.machine.processing.enable=Machine Processing: Enabled
-GT5U.chat.machine.processing.disable=Machine Processing: Disabled
+GT5U.chat.dragon_blood_shards_dropped=%s Fragmentos de Sangue de Dragão cristalizaram-se em forma metálica.
+GT5U.chat.void_miner.mode.black_list=Modo: Lista Negra
+GT5U.chat.void_miner.mode.white_list=Modo: Lista Branca
+GT5U.chat.machine.batch_mode.enable=Modo em Lote: Ativado
+GT5U.chat.machine.batch_mode.disable=Modo em Lote: Desativado
+GT5U.chat.turbine.fitting.loose=Encaixe: Folgado - Mais Fluxo
+GT5U.chat.turbine.fitting.tight=Encaixe: Apertado - Mais Eficiência
+GT5U.chat.machine.processing.enable=Processamento da Máquina: Ativado
+GT5U.chat.machine.processing.disable=Processamento da Máquina: Desativado
 GT5U.chat.pipe.processing.enable=Cover Processing: Enabled
 GT5U.chat.pipe.processing.disable=Cover Processing: Disabled
-GT5U.chat.machine.redstone_output_set.strong=Redstone Output at Side %s set to: Strong
-GT5U.chat.machine.redstone_output_set.weak=Redstone Output at Side %s set to: Weak
-GT5U.chat.machine.auto_input.disable=Auto-Input: Disabled
-GT5U.chat.machine.auto_input.enable=Auto-Input: Enabled
-GT5U.chat.machine.auto_output.disable=Auto-Output: Disabled
-GT5U.chat.machine.auto_output.enable=Auto-Output: Enabled
-GT5U.chat.machine.no_free_side=No free side!
-GT5U.chat.buffer.sort_mode.enable=Sort mode: Enabled
-GT5U.chat.buffer.sort_mode.disable=Sort mode: Disabled
-GT5U.chat.buffer.not_regulate=Do not regulate Item Stack Size
-GT5U.chat.buffer.regulate=Regulate Item Stack Size to: %s
-GT5U.chat.worm_hole_generator.overclocks.enable=Overclocks: §aEnabled§r
-GT5U.chat.worm_hole_generator.overclocks.disable=Overclocks: §cDisabled§r
+GT5U.chat.machine.redstone_output_set.strong=Saída de Redstone no Lado %s definida para: Forte
+GT5U.chat.machine.redstone_output_set.weak=Saída de Redstone no Lado %s definida para: Fraca
+GT5U.chat.machine.auto_input.disable=Auto-Entrada: Desativada
+GT5U.chat.machine.auto_input.enable=Auto-Entrada: Ativada
+GT5U.chat.machine.auto_output.disable=Auto-Saída: Desativada
+GT5U.chat.machine.auto_output.enable=Auto-Saída: Ativada
+GT5U.chat.machine.no_free_side=Nenhum lado livre!
+GT5U.chat.buffer.sort_mode.enable=Modo de ordenação: Ativado
+GT5U.chat.buffer.sort_mode.disable=Modo de ordenação: Desativado
+GT5U.chat.buffer.not_regulate=Não regular Tamanho da Pilha de Itens
+GT5U.chat.buffer.regulate=Regular Tamanho da Pilha de Itens para: %s
+GT5U.chat.worm_hole_generator.overclocks.enable=Overclocks: §aAtivados§r
+GT5U.chat.worm_hole_generator.overclocks.disable=Overclocks: §cDesativados§r
 GT5U.chat.connected=Conectado
 GT5U.chat.disconnected=Desconectado
-GT5U.chat.pipe.input.enable=Input enabled
-GT5U.chat.pipe.input.disable=Input disabled
+GT5U.chat.pipe.input.enable=Entrada ativada
+GT5U.chat.pipe.input.disable=Entrada desativada
 
-GT5U.chat.hatch.output.fluid_steam_item=Outputs misc. Fluids, Steam and Items
-GT5U.chat.hatch.output.steam_item=Outputs Steam and Items
-GT5U.chat.hatch.output.steam_fluid=Outputs Steam and misc. Fluids
-GT5U.chat.hatch.output.steam=Outputs Steam
-GT5U.chat.hatch.output.fluid_item=Outputs misc. Fluids and Items
-GT5U.chat.hatch.output.item=Outputs only Items
-GT5U.chat.hatch.output.fluid=Outputs only misc. Fluids
-GT5U.chat.hatch.output.nothing=Outputs nothing
-GT5U.chat.hatch.output.in_brackets.none=Currently none, will be locked to the next that is put in (or use fluid cell to lock)
-GT5U.chat.hatch.output.items_and_specific_fluid=Outputs items and 1 specific Fluid (%s)
-GT5U.chat.hatch.output.specific_fluid=Outputs 1 specific Fluid (%s)
-GT5U.chat.hatch.output.fluid.already_locked=Hatch is locked to a different fluid. To change the locking, empty it and lock it to the next fluid with a screwdriver. Currently locked to %s
-GT5U.chat.hatch.output.fluid.locked_to=Successfully locked Fluid to %s
+GT5U.chat.hatch.output.fluid_steam_item=Envia Fluidos diversos, Vapor e Itens
+GT5U.chat.hatch.output.steam_item=Envia Vapor e Itens
+GT5U.chat.hatch.output.steam_fluid=Envia Vapor e Fluidos diversos
+GT5U.chat.hatch.output.steam=Envia Vapor
+GT5U.chat.hatch.output.fluid_item=Envia Fluidos diversos e Itens
+GT5U.chat.hatch.output.item=Envia apenas Itens
+GT5U.chat.hatch.output.fluid=Envia apenas Fluidos diversos
+GT5U.chat.hatch.output.nothing=Não envia nada
+GT5U.chat.hatch.output.in_brackets.none=Nenhum no momento, será travado no próximo que for inserido (ou use uma célula de fluido para travar)
+GT5U.chat.hatch.output.items_and_specific_fluid=Envia itens e 1 Fluido específico (%s)
+GT5U.chat.hatch.output.specific_fluid=Envia 1 Fluido específico (%s)
+GT5U.chat.hatch.output.fluid.already_locked=A válvula está travada em um fluido diferente. Para alterar o travamento, esvazie-a e trave-a no próximo fluido com uma chave de fenda. Atualmente travada em %s
+GT5U.chat.hatch.output.fluid.locked_to=Fluido travado com sucesso em %s
 
-GT5U.chat.wet_transformer.half_mode.enable=Transformer is now running at 8A:32A in/out ratio.
-GT5U.chat.wet_transformer.half_mode.disable=Transformer is now running at 16A:64A in/out ratio.
+GT5U.chat.wet_transformer.half_mode.enable=O transformador agora está operando na proporção de entrada/saída 8A:32A.
+GT5U.chat.wet_transformer.half_mode.disable=O transformador agora está operando na proporção de entrada/saída 16A:64A.
 
-GT5U.chat.soldering_iron.not_enough=Not enough soldering material!
-GT5U.chat.ore.set_ore_natural_flag=Set ore natural flag to %s
+GT5U.chat.soldering_iron.not_enough=Material de solda insuficiente!
+GT5U.chat.ore.set_ore_natural_flag=Sinalizador natural de minério definido para %s
 
-GT5U.gui.text.toolbox.title=Field Engineer's Toolbox
+GT5U.gui.text.toolbox.title=Caixa de Ferramentas do Engenheiro de Campo
 GT5U.gui.text.toolbox.slot_title.wrench=Chave Inglesa
 GT5U.gui.text.toolbox.slot_title.wire_cutter=Alicate de corte
 GT5U.gui.text.toolbox.slot_title.screwdriver=Chave de Fenda
 GT5U.gui.text.toolbox.slot_title.soft_mallet=Martelo macio
 GT5U.gui.text.toolbox.slot_title.battery=Bateria
-GT5U.gui.text.toolbox.slot_title.hard_hammer=Hard Hammer
-GT5U.gui.text.toolbox.slot_title.crowbar=Crowbar
-GT5U.gui.text.toolbox.slot_title.soldering_iron=Soldering Iron
-GT5U.gui.text.toolbox.slot_title.generic=Generic
+GT5U.gui.text.toolbox.slot_title.hard_hammer=Martelo Duro
+GT5U.gui.text.toolbox.slot_title.crowbar=Pé de Cabra
+GT5U.gui.text.toolbox.slot_title.soldering_iron=Ferro de Solda
+GT5U.gui.text.toolbox.slot_title.generic=Genérico
 
-GT5U.gui.text.toolbox.tooltip.base=§2%s Slot§r\n§o%s§r
-GT5U.gui.text.toolbox.tooltip.wrench=Connect pipes, break pipes, rotate stuff
-GT5U.gui.text.toolbox.tooltip.wire_cutter=Connect and break wires
-GT5U.gui.text.toolbox.tooltip.screwdriver=Configure machines and covers
-GT5U.gui.text.toolbox.tooltip.soft_mallet=Enable and disable machines
-GT5U.gui.text.toolbox.tooltip.battery=Add battery to charge all electric tools inside\nOnly works when toolbox is closed\nBattery can receive wireless charge
-GT5U.gui.text.toolbox.tooltip.hard_hammer=Toggle auto input/output
-GT5U.gui.text.toolbox.tooltip.crowbar=Remove covers when sneaking
-GT5U.gui.text.toolbox.tooltip.soldering_iron=Needs soldering wire, will pull from toolbox
-GT5U.gui.text.toolbox.tooltip.generic=Holds whatever you want
-GT5U.gui.text.toolbox.tooltip.no_charge_while_open=§l§cNOTE: §rCharging disabled while open
+GT5U.gui.text.toolbox.tooltip.base=§2Slot de %s§r\n§o%s§r
+GT5U.gui.text.toolbox.tooltip.wrench=Conecta tubos, quebra tubos, rotaciona coisas
+GT5U.gui.text.toolbox.tooltip.wire_cutter=Conecta e quebra fios
+GT5U.gui.text.toolbox.tooltip.screwdriver=Configura máquinas e tampas
+GT5U.gui.text.toolbox.tooltip.soft_mallet=Ativa e desativa máquinas
+GT5U.gui.text.toolbox.tooltip.battery=Adicione bateria para carregar todas as ferramentas elétricas dentro\nSó funciona quando a caixa de ferramentas está fechada\nA bateria pode receber carga sem fio
+GT5U.gui.text.toolbox.tooltip.hard_hammer=Alterna auto-entrada/saída
+GT5U.gui.text.toolbox.tooltip.crowbar=Remove tampas ao agachar
+GT5U.gui.text.toolbox.tooltip.soldering_iron=Precisa de fio de solda, puxará da caixa de ferramentas
+GT5U.gui.text.toolbox.tooltip.generic=Guarda o que você quiser
+GT5U.gui.text.toolbox.tooltip.no_charge_while_open=§l§cNOTA: §rCarregamento desativado enquanto aberta
 
-GT5U.gui.text.toolbox.radial.title=Select Active Tool
-GT5U.gui.text.toolbox.radial.unselect=Deselect Tool
+GT5U.gui.text.toolbox.radial.title=Selecionar Ferramenta Ativa
+GT5U.gui.text.toolbox.radial.unselect=Desmarcar Ferramenta
 
-GT5U.gui.text.toolbox.error.no_tools=§eToolbox has no tools! Right click to open and add tools.
+GT5U.gui.text.toolbox.error.no_tools=§eA caixa de ferramentas não tem ferramentas! Clique direito para abrir e adicionar ferramentas.
 
-GT5U.item.toolbox.tooltip.select_tool=%s: Select active tool
-GT5U.item.toolbox.tooltip.deselect_tool=%s (while sneaking): Deselect active tool
-GT5U.item.toolbox.tooltip.open_toolbox=%s: Open toolbox
+GT5U.item.toolbox.tooltip.select_tool=%s: Selecionar ferramenta ativa
+GT5U.item.toolbox.tooltip.deselect_tool=%s (enquanto agachado): Desmarcar ferramenta ativa
+GT5U.item.toolbox.tooltip.open_toolbox=%s: Abrir caixa de ferramentas
 # This inserts gt.item.desc.durability into the %s
-GT5U.item.toolbox.tooltip.tool_durability=Tool %s
+GT5U.item.toolbox.tooltip.tool_durability=Ferramenta %s
 GT5U.item.toolbox.tooltip.crafting=§4§lNOTE:§r §bWill craft with any/no tool selected
 
-GT5U.item.toolbox.byline.closed=Your stalwart ally for an epic\n§oengineering journey.
+GT5U.item.toolbox.byline.closed=Sua fiel aliada para uma jornada épica\n§ode engenharia.
 # The tool-specific bylines are pretty much all jokes. Accuracy in translation isn't important.
-GT5U.item.toolbox.byline.wrench=The solution? Use a machine. And if\n§othat don't work? Use more machine.
+GT5U.item.toolbox.byline.wrench=A solução? Use uma máquina. E se\n§oisso não funcionar? Use mais máquina.
 # Translator note: A horrible English pun. "Wire" -> "Why are". Don't feel obligated to preserve it ;)
-GT5U.item.toolbox.byline.wire_cutter=WIRE you reading this? Cut it out.\n§oThere's work to do!
-GT5U.item.toolbox.byline.screwdriver=Contains 0% vodka and 0% orange juice.
-GT5U.item.toolbox.byline.soft_mallet=Wait, isn't this just a clown hammer?
-GT5U.item.toolbox.byline.hard_hammer=This performs the Forge Hammer recipe\n§oon anything you mine with it!
-GT5U.item.toolbox.byline.crowbar=You thought I was going to put a Half-Life\n§oreference here, didn't you?
-GT5U.item.toolbox.byline.soldering_iron=Put some fine soldering alloy wire\n§oin the generic slots!
+GT5U.item.toolbox.byline.wire_cutter=FIOlando o quê aí? Corta essa.\n§oHá trabalho a fazer!
+GT5U.item.toolbox.byline.screwdriver=Contém 0% de vodca e 0% de suco de laranja.
+GT5U.item.toolbox.byline.soft_mallet=Espera, isso não é só um martelo de palhaço?
+GT5U.item.toolbox.byline.hard_hammer=Isso executa a receita do Martelo de Forja\n§oem qualquer coisa que você minerar com ele!
+GT5U.item.toolbox.byline.crowbar=Você achou que eu ia colocar uma referência\n§ode Half-Life aqui, não achou?
+GT5U.item.toolbox.byline.soldering_iron=Coloque um pouco de fio fino de liga de solda\n§onos slots genéricos!
 GT5U.item.toolbox.byline.format=§o"%s"§r -§cQuerns§r
 
-GT5U.chat.rendering.off=Rendering off
-GT5U.chat.rendering.on=Rendering on
-GT5U.chat.auto_place.done=§aAuto placing done!
-GT5U.chat.auto_place.done.water=§aAuto placing done! Now go place the water yourself!
+GT5U.chat.rendering.off=Renderização desligada
+GT5U.chat.rendering.on=Renderização ligada
+GT5U.chat.auto_place.done=§aPosicionamento automático concluído!
+GT5U.chat.auto_place.done.water=§aPosicionamento automático concluído! Agora vá colocar a água você mesmo!
 GT5U.chat.auto_place.done.flowers=§aAuto placing done! Now go place the flowers yourself!
 
 GT5U.chat.cover.decorative.redstone=Redstone
 GT5U.chat.cover.decorative.energy=Energia
 GT5U.chat.cover.decorative.fluids=Fluidos
 GT5U.chat.cover.decorative.items=Ítens
-GT5U.chat.cover.fluid_filter=Filter Fluid: %s
-GT5U.chat.cover.fluid_limiter=Threshold: %s
-GT5U.chat.cover.fluid_regulator.max=Pump speed limit reached!
-GT5U.chat.cover.fluid_regulator.rate_1=Pump speed: %s/tick %s/sec
-GT5U.chat.cover.fluid_regulator.speed=Pump speed: %s every %s ticks, %s/sec on average
+GT5U.chat.cover.fluid_filter=Filtrar Fluido: %s
+GT5U.chat.cover.fluid_limiter=Limite: %s
+GT5U.chat.cover.fluid_regulator.max=Limite de velocidade da bomba atingido!
+GT5U.chat.cover.fluid_regulator.rate_1=Velocidade da bomba: %s/tick %s/seg
+GT5U.chat.cover.fluid_regulator.speed=Velocidade da bomba: %s a cada %s ticks, %s/seg em média
 GT5U.chat.side=Side: %s
 GT5U.chat.cover.slot=Slot: %s
-GT5U.chat.cover.slot.all=Slot: All
-GT5U.chat.cover.item_filter=Item Filter: %s
-GT5U.chat.cover.item_filter.cleared=Filter Cleared!
-GT5U.chat.cover.item_filter.mode.black=Blacklist Mode
-GT5U.chat.cover.item_filter.mode.white=Whitelist Mode
-GT5U.chat.cover.player_detector.any=Emit if any Player is close
-GT5U.chat.cover.player_detector.other=Emit if other Player is close
-GT5U.chat.cover.player_detector.you=Emit if you are close
-GT5U.chat.cover.redstone_conductor.input.strongest=Conducts strongest Input
-GT5U.chat.cover.redstone_conductor.input.bottom=Conducts from bottom Input
-GT5U.chat.cover.redstone_conductor.input.top=Conducts from top Input
-GT5U.chat.cover.redstone_conductor.input.north=Conducts from north Input
-GT5U.chat.cover.redstone_conductor.input.south=Conducts from south Input
-GT5U.chat.cover.redstone_conductor.input.west=Conducts from west Input
-GT5U.chat.cover.redstone_conductor.input.east=Conducts from east Input
-GT5U.chat.cover.redstone_signalizer.signal=Signal = %s
-GT5U.chat.cover.redstone_signalizer.signal.cond=Conditional Signal = %s
-GT5U.chat.cover.redstone_signalizer.signal.cond.invert=Inverted Conditional Signal = %s
-GT5U.chat.cover.shutter.open.if.enabled=Open if work enabled
-GT5U.chat.cover.shutter.open.if.disabled=Open if work disabled
-GT5U.chat.cover.shutter.output.allowed=Only Output allowed
-GT5U.chat.cover.shutter.input.allowed=Only Input allowed
-GT5U.chat.cover.solar_panel.cleaned=Cleaned solar panel from %s%% dirt
-GT5U.chat.cover.solar_panel.cleaned.require=You need water bucket in inventory to clean the panel.
-GT5U.chat.cover.wireless_controller.shutdown_at=%s at (%s, %s, %s) shut down.
+GT5U.chat.cover.slot.all=Slot: Todos
+GT5U.chat.cover.item_filter=Filtro de Item: %s
+GT5U.chat.cover.item_filter.cleared=Filtro Limpo!
+GT5U.chat.cover.item_filter.mode.black=Modo Lista Negra
+GT5U.chat.cover.item_filter.mode.white=Modo Lista Branca
+GT5U.chat.cover.player_detector.any=Emite se qualquer Jogador estiver perto
+GT5U.chat.cover.player_detector.other=Emite se outro Jogador estiver perto
+GT5U.chat.cover.player_detector.you=Emite se você estiver perto
+GT5U.chat.cover.redstone_conductor.input.strongest=Conduz a Entrada mais forte
+GT5U.chat.cover.redstone_conductor.input.bottom=Conduz da Entrada inferior
+GT5U.chat.cover.redstone_conductor.input.top=Conduz da Entrada superior
+GT5U.chat.cover.redstone_conductor.input.north=Conduz da Entrada norte
+GT5U.chat.cover.redstone_conductor.input.south=Conduz da Entrada sul
+GT5U.chat.cover.redstone_conductor.input.west=Conduz da Entrada oeste
+GT5U.chat.cover.redstone_conductor.input.east=Conduz da Entrada leste
+GT5U.chat.cover.redstone_signalizer.signal=Sinal = %s
+GT5U.chat.cover.redstone_signalizer.signal.cond=Sinal Condicional = %s
+GT5U.chat.cover.redstone_signalizer.signal.cond.invert=Sinal Condicional Invertido = %s
+GT5U.chat.cover.shutter.open.if.enabled=Abrir se o trabalho estiver ativado
+GT5U.chat.cover.shutter.open.if.disabled=Abrir se o trabalho estiver desativado
+GT5U.chat.cover.shutter.output.allowed=Apenas Saída permitida
+GT5U.chat.cover.shutter.input.allowed=Apenas Entrada permitida
+GT5U.chat.cover.solar_panel.cleaned=Painel solar limpo de %s%% de sujeira
+GT5U.chat.cover.solar_panel.cleaned.require=Você precisa de um balde de água no inventário para limpar o painel.
+GT5U.chat.cover.wireless_controller.shutdown_at=%s em (%s, %s, %s) desligou.
 GT5U.chat.behaviour.cover_tool.position=§m-----§r X: §b%s§r Y: §b%s§r Z: §b%s§r D: §b%s§r §m-----
-GT5U.chat.behaviour.cover_tool.side=Block Side: §b%s§r
-GT5U.chat.behaviour.cover_tool.type=Cover Type: §a%s§r
-GT5U.chat.behaviour.cover_tool.unavailable=Copy unavailable for this cover type
-GT5U.chat.behaviour.cover_tool.invalid_cover=Please Copy a Valid Cover First.
-GT5U.chat.behaviour.cover_tool.pasted=Cover Data Pasted.
-GT5U.chat.behaviour.cover_tool.not_match=Not Matched Cover.
-GT5U.chat.behaviour.cover_tool.no_cover=No Cover Found.
-GT5U.chat.behaviour.prospecting.ore=This is %s Ore.
-GT5U.chat.behaviour.prospecting.lava=There is Lava behind this Rock.
-GT5U.chat.behaviour.prospecting.liquid=There is a Liquid behind this Rock.
-GT5U.chat.behaviour.prospecting.air=There is an Air Pocket behind this Rock.
-GT5U.chat.behaviour.prospecting.changing=Material is changing behind this Rock.
-GT5U.chat.behaviour.prospecting.traces_of=Found traces of %s Ore.
-GT5U.chat.behaviour.prospecting.no_ores=No Ores found.
+GT5U.chat.behaviour.cover_tool.side=Lado do Bloco: §b%s§r
+GT5U.chat.behaviour.cover_tool.type=Tipo de Tampa: §a%s§r
+GT5U.chat.behaviour.cover_tool.unavailable=Cópia indisponível para este tipo de tampa
+GT5U.chat.behaviour.cover_tool.invalid_cover=Por favor, copie uma Tampa válida primeiro.
+GT5U.chat.behaviour.cover_tool.pasted=Dados da Tampa colados.
+GT5U.chat.behaviour.cover_tool.not_match=Tampa não correspondente.
+GT5U.chat.behaviour.cover_tool.no_cover=Nenhuma Tampa encontrada.
+GT5U.chat.behaviour.prospecting.ore=Isto é Minério de %s.
+GT5U.chat.behaviour.prospecting.lava=Há Lava atrás desta Rocha.
+GT5U.chat.behaviour.prospecting.liquid=Há um Líquido atrás desta Rocha.
+GT5U.chat.behaviour.prospecting.air=Há um Bolsão de Ar atrás desta Rocha.
+GT5U.chat.behaviour.prospecting.changing=O material está mudando atrás desta Rocha.
+GT5U.chat.behaviour.prospecting.traces_of=Encontrados vestígios de Minério de %s.
+GT5U.chat.behaviour.prospecting.no_ores=Nenhum Minério encontrado.
 
-GT5U.chat.distributor.items_per_side=Items per side: %s
+GT5U.chat.distributor.items_per_side=Itens por lado: %s
 GT5U.chat.driller_base.chunk_loading.enable=Carregando Chunk Minerando habilitado
 GT5U.chat.driller_base.chunk_loading.disabled=Carregando Chunk Minerando desabilitado
-GT5U.chat.laser.engraver.toggling_realism=Toggling realism!
-GT5U.chat.ore_drilling_plant_base.replace_with_cobblestone=Replace with cobblestone %s
-GT5U.chat.spinmatron.texture.static=Using Static Turbine Texture.
-GT5U.chat.spinmatron.texture.animated=Using Animated Turbine Texture.
+GT5U.chat.laser.engraver.toggling_realism=Alternando realismo!
+GT5U.chat.ore_drilling_plant_base.replace_with_cobblestone=Substituir por pedregulho %s
+GT5U.chat.spinmatron.texture.static=Usando Textura Estática de Turbina.
+GT5U.chat.spinmatron.texture.animated=Usando Textura Animada de Turbina.
 
 
 # Note to translators: this translation entry is supposed to be a number indicating how many taunts you define here
@@ -4686,7 +4691,7 @@ GT5U.item.programmed_circuit.no_screwdriver.1=Seu polegar não é uma chave de f
 GT5U.item.programmed_circuit.no_screwdriver.2=Chuck Norris encara o circuito até que ele se reprograme sozinho. Você não.
 GT5U.item.programmed_circuit.select.header=Reprogramar Circuito
 
-GT5U.item.programmed_circuit.tooltip.0=Configuration %s
+GT5U.item.programmed_circuit.tooltip.0=Configuração %s
 GT5U.item.programmed_circuit.tooltip.1=Clique com o botão direito para reconfigurar
 GT5U.item.programmed_circuit.tooltip.2=Requer uma chave de fenda ou ferramenta de programação
 
@@ -4696,16 +4701,16 @@ GT5U.item.cable.loss=Perda/Metro/Ampère
 GT5U.item.cable.loss.eu_volt=%s EU-Volt
 GT5U.item.cable.connected=Conectado
 GT5U.item.cable.disconnected=Desconectado
-GT5U.item.cable.swapped.s=Cable swapped: %s
-GT5U.item.cable.multi.infinite_loop=Error: cable traversal limit exceeded. This is probably a bug, please report it.
-GT5U.item.cable.multi.success=Found %d cables, connected %d cables and %d blocks.
+GT5U.item.cable.swapped.s=Cabo trocado: %s
+GT5U.item.cable.multi.infinite_loop=Erro: limite de travessia de cabos excedido. Isso provavelmente é um bug, por favor reporte.
+GT5U.item.cable.multi.success=Encontrados %d cabos, conectados %d cabos e %d blocos.
 
 GT5U.item.tank.locked_to=Conteúdo bloqueado em §e%s
 
 GT5U.item.pipe.handles_gas.yes=Handles Gas: %sYes%s
 GT5U.item.pipe.handles_gas.no=Handles Gas: %sNo%s
-GT5U.item.pipe.empty=Empty
-GT5U.item.pipe.swap.s=Pipe swapped: %s
+GT5U.item.pipe.empty=Vazio
+GT5U.item.pipe.swap.s=Tubo trocado: %s
 GT5U.item.pipe.swap.items=items
 GT5U.item.pipe.swap.routing=routing
 GT5U.item.pipe.swap.now_gas_proof=Now Gas-Proof
@@ -4864,30 +4869,30 @@ GT5U.armor.tooltip.maxstack=Max Installed: %d
 GT5U.item.toolbox.name_template=%s (%s)
 GT5U.item.toolbox.name_template.mode=%s (%s, %s)
 
-gt.behaviour.paintspray.infinite.gui.header=Select a Color
-gt.behaviour.paintspray.infinite.gui.lock_error=§eSpray can is §clocked§e! §bSneak + MMB to unlock.
-gt.behaviour.paintspray.infinite.gui.solvent=Solvent
-gt.behaviour.paintspray.infinite.gui.shake_toggle=Allow/disallow color iteration
+gt.behaviour.paintspray.infinite.gui.header=Selecione uma Cor
+gt.behaviour.paintspray.infinite.gui.lock_error=§eA lata de spray está §ctravada§e! §bAgachar + Botão do Meio para destravar.
+gt.behaviour.paintspray.infinite.gui.solvent=Solvente
+gt.behaviour.paintspray.infinite.gui.shake_toggle=Permitir/impedir iteração de cores
 
-gt.behaviour.paintspray.infinite.tooltip.infinite=Infinite uses
-gt.behaviour.paintspray.infinite.tooltip.more_info=Hold SHIFT for more information
-gt.behaviour.paintspray.infinite.tooltip.locked=Locked
-gt.behaviour.paintspray.infinite.tooltip.preventing_shake=LMB action disabled
+gt.behaviour.paintspray.infinite.tooltip.infinite=Usos infinitos
+gt.behaviour.paintspray.infinite.tooltip.more_info=Segure SHIFT para mais informações
+gt.behaviour.paintspray.infinite.tooltip.locked=Travada
+gt.behaviour.paintspray.infinite.tooltip.preventing_shake=Ação do Botão Esquerdo desativada
 
-gt.behaviour.paintspray.infinite.tooltip.switch=LMB: Cycle color (Sneak to reverse direction)
-gt.behaviour.paintspray.infinite.tooltip.pick=MMB: On a Surface block to Copy color to spray can
-gt.behaviour.paintspray.infinite.tooltip.lock=Sneak + MMB: Lock or unlock spray can
-gt.behaviour.paintspray.infinite.tooltip.gui=MMB: Open color choice GUI
-gt.behaviour.paintspray.infinite.tooltip.prevent_shake=%s + MMB: Toggle Color Cycle Lock
-gt.behaviour.paintspray.infinite.tooltip.author_byline=§o"Try using this in your offhand!"§r -§cQuerns§r
+gt.behaviour.paintspray.infinite.tooltip.switch=Botão Esquerdo: Alternar cor (Agachar para inverter a direção)
+gt.behaviour.paintspray.infinite.tooltip.pick=Botão do Meio: Em um bloco de superfície para copiar a cor para a lata de spray
+gt.behaviour.paintspray.infinite.tooltip.lock=Agachar + Botão do Meio: Travar ou destravar lata de spray
+gt.behaviour.paintspray.infinite.tooltip.gui=Botão do Meio: Abrir interface de escolha de cor
+gt.behaviour.paintspray.infinite.tooltip.prevent_shake=%s + Botão do Meio: Alternar Trava de Ciclo de Cor
+gt.behaviour.paintspray.infinite.tooltip.author_byline=§o"Tente usar isso na sua mão secundária!"§r -§cQuerns§r
 
-GTPacketInfiniteSpraycan.Action.TOGGLE_SHAKE_LOCK=Infinite Spray Can : Color Cycle Lock
+GTPacketInfiniteSpraycan.Action.TOGGLE_SHAKE_LOCK=Lata de Spray Infinita : Trava de Ciclo de Cor
 
 
-gt.behaviour.trowel.tooltip1=Places a random block from your hotbar
-gt.behaviour.trowel.tooltip2=§o"Don't forget to bring a trowel!"§r -§cQuerns§r
+gt.behaviour.trowel.tooltip1=Coloca um bloco aleatório da sua barra rápida
+gt.behaviour.trowel.tooltip2=§o"Não se esqueça de trazer uma colher de pedreiro!"§r -§cQuerns§r
 
-gt.behaviour.switch_mode.tooltip=Press [%s] to change mode
+gt.behaviour.switch_mode.tooltip=Pressione [%s] para mudar o modo
 
 GT5U.hatch.disableFilter.true=Filtro de Entrada §cDesligado§r
 GT5U.hatch.disableFilter.false=Filtro de Entrada §aLigado§r
@@ -4903,29 +4908,29 @@ GT5U.hatch.infiniteCacheFluid.true=A Escotilha de Saída ME armazenará o fluido
 GT5U.hatch.infiniteCacheFluid.false=A Escotilha de Saída ME parará de aceitar fluidos quando ficar offline por mais de 2 segundos
 GT5U.hatch.additionalConnection.true=Os canais ME conectam-se a qualquer lado
 GT5U.hatch.additionalConnection.false=Os canais ME conectam-se apenas ao lado frontal
-GT5U.hatch.fluid.filter.enable=Fluid output filter set to
-GT5U.hatch.item.filter.enable=Item output filter set to
-GT5U.hatch.fluid.filter.disable=Fluid output filtering disabled
-GT5U.hatch.item.filter.disable=Item output filtering disabled
-GT5U.hatch.filter.none=Filter Empty
-GT5U.hatch.filter.tooltip.0=§6Left-Click§8 to remove
+GT5U.hatch.fluid.filter.enable=Filtro de saída de fluido definido para
+GT5U.hatch.item.filter.enable=Filtro de saída de item definido para
+GT5U.hatch.fluid.filter.disable=Filtragem de saída de fluido desativada
+GT5U.hatch.item.filter.disable=Filtragem de saída de item desativada
+GT5U.hatch.filter.none=Filtro Vazio
+GT5U.hatch.filter.tooltip.0=§6Clique Esquerdo§8 para remover
 GT5U.hatch.outputme.filter.format=%s: %s:
-GT5U.hatch.outputme.checkMode.true=Check Mode §cOn§r
-GT5U.hatch.outputme.checkMode.false=Check Mode §aOff§r
-GT5U.hatch.outputme.checkMode.desc=NOTE: Check Mode caps parallelism based on available space during recipe checks (increases recipe calculation cost, especially without equal distribution card).
-GT5U.hatch.outputme.cacheMode.true=Cache Mode §cOn§r
-GT5U.hatch.outputme.cacheMode.false=Cache Mode §aOff§r
-GT5U.hatch.outputme.cacheMode.desc=Stores to the internal cell instead of to the ME Network.
-GT5U.hatch.outputme.cache_capacity_label=Current cache capacity: §e%s§r
-GT5U.hatch.outputme.toggle_checking=Toggle Checking Mode
-GT5U.hatch.outputme.toggle_caching=Toggle Caching Mode
+GT5U.hatch.outputme.checkMode.true=Modo de Verificação §cLigado§r
+GT5U.hatch.outputme.checkMode.false=Modo de Verificação §aDesligado§r
+GT5U.hatch.outputme.checkMode.desc=NOTA: O Modo de Verificação limita o paralelismo com base no espaço disponível durante as verificações de receita (aumenta o custo de cálculo da receita, especialmente sem o cartão de distribuição igual).
+GT5U.hatch.outputme.cacheMode.true=Modo de Cache §cLigado§r
+GT5U.hatch.outputme.cacheMode.false=Modo de Cache §aDesligado§r
+GT5U.hatch.outputme.cacheMode.desc=Armazena na célula interna em vez da Rede ME.
+GT5U.hatch.outputme.cache_capacity_label=Capacidade atual do cache: §e%s§r
+GT5U.hatch.outputme.toggle_checking=Alternar Modo de Verificação
+GT5U.hatch.outputme.toggle_caching=Alternar Modo de Cache
 GT5U.hatch.outputme.refresh_time=Refresh Time (Seconds)
 GT5U.hatch.outputme.refresh_time.tooltip=How often the cached outputs are pushed to the ME network. Minimum %s seconds.
 GT5U.hatch.chisel.configure.singleton=Configure Template
 GT5U.hatch.chisel.configure.grid=Configure Templates
 
-GT5U.bus.filterTooltip.empty=§aDrag item from NEI to set output filter
-GT5U.bus.filterTooltip.full=§aClick to clear output filter
+GT5U.bus.filterTooltip.empty=§aArraste um item do NEI para definir o filtro de saída
+GT5U.bus.filterTooltip.full=§aClique para limpar o filtro de saída
 
 GT5U.multiblock.heat=§cHeat: §f%sK
 GT5U.multiblock.pollution=Poluição reduzida para
@@ -4934,20 +4939,20 @@ GT5U.multiblock.Progress=Progresso
 GT5U.multiblock.efficiency=Eficiência
 GT5U.multiblock.problems=Problemas
 GT5U.multiblock.mei=Renda Máxima de Energia
-GT5U.multiblock.maxtier=Max Tier
+GT5U.multiblock.maxtier=Nível Máximo
 GT5U.multiblock.usage=Usa atualmente
 GT5U.multiblock.parallelism=Máximo de Paralelos
 GT5U.multiblock.parallelism_override=Max Parallel: §f%d §7(%d)
 GT5U.multiblock.curparallelism=Paralelo Atual
-GT5U.multiblock.euModifier=EU Modifier
+GT5U.multiblock.euModifier=Modificador de EU
 GT5U.multiblock.speed=Velocidade
-GT5U.multiblock.fluidPipeTier=Fluid Pipe Tier
-GT5U.multiblock.itemPipeTier=Item Pipe Tier
-GT5U.multiblock.coilLevel=Heating Coil Level
-GT5U.multiblock.preciseassemblercasing=Voltage limited by Casing Tier: %s
-GT5U.multiblock.runningMode=§eRunning Mode:
-GT5U.multiblock.startup=Starting up...
-GT5U.multiblock.recipesDone=Recipes Finished
+GT5U.multiblock.fluidPipeTier=Nível do Tubo de Fluido
+GT5U.multiblock.itemPipeTier=Nível do Tubo de Itens
+GT5U.multiblock.coilLevel=Nível da Bobina de Aquecimento
+GT5U.multiblock.preciseassemblercasing=Voltagem limitada pelo Nível do Revestimento: %s
+GT5U.multiblock.runningMode=§eModo de Operação:
+GT5U.multiblock.startup=Iniciando...
+GT5U.multiblock.recipesDone=Receitas Concluídas
 GT5U.multiblock.recipesDone.fmt=Recipes Finished: §a%s§r
 GT5U.multiblock.Progress.fmt.s=Progress: §a%s§r s / §e%s§r s
 GT5U.multiblock.Progress.fmt.t=Progress: §a%s§r t / §e%s§r t
@@ -4961,27 +4966,27 @@ GT5U.multiblock.pollution.fmt=Pollution reduced to: §a%s§r %%
 GT5U.multiblock.problems.efficiency.fmt=Problems: §c%s§r  Efficiency: §e%s
 
 
-GT5U.multiblock.scanner.pollution=Pollution reduced to: §a%s§r%%
-GT5U.multiblock.scanner.energy=Stored Energy: §a%s §rEU / §e%s §rEU
-GT5U.multiblock.scanner.Progress=Progress: §a%s §rs / §e%s §rs
-GT5U.multiblock.scanner.efficiency=Efficiency: §e%s§r%%
+GT5U.multiblock.scanner.pollution=Poluição reduzida para: §a%s§r%%
+GT5U.multiblock.scanner.energy=Energia Armazenada: §a%s §rEU / §e%s §rEU
+GT5U.multiblock.scanner.Progress=Progresso: §a%s §rs / §e%s §rs
+GT5U.multiblock.scanner.efficiency=Eficiência: §e%s§r%%
 GT5U.large_boiler.scanner.steam_output=Steam Output: §e%s§r/t
 GT5U.large_boiler.scanner.water_consumption=Water Consumption: §e%s§r/t
 GT5U.large_boiler.scanner.fuel_combination=Fuel Combination: §e%d§r/§e%d§r fuels, target §e%s§r%%
-GT5U.multiblock.scanner.problems=Problems: §c%s
-GT5U.multiblock.scanner.mei=Max Energy Input: §e%s §rEU/t
+GT5U.multiblock.scanner.problems=Problemas: §c%s
+GT5U.multiblock.scanner.mei=Entrada Máx. de Energia: §e%s §rEU/t
 GT5U.multiblock.scanner.mei_amp=Max Energy Input: §e%s §rEU/t (%sA §e%s§r) Power Tier: §e%s§r
 GT5U.multiblock.scanner.mrv=Max Tier-Skip Voltage: §e%s §rEU/t Voltage Tier: §e%s§r
 GT5U.multiblock.scanner.mrv_infinite=Max Tier-Skip Voltage: §aUnlimited
-GT5U.multiblock.scanner.usage=Currently uses: §c%s §rEU/t
-GT5U.multiblock.scanner.totalRunHours=Total runtime: §6%s§r hours
-GT5U.multiblock.scanner.totalRunMinutes=Total runtime: §6%s§r minutes
-GT5U.multiblock.scanner.totalRunSeconds=Total runtime: §6%s§r seconds
-GT5U.multiblock.scanner.totalRunTicks=Total runtime: §6%s§r ticks
-GT5U.multiblock.scanner.owned_by=Owned by: §6%s
+GT5U.multiblock.scanner.usage=Consome atualmente: §c%s §rEU/t
+GT5U.multiblock.scanner.totalRunHours=Tempo total de execução: §6%s§r horas
+GT5U.multiblock.scanner.totalRunMinutes=Tempo total de execução: §6%s§r minutos
+GT5U.multiblock.scanner.totalRunSeconds=Tempo total de execução: §6%s§r segundos
+GT5U.multiblock.scanner.totalRunTicks=Tempo total de execução: §6%s§r ticks
+GT5U.multiblock.scanner.owned_by=Pertence a: §6%s
 GT5U.multiblock.scanner.meta_tile_entity=Meta-ID: §6%s
-GT5U.multiblock.scanner.valid=§avalid
-GT5U.multiblock.scanner.invalid=§cinvalid
+GT5U.multiblock.scanner.valid=§aválido
+GT5U.multiblock.scanner.invalid=§cinválido
 GT5U.multiblock.scanner.is_meta_tile_entity=§cMetaTileEntity == null!
 
 
@@ -4995,42 +5000,42 @@ GT5U.nei.start_eu=Início: %s EU (Mk-%s)
 GT5U.nei.stages=Estágios: %s
 GT5U.nei.fuel=Densidade de Combustível: %s EU/%s
 GT5U.nei.fuel_per_item=Valor Combustível: %s EU/item
-GT5U.nei.qc.heating=Heating Constant: %s
-GT5U.nei.qc.cooling=Cooling Constant: %s
-GT5U.nei.qc.computation=Computation: %s
-GT5U.nei.qc.maxheat=Maximum Heat: %s
-GT5U.nei.large_boiler.burn_time=Burn time in seconds:
-GT5U.nei.large_boiler.bronze_boiler=Bronze Boiler: %s
-GT5U.nei.large_boiler.steel_boiler=Steel Boiler: %s
-GT5U.nei.large_boiler.steel_boiler.ban=Steel Boiler: Not allowed
-GT5U.nei.large_boiler.titanium_boiler=Titanium Boiler: %s
-GT5U.nei.large_boiler.titanium_boiler.ban=Titanium Boiler: Not allowed
-GT5U.nei.large_boiler.tungstensteel_boiler=Tungstenst. Boiler: %s
-GT5U.nei.large_boiler.tungstensteel_boiler.ban=Tungstenst. Boiler: Not allowed
-GT5U.nei.large_boiler.solid=Not all solid fuels are listed.\nAny burnable item with a burn\ntime of at least %d / %d\nwill burn in a Large Bronze\n/ Steel Boiler, respectively.
+GT5U.nei.qc.heating=Constante de Aquecimento: %s
+GT5U.nei.qc.cooling=Constante de Resfriamento: %s
+GT5U.nei.qc.computation=Computação: %s
+GT5U.nei.qc.maxheat=Calor Máximo: %s
+GT5U.nei.large_boiler.burn_time=Tempo de queima em segundos:
+GT5U.nei.large_boiler.bronze_boiler=Caldeira de Bronze: %s
+GT5U.nei.large_boiler.steel_boiler=Caldeira de Aço: %s
+GT5U.nei.large_boiler.steel_boiler.ban=Caldeira de Aço: Não permitido
+GT5U.nei.large_boiler.titanium_boiler=Caldeira de Titânio: %s
+GT5U.nei.large_boiler.titanium_boiler.ban=Caldeira de Titânio: Não permitido
+GT5U.nei.large_boiler.tungstensteel_boiler=Caldeira de Aço-Tungst.: %s
+GT5U.nei.large_boiler.tungstensteel_boiler.ban=Caldeira de Aço-Tungst.: Não permitido
+GT5U.nei.large_boiler.solid=Nem todos os combustíveis sólidos estão listados.\nQualquer item combustível com tempo de\nqueima de pelo menos %d / %d\nqueimará em uma Caldeira Grande de Bronze\n/ Aço, respectivamente.
 GT5U.nei.thermal_boiler.steam_output=Steam output shown\nat maximum efficiency.
 GT5U.nei.thermal_boiler.without_filter=Without a Lava Filter,\nonly Obsidian is produced.
-GT5U.nei.nuclear.model.mox=MOX Model
-GT5U.nei.nuclear.model.uranium=Uranium Model
-GT5U.nei.nuclear.neutron_pulse=Neutron Pulse: %d
-GT5U.nei.nuclear.heat.0=Heat: %.1f * n1 * (n1 + 1)
-GT5U.nei.nuclear.heat.1=Heat: %.1f * (%d + n1) * (%d + n1)
-GT5U.nei.nuclear.energy=Energy: %.1f + n2 * %.1f EU/t
-GT5U.nei.nuclear.breeder.neutron_reflecting=Neutron reflecting Breeder
-GT5U.nei.nuclear.breeder.heat_neutral=Heat neutral Breeder
-GT5U.nei.nuclear.breeder.reactor_hull_heat=Every %d reactor hull heat\nincrease speed by %d00%%
-GT5U.nei.nuclear.breeder.required_pulse=Required pulses: %d
-GT5U.nei.purified_water.base_chance=Base success chance: %s%%
-GT5U.nei.purified_water.grade_3.0=Consumed during operation
+GT5U.nei.nuclear.model.mox=Modelo MOX
+GT5U.nei.nuclear.model.uranium=Modelo de Urânio
+GT5U.nei.nuclear.neutron_pulse=Pulso de Nêutrons: %d
+GT5U.nei.nuclear.heat.0=Calor: %.1f * n1 * (n1 + 1)
+GT5U.nei.nuclear.heat.1=Calor: %.1f * (%d + n1) * (%d + n1)
+GT5U.nei.nuclear.energy=Energia: %.1f + n2 * %.1f EU/t
+GT5U.nei.nuclear.breeder.neutron_reflecting=Reprodutor refletor de nêutrons
+GT5U.nei.nuclear.breeder.heat_neutral=Reprodutor termicamente neutro
+GT5U.nei.nuclear.breeder.reactor_hull_heat=A cada %d de calor do casco do reator\naumenta a velocidade em %d00%%
+GT5U.nei.nuclear.breeder.required_pulse=Pulsos necessários: %d
+GT5U.nei.purified_water.base_chance=Chance base de sucesso: %s%%
+GT5U.nei.purified_water.grade_3.0=Consumido durante a operação
 GT5U.nei.purified_water.grade_3.1.v2=+%s%%/%s
-GT5U.nei.purified_water.grade_3.2=Returned in amount equivalent to consumed flocculant.
-GT5U.nei.purified_water.grade_4.0=+%s pH/stack
+GT5U.nei.purified_water.grade_3.2=Devolvido em quantidade equivalente ao floculante consumido.
+GT5U.nei.purified_water.grade_4.0=+%s pH/pilha
 GT5U.nei.purified_water.grade_4.1=%s pH/%s
-GT5U.nei.cauldron.consumed=Consumed per operation
+GT5U.nei.cauldron.consumed=Consumido por operação
 GT5U.nei.cauldron.anystack=Works with any stack size
 GT5U.nei.sparge_tower.remainder=The amount returned is the remainder after all other outputs.
 GT5U.nei.sparge_tower.maximum_output=Maximum Output: %s
-GT5U.nei.foundry_module.chassis_tier=Chassis must match Foundry Tier!
+GT5U.nei.foundry_module.chassis_tier=O chassi deve corresponder ao Nível da Fundição!
 GT5U.nei.hover_to_see=Hover to see stack trace
 
 GT5U.config.colormodulation=Modulador de Cor
@@ -5089,11 +5094,11 @@ GT5U.interface.coverTabs.north=Norte
 GT5U.interface.coverTabs.south=Sul
 GT5U.interface.coverTabs.west=Oeste
 GT5U.interface.coverTabs.east=Leste
-GT5U.interface.coverTabs.cover_on=Cover on %s side: %s
-GT5U.interface.coverTabs.emits_redstone=Emits a strong redstone signal on the %s side
+GT5U.interface.coverTabs.cover_on=Tampa no lado %s: %s
+GT5U.interface.coverTabs.emits_redstone=Emite um sinal forte de redstone no lado %s
 
-GT5U.interface.coverTabs.redstone.bottom=bottom
-GT5U.interface.coverTabs.redstone.top=top
+GT5U.interface.coverTabs.redstone.bottom=inferior
+GT5U.interface.coverTabs.redstone.top=superior
 GT5U.interface.coverTabs.redstone.north=norte
 GT5U.interface.coverTabs.redstone.south=sul
 GT5U.interface.coverTabs.redstone.west=oeste
@@ -5101,7 +5106,7 @@ GT5U.interface.coverTabs.redstone.east=leste
 GT5U.interface.coverTabs.redstone.unknown=<unknown>
 
 ## Redstone Receiver
-GT5U.gui.tooltip.redstone_receiver.GateMode=§8Gate Mode
+GT5U.gui.tooltip.redstone_receiver.GateMode=§8Modo de Porta
 GT5U.gui.tooltip.redstone_receiver.AND_Gate=Porta ´AND´
 GT5U.gui.tooltip.redstone_receiver.NAND_Gate=Porta ´NAND´
 GT5U.gui.tooltip.redstone_receiver.OR_Gate=Porta ´OR´
@@ -5109,254 +5114,254 @@ GT5U.gui.tooltip.redstone_receiver.NOR_Gate=Porta ´NOR´
 
 ## Arm
 gt.interact.desc.arm.any=Qualquer
-gt.interact.desc.arm.Internal_Slot=§8Internal slot#
-gt.interact.desc.arm.Adjacent_Slot=§8Adjacent slot#
+gt.interact.desc.arm.Internal_Slot=§8Slot interno nº
+gt.interact.desc.arm.Adjacent_Slot=§8Slot adjacente nº
 
 ## Machine Controller Cover
-gt.interact.desc.MachContr.EnRedstone=§8Enable with Redstone
-gt.interact.desc.MachContr.DisRedstone=§8Disable with Redstone
-gt.interact.desc.MachContr.DisMachine=§8Disable machine
-gt.interact.desc.MachContr.SafeMode=§8Safe Mode
+gt.interact.desc.MachContr.EnRedstone=§8Ativar com Redstone
+gt.interact.desc.MachContr.DisRedstone=§8Desativar com Redstone
+gt.interact.desc.MachContr.DisMachine=§8Desativar máquina
+gt.interact.desc.MachContr.SafeMode=§8Modo Seguro
 
 ## Conveyor
 gt.interact.desc.conveyor.AlwaysOn=Sempre Ligado
-gt.interact.desc.conveyor.MachProcState=Use Machine Processing State
-gt.interact.desc.conveyor.InvertedMachProcState=Use Inverted Machine Processing State
-gt.interact.desc.conveyor.AllowIn=Allow Input
-gt.interact.desc.conveyor.AllowOut=Allow Output
-gt.interact.desc.conveyor.BlockIn=Block Input
-gt.interact.desc.conveyor.BlockOut=Block Output
-gt.interact.desc.conveyor.ExpImp=§8Export/Import
-gt.interact.desc.conveyor.Conditional=§8Conditional
-gt.interact.desc.conveyor.InputBlock=§8Input Blocking
-gt.interact.desc.conveyor.OutputBlock=§8Output Blocking
+gt.interact.desc.conveyor.MachProcState=Usar Estado de Processamento da Máquina
+gt.interact.desc.conveyor.InvertedMachProcState=Usar Estado de Processamento Invertido da Máquina
+gt.interact.desc.conveyor.AllowIn=Permitir Entrada
+gt.interact.desc.conveyor.AllowOut=Permitir Entrada
+gt.interact.desc.conveyor.BlockIn=Bloquear Entrada
+gt.interact.desc.conveyor.BlockOut=Bloquear Saída
+gt.interact.desc.conveyor.ExpImp=§8Exportar/Importar
+gt.interact.desc.conveyor.Conditional=§8Condicional
+gt.interact.desc.conveyor.InputBlock=§8Bloqueio de Entrada
+gt.interact.desc.conveyor.OutputBlock=§8Bloqueio de Saída
 
 ## DoesWorkUI
-gt.interact.desc.MachineEnabled=§8Machine enabled
-gt.interact.desc.MachineIdle=§8Machine idle
-gt.interact.desc.RecipeProgress=§8Recipe progress
+gt.interact.desc.MachineEnabled=§8Máquina ativada
+gt.interact.desc.MachineIdle=§8Máquina ociosa
+gt.interact.desc.RecipeProgress=§8Progresso da receita
 
 ## EU MEter
-gt.interact.desc.EnergyThreshold=§8Energy threshold
+gt.interact.desc.EnergyThreshold=§8Limite de energia
 
 ## Facade
 gt.interact.desc.facade.Redstone=§8Redstone
-gt.interact.desc.facade.Energy=§8Energy
-gt.interact.desc.facade.Fluids=§8Fluids
-gt.interact.desc.facade.Items=§8Items
+gt.interact.desc.facade.Energy=§8Energia
+gt.interact.desc.facade.Fluids=§8Fluidos
+gt.interact.desc.facade.Items=§8Itens
 
 ## FluidFilter
-gt.interact.desc.FluidFilter.FilterInput=Filter Input
-gt.interact.desc.FluidFilter.FilterOutput=Filter Output
-gt.interact.desc.FluidFilter.FilterChat=Filter Fluid:
-gt.interact.desc.FluidFilter.AllowOutput=Allow Output
-gt.interact.desc.FluidFilter.AllowInput=Allow Input
-gt.interact.desc.FluidFilter.BlockOutput=Block Output
-gt.interact.desc.FluidFilter.BlockInput=Block Input
+gt.interact.desc.FluidFilter.FilterInput=Filtrar Entrada
+gt.interact.desc.FluidFilter.FilterOutput=Filtrar Saída
+gt.interact.desc.FluidFilter.FilterChat=Filtrar Fluido:
+gt.interact.desc.FluidFilter.AllowOutput=Permitir Entrada
+gt.interact.desc.FluidFilter.AllowInput=Permitir Entrada
+gt.interact.desc.FluidFilter.BlockOutput=Bloquear Saída
+gt.interact.desc.FluidFilter.BlockInput=Bloquear Entrada
 
-gt.interact.desc.FluidFilter.WhitelistFluid=Whitelist Fluid
-gt.interact.desc.FluidFilter.BlacklistFluid=Blacklist Fluid
-gt.interact.desc.FluidFilter.Direction=§8Filter Direction
-gt.interact.desc.FluidFilter.Type=§8Filter Type
-gt.interact.desc.FluidFilter.BlockFlow=§8Block Flow
-gt.interact.desc.FluidFilter.Empty=§8Filter Empty
+gt.interact.desc.FluidFilter.WhitelistFluid=Lista Branca de Fluido
+gt.interact.desc.FluidFilter.BlacklistFluid=Lista Negra de Fluido
+gt.interact.desc.FluidFilter.Direction=§8Direção do Filtro
+gt.interact.desc.FluidFilter.Type=§8Tipo de Filtro
+gt.interact.desc.FluidFilter.BlockFlow=§8Bloquear Fluxo
+gt.interact.desc.FluidFilter.Empty=§8Filtro Vazio
 
 ## Fluid Regulator
 gt.interact.desc.fluid_regulator.AlwaysOn=Sempre Ligado
-gt.interact.desc.fluid_regulator.MachProcState=Use Machine Processing State
-gt.interact.desc.fluid_regulator.InvertedMachProcState=Use Inverted Machine Processing State
+gt.interact.desc.fluid_regulator.MachProcState=Usar Estado de Processamento da Máquina
+gt.interact.desc.fluid_regulator.InvertedMachProcState=Usar Estado de Processamento Invertido da Máquina
 
-gt.interact.desc.fluid_regulator.ExpImp=§8Export/Import
-gt.interact.desc.fluid_regulator.Conditional=§8Conditional
+gt.interact.desc.fluid_regulator.ExpImp=§8Exportar/Importar
+gt.interact.desc.fluid_regulator.Conditional=§8Condicional
 gt.interact.desc.fluid_regulator.Ticks=§8 ticks
-gt.interact.desc.fluid_regulator.Average=Average:
+gt.interact.desc.fluid_regulator.Average=Média:
 gt.interact.desc.fluid_regulator.fluid_per_sec=%s/sec
 
 ## Item Filter
-gt.interact.desc.Item_Filter.Whitelist_Mode=Whitelist Mode
-gt.interact.desc.Item_Filter.Blacklist_Mode=Blacklist Mode
-gt.interact.desc.Item_Filter.Filter=§8Filter:
-gt.interact.desc.Item_Filter.CheckMode=§8Check Mode
+gt.interact.desc.Item_Filter.Whitelist_Mode=Modo Lista Branca
+gt.interact.desc.Item_Filter.Blacklist_Mode=Modo Lista Negra
+gt.interact.desc.Item_Filter.Filter=§8Filtro:
+gt.interact.desc.Item_Filter.CheckMode=§8Modo de Verificação
 
 ## Item Meter
 gt.interact.desc.Item_Meter.All=Todos
-gt.interact.desc.Item_Meter.DetectSlot=§8Detect slot #
-gt.interact.desc.Item_Meter.ItemThreshold=§8Item threshold
+gt.interact.desc.Item_Meter.DetectSlot=§8Detectar slot nº
+gt.interact.desc.Item_Meter.ItemThreshold=§8Limite de itens
 
 ## Liquid Meter (Fluid meter)
-gt.interact.desc.Fluid_Meter.FluidThreshold=§8Fluid threshold
+gt.interact.desc.Fluid_Meter.FluidThreshold=§8Limite de fluido
 
 ## Player Detector
-gt.interact.desc.Player_Detector.Emit_Player_Close=Emit if any Player is close
-gt.interact.desc.Player_Detector.Emit_Player_No_Close=Emit if other Player is close
-gt.interact.desc.Player_Detector.Emit_You_Close=Emit if you are close
-gt.interact.desc.Player_Detector.Any_Player=§8Any player
-gt.interact.desc.Player_Detector.Other_Players=§8Other players
-gt.interact.desc.Player_Detector.Only_Owner=§8Only owner
+gt.interact.desc.Player_Detector.Emit_Player_Close=Emite se qualquer Jogador estiver perto
+gt.interact.desc.Player_Detector.Emit_Player_No_Close=Emite se outro Jogador estiver perto
+gt.interact.desc.Player_Detector.Emit_You_Close=Emite se você estiver perto
+gt.interact.desc.Player_Detector.Any_Player=§8Qualquer jogador
+gt.interact.desc.Player_Detector.Other_Players=§8Outros jogadores
+gt.interact.desc.Player_Detector.Only_Owner=§8Apenas o dono
 
 ## Pump
 gt.interact.desc.Pump.AlwaysOn=Sempre Ligado
-gt.interact.desc.Pump.MachProcState=Use Machine Processing State
-gt.interact.desc.Pump.InvertedMachProcState=Use Inverted Machine Processing State
-gt.interact.desc.Pump.AllowIn=Allow Input
-gt.interact.desc.Pump.AllowOut=Allow Output
-gt.interact.desc.Pump.BlockIn=Block Input
-gt.interact.desc.Pump.BlockOut=Block Output
-gt.interact.desc.Pump.ExpImp=§8Export/Import
-gt.interact.desc.Pump.Conditional=§8Conditional
-gt.interact.desc.Pump.InputBlock=§8Input Blocking
-gt.interact.desc.Pump.OutputBlock=§8Output Blocking
+gt.interact.desc.Pump.MachProcState=Usar Estado de Processamento da Máquina
+gt.interact.desc.Pump.InvertedMachProcState=Usar Estado de Processamento Invertido da Máquina
+gt.interact.desc.Pump.AllowIn=Permitir Entrada
+gt.interact.desc.Pump.AllowOut=Permitir Entrada
+gt.interact.desc.Pump.BlockIn=Bloquear Entrada
+gt.interact.desc.Pump.BlockOut=Bloquear Saída
+gt.interact.desc.Pump.ExpImp=§8Exportar/Importar
+gt.interact.desc.Pump.Conditional=§8Condicional
+gt.interact.desc.Pump.InputBlock=§8Bloqueio de Entrada
+gt.interact.desc.Pump.OutputBlock=§8Bloqueio de Saída
 
 ## RedstoneWirelessBase
-gt.interact.desc.RedstoneWirelessBase.Use_Private_Freq=§8Use Private Frequency
+gt.interact.desc.RedstoneWirelessBase.Use_Private_Freq=§8Usar Frequência Privada
 
 ## Shutter
-gt.interact.desc.Shutter.Open_Enabled=§8Open if work enabled
-gt.interact.desc.Shutter.Open_Disabled=§8Open if work disabled
-gt.interact.desc.Shutter.OutAllow=§8Only Output allowed
-gt.interact.desc.Shutter.InAllow=§8Only Input allowed
+gt.interact.desc.Shutter.Open_Enabled=§8Abrir se o trabalho estiver ativado
+gt.interact.desc.Shutter.Open_Disabled=§8Abrir se o trabalho estiver desativado
+gt.interact.desc.Shutter.OutAllow=§8Apenas Saída permitida
+gt.interact.desc.Shutter.InAllow=§8Apenas Entrada permitida
 
 ## Wireless Activity
 
-gt.interact.desc.Wireless_Activity.Enabled=§8Machine enabled
-gt.interact.desc.Wireless_Activity.Idle=§8Machine idle
-gt.interact.desc.Wireless_Activity.Recipe_Progress=§8Recipe progress
+gt.interact.desc.Wireless_Activity.Enabled=§8Máquina ativada
+gt.interact.desc.Wireless_Activity.Idle=§8Máquina ociosa
+gt.interact.desc.Wireless_Activity.Recipe_Progress=§8Progresso da receita
 
-gt.interact.tooltip.Wireless_Activity.Recipe_Progress=Recipe progress
-gt.interact.tooltip.Wireless_Activity.Idle=Machine idle
-gt.interact.tooltip.Wireless_Activity.Enabled=Machine enabled
+gt.interact.tooltip.Wireless_Activity.Recipe_Progress=Progresso da receita
+gt.interact.tooltip.Wireless_Activity.Idle=Máquina ociosa
+gt.interact.tooltip.Wireless_Activity.Enabled=Máquina ativada
 
 ## Wireless Fluid Detector
-gt.interact.desc.Wireless_Fluid_Detector.FluidThreshold=§8Fluid threshold
+gt.interact.desc.Wireless_Fluid_Detector.FluidThreshold=§8Limite de fluido
 
 ## Wireless Item Detector
 gt.interact.desc.Item_Item_Detector.All=Todos
-gt.interact.desc.Item_Item_Detector.ItemThreshold=§8Item threshold
-gt.interact.desc.Item_Item_Detector.DetectSlot=§8Detect slot #
+gt.interact.desc.Item_Item_Detector.ItemThreshold=§8Limite de itens
+gt.interact.desc.Item_Item_Detector.DetectSlot=§8Detectar slot nº
 
 ## Energy Detector
 gt.interact.desc.Energy_Detector.universal=§8Universal
-gt.interact.desc.Energy_Detector.universal.tooltip=§fUniversal Storage
-gt.interact.desc.Energy_Detector.electricity=§8Int. EU
-gt.interact.desc.Energy_Detector.electricity.tooltip=§fElectricity Storage
-gt.interact.desc.Energy_Detector.steam=§8Steam
-gt.interact.desc.Energy_Detector.steam.tooltip=§fSteam Storage
-gt.interact.desc.Energy_Detector.average_in=§8Avg. Input
-gt.interact.desc.Energy_Detector.average_in.tooltip=§fAverage Electric Input
-gt.interact.desc.Energy_Detector.average_out=§8Avg. Output
-gt.interact.desc.Energy_Detector.average_out.tooltip=§fAverage Electric Output
-gt.interact.desc.Energy_Detector.eu_stored=§8EU stored
-gt.interact.desc.Energy_Detector.eu_stored.tooltip=§fElectricity Storage(Including Batteries)
+gt.interact.desc.Energy_Detector.universal.tooltip=§fArmazenamento Universal
+gt.interact.desc.Energy_Detector.electricity=§8EU Int.
+gt.interact.desc.Energy_Detector.electricity.tooltip=§fArmazenamento de Eletricidade
+gt.interact.desc.Energy_Detector.steam=§8Vapor
+gt.interact.desc.Energy_Detector.steam.tooltip=§fArmazenamento de Vapor
+gt.interact.desc.Energy_Detector.average_in=§8Entrada Méd.
+gt.interact.desc.Energy_Detector.average_in.tooltip=§fEntrada Elétrica Média
+gt.interact.desc.Energy_Detector.average_out=§8Saída Méd.
+gt.interact.desc.Energy_Detector.average_out.tooltip=§fSaída Elétrica Média
+gt.interact.desc.Energy_Detector.eu_stored=§8EU armazenado
+gt.interact.desc.Energy_Detector.eu_stored.tooltip=§fArmazenamento de Eletricidade (Incluindo Baterias)
 
 # MetaItem01
 ## GT Credit
-gt.item.credit.copper.name=Copper GT Credit
-gt.item.credit.copper.tooltip=0.125 Credits
-gt.item.credit.cupronickel.name=Cupronickel GT Credit
-gt.item.credit.cupronickel.tooltip=1 Credit
-gt.item.credit.silver.name=Silver GT Credit
-gt.item.credit.silver.tooltip=8 Credits
-gt.item.credit.gold.name=Gold GT Credit
-gt.item.credit.gold.tooltip=64 Credits
-gt.item.credit.platinum.name=Platinum GT Credit
-gt.item.credit.platinum.tooltip=512 Credits
-gt.item.credit.osmium.name=Osmium GT Credit
-gt.item.credit.osmium.tooltip=4,096 Credits
-gt.item.credit.naquadah.name=Naquadah GT Credit
-gt.item.credit.naquadah.tooltip=32,768 Credits
-gt.item.credit.neutronium.name=Neutronium GT Credit
-gt.item.credit.neutronium.tooltip=262,144 Credits
+gt.item.credit.copper.name=Crédito GT de Cobre
+gt.item.credit.copper.tooltip=0,125 Créditos
+gt.item.credit.cupronickel.name=Crédito GT de Cuproníquel
+gt.item.credit.cupronickel.tooltip=1 Crédito
+gt.item.credit.silver.name=Crédito GT de Prata
+gt.item.credit.silver.tooltip=8 Créditos
+gt.item.credit.gold.name=Crédito GT de Ouro
+gt.item.credit.gold.tooltip=64 Créditos
+gt.item.credit.platinum.name=Crédito GT de Platina
+gt.item.credit.platinum.tooltip=512 Créditos
+gt.item.credit.osmium.name=Crédito GT de Ósmio
+gt.item.credit.osmium.tooltip=4.096 Créditos
+gt.item.credit.naquadah.name=Crédito GT de Naquadah
+gt.item.credit.naquadah.tooltip=32.768 Créditos
+gt.item.credit.neutronium.name=Crédito GT de Neutrônio
+gt.item.credit.neutronium.tooltip=262.144 Créditos
 
 ## Coin
-gt.item.coin.gold_ancient.name=Ancient Gold Coin
-gt.item.coin.gold_ancient.tooltip=Found in ancient Ruins
+gt.item.coin.gold_ancient.name=Moeda de Ouro Antiga
+gt.item.coin.gold_ancient.tooltip=Encontrada em Ruínas antigas
 gt.item.coin.doge.name=Doge Coin
-gt.item.coin.doge.tooltip=wow much coin how money so crypto plz mine v rich very currency wow
-gt.item.coin.chocolate.name=Chocolate Coin
-gt.item.coin.chocolate.tooltip=Wrapped in Gold
+gt.item.coin.doge.tooltip=uau muita moeda que dinheiro tão cripto pf minera mt rico muita moeda uau
+gt.item.coin.chocolate.name=Moeda de Chocolate
+gt.item.coin.chocolate.tooltip=Embrulhada em Ouro
 
 ## NAND Chip Array
 gt.item.nand_chip_array.name=Matriz de chips NAND
-gt.item.nand_chip_array.tooltip=Chips on Board
+gt.item.nand_chip_array.tooltip=Chips na Placa
 
 ## Minecart Wheels
-gt.item.minecart_wheels.iron.name=Iron Minecart Wheels
-gt.item.minecart_wheels.steel.name=Steel Minecart Wheels
-gt.item.minecart_wheels.tooltip=To get things rolling
+gt.item.minecart_wheels.iron.name=Rodas de Carrinho de Ferro
+gt.item.minecart_wheels.steel.name=Rodas de Carrinho de Aço
+gt.item.minecart_wheels.tooltip=Para fazer as coisas rolarem
 
 ## Firebrick
-gt.item.compressed_fireclay.name=Compressed Fireclay
-gt.item.compressed_fireclay.tooltip=Brick-shaped
-gt.item.firebrick.name=Firebrick
-gt.item.firebrick.tooltip=Heat resistant
+gt.item.compressed_fireclay.name=Argila Refratária Comprimida
+gt.item.compressed_fireclay.tooltip=Em formato de tijolo
+gt.item.firebrick.name=Tijolo Refratário
+gt.item.firebrick.tooltip=Resistente ao calor
 
 ## Shape
-gt.item.shape_empty.name=Empty Shape Plate
-gt.item.shape_empty.tooltip=Raw Plate to make Molds and Extruder Shapes
+gt.item.shape_empty.name=Placa de Forma Vazia
+gt.item.shape_empty.tooltip=Placa Bruta para fazer Moldes e Formas de Extrusora
 
 ### Shape Mold
-gt.item.shape_mold.plate.name=Mold (Plate)
-gt.item.shape_mold.plate.tooltip=Mold for making Plates
-gt.item.shape_mold.casing.name=Mold (Casing)
-gt.item.shape_mold.casing.tooltip=Mold for making Item Casings
-gt.item.shape_mold.gear.name=Mold (Gear)
-gt.item.shape_mold.gear.tooltip=Mold for making Gears
-gt.item.shape_mold.credit.name=Mold (Coinage)
-gt.item.shape_mold.credit.tooltip=Secure Mold for making Coins (Don't lose it!)
-gt.item.shape_mold.bottle.name=Mold (Bottle)
-gt.item.shape_mold.bottle.tooltip=Mold for making Bottles
+gt.item.shape_mold.plate.name=Molde (Placa)
+gt.item.shape_mold.plate.tooltip=Molde para fazer Placas
+gt.item.shape_mold.casing.name=Molde (Revestimento)
+gt.item.shape_mold.casing.tooltip=Molde para fazer Revestimentos de Itens
+gt.item.shape_mold.gear.name=Molde (Engrenagem)
+gt.item.shape_mold.gear.tooltip=Molde para fazer Engrenagens
+gt.item.shape_mold.credit.name=Molde (Cunhagem)
+gt.item.shape_mold.credit.tooltip=Molde Seguro para fazer Moedas (Não o perca!)
+gt.item.shape_mold.bottle.name=Molde (Garrafa)
+gt.item.shape_mold.bottle.tooltip=Molde para fazer Garrafas
 gt.item.shape_mold.ingot.name=Molde (Lingote)
-gt.item.shape_mold.ingot.tooltip=Mold for making Ingots
-gt.item.shape_mold.ball.name=Mold (Ball)
-gt.item.shape_mold.ball.tooltip=Mold for making Balls
-gt.item.shape_mold.block.name=Mold (Block)
-gt.item.shape_mold.block.tooltip=Mold for making Blocks
-gt.item.shape_mold.nugget.name=Mold (Nuggets)
-gt.item.shape_mold.nugget.tooltip=Mold for making Nuggets
-gt.item.shape_mold.bun.name=Mold (Buns)
-gt.item.shape_mold.bun.tooltip=Mold for shaping Buns
-gt.item.shape_mold.bread.name=Mold (Bread)
-gt.item.shape_mold.bread.tooltip=Mold for shaping Breads
-gt.item.shape_mold.baguette.name=Mold (Baguette)
-gt.item.shape_mold.baguette.tooltip=Mold for shaping Baguettes
-gt.item.shape_mold.cylinder.name=Mold (Cylinder)
-gt.item.shape_mold.cylinder.tooltip=Mold for shaping Cylinders
-gt.item.shape_mold.anvil.name=Mold (Anvil)
-gt.item.shape_mold.anvil.tooltip=Mold for shaping Anvils
-gt.item.shape_mold.name.name=Mold (Name)
-gt.item.shape_mold.name.tooltip=Mold for naming Items (rename Mold with Anvil)
-gt.item.shape_mold.arrow.name=Mold (Arrow Head)
-gt.item.shape_mold.arrow.tooltip=Mold for making Arrow Heads
-gt.item.shape_mold.gear_small.name=Mold (Small Gear)
-gt.item.shape_mold.gear_small.tooltip=Mold for making small Gears
-gt.item.shape_mold.rod.name=Mold (Rod)
-gt.item.shape_mold.rod.tooltip=Mold for making Rods
-gt.item.shape_mold.bolt.name=Mold (Bolt)
-gt.item.shape_mold.bolt.tooltip=Mold for making Bolts
-gt.item.shape_mold.round.name=Mold (Round)
-gt.item.shape_mold.round.tooltip=Mold for making Rounds
-gt.item.shape_mold.screw.name=Mold (Screw)
-gt.item.shape_mold.screw.tooltip=Mold for making Screws
-gt.item.shape_mold.ring.name=Mold (Ring)
-gt.item.shape_mold.ring.tooltip=Mold for making Rings
-gt.item.shape_mold.rod_long.name=Mold (Long Rod)
-gt.item.shape_mold.rod_long.tooltip=Mold for making Long Rods
-gt.item.shape_mold.rotor.name=Mold (Rotor)
-gt.item.shape_mold.rotor.tooltip=Mold for making a Rotor
-gt.item.shape_mold.turbine_blade.name=Mold (Turbine Blade)
-gt.item.shape_mold.turbine_blade.tooltip=Mold for making a Turbine Blade
-gt.item.shape_mold.pipe_tiny.name=Mold (Tiny Pipe)
-gt.item.shape_mold.pipe_tiny.tooltip=Mold for making tiny Pipes
-gt.item.shape_mold.pipe_small.name=Mold (Small Pipe)
-gt.item.shape_mold.pipe_small.tooltip=Mold for making small Pipes
-gt.item.shape_mold.pipe_medium.name=Mold (Normal Pipe)
-gt.item.shape_mold.pipe_medium.tooltip=Mold for making Pipes
-gt.item.shape_mold.pipe_large.name=Mold (Large Pipe)
-gt.item.shape_mold.pipe_large.tooltip=Mold for making large Pipes
-gt.item.shape_mold.pipe_huge.name=Mold (Huge Pipe)
-gt.item.shape_mold.pipe_huge.tooltip=Mold for making full Block Pipes
-gt.item.shape_mold.tool_head_drill.name=Mold (Drill Head)
-gt.item.shape_mold.tool_head_drill.tooltip=Mold for making Drill Heads
+gt.item.shape_mold.ingot.tooltip=Molde para fazer Lingotes
+gt.item.shape_mold.ball.name=Molde (Esfera)
+gt.item.shape_mold.ball.tooltip=Molde para fazer Esferas
+gt.item.shape_mold.block.name=Molde (Bloco)
+gt.item.shape_mold.block.tooltip=Molde para fazer Blocos
+gt.item.shape_mold.nugget.name=Molde (Pepitas)
+gt.item.shape_mold.nugget.tooltip=Molde para fazer Pepitas
+gt.item.shape_mold.bun.name=Molde (Pãezinhos)
+gt.item.shape_mold.bun.tooltip=Molde para modelar Pãezinhos
+gt.item.shape_mold.bread.name=Molde (Pão)
+gt.item.shape_mold.bread.tooltip=Molde para modelar Pães
+gt.item.shape_mold.baguette.name=Molde (Baguete)
+gt.item.shape_mold.baguette.tooltip=Molde para modelar Baguetes
+gt.item.shape_mold.cylinder.name=Molde (Cilindro)
+gt.item.shape_mold.cylinder.tooltip=Molde para modelar Cilindros
+gt.item.shape_mold.anvil.name=Molde (Bigorna)
+gt.item.shape_mold.anvil.tooltip=Molde para modelar Bigornas
+gt.item.shape_mold.name.name=Molde (Nome)
+gt.item.shape_mold.name.tooltip=Molde para nomear Itens (renomeie o Molde na Bigorna)
+gt.item.shape_mold.arrow.name=Molde (Ponta de Flecha)
+gt.item.shape_mold.arrow.tooltip=Molde para fazer Pontas de Flecha
+gt.item.shape_mold.gear_small.name=Molde (Engrenagem Pequena)
+gt.item.shape_mold.gear_small.tooltip=Molde para fazer Engrenagens pequenas
+gt.item.shape_mold.rod.name=Molde (Haste)
+gt.item.shape_mold.rod.tooltip=Molde para fazer Hastes
+gt.item.shape_mold.bolt.name=Molde (Pino)
+gt.item.shape_mold.bolt.tooltip=Molde para fazer Pinos
+gt.item.shape_mold.round.name=Molde (Projétil)
+gt.item.shape_mold.round.tooltip=Molde para fazer Projéteis
+gt.item.shape_mold.screw.name=Molde (Parafuso)
+gt.item.shape_mold.screw.tooltip=Molde para fazer Parafusos
+gt.item.shape_mold.ring.name=Molde (Anel)
+gt.item.shape_mold.ring.tooltip=Molde para fazer Anéis
+gt.item.shape_mold.rod_long.name=Molde (Haste Longa)
+gt.item.shape_mold.rod_long.tooltip=Molde para fazer Hastes Longas
+gt.item.shape_mold.rotor.name=Molde (Rotor)
+gt.item.shape_mold.rotor.tooltip=Molde para fazer um Rotor
+gt.item.shape_mold.turbine_blade.name=Molde (Lâmina de Turbina)
+gt.item.shape_mold.turbine_blade.tooltip=Molde para fazer uma Lâmina de Turbina
+gt.item.shape_mold.pipe_tiny.name=Molde (Tubo Minúsculo)
+gt.item.shape_mold.pipe_tiny.tooltip=Molde para fazer Tubos minúsculos
+gt.item.shape_mold.pipe_small.name=Molde (Tubo Pequeno)
+gt.item.shape_mold.pipe_small.tooltip=Molde para fazer Tubos pequenos
+gt.item.shape_mold.pipe_medium.name=Molde (Tubo Normal)
+gt.item.shape_mold.pipe_medium.tooltip=Molde para fazer Tubos
+gt.item.shape_mold.pipe_large.name=Molde (Tubo Grande)
+gt.item.shape_mold.pipe_large.tooltip=Molde para fazer Tubos grandes
+gt.item.shape_mold.pipe_huge.name=Molde (Tubo Enorme)
+gt.item.shape_mold.pipe_huge.tooltip=Molde para fazer Tubos de Bloco inteiro
+gt.item.shape_mold.tool_head_drill.name=Molde (Cabeça de Broca)
+gt.item.shape_mold.tool_head_drill.tooltip=Molde para fazer Cabeças de Broca
 
 ### Extruder Shape
 gt.shape_extruder.plate.name=Forma de Extrusora (Placa)
@@ -5421,98 +5426,98 @@ gt.shape_extruder.shaft.name=Forma de Extrusora (Eixo)
 gt.shape_extruder.shaft.tooltip=Forma de Extrusora para fazer Eixos
 
 ### Shape Slicer
-gt.item.shape_slicer.flat.name=Slicer Blade (Flat)
-gt.item.shape_slicer.flat.tooltip=Slicer Blade (Flat)
-gt.item.shape_slicer.stripes.name=Slicer Blade (Stripes)
-gt.item.shape_slicer.stripes.tooltip=Slicer Blade for cutting Stripes
+gt.item.shape_slicer.flat.name=Lâmina de Fatiador (Plana)
+gt.item.shape_slicer.flat.tooltip=Lâmina de Fatiador (Plana)
+gt.item.shape_slicer.stripes.name=Lâmina de Fatiador (Tiras)
+gt.item.shape_slicer.stripes.tooltip=Lâmina de Fatiador para cortar Tiras
 
 ## Fuel Can
-gt.item.fuel_can.plastic.empty.name=Empty Plastic Fuel Can
-gt.item.fuel_can.plastic.empty.tooltip=Used to store Fuels
-gt.item.fuel_can.plastic.filled.name=Plastic Fuel Can
-gt.item.fuel_can.plastic.filled.tooltip=Burns well in Diesel Generators
+gt.item.fuel_can.plastic.empty.name=Galão de Combustível Plástico Vazio
+gt.item.fuel_can.plastic.empty.tooltip=Usado para armazenar Combustíveis
+gt.item.fuel_can.plastic.filled.name=Galão de Combustível Plástico
+gt.item.fuel_can.plastic.filled.tooltip=Queima bem em Geradores a Diesel
 
 ## Thermos
-gt.item.thermos_can.empty.name=Empty Thermos Can
-gt.item.thermos_can.empty.tooltip=Keeping hot things hot and cold things cold
+gt.item.thermos_can.empty.name=Garrafa Térmica Vazia
+gt.item.thermos_can.empty.tooltip=Mantendo coisas quentes quentes e coisas frias frias
 
 ## Large Fluid Cell
-gt.item.large_fluid_cell.steel.name=Large Steel Fluid Cell
+gt.item.large_fluid_cell.steel.name=Célula de Fluido de Aço Grande
 gt.item.large_fluid_cell.steel.tooltip=
-gt.item.large_fluid_cell.tungstensteel.name=Large Tungstensteel Fluid Cell
+gt.item.large_fluid_cell.tungstensteel.name=Célula de Fluido de Aço de Tungstênio Grande
 gt.item.large_fluid_cell.tungstensteel.tooltip=
-gt.item.large_fluid_cell.aluminium.name=Large Aluminium Fluid Cell
+gt.item.large_fluid_cell.aluminium.name=Célula de Fluido de Alumínio Grande
 gt.item.large_fluid_cell.aluminium.tooltip=
-gt.item.large_fluid_cell.stainless_steel.name=Large Stainless Steel Fluid Cell
+gt.item.large_fluid_cell.stainless_steel.name=Célula de Fluido de Aço Inoxidável Grande
 gt.item.large_fluid_cell.stainless_steel.tooltip=
-gt.item.large_fluid_cell.titanium.name=Large Titanium Fluid Cell
+gt.item.large_fluid_cell.titanium.name=Célula de Fluido de Titânio Grande
 gt.item.large_fluid_cell.titanium.tooltip=
-gt.item.large_fluid_cell.chrome.name=Large Rhodium-Plated Palladium Fluid Cell
+gt.item.large_fluid_cell.chrome.name=Célula de Fluido de Paládio Banhado a Ródio Grande
 gt.item.large_fluid_cell.chrome.tooltip=
-gt.item.large_fluid_cell.iridium.name=Large Iridium Fluid Cell
+gt.item.large_fluid_cell.iridium.name=Célula de Fluido de Irídio Grande
 gt.item.large_fluid_cell.iridium.tooltip=
-gt.item.large_fluid_cell.osmium.name=Large Osmium Fluid Cell
+gt.item.large_fluid_cell.osmium.name=Célula de Fluido de Ósmio Grande
 gt.item.large_fluid_cell.osmium.tooltip=
-gt.item.large_fluid_cell.neutronium.name=Large Neutronium Fluid Cell
+gt.item.large_fluid_cell.neutronium.name=Célula de Fluido de Neutrônio Grande
 gt.item.large_fluid_cell.neutronium.tooltip=
 
 ## Spray
-gt.item.spray.empty.name=Empty Spray Can
-gt.item.spray.empty.tooltip=Used for making Sprays
+gt.item.spray.empty.name=Lata de Spray Vazia
+gt.item.spray.empty.tooltip=Usada para fazer Sprays
 
-gt.item.spray_can.dye.name=Spray Can (%s)
+gt.item.spray_can.dye.name=Lata de Spray (%s)
 gt.item.spray_can.dye.tooltip.full=Cheio
 gt.item.spray_can.dye.tooltip.used=Usado
 
-gt.item.spray_can.solvent.name=Spray Can Solvent
+gt.item.spray_can.solvent.name=Solvente de Lata de Spray
 gt.item.spray_can.solvent.tooltip.full=Cheio
 gt.item.spray_can.solvent.tooltip.used=Usado
-gt.item.spray_can.solvent.empty.name=Empty Spray Can Solvent Canister
-gt.item.spray_can.solvent.empty.tooltip=Used for making Spray Can Solvent
+gt.item.spray_can.solvent.empty.name=Recipiente de Solvente de Lata de Spray Vazio
+gt.item.spray_can.solvent.empty.tooltip=Usado para fazer Solvente de Lata de Spray
 
-gt.item.spray_can.infinite.name=Infinite Spray Can
-gt.item.spray_can.infinite.tooltip=Contains all sixteen colors, as well as solvent!
+gt.item.spray_can.infinite.name=Lata de Spray Infinita
+gt.item.spray_can.infinite.tooltip=Contém todas as dezesseis cores, além de solvente!
 
 ## Match
-gt.item.matches.name=Match
+gt.item.matches.name=Fósforo
 gt.item.matches.tooltip=
-gt.item.matchbox.used.name=Match Box
-gt.item.matchbox.used.tooltip=This is not a Car
-gt.item.matchbox.full.name=Match Box (Full)
-gt.item.matchbox.full.tooltip=This is not a Car
+gt.item.matchbox.used.name=Caixa de Fósforos
+gt.item.matchbox.used.tooltip=Isto não é um Carro
+gt.item.matchbox.full.name=Caixa de Fósforos (Cheia)
+gt.item.matchbox.full.tooltip=Isto não é um Carro
 
 ## Lighter
-gt.item.lighter.invar.empty.name=Lighter (Empty)
+gt.item.lighter.invar.empty.name=Isqueiro (Vazio)
 gt.item.lighter.invar.empty.tooltip=
-gt.item.lighter.invar.used.name=Lighter
+gt.item.lighter.invar.used.name=Isqueiro
 gt.item.lighter.invar.used.tooltip=
-gt.item.lighter.invar.full.name=Lighter (Full)
+gt.item.lighter.invar.full.name=Isqueiro (Cheio)
 gt.item.lighter.invar.full.tooltip=
-gt.item.lighter.platinum.empty.name=Platinum Lighter (Empty)
-gt.item.lighter.platinum.empty.tooltip=A known Prank Master is engraved on it
-gt.item.lighter.platinum.used.name=Platinum Lighter
-gt.item.lighter.platinum.used.tooltip=A known Prank Master is engraved on it
-gt.item.lighter.platinum.full.name=Platinum Lighter (Full)
-gt.item.lighter.platinum.full.tooltip=A known Prank Master is engraved on it
+gt.item.lighter.platinum.empty.name=Isqueiro de Platina (Vazio)
+gt.item.lighter.platinum.empty.tooltip=Um conhecido Mestre das Pegadinhas está gravado nele
+gt.item.lighter.platinum.used.name=Isqueiro de Platina
+gt.item.lighter.platinum.used.tooltip=Um conhecido Mestre das Pegadinhas está gravado nele
+gt.item.lighter.platinum.full.name=Isqueiro de Platina (Cheio)
+gt.item.lighter.platinum.full.tooltip=Um conhecido Mestre das Pegadinhas está gravado nele
 
 ## Ingot Alloy
-gt.item.ingot.heavy_duty.t1.name=Heavy Duty Alloy Ingot T1
-gt.item.ingot.heavy_duty.t1.tooltip=Used to make Heavy Duty Plates T1
-gt.item.ingot.heavy_duty.t2.name=Heavy Duty Alloy Ingot T2
-gt.item.ingot.heavy_duty.t2.tooltip=Used to make Heavy Duty Plates T2
-gt.item.ingot.heavy_duty.t3.name=Heavy Duty Alloy Ingot T3
-gt.item.ingot.heavy_duty.t3.tooltip=Used to make Heavy Duty Plates T3
-gt.item.ingot.iridium_alloy.name=Iridium Alloy Ingot
-gt.item.ingot.iridium_alloy.tooltip=Used to make Iridium Plates
+gt.item.ingot.heavy_duty.t1.name=Lingote de Liga Pesada T1
+gt.item.ingot.heavy_duty.t1.tooltip=Usado para fazer Placas Pesadas T1
+gt.item.ingot.heavy_duty.t2.name=Lingote de Liga Pesada T2
+gt.item.ingot.heavy_duty.t2.tooltip=Usado para fazer Placas Pesadas T2
+gt.item.ingot.heavy_duty.t3.name=Lingote de Liga Pesada T3
+gt.item.ingot.heavy_duty.t3.tooltip=Usado para fazer Placas Pesadas T3
+gt.item.ingot.iridium_alloy.name=Lingote de Liga de Irídio
+gt.item.ingot.iridium_alloy.tooltip=Usado para fazer Placas de Irídio
 
 ## Paper
-gt.item.paper.printed_pages.name=Printed Pages
-gt.item.paper.printed_pages.tooltip=Used to make written Books
-gt.item.paper.magic.empty.name=Magic Paper
-gt.item.paper.magic.page.name=Enchanted Page
-gt.item.paper.magic.pages.name=Enchanted Pages
-gt.item.paper.punch_card.empty.name=Punch Card
-gt.item.paper.punch_card.encoded.name=Punched Card
+gt.item.paper.printed_pages.name=Páginas Impressas
+gt.item.paper.printed_pages.tooltip=Usadas para fazer Livros escritos
+gt.item.paper.magic.empty.name=Papel Mágico
+gt.item.paper.magic.page.name=Página Encantada
+gt.item.paper.magic.pages.name=Páginas Encantadas
+gt.item.paper.punch_card.empty.name=Cartão Perfurável
+gt.item.paper.punch_card.encoded.name=Cartão Perfurado
 
 # Pads
 gt.blockpad.0.name=Bounce Pad
@@ -5524,273 +5529,273 @@ gt.item.book.written.02.name=Livro
 gt.item.book.written.03.name=Livro
 
 ## Schematic
-gt.item.schematic.empty.name=Schematic
-gt.item.schematic.empty.tooltip=Blank
-gt.item.schematic.crafting.name=Schematic (Crafting)
-gt.item.schematic.crafting.tooltip=Crafts the Programmed Recipe
-gt.item.schematic.1x1.name=Schematic (1x1)
-gt.item.schematic.1x1.tooltip=Crafts 1 Items as 1x1 (use in Packager)
-gt.item.schematic.2x2.name=Schematic (2x2)
-gt.item.schematic.2x2.tooltip=Crafts 4 Items as 2x2 (use in Packager)
-gt.item.schematic.3x3.name=Schematic (3x3)
-gt.item.schematic.3x3.tooltip=Crafts 9 Items as 3x3 (use in Packager)
-gt.item.schematic.dust.name=Schematic (Dusts)
-gt.item.schematic.dust.tooltip=Combines Dusts (use in Packager)
-gt.item.schematic.dust_small.name=Schematic (Small Dusts)
-gt.item.schematic.dust_small.tooltip=Splits Dusts into 4 (use in Packager)
+gt.item.schematic.empty.name=Esquema
+gt.item.schematic.empty.tooltip=Em branco
+gt.item.schematic.crafting.name=Esquema (Fabricação)
+gt.item.schematic.crafting.tooltip=Fabrica a Receita Programada
+gt.item.schematic.1x1.name=Esquema (1x1)
+gt.item.schematic.1x1.tooltip=Fabrica 1 Item como 1x1 (use no Empacotador)
+gt.item.schematic.2x2.name=Esquema (2x2)
+gt.item.schematic.2x2.tooltip=Fabrica 4 Itens como 2x2 (use no Empacotador)
+gt.item.schematic.3x3.name=Esquema (3x3)
+gt.item.schematic.3x3.tooltip=Fabrica 9 Itens como 3x3 (use no Empacotador)
+gt.item.schematic.dust.name=Esquema (Pós)
+gt.item.schematic.dust.tooltip=Combina Pós (use no Empacotador)
+gt.item.schematic.dust_small.name=Esquema (Pós Pequenos)
+gt.item.schematic.dust_small.tooltip=Divide Pós em 4 (use no Empacotador)
 
 ## Battery
 ### Battery Tooltip
-gt.item.battery.su.tooltip=Single use battery
-gt.item.battery.re.tooltip=Reusable battery
+gt.item.battery.su.tooltip=Bateria de uso único
+gt.item.battery.re.tooltip=Bateria reutilizável
 
 ### Battery Hull
-gt.item.battery_hull.lv.name=Small Battery Hull
-gt.item.battery_hull.lv.tooltip=An empty LV Battery Hull
-gt.item.battery_hull.mv.name=Medium Battery Hull
-gt.item.battery_hull.mv.tooltip=An empty MV Battery Hull
-gt.item.battery_hull.hv.name=Large Battery Hull
-gt.item.battery_hull.hv.tooltip=An empty HV Battery Hull
-gt.item.battery_hull.ev.name=Small Sunnarium Battery (Empty)
-gt.item.battery_hull.ev.tooltip=An empty EV Battery Container
-gt.item.battery_hull.iv.name=Medium Sunnarium Battery (Empty)
-gt.item.battery_hull.iv.tooltip=An empty IV Battery Container
-gt.item.battery_hull.luv.name=Large Sunnarium Battery (Empty)
-gt.item.battery_hull.luv.tooltip=An empty LuV Battery Container
-gt.item.battery_hull.zpm.name=Medium Naquadria Battery (Empty)
-gt.item.battery_hull.zpm.tooltip=An empty ZPM Energy Storage
-gt.item.battery_hull.uv.name=Large Naquadria Battery (Empty)
-gt.item.battery_hull.uv.tooltip=An empty UV Energy Storage
-gt.item.battery_hull.uhv.name=Small Neutronium Battery (Empty)
-gt.item.battery_hull.uhv.tooltip=An empty UHV Energy Storage
-gt.item.battery_hull.uev.name=Medium Neutronium Battery (Empty)
-gt.item.battery_hull.uev.tooltip=An empty UEV Energy Storage
-gt.item.battery_hull.uiv.name=Large Neutronium Battery (Empty)
-gt.item.battery_hull.uiv.tooltip=An empty UIV Energy Storage
-gt.item.battery_hull.umv.name=Medium Plasma Battery (Empty)
-gt.item.battery_hull.umv.tooltip=An empty UMV Energy Storage
-gt.item.battery_hull.uxv.name=Large Plasma Battery (Empty)
-gt.item.battery_hull.uxv.tooltip=An empty UXV Energy Storage
+gt.item.battery_hull.lv.name=Invólucro de Bateria Pequeno
+gt.item.battery_hull.lv.tooltip=Um Invólucro de Bateria LV vazio
+gt.item.battery_hull.mv.name=Invólucro de Bateria Médio
+gt.item.battery_hull.mv.tooltip=Um Invólucro de Bateria MV vazio
+gt.item.battery_hull.hv.name=Invólucro de Bateria Grande
+gt.item.battery_hull.hv.tooltip=Um Invólucro de Bateria HV vazio
+gt.item.battery_hull.ev.name=Bateria de Solário Pequena (Vazia)
+gt.item.battery_hull.ev.tooltip=Um Recipiente de Bateria EV vazio
+gt.item.battery_hull.iv.name=Bateria de Solário Média (Vazia)
+gt.item.battery_hull.iv.tooltip=Um Recipiente de Bateria IV vazio
+gt.item.battery_hull.luv.name=Bateria de Sunnarium Grande (Vazia)
+gt.item.battery_hull.luv.tooltip=Um Recipiente de Bateria LuV vazio
+gt.item.battery_hull.zpm.name=Bateria de Naquadria Média (Vazia)
+gt.item.battery_hull.zpm.tooltip=Um Armazenamento de Energia ZPM vazio
+gt.item.battery_hull.uv.name=Bateria de Naquadria Grande (Vazia)
+gt.item.battery_hull.uv.tooltip=Um Armazenamento de Energia UV vazio
+gt.item.battery_hull.uhv.name=Bateria de Neutrônio Pequena (Vazia)
+gt.item.battery_hull.uhv.tooltip=Um Armazenamento de Energia UHV vazio
+gt.item.battery_hull.uev.name=Bateria de Neutrônio Média (Vazia)
+gt.item.battery_hull.uev.tooltip=Um Armazenamento de Energia UEV vazio
+gt.item.battery_hull.uiv.name=Bateria de Neutrônio Grande (Vazia)
+gt.item.battery_hull.uiv.tooltip=Um Armazenamento de Energia UIV vazio
+gt.item.battery_hull.umv.name=Bateria de Plasma Média (Vazia)
+gt.item.battery_hull.umv.tooltip=Um Armazenamento de Energia UMV vazio
+gt.item.battery_hull.uxv.name=Bateria de Plasma Grande (Vazia)
+gt.item.battery_hull.uxv.tooltip=Um Armazenamento de Energia UXV vazio
 
 ### Small Battery
-gt.item.battery.re.ulv.tantalum.name=Tantalum Capacitor
-gt.item.battery.su.lv.sulfuric_acid.name=Small Acid Battery
-gt.item.battery.su.lv.mercury.name=Small Mercury Battery
-gt.item.battery.re.lv.cadmium.name=Small Cadmium Battery
-gt.item.battery.re.lv.lithium.name=Small Lithium Battery
-gt.item.battery.re.lv.sodium.name=Small Sodium Battery
+gt.item.battery.re.ulv.tantalum.name=Capacitor de Tântalo
+gt.item.battery.su.lv.sulfuric_acid.name=Bateria Ácida Pequena
+gt.item.battery.su.lv.mercury.name=Bateria de Mercúrio Pequena
+gt.item.battery.re.lv.cadmium.name=Bateria de Cádmio Pequena
+gt.item.battery.re.lv.lithium.name=Bateria de Lítio Pequena
+gt.item.battery.re.lv.sodium.name=Bateria de Sódio Pequena
 
 ### Medium Battery
-gt.item.battery.su.mv.sulfuric_acid.name=Medium Acid Battery
-gt.item.battery.su.mv.mercury.name=Medium Mercury Battery
-gt.item.battery.re.mv.cadmium.name=Medium Cadmium Battery
-gt.item.battery.re.mv.lithium.name=Medium Lithium Battery
-gt.item.battery.re.mv.sodium.name=Medium Sodium Battery
+gt.item.battery.su.mv.sulfuric_acid.name=Bateria Ácida Média
+gt.item.battery.su.mv.mercury.name=Bateria de Mercúrio Média
+gt.item.battery.re.mv.cadmium.name=Bateria de Cádmio Média
+gt.item.battery.re.mv.lithium.name=Bateria de Lítio Média
+gt.item.battery.re.mv.sodium.name=Bateria de Sódio Média
 
 ### Large Battery
-gt.item.battery.su.hv.sulfuric_acid.name=Large Acid Battery
-gt.item.battery.su.hv.mercury.name=Large Mercury Battery
-gt.item.battery.re.hv.cadmium.name=Large Cadmium Battery
-gt.item.battery.re.hv.lithium.name=Large Lithium Battery
-gt.item.battery.re.hv.sodium.name=Large Sodium Battery
+gt.item.battery.su.hv.sulfuric_acid.name=Bateria Ácida Grande
+gt.item.battery.su.hv.mercury.name=Bateria de Mercúrio Grande
+gt.item.battery.re.hv.cadmium.name=Bateria de Cádmio Grande
+gt.item.battery.re.hv.lithium.name=Bateria de Lítio Grande
+gt.item.battery.re.hv.sodium.name=Bateria de Sódio Grande
 
 ### High Tier Battery
-gt.item.battery.lapotronic_orb.name=Lapotronic Energy Orb
-gt.item.battery.zpm_module.name=Zero Point Module
-gt.item.battery.lapotronic_orb_cluster.name=Lapotronic Energy Orb Cluster
-gt.item.battery.ultimate.name=Ultimate Battery
-gt.item.battery.ultimate.tooltip=Fill this to win minecraft
-gt.item.battery.really_ultimate.name=Really Ultimate Battery
-gt.item.battery.really_ultimate.tooltip=Fill this to be way older
-gt.item.battery.extremely_ultimate.name=Extremely Ultimate Battery
-gt.item.battery.extremely_ultimate.tooltip=Fill this to be older
-gt.item.battery.insanely_ultimate.name=Insanely Ultimate Battery
-gt.item.battery.insanely_ultimate.tooltip=Fill this for fun
-gt.item.battery.mega_ultimate.name=Mega Ultimate Battery
-gt.item.battery.mega_ultimate.tooltip=Fill the capacitor to reach enlightenment
-gt.item.battery.energy_module.name=Energy Module
-gt.item.battery.energy_cluster.name=Energy Cluster
-gt.item.battery.ev.name=Small Sunnarium Battery
-gt.item.battery.iv.name=Medium Sunnarium Battery
-gt.item.battery.luv.name=Large Sunnarium Battery
-gt.item.battery.zpm.name=Medium Naquadria Battery
-gt.item.battery.uv.name=Large Naquadria Battery
-gt.item.battery.uhv.name=Small Neutronium Battery
-gt.item.battery.uev.name=Medium Neutronium Battery
-gt.item.battery.uiv.name=Large Neutronium Battery
-gt.item.battery.umv.name=Medium Infinity Battery
-gt.item.battery.uxv.name=Large Infinity Battery
+gt.item.battery.lapotronic_orb.name=Orbe de Energia Lapotrônico
+gt.item.battery.zpm_module.name=Módulo de Ponto Zero
+gt.item.battery.lapotronic_orb_cluster.name=Aglomerado de Orbes de Energia Lapotrônicos
+gt.item.battery.ultimate.name=Bateria Suprema
+gt.item.battery.ultimate.tooltip=Encha isso para zerar o Minecraft
+gt.item.battery.really_ultimate.name=Bateria Realmente Suprema
+gt.item.battery.really_ultimate.tooltip=Encha isso para ficar bem mais velho
+gt.item.battery.extremely_ultimate.name=Bateria Extremamente Suprema
+gt.item.battery.extremely_ultimate.tooltip=Encha isso para ficar mais velho
+gt.item.battery.insanely_ultimate.name=Bateria Insanamente Suprema
+gt.item.battery.insanely_ultimate.tooltip=Encha isso por diversão
+gt.item.battery.mega_ultimate.name=Bateria Mega Suprema
+gt.item.battery.mega_ultimate.tooltip=Encha o capacitor para alcançar a iluminação
+gt.item.battery.energy_module.name=Módulo de Energia
+gt.item.battery.energy_cluster.name=Aglomerado de Energia
+gt.item.battery.ev.name=Bateria de Solário Pequena
+gt.item.battery.iv.name=Bateria de Solário Média
+gt.item.battery.luv.name=Bateria de Solário Grande
+gt.item.battery.zpm.name=Bateria de Naquadria Média
+gt.item.battery.uv.name=Bateria de Naquadria Grande
+gt.item.battery.uhv.name=Bateria de Neutrônio Pequena
+gt.item.battery.uev.name=Bateria de Neutrônio Média
+gt.item.battery.uiv.name=Bateria de Neutrônio Grande
+gt.item.battery.umv.name=Bateria do Infinito Média
+gt.item.battery.uxv.name=Bateria do Infinito Grande
 
 ## Electric Motors
-gt.item.electric_motor.lv.name=Electric Motor (LV)
-gt.item.electric_motor.mv.name=Electric Motor (MV)
-gt.item.electric_motor.hv.name=Electric Motor (HV)
-gt.item.electric_motor.ev.name=Electric Motor (EV)
-gt.item.electric_motor.iv.name=Electric Motor (IV)
-gt.item.electric_motor.luv.name=Electric Motor (LuV)
-gt.item.electric_motor.zpm.name=Electric Motor (ZPM)
-gt.item.electric_motor.uv.name=Electric Motor (UV)
-gt.item.electric_motor.uhv.name=Electric Motor (UHV)
-gt.item.electric_motor.uev.name=Electric Motor (UEV)
-gt.item.electric_motor.uiv.name=Electric Motor (UIV)
-gt.item.electric_motor.umv.name=Electric Motor (UMV)
-gt.item.electric_motor.uxv.name=Electric Motor (UXV)
-gt.item.electric_motor.max.name=Electric Motor (MAX)
+gt.item.electric_motor.lv.name=Motor Elétrico (LV)
+gt.item.electric_motor.mv.name=Motor Elétrico (MV)
+gt.item.electric_motor.hv.name=Motor Elétrico (HV)
+gt.item.electric_motor.ev.name=Motor Elétrico (EV)
+gt.item.electric_motor.iv.name=Motor Elétrico (IV)
+gt.item.electric_motor.luv.name=Motor Elétrico (LuV)
+gt.item.electric_motor.zpm.name=Motor Elétrico (ZPM)
+gt.item.electric_motor.uv.name=Motor Elétrico (UV)
+gt.item.electric_motor.uhv.name=Motor Elétrico (UHV)
+gt.item.electric_motor.uev.name=Motor Elétrico (UEV)
+gt.item.electric_motor.uiv.name=Motor Elétrico (UIV)
+gt.item.electric_motor.umv.name=Motor Elétrico (UMV)
+gt.item.electric_motor.uxv.name=Motor Elétrico (UXV)
+gt.item.electric_motor.max.name=Motor Elétrico (MAX)
 
 ## Electric Pistons
-gt.item.electric_piston.lv.name=Electric Piston (LV)
-gt.item.electric_piston.mv.name=Electric Piston (MV)
+gt.item.electric_piston.lv.name=Pistão Elétrico (LV)
+gt.item.electric_piston.mv.name=Pistão Elétrico (MV)
 gt.item.electric_piston.hv.name=Pistão Elétrico (HV)
 gt.item.electric_piston.ev.name=Pistão Elétrico (EV)
-gt.item.electric_piston.iv.name=Electric Piston (IV)
-gt.item.electric_piston.luv.name=Electric Piston (LuV)
-gt.item.electric_piston.zpm.name=Electric Piston (ZPM)
-gt.item.electric_piston.uv.name=Electric Piston (UV)
-gt.item.electric_piston.uhv.name=Electric Piston (UHV)
-gt.item.electric_piston.uev.name=Electric Piston (UEV)
+gt.item.electric_piston.iv.name=Pistão Elétrico (IV)
+gt.item.electric_piston.luv.name=Pistão Elétrico (LuV)
+gt.item.electric_piston.zpm.name=Pistão Elétrico (ZPM)
+gt.item.electric_piston.uv.name=Pistão Elétrico (UV)
+gt.item.electric_piston.uhv.name=Pistão Elétrico (UHV)
+gt.item.electric_piston.uev.name=Pistão Elétrico (UEV)
 gt.item.electric_piston.uiv.name=Pistão elétrico (UIV)
 gt.item.electric_piston.umv.name=Pistão elétrico (UMV)
 gt.item.electric_piston.uxv.name=Pistão elétrico (UXV)
 gt.item.electric_piston.max.name=Pistão Elétrico (MÁX)
 
 ## Electric Pumps
-gt.item.electric_pump.lv.name=Electric Pump (LV)
-gt.item.electric_pump.mv.name=Electric Pump (MV)
-gt.item.electric_pump.hv.name=Electric Pump (HV)
-gt.item.electric_pump.ev.name=Electric Pump (EV)
-gt.item.electric_pump.iv.name=Electric Pump (IV)
-gt.item.electric_pump.luv.name=Electric Pump (LuV)
-gt.item.electric_pump.zpm.name=Electric Pump (ZPM)
-gt.item.electric_pump.uv.name=Electric Pump (UV)
-gt.item.electric_pump.uhv.name=Electric Pump (UHV)
-gt.item.electric_pump.uev.name=Electric Pump (UEV)
-gt.item.electric_pump.uiv.name=Electric Pump (UIV)
-gt.item.electric_pump.umv.name=Electric Pump (UMV)
-gt.item.electric_pump.uxv.name=Electric Pump (UXV)
-gt.item.electric_pump.max.name=Electric Pump (MAX)
+gt.item.electric_pump.lv.name=Bomba Elétrica (LV)
+gt.item.electric_pump.mv.name=Bomba Elétrica (MV)
+gt.item.electric_pump.hv.name=Bomba Elétrica (HV)
+gt.item.electric_pump.ev.name=Bomba Elétrica (EV)
+gt.item.electric_pump.iv.name=Bomba Elétrica (IV)
+gt.item.electric_pump.luv.name=Bomba Elétrica (LuV)
+gt.item.electric_pump.zpm.name=Bomba Elétrica (ZPM)
+gt.item.electric_pump.uv.name=Bomba Elétrica (UV)
+gt.item.electric_pump.uhv.name=Bomba Elétrica (UHV)
+gt.item.electric_pump.uev.name=Bomba Elétrica (UEV)
+gt.item.electric_pump.uiv.name=Bomba Elétrica (UIV)
+gt.item.electric_pump.umv.name=Bomba Elétrica (UMV)
+gt.item.electric_pump.uxv.name=Bomba Elétrica (UXV)
+gt.item.electric_pump.max.name=Bomba Elétrica (MAX)
 gt.item.electric_pump.tooltip=%s/t (%s/s)
 
 ## Other items
-gt.item.electronics_lump.name=Lump of Electronics
-gt.item.electronics_lump.tooltip=How did they even produce this?
-gt.item.tesseract.raw.name=Raw Tesseract
-gt.item.giga_chad_token.name=Giga Chad Token
-gt.item.giga_chad_token.tooltip=You are worthy
-gt.item.tesseract.energised.name=Energised Tesseract
-gt.item.tesseract.energised.tooltip=Higher dimensional engineering
-gt.item.component.sawblade.diamond.name=Diamond Sawblade
+gt.item.electronics_lump.name=Aglomerado de Eletrônicos
+gt.item.electronics_lump.tooltip=Como eles sequer produziram isso?
+gt.item.tesseract.raw.name=Tesserato Bruto
+gt.item.giga_chad_token.name=Ficha Giga Chad
+gt.item.giga_chad_token.tooltip=Você é digno
+gt.item.tesseract.energised.name=Tesserato Energizado
+gt.item.tesseract.energised.tooltip=Engenharia de dimensões superiores
+gt.item.component.sawblade.diamond.name=Lâmina de Serra de Diamante
 gt.item.t1sawblade.name=Tungsten Titanium Carbide Sawblade
 gt.item.t2sawblade.name=Mysterious Crystal Sawblade
 gt.item.t3sawblade.name=Neutronium Sawblade
 gt.item.t4sawblade.name=Transcendent Metal Sawblade
-gt.item.component.grinder.diamond.name=Diamond Grinding Head
-gt.item.component.grinder.tungsten.name=Tungsten Grinding Head
-gt.item.upgrade.lock.name=Lock Upgrade
-gt.item.upgrade.lock.tooltip=Protects your Machines
-gt.item.component.filter.name=Item Filter
-gt.item.mcguffium_239.name=Mc Guffium 239
-gt.item.mcguffium_239.tooltip=42% better than Phlebotnium
-gt.item.sengir_planks.name=The holy Planks of Sengir
+gt.item.component.grinder.diamond.name=Cabeça de Moagem de Diamante
+gt.item.component.grinder.tungsten.name=Cabeça de Moagem de Tungstênio
+gt.item.upgrade.lock.name=Melhoria de Trava
+gt.item.upgrade.lock.tooltip=Protege suas Máquinas
+gt.item.component.filter.name=Filtro de Itens
+gt.item.mcguffium_239.name=McGúfio 239
+gt.item.mcguffium_239.tooltip=42% melhor que Phlebotnio
+gt.item.sengir_planks.name=As Tábuas sagradas de Sengir
 
 ## Steam Valves
-gt.item.steam_valve.lv.name=Steam Valve (LV)
-gt.item.steam_valve.mv.name=Steam Valve (MV)
-gt.item.steam_valve.hv.name=Steam Valve (HV)
-gt.item.steam_valve.ev.name=Steam Valve (EV)
-gt.item.steam_valve.iv.name=Steam Valve (IV)
-gt.item.steam_valve.tooltip=%s/t (%s/s) as Cover
+gt.item.steam_valve.lv.name=Válvula de Vapor (LV)
+gt.item.steam_valve.mv.name=Válvula de Vapor (MV)
+gt.item.steam_valve.hv.name=Válvula de Vapor (HV)
+gt.item.steam_valve.ev.name=Válvula de Vapor (EV)
+gt.item.steam_valve.iv.name=Válvula de Vapor (IV)
+gt.item.steam_valve.tooltip=%s/t (%s/s) como Tampa
 
 ## Fluid Regulators
-gt.item.fluid_regulator.lv.name=Fluid Regulator (LV)
-gt.item.fluid_regulator.mv.name=Fluid Regulator (MV)
-gt.item.fluid_regulator.hv.name=Fluid Regulator (HV)
-gt.item.fluid_regulator.ev.name=Fluid Regulator (EV)
-gt.item.fluid_regulator.iv.name=Fluid Regulator (IV)
-gt.item.fluid_regulator.luv.name=Fluid Regulator (LuV)
-gt.item.fluid_regulator.zpm.name=Fluid Regulator (ZPM)
-gt.item.fluid_regulator.uv.name=Fluid Regulator (UV)
-gt.item.fluid_regulator.uhv.name=Fluid Regulator (UHV)
-gt.item.fluid_regulator.uev.name=Fluid Regulator (UEV)
-gt.item.fluid_regulator.uiv.name=Fluid Regulator (UIV)
-gt.item.fluid_regulator.umv.name=Fluid Regulator (UMV)
-gt.item.fluid_regulator.uxv.name=Fluid Regulator (UXV)
-gt.item.fluid_regulator.max.name=Fluid Regulator (MAX)
-gt.item.fluid_regulator.tooltip=Configurable up to %s/sec (as Cover)\nRightclick/Screwdriver-rightclick/Shift-screwdriver-rightclick\nto adjust the pump speed by %s/%s/%s %s/sec per click\nCannot transfer more than %s per Operation
+gt.item.fluid_regulator.lv.name=Regulador de Fluido (LV)
+gt.item.fluid_regulator.mv.name=Regulador de Fluido (MV)
+gt.item.fluid_regulator.hv.name=Regulador de Fluido (HV)
+gt.item.fluid_regulator.ev.name=Regulador de Fluido (EV)
+gt.item.fluid_regulator.iv.name=Regulador de Fluido (IV)
+gt.item.fluid_regulator.luv.name=Regulador de Fluido (LuV)
+gt.item.fluid_regulator.zpm.name=Regulador de Fluido (ZPM)
+gt.item.fluid_regulator.uv.name=Regulador de Fluido (UV)
+gt.item.fluid_regulator.uhv.name=Regulador de Fluido (UHV)
+gt.item.fluid_regulator.uev.name=Regulador de Fluido (UEV)
+gt.item.fluid_regulator.uiv.name=Regulador de Fluido (UIV)
+gt.item.fluid_regulator.umv.name=Regulador de Fluido (UMV)
+gt.item.fluid_regulator.uxv.name=Regulador de Fluido (UXV)
+gt.item.fluid_regulator.max.name=Regulador de Fluido (MAX)
+gt.item.fluid_regulator.tooltip=Configurável até %s/seg (como Tampa)\nClique direito/Chave de fenda + clique direito/Shift + chave de fenda + clique direito\npara ajustar a velocidade da bomba em %s/%s/%s %s/seg por clique\nNão pode transferir mais que %s por Operação
 
 ## Fluid Filter
-gt.item.fluid_filter.name=Fluid Filter Cover
-gt.item.fluid_filter.tooltip=Set with Fluid Container to only accept one Fluid Type
+gt.item.fluid_filter.name=Tampa de Filtro de Fluido
+gt.item.fluid_filter.tooltip=Configure com um Recipiente de Fluido para aceitar apenas um Tipo de Fluido
 
 ## Item Filters
 gt.item.item_filter_cover.name=Item Filter Cover
 gt.item.item_filter_cover.tooltip=Set with an item to only accept one Item Type
-gt.item.item_filter.export.name=Filtered Conveyor Cover (Export)
-gt.item.item_filter.export.tooltip=Right click with an item to set filter (Only supports Export Mode)
-gt.item.item_filter.import.name=Filtered Conveyor Cover (Import)
-gt.item.item_filter.import.tooltip=Right click with an item to set filter (Only supports Import Mode)
+gt.item.item_filter.export.name=Tampa de Esteira Filtrada (Exportação)
+gt.item.item_filter.export.tooltip=Clique direito com um item para definir o filtro (Suporta apenas Modo Exportação)
+gt.item.item_filter.import.name=Tampa de Esteira Filtrada (Importação)
+gt.item.item_filter.import.tooltip=Clique direito com um item para definir o filtro (Suporta apenas Modo Importação)
 
 ## Fluid Limiter Cover
-gt.item.cover.fluid_limiter.name=Fluid Limiter Cover
-gt.item.cover.fluid_limiter.tooltip=Limits fluid input depending on fill level
+gt.item.cover.fluid_limiter.name=Tampa Limitadora de Fluido
+gt.item.cover.fluid_limiter.tooltip=Limita a entrada de fluido dependendo do nível de preenchimento
 
 ## Conveyor Modules
-gt.item.conveyor_module.lv.name=Conveyor Module (LV)
-gt.item.conveyor_module.lv.tooltip=1 stack of 16 items every 5 secs (as Cover)
-gt.item.conveyor_module.mv.name=Conveyor Module (MV)
-gt.item.conveyor_module.mv.tooltip=1 stack of 64 items every 5 secs (as Cover)
-gt.item.conveyor_module.hv.name=Conveyor Module (HV)
-gt.item.conveyor_module.hv.tooltip=1 stack of 64 items every 1 sec (as Cover)
-gt.item.conveyor_module.ev.name=Conveyor Module (EV)
-gt.item.conveyor_module.ev.tooltip=1 stack of 64 items every 1/5 sec (as Cover)
-gt.item.conveyor_module.iv.name=Conveyor Module (IV)
-gt.item.conveyor_module.iv.tooltip=1 stack of 64 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.luv.name=Conveyor Module (LuV)
-gt.item.conveyor_module.luv.tooltip=4 stacks of 64 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.zpm.name=Conveyor Module (ZPM)
-gt.item.conveyor_module.zpm.tooltip=16 stacks of 64 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.uv.name=Conveyor Module (UV)
-gt.item.conveyor_module.uv.tooltip=16 stacks of 256 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.uhv.name=Conveyor Module (UHV)
-gt.item.conveyor_module.uhv.tooltip=16 stacks of 1,024 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.uev.name=Conveyor Module (UEV)
-gt.item.conveyor_module.uev.tooltip=16 stacks of 4,096 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.uiv.name=Conveyor Module (UIV)
-gt.item.conveyor_module.uiv.tooltip=16 stacks of 16,384 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.umv.name=Conveyor Module (UMV)
-gt.item.conveyor_module.umv.tooltip=16 stacks of 65,536 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.uxv.name=Conveyor Module (UXV)
-gt.item.conveyor_module.uxv.tooltip=16 stacks of 262,144 items every 1/20 sec (as Cover)
-gt.item.conveyor_module.max.name=Conveyor Module (MAX)
-gt.item.conveyor_module.max.tooltip=16 stacks of 2.1B items every 1/20 sec (as Cover)
+gt.item.conveyor_module.lv.name=Módulo de Esteira (LV)
+gt.item.conveyor_module.lv.tooltip=1 pilha de 16 itens a cada 5 segs (como Tampa)
+gt.item.conveyor_module.mv.name=Módulo de Esteira (MV)
+gt.item.conveyor_module.mv.tooltip=1 pilha de 64 itens a cada 5 segs (como Tampa)
+gt.item.conveyor_module.hv.name=Módulo de Esteira (HV)
+gt.item.conveyor_module.hv.tooltip=1 pilha de 64 itens a cada 1 seg (como Tampa)
+gt.item.conveyor_module.ev.name=Módulo de Esteira (EV)
+gt.item.conveyor_module.ev.tooltip=1 pilha de 64 itens a cada 1/5 seg (como Tampa)
+gt.item.conveyor_module.iv.name=Módulo de Esteira (IV)
+gt.item.conveyor_module.iv.tooltip=1 pilha de 64 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.luv.name=Módulo de Esteira (LuV)
+gt.item.conveyor_module.luv.tooltip=4 pilhas de 64 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.zpm.name=Módulo de Esteira (ZPM)
+gt.item.conveyor_module.zpm.tooltip=16 pilhas de 64 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.uv.name=Módulo de Esteira (UV)
+gt.item.conveyor_module.uv.tooltip=16 pilhas de 256 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.uhv.name=Módulo de Esteira (UHV)
+gt.item.conveyor_module.uhv.tooltip=16 pilhas de 1.024 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.uev.name=Módulo de Esteira (UEV)
+gt.item.conveyor_module.uev.tooltip=16 pilhas de 4.096 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.uiv.name=Módulo de Esteira (UIV)
+gt.item.conveyor_module.uiv.tooltip=16 pilhas de 16.384 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.umv.name=Módulo de Esteira (UMV)
+gt.item.conveyor_module.umv.tooltip=16 pilhas de 65.536 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.uxv.name=Módulo de Esteira (UXV)
+gt.item.conveyor_module.uxv.tooltip=16 pilhas de 262.144 itens a cada 1/20 seg (como Tampa)
+gt.item.conveyor_module.max.name=Módulo de Esteira (MAX)
+gt.item.conveyor_module.max.tooltip=16 pilhas de 2,1B itens a cada 1/20 seg (como Tampa)
 
 ## Robot Arms
-gt.item.robot_arm.lv.name=Robot Arm (LV)
-gt.item.robot_arm.lv.tooltip=1 stack every 20 secs (as Cover)\nGrabs from and inserts into specific slots
-gt.item.robot_arm.mv.name=Robot Arm (MV)
-gt.item.robot_arm.mv.tooltip=1 stack every 5 secs (as Cover)\nGrabs from and inserts into specific slots
-gt.item.robot_arm.hv.name=Robot Arm (HV)
-gt.item.robot_arm.hv.tooltip=1 stack every 1 sec (as Cover)\nGrabs from and inserts into specific slots
-gt.item.robot_arm.ev.name=Robot Arm (EV)
-gt.item.robot_arm.ev.tooltip=1 stack every 1/5 sec (as Cover)\nGrabs from and inserts into specific slots
-gt.item.robot_arm.iv.name=Robot Arm (IV)
-gt.item.robot_arm.iv.tooltip=1 stack every 1/20 sec (as Cover)\nGrabs from and inserts into specific slots
-gt.item.robot_arm.luv.name=Robot Arm (LuV)
-gt.item.robot_arm.zpm.name=Robot Arm (ZPM)
-gt.item.robot_arm.uv.name=Robot Arm (UV)
-gt.item.robot_arm.uhv.name=Robot Arm (UHV)
-gt.item.robot_arm.uev.name=Robot Arm (UEV)
-gt.item.robot_arm.uiv.name=Robot Arm (UIV)
-gt.item.robot_arm.umv.name=Robot Arm (UMV)
-gt.item.robot_arm.uxv.name=Robot Arm (UXV)
-gt.item.robot_arm.max.name=Robot Arm (MAX)
-gt.item.part_not_cover.tooltip=Cannot be used as a Cover
+gt.item.robot_arm.lv.name=Braço Robótico (LV)
+gt.item.robot_arm.lv.tooltip=1 pilha a cada 20 segs (como Tampa)\nPega de e insere em slots específicos
+gt.item.robot_arm.mv.name=Braço Robótico (MV)
+gt.item.robot_arm.mv.tooltip=1 pilha a cada 5 segs (como Tampa)\nPega de e insere em slots específicos
+gt.item.robot_arm.hv.name=Braço Robótico (HV)
+gt.item.robot_arm.hv.tooltip=1 pilha a cada 1 seg (como Tampa)\nPega de e insere em slots específicos
+gt.item.robot_arm.ev.name=Braço Robótico (EV)
+gt.item.robot_arm.ev.tooltip=1 pilha a cada 1/5 seg (como Tampa)\nPega de e insere em slots específicos
+gt.item.robot_arm.iv.name=Braço Robótico (IV)
+gt.item.robot_arm.iv.tooltip=1 pilha a cada 1/20 seg (como Tampa)\nPega de e insere em slots específicos
+gt.item.robot_arm.luv.name=Braço Robótico (LuV)
+gt.item.robot_arm.zpm.name=Braço Robótico (ZPM)
+gt.item.robot_arm.uv.name=Braço Robótico (UV)
+gt.item.robot_arm.uhv.name=Braço Robótico (UHV)
+gt.item.robot_arm.uev.name=Braço Robótico (UEV)
+gt.item.robot_arm.uiv.name=Braço Robótico (UIV)
+gt.item.robot_arm.umv.name=Braço Robótico (UMV)
+gt.item.robot_arm.uxv.name=Braço Robótico (UXV)
+gt.item.robot_arm.max.name=Braço Robótico (MAX)
+gt.item.part_not_cover.tooltip=Não pode ser usado como Tampa
 
 ## Quantum items
-gt.item.quantum_eye.name=Quantum Eye
-gt.item.quantum_eye.tooltip=Improved Ender Eye
-gt.item.quantum_star.name=Quantum Star
-gt.item.quantum_star.tooltip=Improved Nether Star
-gt.item.gravistar.name=Gravi Star
+gt.item.quantum_eye.name=Olho Quântico
+gt.item.quantum_eye.tooltip=Olho do Fim Aprimorado
+gt.item.quantum_star.name=Estrela Quântica
+gt.item.quantum_star.tooltip=Estrela do Nether Aprimorada
+gt.item.gravistar.name=Estrela Gravitacional
 gt.item.gravistar.tooltip=Ultimate Nether Star
 
 ## Emitters
@@ -8652,6 +8657,7 @@ GTPP.tooltip.block.mining_level=Mining Level: %d
 GTPP.tooltip.block.contains=Contains:
 GTPP.tooltip.meta_special.quantum_stability=Provides quantum stability
 GTPP.tooltip.meta_special.quantum_modulation=Provides quantum modulation
+GTPP.tooltip.meta_special.solar_reflector=Part of the Clean Green energy movement
 GTPP.tooltip.meta_food.unless_starving=I wouldn't eat this unless I was starving
 GTPP.tooltip.meta_food.better_cooked=Doesn't look any better cooked
 GTPP.tooltip.meta_food.warm_touch=Warm to the touch

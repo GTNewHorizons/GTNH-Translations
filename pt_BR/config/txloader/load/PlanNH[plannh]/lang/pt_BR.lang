@@ -198,6 +198,15 @@ plannh.properties.thaumcraft.stored_vis_units=Stored Vis Units
 plannh.gui.node.port.inactive=Unused with these settings
 plannh.gui.arrow.remove=Click: remove
 plannh.gui.arrow.shared=%s arrows share this line. Click a branch to remove one
+plannh.gui.arrow.untie=Double-click: take the port out of the knot
+
+plannh.gui.knot.rate=Rate
+plannh.gui.knot.per_craft=Per craft
+plannh.gui.knot.links=Links
+plannh.gui.knot.inputs=In
+plannh.gui.knot.outputs=Out
+plannh.gui.knot.hints=Drag to a port: tie it in\nShift-drag: move the knot\nDrop a port here: tie it in\nDouble-click a branch: take its port out
+plannh.gui.knot.ctrl_hints=Ctrl-drag off the knot: untie it and keep the links\nCtrl-double-click: delete the knot and its links
 ## Properties - General
 plannh.properties.duration_ticks=Duration
 plannh.properties.num_components=Components
@@ -319,6 +328,11 @@ plannh.gui.node.port.target.pending=Balancing...
 plannh.gui.node.badge.tier=%s%s§r
 plannh.gui.node.badge.power=%s %sA
 plannh.gui.node.port.configure_hint=Right-click: configure
+plannh.gui.node.port.knot_hint=Ctrl-drag to empty space: tie a new knot\nCtrl-drag to a port or an arrow of the same item: tie them into a knot
+plannh.gui.node.port.empty_cells=Cells that a tank fills with or empties of %s
+plannh.gui.node.port.tank_load=Tank load
+plannh.gui.node.port.tank_load.cells=%s of %s cells/s
+plannh.gui.node.port.tank_load.tanks=Needs %s tanks
 
 ## GUI - Node balancer target
 ## Target selector button, beside the other fold toggles
@@ -511,6 +525,7 @@ plannh.summary.title.inputs=Inputs
 plannh.summary.title.choices=Choices
 plannh.summary.title.properties=Properties
 plannh.summary.title.machine_counts=Machine Counts
+plannh.summary.cell_tank=Cell tank (%s)
 plannh.summary.title.messages=Solver Messages
 plannh.summary.title.help=Help
 plannh.summary.sections.hint=Show or hide sections
@@ -574,6 +589,8 @@ plannh.gui.number.unlimited=∞
 
 ## GUI - Tooltips
 plannh.gui.tooltip.shift_hint=Hold Shift for details
+plannh.gui.tooltip.ctrl_hint=Hold Ctrl for more actions
+plannh.gui.tooltip.alt_hint=Hold Alt for controls
 plannh.gui.tooltip.per_unit=Per unit
 plannh.gui.tooltip.duration=%s (%s)
 plannh.gui.widget.delete=Delete
