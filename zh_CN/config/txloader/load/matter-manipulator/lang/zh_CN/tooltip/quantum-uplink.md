@@ -1,8 +1,8 @@
-Interdimensional and infinite range uplink for matter manipulators.
-Allows manipulators to convert plans into AE patterns.
-Connects directly to an ME system via a {gold:{var:hatch}}.
+为物质操纵者提供无限范围的跨维度上行链路。
+允许物质操纵者将建造计划转换为AE样板。
+可通过{gold:{var:hatch}}直接连接到ME网络。
 {hr}
-Consumes 1A ZPM while active.
-Must be fed with plasma via an input hatch.
-Transfers to/from the manipulator cost {var:transfer_cost} {EU} in plasma per item or per bucket.
-Insert a compatible manipulator in the controller slot while the machine is running to bind it to the uplink.
+运行时消耗1A ZPM。
+需要通过输入仓供给等离子体。
+向物质操纵者输送或从中取出物品、流体时，每个物品或每桶流体需消耗{var:transfer_cost} {EU}热值的等离子体。
+在机器运行时，将兼容的物质操纵者放入控制器槽位，即可将其绑定至上行链路。

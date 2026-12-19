@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Assembles Sheet and Framebox {yellow:CCs} into Spool and Encasement {yellow:CCs}
+将箔与框架{yellow:电路组件}组装为卷材与机箱{yellow:电路组件}
 {hr}
-{light_purple:{italic:Constructing strong casings for your circuits since 1984.}}
+{light_purple:{italic:专注电路外壳，始于1984。}}

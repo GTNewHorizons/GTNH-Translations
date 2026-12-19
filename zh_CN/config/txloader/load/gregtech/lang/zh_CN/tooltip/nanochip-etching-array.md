@@ -1,9 +1,9 @@
 #include:gregtech:nanochip-module
-Etches your Chip {yellow:CCs}
+蚀刻你的芯片{yellow:电路组件}
 {hr}
-The installed laser source hatch provides bonuses based on its attributes:
-Divides {aqua:{EU} Cost} by each {white:Amperage Interval} over 256A
-Divides {green:Recipe Duration} by {white:(Hatch Tier - 9)}
-In a fully calibrated Crystal NAC, increases these bonuses by 1 step each
+安装的激光源仓根据其属性提供以下增益：
+{aqua:{EU}消耗}除以高于256A的{white:电流档位}数
+{green:配方耗时}除以{white:(仓室等级 - 9)}
+在完全校准为晶体电路的纳米芯片组装复合体中，使上述增益各提高1档
 {hr}
-{light_purple:{italic:Perfect for etching even the finest details}}
+{light_purple:{italic:精益求精}}

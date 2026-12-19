@@ -1,1 +1,1 @@
-Module of the {green:Nanochip Assembly Complex}
+{green:纳米芯片组装复合体}的模块

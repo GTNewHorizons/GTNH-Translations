@@ -1,6 +1,6 @@
 #include:gregtech:nanochip-module
-Splits your Superconductor {yellow:CCs}
+分离你的超导体{yellow:电路组件}
 {hr}
-Requires {var:coolant} {L}/s of Super Coolant to run
+运行需要{var:coolant} {L}/s的超级冷却液
 {hr}
-{light_purple:{italic:Where there are superconductors, there is coolant!}}
+{light_purple:{italic:哪里有超导，哪里就有冷却液！}}

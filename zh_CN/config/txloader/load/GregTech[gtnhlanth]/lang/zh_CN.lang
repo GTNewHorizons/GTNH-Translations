@@ -132,18 +132,18 @@ beamline.in_pre=多方块束流输入
 beamline.in_pre.hdr=§l多方块束流输入：§r
 beamline.particle=粒子
 beamline.particle.fmt=离子：§6%s (%s)§r
-beamline.nei.energy_range=Energy: %s-%s eV
+beamline.nei.energy_range=能量：%s-%s eV
 beamline.energy.eV.fmt=能量：§4%s§r eV
 beamline.energy.keV.fmt=能量：§4%s§r keV
-beamline.nei.focus=Focus: %s
-beamline.nei.minimum_focus=Focus: >=%s
+beamline.nei.focus=聚焦：%s
+beamline.nei.minimum_focus=聚焦：>=%s
 beamline.focus.fmt=聚焦：§9%s§r
-beamline.nei.amount=Amount: %s
+beamline.nei.amount=数量：%s
 beamline.amount.fmt=总量：§d%s§r
-beamline.nei.rate=Rate: %s
-beamline.nei.material_energy=Max Material Energy: %s keV
-beamline.nei.particle_energy=Max Particle Energy: %s keV
-beamline.nei.energy_ratio=Energy Ratio: %s
+beamline.nei.rate=通量：%s
+beamline.nei.material_energy=最大材料能量：%s keV
+beamline.nei.particle_energy=最大粒子能量：%s keV
+beamline.nei.energy_ratio=能量效率：%s
 beamline.temperature=温度
 beamline.temperature.fmt=温度：§4%s§r K
 beamline.coolusage=冷却剂使用量
@@ -187,8 +187,8 @@ particle.alpha=α粒子
 
 beamcrafting.energy_A=最小能量 1
 beamcrafting.energy_B=最小能量 2
-beamcrafting.nei.amount_A=Amount 1: %s
-beamcrafting.nei.amount_B=Amount 2: %s
+beamcrafting.nei.amount_A=数量1：%s
+beamcrafting.nei.amount_B=数量2：%s
 
 tooltip.gtnhlanth.particle.rest_mass=静止质量：%f MeV
 tooltip.gtnhlanth.particle.charge=电荷：%s e

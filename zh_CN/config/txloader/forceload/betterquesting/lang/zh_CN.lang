@@ -433,7 +433,7 @@ betterquesting.quest.McmojGJJS3m8fS6c4olJmQ.desc=终于！总算能把这些硬�
 
 # Quest: Automated Coke Oven
 betterquesting.quest.XABK1llCToa6KKcF5Z69GA.name=§a§l自动化焦炉
-betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=既然你现在能制作青铜管道，那就终于可以制作焦炉仓了！你可以用它实现焦炉的完全自动化。%n%n每个焦炉仓可以通过手持螺丝刀右击来切换“物品输入”“物品输出”和“流体输出”模式，然后你就可以用管道来把物品和流体传输到它们该到的地方了。%n%n用你刚刚做的青铜管道做两个焦炉仓，然后你就可以再从这里免费拿个。%n%n[note]焦炉仓会自动输出。[/note]
+betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=既然你现在能制作青铜管道，那就终于可以制作焦炉仓了！你可以用它实现焦炉的完全自动化。%n%n手持螺丝刀右击焦炉仓，可在物品输入、物品输出和流体输出三种模式间循环切换。%n%n将物品从物品输入仓的正面送入。要自动收集物品，请将物品输出仓的正面朝下，并在其正下方放置漏斗。流体输出仓会自动将杂酚油送入连接其正面的流体管道。%n%n用你刚制作的青铜管道做两个焦炉仓，就可以免费领取第三个。%n%n[warn]切换模式前，请先排出仓中所有流体。切换模式会销毁仓内储存的流体。[/warn]
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§l勘探之力！
@@ -6668,7 +6668,7 @@ betterquesting.quest.MbFXZcovQ1GRxQCeS2PUuw.desc=黑曜石桶的便携版，保�
 
 # Quest: Manipulator Upgrades
 betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.name=§8§l物质操纵者的升级
-betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.desc=既然你已经拥有了一台物质操纵者……为何不让它变得更强？%n%n若你选择制作这些升级模块，它们将为你的使用体验带来显著的提升。%n%n[note]在这么干之前，请务必留意升级模块所适用的物质操纵者等级！[/note]
+betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.desc=既然你已经拥有了一台物质操纵者……为何不让它变得更强？%n%n若你选择制作这些可选升级模块，它们将为你带来更便利的使用体验。%n%n[note]在这么干之前，请务必留意升级模块所适用的物质操纵者等级！[/note]
 
 # Quest: Obsidian Chest
 betterquesting.quest.QMlw6Z67T5-y_qflA7On2Q.name=§8黑曜石箱子
@@ -7186,7 +7186,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADDQ.desc=这是获取木炭、杂酚油�
 
 # Quest: It's Time to Get More Steam
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.name=§6§l该制造更多蒸汽了
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道机械方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADEA.desc=在你有能力储存大量的能源后，寻找生产大量能源方法的必要性就开始显现出来了。你需要一台大型青铜锅炉。但为了制造这个锅炉，你需要像山一样多的青铜。这个锅炉每tick能产生800L的蒸汽，这足以供应10台基础蒸汽轮机运作了。%n%n大型锅炉既可以用水也可以用蒸馏水。每产生160L蒸汽，会消耗1L水。%n%n大型青铜锅炉的整体尺寸为3x6x3，内部三格为青铜管道方块。最下层需要包含1个输入仓、1个输出仓、5个燃烧室、1个消声仓和1个维护仓，不能含有镀铜砖块。%n%n§c警告： 不同于其他锅炉，大型锅炉在运行时必须全程保持有水。运行中任意时刻缺水，都会导致爆炸。
 
 # Quest: Steam is Never Enough
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADEg.name=§6§l蒸汽永远不够
@@ -7346,11 +7346,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALew.desc=如果你未能让中子动能�
 
 # Quest: Air-Filter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.name=§6§l空气过滤机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.desc=大型空气过滤机%n%n这种超棒的多方块机器有3个版本：LV阶段解锁的T1，HV阶段后期解锁的T2，和IV阶段解锁的T3。%n%n它有两种模式：%n%n- 普通模式：每次污染清理周期中，按顺序清理工作范围内一个区块的污染。%n- 随机模式：每次污染清理周期中，在工作范围内的所有污染区块中随机选取一个区块进行清理。%n手持螺丝刀右键控制器方块即可在两种模式之间切换。%n%n手持螺丝刀Shift+右键点击控制器方块可以调节工作范围，从1x1区块到(2*等级+1)x(2*等级+1)区块可调。默认工作范围即为最大工作范围。%n%n默认设置下，污染清理值=30*机器等级系数*消声仓数*涡轮效率*机器效率*2.5^有效等级。其中：%n%n- 机器等级系数：机器等级提供的增益系数，T1=1（0%%增益）、T2=1.05（5%%增益）、T3=1.10（10%%增益）%n%n- 消声仓数：字面意思，至多为8。%n%n- 涡轮效率：用于运行该机器的涡轮效率值。若控制器中没有涡轮，则大型空气过滤器无法工作。%n%n- 机器效率：无维护问题时为100%%，每有一个维护问题-10%%。%n%n- 有效等级：电压等级与消声仓等级的较小者。%n%n，默认设置下，使用吸附过滤网可以使污染清理效率翻倍。将其放入输入总线后，吸附过滤网会被消耗并供接下来的30次成功的污染清理周期使用。污染低于10k单位的区块会被该机器视为无污染。清理无污染区块的污染清理周期不计入“成功的污染清理周期”次数。30次成功的污染清理周期后，输出总线中会生产出一个脏的吸附过滤网。%n%n对控制器方块使用便携式扫描仪，即可获知其是否在使用吸附过滤网，以及吸附过滤网的剩余周期数。%n%n一个污染清理周期持续10秒，污染清理每秒进行一次。%n%n[note]PS：如果你鸽了这个任务并做了T2或者T3版本作为代替，这个任务也会完成！[/note]%n%n译者注：涡轮不会损耗，这是个bug。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpQ.desc=大型空气过滤器%n%n这种超棒的多方块机器有3个版本：LV阶段解锁的T1，HV阶段后期解锁的T2，和IV阶段解锁的T3。%n%n它有两种模式：%n%n- 普通模式：每次污染清理周期中，按顺序清理工作范围内一个区块的污染。%n- 随机模式：每次污染清理周期中，在工作范围内的所有污染区块中随机选取一个区块进行清理。%n手持螺丝刀右键控制器方块即可在两种模式之间切换。%n%n手持螺丝刀Shift+右键点击控制器方块可以调节工作范围，从1x1区块到(2*等级+1)x(2*等级+1)区块可调。默认工作范围即为最大工作范围。%n%n默认设置下，污染清理值=30*机器等级系数*消声仓数*涡轮效率*机器效率*2.5^有效等级。其中：%n%n- 机器等级系数：机器等级提供的增益系数，T1=1（0%%增益）、T2=1.05（5%%增益）、T3=1.10（10%%增益）%n%n- 消声仓数：字面意思，至多为8。%n%n- 涡轮效率：用于运行该机器的涡轮效率值。若控制器中没有涡轮，则大型空气过滤器无法工作。%n%n- 机器效率：无维护问题时为100%%，每有一个维护问题-10%%。%n%n- 有效等级：电压等级与消声仓等级的较小者。%n%n，默认设置下，使用吸附过滤网可以使污染清理效率翻倍。将其放入输入总线后，吸附过滤网会被消耗并供接下来的30次成功的污染清理周期使用。污染低于10k单位的区块会被该机器视为无污染。清理无污染区块的污染清理周期不计入“成功的污染清理周期”次数。30次成功的污染清理周期后，输出总线中会生产出一个脏的吸附过滤网。%n%n对控制器方块使用便携式扫描仪，即可获知其是否在使用吸附过滤网，以及吸附过滤网的剩余周期数。%n%n一个污染清理周期持续10秒，污染清理每秒进行一次。%n%n[note]PS：如果你鸽了这个任务并做了T2或者T3版本作为代替，这个任务也会完成！[/note]%n%n译者注：涡轮不会损耗，这是个bug。
 
 # Quest: Absorption Filter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.name=§6§l吸附过滤网
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.desc=等你到了MV阶段后就可以制造自己的吸附过滤网了，大大提升大型空气过滤机的工作效率。 每30个周期将会消耗一个吸附过滤网，产生一个脏的吸附过滤网。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpg.desc=等你到了MV阶段后就可以制造自己的吸附过滤网了，大大提升大型空气过滤器的工作效率。 每30个周期将会消耗一个吸附过滤网，产生一个脏的吸附过滤网。
 
 # Quest: You Are Not Prepared... But They Are
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALqQ.name=§6§l你还没准备好……但他们准备好了
@@ -9947,7 +9947,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=在这一部分，我们将学�
 
 # Quest: Online Shopping?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在线购物？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=嘿，用比特币！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=这么多比特币该怎么用呢？%n%n完成此任务即可解锁自动售货机中的开放式电脑（OpenComputers）交易。%n%n将比特币放入机器的输入端即可购买零部件。如果比特币用完了，也可以用32枚狗狗币兑换1枚比特币。
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=伪装方块
@@ -11891,7 +11891,7 @@ betterquesting.quest.Mrfvj2-bQ4SGkFsdtNzI1A.desc=月球蜂可以让你获取月�
 
 # Quest: Salt
 betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.name=盐
-betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.desc=此时，你可能已经注意到，这些更高级的金属蜂巢无法用离心机提取。取而代之的是，你需要将它们与一些盐酸一起放入化学反应釜。这将使你陷入困境。现在，你正试图实现后稀缺时代，却受到氯的限制。%n%n说到困境/泡菜(pickle)，盐酸和泡菜其实有点相似，对吧？毕竟，两者都是用盐来制作的！盐蜂就非常适合这个。嗯，磷灰石蜂杂交线可以为你提供一些盐，同时还能为磷酸提供一些磷，但你必须先从灰烬蜂开始。与此同时，在获取所有主要矿石蜜蜂的过程中，你可能顺便就达成了盐蜂的前置。%n%n在盐块上用黏土蜂和铝蜂来杂交出它。%n%n它会产出盐蜂窝，硼砂，碎石蜂窝和少量锂蜂窝。盐蜂窝需要最低MV等级的离心机，但至少它不需要用酸在化学反应釜里处理！%n%n[note]育种员笔记：%n%n培育这种蜜蜂有两大挑战：%n%n1. 5%%的变异几率。你可以考虑尝试写字台小游戏来提高这个几率。如果这样做，请优先选择铝雄蜂，因为你很可能正在推进其他铝蜂杂交出的蜜蜂，而它们无论如何都只有5%%的变异几率。它们或许都需要一点小小的提升。%n%n2. 黏土蜂和铝蜂之间的湿度摇摆。黏土蜂需要湿润的环境，而铝蜂和盐蜂则需要环境完全干燥。如果你无法控制气候或任何蜂种的耐受性，可以考虑先给黏土蜂配上一只温和公主蜂。这样很有可能为你带来一只喜欢干燥气候的黏土公主蜂。然后，你就可以完全在干旱的生物群落中进行育种了。[/note]
+betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.desc=此时，你可能已经注意到，这些更高级的金属蜂巢无法用离心机提取。取而代之的是，你需要将它们与一些氢氯酸一起放入化学反应釜。这将使你陷入困境。现在，你正试图实现后稀缺时代，却受到氯的限制。%n%n说到困境/泡菜(pickle)，氢氯酸和泡菜其实有点相似，对吧？毕竟，两者都是用盐来制作的！盐蜂就非常适合这个。嗯，磷灰石蜂杂交线可以为你提供一些盐，同时还能为磷酸提供一些磷，但你必须先从灰烬蜂开始。与此同时，在获取所有主要矿石蜜蜂的过程中，你可能顺便就达成了盐蜂的前置。%n%n在盐块上用黏土蜂和铝蜂来杂交出它。%n%n它会产出盐蜂窝，硼砂粉，矿渣蜂窝和少量锂蜂窝。盐蜂窝需要最低MV等级的离心机，但至少它不需要用酸在化学反应釜里处理！%n%n[note]育种员笔记：%n%n培育这种蜜蜂有两大挑战：%n%n1. 5%%的变异几率。你可以考虑尝试写字台小游戏来提高这个几率。如果这样做，请优先选择铝雄蜂，因为你很可能正在推进其他铝蜂杂交出的蜜蜂，而它们无论如何都只有5%%的变异几率。它们或许都需要一点小小的提升。%n%n2. 黏土蜂和铝蜂的湿度需求差异。黏土蜂需要湿润的环境，而铝蜂和盐蜂则需要环境完全干燥。如果你无法控制气候或任何蜂种的耐受性，可以考虑先给黏土蜂配上一只温和公主蜂。这样很有可能为你带来一只喜欢干燥气候的黏土公主蜂。然后，你就可以完全在干旱的生物群落中进行育种了。[/note]
 
 # Quest: Barnarda
 betterquesting.quest.Ni8HtEo3SuGvXHXa7N7uoA.name=巴纳德

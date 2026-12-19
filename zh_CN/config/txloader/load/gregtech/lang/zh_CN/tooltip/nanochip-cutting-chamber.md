@@ -1,4 +1,4 @@
 #include:gregtech:nanochip-module
-Cuts your Wafer {yellow:CCs}
+切割你的晶圆{yellow:电路组件}
 {hr}
-{light_purple:{italic:Measure once, cut twice.}}
+{light_purple:{italic:一刀解决不了的，那就两刀}}

@@ -1,4 +1,4 @@
-Place the controller block within {red:{var:range}} blocks of the PCB Factory
-Left click the PCB Factory controller with a data stick,
-then right click this controller to link.
-Can connect to many PCB Factories!
+将控制器放置在距离PCB工厂{red:{var:range}}格以内的位置
+用闪存左击PCB工厂控制器，
+然后右击此控制器以建立连接。
+可以连接多个PCB工厂！
