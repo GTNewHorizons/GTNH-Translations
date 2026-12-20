@@ -1,39 +1,39 @@
 # Creative Tab
-itemGroup.compactkineticgenerators=Compact Kinetic Generators
+itemGroup.compactkineticgenerators=Geradores Cinéticos Compactos
 
 # Block
-tile.ckg:BlockCkg.name=Low Kinetic Wind Generator
-tile.ckg:BlockCkg1.name=Medium Kinetic Wind Generator
-tile.ckg:BlockCkg2.name=High Kinetic Wind Generator
-tile.ckg:BlockCkg3.name=Extreme Kinetic Wind Generator
-tile.ckg:BlockCkg4.name=Low Kinetic Water Generator
-tile.ckg:BlockCkg5.name=Medium Kinetic Water Generator
-tile.ckg:BlockCkg6.name=High Kinetic Water Generator
-tile.ckg:BlockCkg7.name=Extreme Kinetic Water Generator
-tile.ckg:BlockCkg8.name=Low Kinetic Generator
-tile.ckg:BlockCkg9.name=Medium Kinetic Generator
-tile.ckg:BlockCkg10.name=High Kinetic Generator
-tile.ckg:BlockCkg11.name=Extreme Kinetic Generator
+tile.ckg:BlockCkg.name=Gerador Cinético Eólico Baixo
+tile.ckg:BlockCkg1.name=Gerador Cinético Eólico Médio
+tile.ckg:BlockCkg2.name=Gerador Cinético Eólico Alto
+tile.ckg:BlockCkg3.name=Gerador Cinético Eólico Extremo
+tile.ckg:BlockCkg4.name=Gerador Cinético Hidráulico Baixo
+tile.ckg:BlockCkg5.name=Gerador Cinético Hidráulico Médio
+tile.ckg:BlockCkg6.name=Gerador Cinético Hidráulico Alto
+tile.ckg:BlockCkg7.name=Gerador Cinético Hidráulico Extremo
+tile.ckg:BlockCkg8.name=Gerador Cinético Baixo
+tile.ckg:BlockCkg9.name=Gerador Cinético Médio
+tile.ckg:BlockCkg10.name=Gerador Cinético Alto
+tile.ckg:BlockCkg11.name=Gerador Cinético Extremo
 
 # Item
-item.compactkineticgenerators:IridiumRotor.name=Kinetic Gearbox Rotor (Iridium)
-item.compactkineticgenerators:IridiumBlade.name=Iridium Rotor Blade
+item.compactkineticgenerators:IridiumRotor.name=Rotor de Caixa de Engrenagens Cinética (Irídio)
+item.compactkineticgenerators:IridiumBlade.name=Pá de Rotor de Irídio
 
 # tooltip
-tooltip.ckg.eu=Power Output: 0-%s EU/t max
-tooltip.ckg.outputScale=Output multiplier: ×%s
+tooltip.ckg.eu=Saída de Energia: 0-%s EU/t máx
+tooltip.ckg.outputScale=Multiplicador de saída: ×%s
 tooltip.ckg.capacity=Capacidade: %s
 
 # Config
-compactkineticgenerators.config.general=General
-compactkineticgenerators.config.general.tooltip=Energy tier and generator multipliers.
-compactkineticgenerators.config.extremeTier=Extreme Kinetic Generator tier
-compactkineticgenerators.config.extremeTier.tooltip=Energy tier of the Extreme Kinetic Generator. Tier 7 allows up to 131,072 EU/t.
-compactkineticgenerators.config.windOutput=Wind output multipliers
-compactkineticgenerators.config.windOutput.tooltip=Output relative to the standard wind generator. Order: Low, Medium, High, Extreme.
-compactkineticgenerators.config.windRotorDamage=Wind rotor wear multipliers
-compactkineticgenerators.config.windRotorDamage.tooltip=Rotor wear relative to the standard wind generator. Order: Low, Medium, High, Extreme.
-compactkineticgenerators.config.waterOutput=Water output multipliers
-compactkineticgenerators.config.waterOutput.tooltip=Output relative to the standard water generator. Order: Low, Medium, High, Extreme.
-compactkineticgenerators.config.waterRotorDamage=Water rotor wear multipliers
-compactkineticgenerators.config.waterRotorDamage.tooltip=Rotor wear relative to the standard water generator. Order: Low, Medium, High, Extreme.
+compactkineticgenerators.config.general=Geral
+compactkineticgenerators.config.general.tooltip=Nível de energia e multiplicadores de geradores.
+compactkineticgenerators.config.extremeTier=Nível do Gerador Cinético Extremo
+compactkineticgenerators.config.extremeTier.tooltip=Nível de energia do Gerador Cinético Extremo. O nível 7 permite até 131.072 EU/t.
+compactkineticgenerators.config.windOutput=Multiplicadores de saída eólica
+compactkineticgenerators.config.windOutput.tooltip=Saída relativa ao gerador eólico padrão. Ordem: Baixo, Médio, Alto, Extremo.
+compactkineticgenerators.config.windRotorDamage=Multiplicadores de desgaste do rotor eólico
+compactkineticgenerators.config.windRotorDamage.tooltip=Desgaste do rotor relativo ao gerador eólico padrão. Ordem: Baixo, Médio, Alto, Extremo.
+compactkineticgenerators.config.waterOutput=Multiplicadores de saída hidráulica
+compactkineticgenerators.config.waterOutput.tooltip=Saída relativa ao gerador hidráulico padrão. Ordem: Baixo, Médio, Alto, Extremo.
+compactkineticgenerators.config.waterRotorDamage=Multiplicadores de desgaste do rotor hidráulico
+compactkineticgenerators.config.waterRotorDamage.tooltip=Desgaste do rotor relativo ao gerador hidráulico padrão. Ordem: Baixo, Médio, Alto, Extremo.
