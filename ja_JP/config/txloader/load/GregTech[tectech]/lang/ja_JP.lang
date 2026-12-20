@@ -18,7 +18,7 @@ tile.reactorSim.name=原子炉シミュレーター
 tile.reactorSim.desc.0=Fission Reaction Uncertainty Resolver 9001
 tile.reactorSim.desc.1=Explodes, but not as much...
 
-gt.spacetime_compression_field_generator.name=Spacetime Compression Field Generator
+gt.spacetime_compression_field_generator.name=時空圧縮場発生器
 gt.time_acceleration_field_generator.name=Time Dilation Field Generator
 gt.stabilisation_field_generator.name=Stabilisation Field Generator
 
@@ -419,7 +419,7 @@ gt.blockcasingsBA0.8.desc.0=Picks up power from a primary coil
 gt.blockcasingsBA0.8.desc.1=Who wouldn't want a 32k epoxy multi?
 gt.blockcasingsBA0.10.name=Reinforced Temporal Structure Casing
 gt.blockcasingsBA0.11.name=Reinforced Spatial Structure Casing
-gt.blockcasingsBA0.12.name=Infinite Spacetime Energy Boundary Casing
+gt.blockcasingsBA0.12.name=無限時空エネルギー境界外装
 
 #Multiblocks
 gt.blockmachines.multimachine.em.transformer.name=Active Transformer
@@ -576,8 +576,8 @@ gt.blockmachines.pipe.datastream.block.name=Optical Fiber Cable Casing
 
 # Eye of Harmony
 achievement.gt.blockmachines.multimachine.em.eye_of_harmony=Eye of Harmony Controller
-achievement.gt.blockcasingsBA0.12=Infinite Spacetime Energy Boundary Casing
-gt.blockcasingsBA0.12.desc.0=Provides a stable bridge between spacetime regions.
+achievement.gt.blockcasingsBA0.12=無限時空エネルギー境界外装
+gt.blockcasingsBA0.12.desc.0=時空領域間の安定した架け橋をもたらす
 achievement.gt.blockcasingsBA0.11=Reinforced Spatial Structure Casing
 gt.blockcasingsBA0.11.desc.0=Designed to resist spatial shearing from internal volume expansion.
 gt.blockcasingsBA0.11.desc.1=Can survive at least one big bang, maybe two...
@@ -591,13 +591,13 @@ eoh.rightclick.wirecutter.2=Retrieved %s Astral Array Fabricators
 gt.blockmachines.antimatterForge.name=Semi-Stable Antimatter Stabilization Sequencer
 gt.blockmachines.antimatterGenerator.name=Shielded Lagrangian Annihilation Matrix
 
-achievement.gt.spacetime_compression_field_generator.0=Crude Spacetime Compression Field Generator
-achievement.gt.spacetime_compression_field_generator.1=Primitive Spacetime Compression Field Generator
-achievement.gt.spacetime_compression_field_generator.2=Stable Spacetime Compression Field Generator
-achievement.gt.spacetime_compression_field_generator.3=Advanced Spacetime Compression Field Generator
-achievement.gt.spacetime_compression_field_generator.4=Superb Spacetime Compression Field Generator
-achievement.gt.spacetime_compression_field_generator.5=Exotic Spacetime Compression Field Generator
-achievement.gt.spacetime_compression_field_generator.6=Perfect Spacetime Compression Field Generator
+achievement.gt.spacetime_compression_field_generator.0=粗雑な時空圧縮場発生器
+achievement.gt.spacetime_compression_field_generator.1=原始的な時空圧縮場発生器
+achievement.gt.spacetime_compression_field_generator.2=安定な時空圧縮場発生器
+achievement.gt.spacetime_compression_field_generator.3=発展型時空圧縮場発生器
+achievement.gt.spacetime_compression_field_generator.4=超型時空圧縮場発生器
+achievement.gt.spacetime_compression_field_generator.5=特異な時空圧縮場発生器
+achievement.gt.spacetime_compression_field_generator.6=完璧な時空圧縮場発生器
 achievement.gt.spacetime_compression_field_generator.7=Tipler Spacetime Compression Field Generator
 achievement.gt.spacetime_compression_field_generator.8=Gallifreyan Spacetime Compression Field Generator
 
@@ -1741,7 +1741,7 @@ tt.eoh.time_dilation.standard.tooltip=§b§lTime dilation in a box.
 tt.eoh.time_dilation.error.tooltip=§c§lError, report to GTNH team
 tt.eoh.spacetime.standard.tooltip.0=Supports an internal spacetime volume of up to %d km³.
 tt.eoh.spacetime.standard.tooltip.1=§b§lCapable of running recipes up to tier %d
-tt.eoh.spacetime.name=%s Spacetime Compression Field Generator
+tt.eoh.spacetime.name=%s時空圧縮場発生器
 tt.eoh.stabilisation.name=%s Stabilisation Field Generator
 tt.eoh.time_dilation.name=%s Time Dilation Field Generator
 
