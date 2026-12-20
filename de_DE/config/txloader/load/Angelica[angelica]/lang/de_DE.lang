@@ -1,9 +1,9 @@
-options.button.shader=Shaders...
+options.button.shader=Shader...
 
-options.chunks=%s chunks
-options.entityShadows=Entity Shadows
-options.droppedItems=%s items
-options.droppedItems.max=Unlimited
+options.chunks=%s Chunks
+options.entityShadows=Objektschatten
+options.droppedItems=%s-Gegenstände
+options.droppedItems.max=Unbegrenzte
 
 sodium.option_impact.low=Low
 sodium.option_impact.medium=Medium
@@ -21,8 +21,8 @@ sodium.options.simulation_distance.tooltip=The simulation distance controls how 
 sodium.options.cc.vertical_view_distance.name=Vertical View Distance
 sodium.options.cc.vertical_view_distance.tooltip=The vertical view distance controls the vertical range within which cubes will be loaded, centered on the player. Shorter distances mean that less terrain will be rendered, improving frame rates.
 sodium.options.brightness.tooltip=Controls the brightness (gamma) of the game.
-sodium.options.clouds.name=Clouds
-sodium.options.clouds.tooltip=Controls whether or not clouds will be visible.
+sodium.options.clouds.name=Wolken
+sodium.options.clouds.tooltip=Steuert, ob Wolken sichtbar sind oder nicht.
 sodium.options.gui_scale.tooltip=Sets the maximum scale factor to be used for the user interface. If 'auto' is used, then the largest scale factor will always be used.
 sodium.options.fullscreen.tooltip=If enabled, the game will display in full-screen (if supported).
 sodium.options.v_sync.tooltip=Off presents each frame immediately: lowest latency, but tearing. On waits for vblank and queues the new frame: no tearing, more latency. Mailbox waits for vblank but replaces the queued frame: no tearing, latency close to Off.
