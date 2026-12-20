@@ -7784,6 +7784,10 @@ betterquesting.quest.3r7tJ7_bTuePzsh-B_jyIQ.desc=마치 육포 같군요... 아�
 betterquesting.quest.4HoSq97QT3G63VJFeV_0ZQ.name=§8§l특대형 터보 증기 터빈
 betterquesting.quest.4HoSq97QT3G63VJFeV_0ZQ.desc=XL 터빈 시리즈의 첫 번째입니다. 첫 번째인 만큼, 이 퀘스트에서는 모든 XL 터빈에 공통적으로 적용되는 메커니즘에 대한 설명을 포함합니다.%n%n각 XL 터빈은 내부에 12개의 터빈 아이템을 보관할 수 있지만, 전체 속도는 일반 멀티블록에 비해 16배 더 빠릅니다. 내부의 모든 터빈 아이템이 동일한 재질인지 확인하고, 멀티블록이 필요로 하는 유량에 맞춰 충분한 입력을 공급할 수 있는지도 확인하세요! 더 빠른 속도가 필요하다면, 컨트롤러에 드라이버를 사용하여 느슨한 모드를 활성화할 수 있습니다. 이 모드는 효율을 낮추는 대신 터빈의 유량을 크게 증가시킵니다.%n%n이 거대한 터빈들은 TecTech 해치도 지원하므로, 일반보다 훨씬 높은 출력량을 가진 멀티 앰프 다이나모를 사용하거나, 나중에는 레이저 출력을 사용하여 가장 강력한 터빈이 생산할 수 있는 수억 EU/t를 유지할 수 있습니다.%n%n5개의 터빈 각각은 각각의 퀘스트에서 언급될 몇 가지 예외를 제외하고, 더 작은 터빈과 동일한 연료를 사용합니다. 이 XL 증기 터빈은 예상대로 증기만 소비합니다.%n%n[note]유리는 모든 티어가 가능합니다.[/note]
 
+# Quest: The Future of Plasma!
+betterquesting.quest.9QtkMedSSJqqTJwR-tbHbw.name=The Future of Plasma!
+betterquesting.quest.9QtkMedSSJqqTJwR-tbHbw.desc=Don't want to set up steam turbines and still want to harness the power of plasma? Look no further! The §3Quad-Cell Plasma Collider§r does exactly that. The machine takes in final Plasma chain inputs and collides them together, resulting in a massive amount of power.%n%nInside the GUI, set a drain rate for any/all of the allowed Plasmas. The §3QPC§r will try to drain this amount every time it runs. If the required quantity or type of Plasma is unavailable, the machine will shut down and consume any Plasma it can find in its place. Every Plasma provides a certain bonus towards all Plasmas consumed in the §3QPC§r, so it is always best to supply as many Plasmas as possible, as well as the maximum amount you can provide. %n%nOptionally, the 'scale' of the machine can be adjusted in the GUI. The scale is a multiplier on running time and consumed fluid, meant to reduce any TPS concerns. 
+
 # Quest: Calcium Bottlenecking
 betterquesting.quest.9j1Iwd3KRG6jqLI9m6YDKQ.name=칼슘 병목 현상
 betterquesting.quest.9j1Iwd3KRG6jqLI9m6YDKQ.desc=플라즈마 형태의 뼈 강화 칼슘을 제작하십시오.%n%n이 단계는 붕소 단계보다 거의 두 배 빠르므로, 붕소 쪽에 사용한 원자로의 절반에 하나를 더 추가하거나, 한 단계 높은 등급의 원자로만 있으면 됩니다. 일반적으로는 훨씬 느리겠지만, 다음 단계에서는 소량의 칼슘만 필요합니다.%n%n세 개의 핵융합 체인 각각의 끝에서 플라즈마 양이 배가된다는 점을 명심하십시오. 이는 천상 텅스텐 플라즈마를 목표로 할 경우, 대부분의 병목 현상이 전체 설비의 끝부분 근처에서 발생한다는 것을 의미합니다.%n%n이 조합법으로 다음 단계의 원자로 1기를 공급하려면 2.13기의 원자로가 필요합니다.
@@ -8268,6 +8272,10 @@ betterquesting.quest.Ko5ln-tKSFiZZWtAmSWv8w.desc=GTNH의 얼티메이트 가스 
 betterquesting.quest.LSqzsH4oS7OQrZyolb7C0A.name=천상 텅스텐 플라즈마 - Mk3 피날레
 betterquesting.quest.LSqzsH4oS7OQrZyolb7C0A.desc=이것이 mk3 융합 체인의 종착점이자, 세 가지 체인이 모두 완성되는 지점입니다. 헬륨 플라즈마 이후 14개의 융합 레시피를 거쳐, 여러분의 탱크에는 손에 넣기 어려운 천상 텅스텐 플라즈마가 담겨 있습니다. 이 플라즈마의 연료 가치는 720M으로, 시공간에 이르기까지 XL 플라즈마 패널티에 면역됩니다.%n%n플라즈마 발전을 엔드게임과 다이슨 스웜까지 확장하는 것은 대부분 이 플라즈마나 아메리슘 플라즈마에 의존할 가능성이 높습니다. 아메리슘 플라즈마는 1단계이지만 원자로당 출력은 더 낮습니다. 인피니티 터빈을 사용하여 Mk3 소형 원자로에서 천상 텅스텐을 64병렬로 가동할 경우, 틱당 80억 EU 이상을 얻을 수 있습니다. 어떤 레시피가 가장 큰 병목이 될지 염두에 두고 자원만 충분하다면, 이를 확장하는 것은 그리 어렵지 않습니다.%n%n아직 천상 텅스텐 플라즈마를 기반으로 하는 플라즈마는 없지만, 특히 드래곤블러드 같은 GT++ 재료를 위해 향후 추가될 가능성이 있습니다. 이 융합 체인을 완료하신 것을 축하드립니다! 힘이 함께하길 바랍니다.
 
+# Quest: Breaking out of the Reactor!
+betterquesting.quest.N8Q3xGjtQlumb5uRJMwtTg.name=Breaking out of the Reactor!
+betterquesting.quest.N8Q3xGjtQlumb5uRJMwtTg.desc=During the collision process, the §b§3Quad-Cell Plasma Collider§r outputs §9Collision Residue§r. This §9Residue§r seems to be supercharged with long-gone draconic energy... %n%nA §2Spinmatron-2737§r would be able to extract this energy as §bOrikalkic Reagent§r if it centrifuged this §9Residue§r with enough force. §bOrikalkic Reagent§r can be used in the next step to directly produce §4Orikalkum Plasma!
+
 # Quest: Zzzincing...
 betterquesting.quest.Ng5Ldnf3TZCefB4Mr3u-rQ.name=눈 근육 강화용 아연 플라즈마
 betterquesting.quest.Ng5Ldnf3TZCefB4Mr3u-rQ.desc=여러분의 몸속에 아연이 얼마나 들어있는지 아십니까? 아주 적지만, 중요합니다. 이제 그것이 전부 플라즈마라고 상상해보십시오!%n%n이 조합법은 니오븀 플라즈마처럼 매우 빠릅니다. 유일한 단점은 트리튬(트리니움이 아닙니다)을 사용한다는 점인데, 이는 수소의 희귀 동위원소로, 덜 희귀한 동위원소인 중수소로부터 얻을 수 있습니다. 해왕성에서 직접 펌핑하거나, 우주 엘리베이터를 통해, 또는 헬륨 플라즈마를 위해 이미 자동화한 중수소를 원심분리하는 방식으로 간단히 얻을 수 있습니다.
@@ -8303,6 +8311,10 @@ betterquesting.quest.bz_RazGFSl6k7fUkEt1Lzw.desc=가장 농도 높은 스팀을 
 # Quest: XL Turbo Plasma Turbine
 betterquesting.quest.dQ1k0UZVR8ObXotgcryKbw.name=§b§lXL 터보 플라즈마 터빈
 betterquesting.quest.dQ1k0UZVR8ObXotgcryKbw.desc=플라즈마 흐름이 터빈을 돌리는 건가요? 아닙니다. 물이 증기가 되고 다시 물로 돌아가는 과정이 내부에서 12번 재활용될 뿐입니다. 모든 터빈에 공통된 메커니즘 설명은 위의 대형 증기 터빈 퀘스트를 확인하세요.%n%n이 터빈은 다른 터빈들과 달리 일반 멀티블록과 비교해 반드시 기억해야 할 중요한 차이점이 있습니다. 소형 원자로를 사용한 플라즈마 발전이 매우 쉽게 확장 가능하기 때문에, 대형 플라즈마 터빈도 이에 맞춰 단일 플라즈마만으로 진행도의 EU 수치를 터무니없는 수준으로 끌어올리게 됩니다. 하지만 이 대형 터빈은 처리하는 플라즈마의 연료 가치와 내부 회전자 재질을 비교하여 생산량에 EU/t 패널티를 적용합니다.%n%n다양한 플라즈마와 재질 조합은 [url]https://i.imgur.com/vifsk0P.png[/url]를 참조하세요. Mk1 플라즈마는 초록색, Mk2는 노란색, Mk3는 빨간색입니다. 하단 3개는 핵융합 체인의 최종 플라즈마입니다.%n%n공식은 다소 복잡하지만, 중요한 값들은 다음과 같습니다:%n%n-> 헬륨 플라즈마는 인피니티 촉매를 사용해도 86.1%%의 큰 패널티를 받는 반면, 주석의 패널티는 53.5%%에 불과합니다. 즉, 이 재질로는 주석 플라즈마 사용 시 예상되는 원자로와 대형 터빈 수의 두 배가 필요합니다.%n-> 트리늄은 이 수치를 각각 92.4%%와 74.5%%로 변경합니다.%n-> 인피니티는 패널티를 97.4%%와 91.1%%로 더 증가시킵니다.%n-> 시공간은 이 값을 98.3%%와 94.4%%로 설정합니다.%n%n이는 UHV/UEV 단계에서 더 이상 이 두 플라즈마를 대형 터빈에 의존할 수 없음을 의미합니다. 단일 조합법 플라즈마의 경우, 인피니티와 함께 0.8%%의 미미한 패널티만 있는 mk3 아메리슘 플라즈마가 최선의 선택입니다. 이보다 빠른 발전을 원한다면, 대형 플라즈마 터빈에서 패널티가 없고 헬륨의 기존 수치와 비교해 총 EU/t가 높은 셀레스티얼 텅스텐 플라즈마로 끝나는 완전한 핵융합 체인을 확인하세요. 핵융합 체인 관련 퀘스트는 아래를 참조하십시오.
+
+# Quest: Orikalkum Plasma - The Mk4 Climax
+betterquesting.quest.fLVQgl4xRl2TVwtgXlrTxQ.name=Orikalkum Plasma - The Mk4 Climax
+betterquesting.quest.fLVQgl4xRl2TVwtgXlrTxQ.desc=At last! The end of the Mk4 fusion chain, as well as the last usable plasma in the §3Quad-Cell Plasma Collider§r. Harnessing this power for yourself can prove quite beneficial!%n%n§4Orikalkum Plasma§r can be used as a substitute for Radon Plasma in the production of Dragonblood, resulting in ~30%% faster production. §4Orikalkum Plasma§r§4§r is also required for §5UMV+§r progression. However, by the time you need it, you can also use the §dForge of the Gods§r to directly convert Orikalkum Dust to Plasma.%n%nFully saturating a §3Quad-Cell Plasma Collider§r with this plasma will produce ~184b EU per tick. This number factors in also burning the previous Fusion Chain finale plasmas.
 
 # Quest: This is your Kryptonite!
 betterquesting.quest.pLCgOVmqTUCudSXZusnceg.name=이것이 당신의 크립토나이트입니다!
