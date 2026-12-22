@@ -1881,6 +1881,8 @@ GT5U.providesbiologicalhazmatprotection=생물학적 위험으로부터 보호�
 GT5U.providesfrosthazmatprotection=동상 방지 기능을 제공합니다.
 GT5U.providesheathazmatprotection=열 보호 기능을 제공합니다.
 GT5U.providesradiohazmatprotection=방사선 방호 기능을 제공합니다.
+potion.gregtech.radiation=Radiation
+death.attack.gregtech.radiation=%1$s died from radiation
 GT5U.provideselectricalhazmatprotection=전기 보호를 제공합니다.
 GT5U.providesgashazmatprotection=가스 보호 기능을 제공합니다.
 
@@ -8837,6 +8839,11 @@ GT5U.infodata.cable.failed=§c전력 노드 정보를 가져오지 못했습니�
 GT5U.infodata.cable.voltage=전압: %s / %s V
 GT5U.infodata.cable.throughput=처리량: %s / %s EU/t (%s / %s A)
 GT5U.infodata.cable.avg=평균 (20t): %s EU/t (%s A)
+
+GT5U.infodata.hatch.magical_maintenance.vis=%s: %s / %s vis (%s)
+GT5U.infodata.hatch.magical_maintenance.rate=+%s vis/s
+GT5U.infodata.hatch.magical_maintenance.full=Full
+GT5U.infodata.hatch.magical_maintenance.cost=Repair costs %s vis of each
 
 GT5U.infodata.hatch.output=§9출력 해치§r
 GT5U.infodata.hatch.output.fluid=저장된 유체: §6%s§r
