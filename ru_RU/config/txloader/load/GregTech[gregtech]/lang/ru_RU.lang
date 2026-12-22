@@ -1881,6 +1881,8 @@ GT5U.providesbiologicalhazmatprotection=Обеспечивает защиту о
 GT5U.providesfrosthazmatprotection=Обеспечивает защиту от замерзания.
 GT5U.providesheathazmatprotection=Обеспечивает защиту от тепла.
 GT5U.providesradiohazmatprotection=Обеспечивает защиту от радиации.
+potion.gregtech.radiation=Radiation
+death.attack.gregtech.radiation=%1$s died from radiation
 GT5U.provideselectricalhazmatprotection=Обеспечивает электрическую защиту.
 GT5U.providesgashazmatprotection=Обеспечивает газовую защиту.
 
@@ -4970,8 +4972,8 @@ GT5U.multiblock.scanner.pollution=Загрязнение снижено до: §
 GT5U.multiblock.scanner.energy=Энергии накоплено: §a%s §rEU / §e%s §rEU
 GT5U.multiblock.scanner.Progress=Прогресс: §a%s §rс / §e%s §rс
 GT5U.multiblock.scanner.efficiency=Эффективность: §e%s§r%%
-GT5U.large_boiler.scanner.steam_output=Выход пара: §e%s§r %s/t
-GT5U.large_boiler.scanner.water_consumption=Потребление воды: §e%s§r %s/t
+GT5U.large_boiler.scanner.steam_output=Выход пара: §e%s§r/t
+GT5U.large_boiler.scanner.water_consumption=Потребление воды: §e%s§r/t
 GT5U.large_boiler.scanner.fuel_combination=Топливная комбинация: §e%d§r/§e%d§r топливо, цель §e%s§r%%
 GT5U.multiblock.scanner.problems=Проблемы: §c%s
 GT5U.multiblock.scanner.mei=Предел подачи энергии: §e%s §rEU/t
@@ -8939,9 +8941,9 @@ GT5U.infodata.engine.extreme_diesel_title=§9Экстремальный дизе
 GT5U.infodata.engine.maintenance.ok=§aМеханизм исправен§r
 GT5U.infodata.engine.maintenance.needed=§cНуждается в техобслуживании§r
 GT5U.infodata.engine.output=Текущий выход: §c%s§r EU/t
-GT5U.infodata.engine.consumption=Расход топлива: §e%s§r Л/t
-GT5U.infodata.engine.value=Энергоёмкость: §e%s§r EU/Л
-GT5U.infodata.engine.fuel_remaining=Остаток топлива: §6%s§r Л
+GT5U.infodata.engine.consumption=Расход топлива: §e%s§r/t
+GT5U.infodata.engine.value=Энергоёмкость: §e%s§r EU/%s
+GT5U.infodata.engine.fuel_remaining=Остаток топлива: §6%s§r
 GT5U.infodata.engine.efficiency=Текущая эффективность: §e%s§r %%
 GT5U.infodata.ms.multismelting=Мультиплавка: §a%s§r
 GT5U.infodata.lhe.steam=Сейчас используется (пар): %s EU/t
@@ -8949,7 +8951,7 @@ GT5U.infodata.lhe.superheated=Перегретый пар: %s
 GT5U.infodata.lhe.threshold=Порог перегретого пара: §a%s§r
 GT5U.infodata.fusion.mk_tier=§9Термоядерный реактор Mk-§r%s
 GT5U.infodata.fusion.req=Требуется EU: §c%s§r EU/t
-GT5U.infodata.fusion.plasma=Выход плазмы: §e%s§r Л/t
+GT5U.infodata.fusion.plasma=Выход плазмы: §e%s§r/t
 GT5U.infodata.naquadah_refinery.coil_tier=Тир катушки: %s
 
 GT5U.infodata.turbine.output=%s: %s EU/t
@@ -8969,12 +8971,12 @@ GT5U.infodata.large_neutralization_engine=Большой нейтрализац�
 GT5U.infodata.engine.large_neutralization_title=§9Большой нейтрализационный генератор§r
 
 GT5U.infodata.oil_drill.title=§9Помпа для Нефти/Жидкости§r
-GT5U.infodata.oil_drill.work_area=Рабочая область: §a%s x %s§r чанков
+GT5U.infodata.oil_drill.work_area=Рабочая область: §a%s§a x %s§r чанков
 GT5U.infodata.oil_drill.drilling_fluid=Буровой раствор: %s
 GT5U.infodata.oil_drill.drilling_flow=Поток бурения: %s/t
 
 GT5U.infodata.ore_drill.title=§9Мультиблочный шахтёр§r
-GT5U.infodata.ore_drill.work_area=Рабочая область: §a%s x %s§r чанков
+GT5U.infodata.ore_drill.work_area=Рабочая область: §a%s§a x %s§r чанков
 
 GT5U.infodata.integrated_ore_factory.parallelism=Макс. параллель: §9%s§r
 
@@ -9007,8 +9009,8 @@ GT5U.infodata.wormhole_generator.status.inactive=Статус Червоточи
 GT5U.infodata.wormhole_generator.status.no_energy=Статус Червоточины: §7Отсутствет энергия во энерговводах§f
 GT5U.infodata.wormhole_generator.diameter=Диаметр червоточины: §b%s§r ангстрем
 GT5U.infodata.wormhole_generator.optimal_transfer_speed=Оптимальная скорость передачи: §b%s§r EU/t
-GT5U.infodata.wormhole_generator.transferred=Энерговывод %s (%sA %s) передал §b%s§f EU (эквивалент %sA) с эффективностью %s%% за последние %s секунд
-GT5U.infodata.wormhole_generator.received=Энерговывод %s (%sA %s) принял §b%s§f EU (эквивалент %sA) с эффективностью %s%% за последние %s секунд
+GT5U.infodata.wormhole_generator.transferred=Энерговывод %s (%sA %s) передал §b%s§f EU (эквивалент %s§fA) с эффективностью %s%% за последние %s§f секунд
+GT5U.infodata.wormhole_generator.received=Энерговывод %s (%sA %s) принял §b%s§f EU (эквивалент %s§fA) с эффективностью %s%% за последние %s§f секунд
 GT5U.infodata.wormhole_generator.not_present=Шлюз %s отсутствует
 
 GT5U.infodata.wormhole_generator.hatch.top=Сверху
@@ -9046,17 +9048,17 @@ GT5U.infodata.pubp.catalyst_history=История добавления ката
 GT5U.infodata.pubp.catalyst_entry=%s: %s
 GT5U.infodata.pubp.quark_combination=Правильно идентифицированая комбинация кварков: %s
 
-GT5U.infodata.purification_unit_base.linked_at=Данная очистная установка привязана с Водоочистной станцией: %d, %d, %d.
+GT5U.infodata.purification_unit_base.linked_at=Данная очистная установка привязана с Водоочистной станцией: %s, %s, %s.
 GT5U.infodata.purification_unit_base.success_chance=Шанс успеха: %s
 GT5U.infodata.purification_unit_base.not_linked=Эта очистная установка не привязана к Водоочистной станции.
 
 GT5U.infodata.purification_unit_degasser.control_signal=Текущий управляющий сигнал (двоичный): 0b%s
 GT5U.infodata.purification_unit_degasser.output_multiplier=Текущий выходной множитель: %s
-GT5U.infodata.purification_unit_degasser.fluid_inserted=Жидкость введенная в этом цикле: %sЛ %s
-GT5U.infodata.purification_unit_degasser.bit=Бит %d статус: %s
+GT5U.infodata.purification_unit_degasser.fluid_inserted=Жидкость введенная в этом цикле: %s %s
+GT5U.infodata.purification_unit_degasser.bit=Бит %s статус: %s
 GT5U.infodata.purification_unit_degasser.bit.ok=ОК
 GT5U.infodata.purification_unit_degasser.bit.not_ok=НЕ ОК
-GT5U.infodata.purification_unit_flocculation.consumed=%s израсходовано за этот цикл: %sЛ
+GT5U.infodata.purification_unit_flocculation.consumed=%s израсходовано за этот цикл: %s
 GT5U.infodata.purification_unit_ph_adjustment.ph=Текущее значение pH: %s pH
 GT5U.infodata.purification_unit_plasma_heater.temperature=Текущая температура: %sK
 GT5U.infodata.purification_unit_plasma_heater.heating_cycles=Циклов нагрева, выполненных в этом цикле: %s
