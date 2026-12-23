@@ -31,6 +31,10 @@ aspectrecipeindex.research.prerequisites.entity=Varlığı tara
 aspectrecipeindex.research.prerequisites.aspect=Aspekti tara
 aspectrecipeindex.research.prerequisites.kill=Öldür ve Tara
 aspectrecipeindex.research.prerequisites.allresearched=Gerekli tüm araştırmaları yaptınız.
+aspectrecipeindex.research.known=Click to see this item's research entry
+aspectrecipeindex.research.known.book=Have a Thaumonomicon in your hotbar and click to see this item's research
+aspectrecipeindex.research.unknown=Click to see the first required research
+aspectrecipeindex.research.unknown.book=Have a Thaumonomicon in your hotbar and click to see the first required research
 
 aspectrecipeindex.gui.nei.seeAll=Tümünü Gör
 
@@ -42,3 +46,30 @@ tc.research_name.ROD_wood=Temel Thaumatürji
 aspectrecipeindex.infernal_furnace_bonus.odds.1=Each attached bellows (up to 3) has
 aspectrecipeindex.infernal_furnace_bonus.odds.2=a 44% chance to add one bonus item.
 aspectrecipeindex.infernal_furnace_bonus.odds.3=25% chance for a bonus with no bellows.
+
+aspectrecipeindex.chat.needClue=Scan one of the following things to get a clue for %s:
+aspectrecipeindex.chat.itemClue=  Object: %s
+aspectrecipeindex.chat.mobClue=  Creature: %s
+aspectrecipeindex.chat.aspectClue=  Object with Aspect: %s
+aspectrecipeindex.chat.killScanMob=Scan and kill one of the following creatures to get a clue for %s: %s
+
+# Thaumcraft
+research.trigger.desc.UNKNOWN=Found some unknown edge case for how to unlock research %s in category %s. Please report to Aspect Recipe Index and include which mod the research is from.
+research.trigger.desc.ELDRITCHMINOR=Have a minor revelation about the eldritch forces of the universe caused by having at least 26 non-temporary warp.
+research.trigger.desc.ELDRITCHMAJOR=Pierce the veil of your mind by having at least 51 non-temporary warp.
+research.trigger.desc.CRIMSON=Study the forbidden rites of the Crimson Cult.
+research.trigger.desc.ENTEROUTER=Perform the Apertis Oculis ritual at an Eldritch Obelisk.
+research.clue.desc.BATHSALTS=Find a clue to ease the aching in your mind caused by having at least 11 non-temporary warp.
+# Not actually used, but it's here for completeness
+research.clue.desc.FOCUSPRIMAL=Find a clue by studying the mysterious properties of a Primal Charm by carrying it in your inventory.
+# Forbidden Magic
+research.trigger.desc.ROD_profane=Trade with a villager shunned for heresy to obtain a Profane Wand.
+# Gadomancy
+research.trigger.desc.GADOMANCY.GROWING=Use a Node Manipulator to create a growing node.
+research.trigger.desc.GADOMANCY.GROWING_GROWTH=Feed a growing node.
+research.trigger.desc.GADOMANCY.GROWING_ATTACK=Witness a growing node destroy another aura node.
+research.trigger.desc.GADOMANCY.GROWING_AGGRESSION=Witness a growing node lash out at a nearby creature.
+# Tainted Magic
+research.trigger.desc.CREATION=Create a Shard of Creation.
+# Automagy
+research.trigger.desc.AVARICIOUS=Craft an Avarice Pearl and use it to gather items.
