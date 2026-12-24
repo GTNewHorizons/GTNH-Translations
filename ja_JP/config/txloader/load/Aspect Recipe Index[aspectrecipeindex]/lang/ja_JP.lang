@@ -26,50 +26,50 @@ aspectrecipeindex.research.researchName_rod=杖身の研究
 aspectrecipeindex.research.researchName_cap=石突の研究
 aspectrecipeindex.research.prerequisites.parents=前提研究
 aspectrecipeindex.research.prerequisites.parentsHidden=非表示の前提研究
-aspectrecipeindex.research.prerequisites.item=アイテムの調査
-aspectrecipeindex.research.prerequisites.entity=エンティティの調査
+aspectrecipeindex.research.prerequisites.item=物体の調査
+aspectrecipeindex.research.prerequisites.entity=生物の調査
 aspectrecipeindex.research.prerequisites.aspect=相の調査
 aspectrecipeindex.research.prerequisites.kill=討伐と調査
 aspectrecipeindex.research.prerequisites.allresearched=必要な研究はすべて完了しています
-aspectrecipeindex.research.known=Click to see this item's research entry
-aspectrecipeindex.research.known.book=Have a Thaumonomicon in your hotbar and click to see this item's research
-aspectrecipeindex.research.unknown=Click to see the first required research
-aspectrecipeindex.research.unknown.book=Have a Thaumonomicon in your hotbar and click to see the first required research
+aspectrecipeindex.research.known=クリックしてこのアイテムの研究項目を見る
+aspectrecipeindex.research.known.book=ソーモノミコンをホットバーに入れてクリックしてこのアイテムの研究を見る
+aspectrecipeindex.research.unknown=クリックして最初の要求研究を見る
+aspectrecipeindex.research.unknown.book=ソーモノミコンをホットバーに入れてクリックして最初の要求研究を見る
 
 aspectrecipeindex.gui.nei.seeAll=すべて見る
 
 aspectrecipeindex.aspect.undiscovered=%s (未発見)
 
-tc.research_name.CAP_iron=基本的な魔導学
-tc.research_name.ROD_wood=基本的な魔導学
+tc.research_name.CAP_iron=簡易的な杖の作成
+tc.research_name.ROD_wood=簡易的な杖の作成
 
 aspectrecipeindex.infernal_furnace_bonus.odds.1=取り付けられたふいご(最大3個)1個につき
 aspectrecipeindex.infernal_furnace_bonus.odds.2=44%の確率で1個のボーナスアイテムが出ます。
 aspectrecipeindex.infernal_furnace_bonus.odds.3=ふいご未装着時のボーナス出力確率は25%です。
 
-aspectrecipeindex.chat.needClue=Scan one of the following things to get a clue for %s:
-aspectrecipeindex.chat.itemClue=  Object: %s
-aspectrecipeindex.chat.mobClue=  Creature: %s
-aspectrecipeindex.chat.aspectClue=  Object with Aspect: %s
-aspectrecipeindex.chat.killScanMob=Scan and kill one of the following creatures to get a clue for %s: %s
+aspectrecipeindex.chat.needClue=以下のものから1つを調査して%sの手がかりを得る:
+aspectrecipeindex.chat.itemClue=  物体: %s
+aspectrecipeindex.chat.mobClue=  生物: %s
+aspectrecipeindex.chat.aspectClue=  相を含む物体: %s
+aspectrecipeindex.chat.killScanMob=以下の生物から1つを調査・キルして%sの手がかりを得る: %s
 
 # Thaumcraft
-research.trigger.desc.UNKNOWN=Found some unknown edge case for how to unlock research %s in category %s. Please report to Aspect Recipe Index and include which mod the research is from.
-research.trigger.desc.ELDRITCHMINOR=Have a minor revelation about the eldritch forces of the universe caused by having at least 26 non-temporary warp.
-research.trigger.desc.ELDRITCHMAJOR=Pierce the veil of your mind by having at least 51 non-temporary warp.
-research.trigger.desc.CRIMSON=Study the forbidden rites of the Crimson Cult.
-research.trigger.desc.ENTEROUTER=Perform the Apertis Oculis ritual at an Eldritch Obelisk.
-research.clue.desc.BATHSALTS=Find a clue to ease the aching in your mind caused by having at least 11 non-temporary warp.
+research.trigger.desc.UNKNOWN=研究 %s (%s項目内)の解放手段に未知のエッジケースが見つかりました。Aspect Recipe Indexに報告する際は、その研究がどのModに由来するものか明記してください。
+research.trigger.desc.ELDRITCHMINOR=少なくとも26の一時的なものではない歪みを獲得し、この世界のエルドリッチの力についてちょっとした啓示を受ける。
+research.trigger.desc.ELDRITCHMAJOR=少なくとも51の一時的なものではない歪みを獲得し、心のベールを突き破る。
+research.trigger.desc.CRIMSON=紅の教団による禁断の儀式を学ぶ。
+research.trigger.desc.ENTEROUTER=エルドリッチのオベリスクでアペルティス・オクリスの儀式を行う。
+research.clue.desc.BATHSALTS=一時的なものではない歪みを11個以上獲得し、その精神的なの痛みを和らげる手がかりを見つける。
 # Not actually used, but it's here for completeness
-research.clue.desc.FOCUSPRIMAL=Find a clue by studying the mysterious properties of a Primal Charm by carrying it in your inventory.
+research.clue.desc.FOCUSPRIMAL=インベントリに根源の魔除けを入れて持ち歩き、その不思議な特性を調べることで手がかりを見つける。
 # Forbidden Magic
-research.trigger.desc.ROD_profane=Trade with a villager shunned for heresy to obtain a Profane Wand.
+research.trigger.desc.ROD_profane=異端として疎まれる村人と取引し、冒涜的な杖を手に入れる。
 # Gadomancy
-research.trigger.desc.GADOMANCY.GROWING=Use a Node Manipulator to create a growing node.
-research.trigger.desc.GADOMANCY.GROWING_GROWTH=Feed a growing node.
-research.trigger.desc.GADOMANCY.GROWING_ATTACK=Witness a growing node destroy another aura node.
-research.trigger.desc.GADOMANCY.GROWING_AGGRESSION=Witness a growing node lash out at a nearby creature.
+research.trigger.desc.GADOMANCY.GROWING=ノード操作器を使い、成長節を生み出す。
+research.trigger.desc.GADOMANCY.GROWING_GROWTH=成長節を育てる。
+research.trigger.desc.GADOMANCY.GROWING_ATTACK=成長節が他のオーラ節を破壊するのを目撃する。
+research.trigger.desc.GADOMANCY.GROWING_AGGRESSION=成長節が付近の生物を攻撃するのを目撃する。
 # Tainted Magic
-research.trigger.desc.CREATION=Create a Shard of Creation.
+research.trigger.desc.CREATION=創成の結晶片を生み出す。
 # Automagy
-research.trigger.desc.AVARICIOUS=Craft an Avarice Pearl and use it to gather items.
+research.trigger.desc.AVARICIOUS=貪欲なパールをクラフトし、アイテムを集めるのに使う。
