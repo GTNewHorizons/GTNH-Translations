@@ -6,7 +6,7 @@ item.architecturecraft:largePulley.name=Polia Grande
 item.architecturecraft:sawblade.name=Serra Circular
 item.architecturecraft:chisel.name=Cinzel do Arquiteto
 item.architecturecraft:hammer.name=Martelo do Arquiteto
-item.architecturecraft:glowbrush.name=Architect's Glowbrush
+item.architecturecraft:glowbrush.name=Pincel Luminoso do Arquiteto
 item.architecturecraft:cladding.name=Revestimento
 
 # Container
@@ -31,10 +31,10 @@ gui.architecturecraft.Glow=Brilho
 gui.architecturecraft.RoofTile=Telha de telhado
 gui.architecturecraft.RoofOuterCorner=Canto externo do telhado
 gui.architecturecraft.RoofInnerCorner=Canto interno do telhado
-gui.architecturecraft.RoofRidge=Gabled Roof Ridge
-gui.architecturecraft.RoofSmartRidge=Hip Roof Ridge
-gui.architecturecraft.RoofValley=Gabled Roof Valley
-gui.architecturecraft.RoofSmartValley=Hip Roof Valley
+gui.architecturecraft.RoofRidge=Cumeeira de Telhado de Duas Águas
+gui.architecturecraft.RoofSmartRidge=Cumeeira de Telhado de Quatro Águas
+gui.architecturecraft.RoofValley=Vale de Telhado de Duas Águas
+gui.architecturecraft.RoofSmartValley=Vale de Telhado de Quatro Águas
 
 gui.architecturecraft.RoofOverhang=Beirado do telhado
 gui.architecturecraft.RoofOverhangOuterCorner=Canto externo do beiral do telhado
@@ -53,9 +53,9 @@ gui.architecturecraft.BevelledOuterCorner=Canto externo chanfrado
 gui.architecturecraft.BevelledInnerCorner=Canto interno chanfrado
 
 gui.architecturecraft.PillarBase=Base de Pilar Redondo
-gui.architecturecraft.DoricCapital=Doric Capital
-gui.architecturecraft.IonicCapital=Ionic capital
-gui.architecturecraft.CorinthianCapital=Corinthian capital
+gui.architecturecraft.DoricCapital=Capitel Dórico
+gui.architecturecraft.IonicCapital=Capitel Jônico
+gui.architecturecraft.CorinthianCapital=Capitel Coríntio
 gui.architecturecraft.DoricTriglyph=Triglifo
 gui.architecturecraft.DoricTriglyphCorner=Canto de Tríglifo
 gui.architecturecraft.DoricMetope=Métope
@@ -73,55 +73,55 @@ gui.architecturecraft.SphereEighth=Hemisfério Quarto
 gui.architecturecraft.SphereEighthLarge=Tampa de canto externo arredondado
 gui.architecturecraft.SphereEighthLargeRev=Tampa de canto interno arredondada
 
-gui.architecturecraft.RoofOverhangGableLH=Gable Overhang LH
-gui.architecturecraft.RoofOverhangGableRH=Gable Overhang RH
-gui.architecturecraft.RoofOverhangGableEndLH=Gable Overhang LH End
-gui.architecturecraft.RoofOverhangGableEndRH=Gable Overhang RH End
-gui.architecturecraft.RoofOverhangRidge=Ridge Overhang
-gui.architecturecraft.RoofOverhangValley=Valley Overhang
+gui.architecturecraft.RoofOverhangGableLH=Beiral de Empena (Esq.)
+gui.architecturecraft.RoofOverhangGableRH=Beiral de Empena (Dir.)
+gui.architecturecraft.RoofOverhangGableEndLH=Extremidade de Beiral de Empena (Esq.)
+gui.architecturecraft.RoofOverhangGableEndRH=Extremidade de Beiral de Empena (Dir.)
+gui.architecturecraft.RoofOverhangRidge=Beiral de Cumeeira
+gui.architecturecraft.RoofOverhangValley=Beiral de Vale
 
-gui.architecturecraft.CorniceLH=Cornice LH
-gui.architecturecraft.CorniceRH=Cornice RH
-gui.architecturecraft.CorniceEndLH=Cornice LH End
-gui.architecturecraft.CorniceEndRH=Cornice RH End
-gui.architecturecraft.CorniceRidge=Cornice Ridge
-gui.architecturecraft.CorniceValley=Cornice Valley
-gui.architecturecraft.CorniceBottom=Cornice Bottom
+gui.architecturecraft.CorniceLH=Cornija (Esq.)
+gui.architecturecraft.CorniceRH=Cornija (Dir.)
+gui.architecturecraft.CorniceEndLH=Extremidade de Cornija (Esq.)
+gui.architecturecraft.CorniceEndRH=Extremidade de Cornija (Dir.)
+gui.architecturecraft.CorniceRidge=Cornija de Cumeeira
+gui.architecturecraft.CorniceValley=Cornija de Vale
+gui.architecturecraft.CorniceBottom=Base de Cornija
 
-gui.architecturecraft.CladdingSheet=Cladding
+gui.architecturecraft.CladdingSheet=Revestimento
 
-gui.architecturecraft.ArchD1=Arch Diameter 1
-gui.architecturecraft.ArchD2=Arch Diameter 2
-gui.architecturecraft.ArchD3A=Arch Diameter 3 Part A
-gui.architecturecraft.ArchD3B=Arch Diameter 3 Part B
-gui.architecturecraft.ArchD3C=Arch Diameter 3 Part C
-gui.architecturecraft.ArchD4A=Arch Diameter 4 Part A
-gui.architecturecraft.ArchD4B=Arch Diameter 4 Part B
-gui.architecturecraft.ArchD4C=Arch Diameter 4 Part C
+gui.architecturecraft.ArchD1=Arco Diâmetro 1
+gui.architecturecraft.ArchD2=Arco Diâmetro 2
+gui.architecturecraft.ArchD3A=Arco Diâmetro 3 Parte A
+gui.architecturecraft.ArchD3B=Arco Diâmetro 3 Parte B
+gui.architecturecraft.ArchD3C=Arco Diâmetro 3 Parte C
+gui.architecturecraft.ArchD4A=Arco Diâmetro 4 Parte A
+gui.architecturecraft.ArchD4B=Arco Diâmetro 4 Parte B
+gui.architecturecraft.ArchD4C=Arco Diâmetro 4 Parte C
 
-gui.architecturecraft.BanisterPlainBottom=Plain Banister Bottom Transition
-gui.architecturecraft.BanisterPlain=Plain Banister
-gui.architecturecraft.BanisterPlainTop=Plain Banister Top Transition
+gui.architecturecraft.BanisterPlainBottom=Transição Inferior de Corrimão Simples
+gui.architecturecraft.BanisterPlain=Corrimão Simples
+gui.architecturecraft.BanisterPlainTop=Transição Superior de Corrimão Simples
 
-gui.architecturecraft.BalustradeFancy=Fancy Balustrade
-gui.architecturecraft.BalustradeFancyCorner=Fancy Corner Balustrade
-gui.architecturecraft.BalustradeFancyWithNewel=Fancy Balustrade with Newel
-gui.architecturecraft.BalustradeFancyNewel=Fancy Newel
+gui.architecturecraft.BalustradeFancy=Balaustrada Ornamentada
+gui.architecturecraft.BalustradeFancyCorner=Balaustrada de Canto Ornamentada
+gui.architecturecraft.BalustradeFancyWithNewel=Balaustrada Ornamentada com Pilarete
+gui.architecturecraft.BalustradeFancyNewel=Pilarete Ornamentado
 
-gui.architecturecraft.BalustradePlain=Plain Balustrade
-gui.architecturecraft.BalustradePlainOuterCorner=Plain Outer Corner Balustrade
-gui.architecturecraft.BalustradePlainWithNewel=Plain Balustrade with Newel
+gui.architecturecraft.BalustradePlain=Balaustrada Simples
+gui.architecturecraft.BalustradePlainOuterCorner=Balaustrada de Canto Externo Simples
+gui.architecturecraft.BalustradePlainWithNewel=Balaustrada Simples com Pilarete
 
-gui.architecturecraft.BanisterPlainEnd=Plain Banister End
+gui.architecturecraft.BanisterPlainEnd=Extremidade de Corrimão Simples
 
-gui.architecturecraft.BanisterFancyNewelTall=Tall Fancy Newel
+gui.architecturecraft.BanisterFancyNewelTall=Pilarete Ornamentado Alto
 
-gui.architecturecraft.BalustradePlainInnerCorner=Plain Inner Corner Balustrade
-gui.architecturecraft.BalustradePlainEnd=Plain Balustrade End
+gui.architecturecraft.BalustradePlainInnerCorner=Balaustrada de Canto Interno Simples
+gui.architecturecraft.BalustradePlainEnd=Extremidade de Balaustrada Simples
 
-gui.architecturecraft.BanisterFancyBottom=Fancy Banister Bottom Transition
-gui.architecturecraft.BanisterFancy=Fancy Banister
-gui.architecturecraft.BanisterFancyTop=Fancy Banister Top Transition
+gui.architecturecraft.BanisterFancyBottom=Transição Inferior de Corrimão Ornamentado
+gui.architecturecraft.BanisterFancy=Corrimão Ornamentado
+gui.architecturecraft.BanisterFancyTop=Transição Superior de Corrimão Ornamentado
 gui.architecturecraft.BanisterFancyEnd=Final de corrimão elegante
 
 gui.architecturecraft.BanisterPlainInnerCorner=Canto interno da escada de corrimão simples
@@ -140,7 +140,7 @@ gui.architecturecraft.SlopeTileC1=Declive C 1
 gui.architecturecraft.SlopeTileC2=Declive C 2
 gui.architecturecraft.SlopeTileC3=Declive C 3
 gui.architecturecraft.SlopeTileC4=Declive C 4
-gui.architecturecraft.AngledRoofRidge=Angled Roof Ridge
+gui.architecturecraft.AngledRoofRidge=Cumeeira de Telhado Angular
 
 gui.architecturecraft.SquareSE=Quadrado (Brilhante)
 gui.architecturecraft.SlabSE=Laje (Brilhante)

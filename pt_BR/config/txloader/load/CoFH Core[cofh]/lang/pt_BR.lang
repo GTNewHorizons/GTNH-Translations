@@ -110,73 +110,73 @@ info.cofh.command.tps=Retorna os Ticks Por Segundo no servidor. Em um servidor p
 info.cofh.command.tpx=Uma versão melhorada do /tp que funciona entre dimensões.
 info.cofh.command.version=Te da a versão do mod.
 info.cofh.command.enchant=/enchant melhorado. Não tem limite de nível ou aplicabilidade.
-info.cofh.command.clearblocks=Clears specified blocks from a specified area in the world.
-info.cofh.command.countblocks=Counts specified blocks from a specified area in the world.
-info.cofh.command.pregen=Pre-generates chunks in a specified area in the world.
-info.cofh.command.replaceblocks=Replaces specified blocks from a specified area in the world.
-info.cofh.command.reloadworldgen=Reloads world generation from disk.
-info.cofh.command.unloadchunk=Unloads the chunk the player is looking at.
+info.cofh.command.clearblocks=Limpa os blocos especificados de uma área especificada no mundo.
+info.cofh.command.countblocks=Conta os blocos especificados de uma área especificada no mundo.
+info.cofh.command.pregen=Pré-gera chunks em uma área especificada no mundo.
+info.cofh.command.replaceblocks=Substitui os blocos especificados de uma área especificada no mundo.
+info.cofh.command.reloadworldgen=Recarrega a geração de mundo do disco.
+info.cofh.command.unloadchunk=Descarrega o chunk para o qual o jogador está olhando.
 
-info.cofh.command.friend.syntax=/cofh friend {gui | add <username> | remove <username>}
-info.cofh.command.help.syntax=/cofh help [command]
-info.cofh.command.syntax.syntax=/cofh syntax [command]
-info.cofh.command.killall.syntax=/cofh killall [partial name]
-info.cofh.command.tps.syntax=/cofh tps [{o | a | <dim ID>}]
-info.cofh.command.tpx.syntax=/cofh tpx [player] {(<player> | <dimension>) | <x> <y> <z> [dimension]}
+info.cofh.command.friend.syntax=/cofh friend {gui | add <usuário> | remove <usuário>}
+info.cofh.command.help.syntax=/cofh help [comando]
+info.cofh.command.syntax.syntax=/cofh syntax [comando]
+info.cofh.command.killall.syntax=/cofh killall [nome parcial]
+info.cofh.command.tps.syntax=/cofh tps [{o | a | <ID da dimensão>}]
+info.cofh.command.tpx.syntax=/cofh tpx [jogador] {(<jogador> | <dimensão>) | <x> <y> <z> [dimensão]}
 info.cofh.command.version.syntax=/cofh version
-info.cofh.command.enchant.syntax=/cofh enchant [player] <enchantment ID> [level]
-info.cofh.command.clearblocks.syntax=/cofh clearblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
-info.cofh.command.countblocks.syntax=/cofh countblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
-info.cofh.command.pregen.syntax=/cofh pregen {<user> <x chunk radius> <z chunk radius> | <x chunk start> <z chunk start> <x chunk end> <z chunk end>}
-info.cofh.command.replaceblocks.syntax=/cofh replaceblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} <replaceBlock#meta> [block#meta] [block#meta] ...
+info.cofh.command.enchant.syntax=/cofh enchant [jogador] <ID do encantamento> [nível]
+info.cofh.command.clearblocks.syntax=/cofh clearblocks {<usuário> <raio x> <raio y> <raio z> | <x inicial> <y inicial> <z inicial> <x final> <y final> <z final>} [bloco#meta] [bloco#meta] ...
+info.cofh.command.countblocks.syntax=/cofh countblocks {<usuário> <raio x> <raio y> <raio z> | <x inicial> <y inicial> <z inicial> <x final> <y final> <z final>} [bloco#meta] [bloco#meta] ...
+info.cofh.command.pregen.syntax=/cofh pregen {<usuário> <raio de chunk x> <raio de chunk z> | <chunk x inicial> <chunk z inicial> <chunk x final> <chunk z final>}
+info.cofh.command.replaceblocks.syntax=/cofh replaceblocks {<usuário> <raio x> <raio y> <raio z> | <x inicial> <y inicial> <z inicial> <x final> <y final> <z final>} <blocoSubstituto#meta> [bloco#meta] [bloco#meta] ...
 info.cofh.command.reloadworldgen.syntax=/cofh reloadworldgen
 info.cofh.command.unloadchunk.syntax=/cofh unloadchunk
 
-info.cofh.command.syntaxError=Invalid Syntax.
-info.cofh.command.notFound=Unknown command. Try /cofh help for a list of commands
-info.cofh.command.world.notFound=World does not exist.
+info.cofh.command.syntaxError=Sintaxe inválida.
+info.cofh.command.notFound=Comando desconhecido. Tente /cofh help para ver uma lista de comandos
+info.cofh.command.world.notFound=O mundo não existe.
 
-info.cofh.command.friend.0=successfully added to your friends list.
-info.cofh.command.friend.1=Sorry, there was a problem adding
-info.cofh.command.friend.2=to your list.
-info.cofh.command.friend.3=Sorry, that is not a valid username.
-info.cofh.command.friend.4=successfully removed from your friends list.
-info.cofh.command.friend.5=was not your friend.
+info.cofh.command.friend.0=adicionado com sucesso à sua lista de amigos.
+info.cofh.command.friend.1=Desculpe, houve um problema ao adicionar
+info.cofh.command.friend.2=à sua lista.
+info.cofh.command.friend.3=Desculpe, esse não é um nome de usuário válido.
+info.cofh.command.friend.4=removido com sucesso da sua lista de amigos.
+info.cofh.command.friend.5=não era seu amigo.
 
-info.cofh.command.help.0=Available commands are:
-info.cofh.command.version.0=This mod is on version
+info.cofh.command.help.0=Os comandos disponíveis são:
+info.cofh.command.version.0=Este mod está na versão
 
-info.cofh.command.killall.success=Removed %d entities. (%s)
-info.cofh.command.killall.successHostile=Removed %d hostile mobs. (%s)
-info.cofh.command.killall.noMatch=No matching entities found!
-info.cofh.command.killall.noHostile=No hostile mobs found!
+info.cofh.command.killall.success=%d entidades removidas. (%s)
+info.cofh.command.killall.successHostile=%d mobs hostis removidos. (%s)
+info.cofh.command.killall.noMatch=Nenhuma entidade correspondente encontrada!
+info.cofh.command.killall.noHostile=Nenhum mob hostil encontrado!
 
-info.cofh.command.tpx.snark.0=Successfully teleported you to yourself!
-info.cofh.command.tpx.snark.1=Successfully teleported %s to themself!
-info.cofh.command.tpx.self=Successfully teleported to %.2f %.2f %.2f
-info.cofh.command.tpx.dimensionSelf=Successfully teleported to The %1$s at %2$.2f %3$.2f %4$.2f
-info.cofh.command.tpx.other=Successfully teleported %s to %.2f %.2f %.2f
-info.cofh.command.tpx.otherTo=Successfully teleported %s to %s at %.2f %.2f %.2f
-info.cofh.command.tpx.dimensionOther=Successfully teleported %s to The %2$s at %3$.2f %4$.2f %5$.2f
-info.cofh.command.tpx.dimensionOtherTo=Successfully teleported %s to %s in %3$s at %4$.2f %5$.2f %6$.2f
-info.cofh.command.tpx.otherToSelf=Successfully teleported %s to themself at %.2f %.2f %.2f
-info.cofh.command.tpx.dimensionOtherToSelf=Successfully teleported %s to themself in %2$s at %3$.2f %4$.2f %5$.2f
+info.cofh.command.tpx.snark.0=Você foi teletransportado para si mesmo com sucesso!
+info.cofh.command.tpx.snark.1=%s foi teletransportado para si mesmo com sucesso!
+info.cofh.command.tpx.self=Teletransportado com sucesso para %.2f %.2f %.2f
+info.cofh.command.tpx.dimensionSelf=Teletransportado com sucesso para %1$s em %2$.2f %3$.2f %4$.2f
+info.cofh.command.tpx.other=%s foi teletransportado com sucesso para %.2f %.2f %.2f
+info.cofh.command.tpx.otherTo=%s foi teletransportado com sucesso para %s em %.2f %.2f %.2f
+info.cofh.command.tpx.dimensionOther=%s foi teletransportado com sucesso para %2$s em %3$.2f %4$.2f %5$.2f
+info.cofh.command.tpx.dimensionOtherTo=%s foi teletransportado com sucesso para %s em %3$s nas coordenadas %4$.2f %5$.2f %6$.2f
+info.cofh.command.tpx.otherToSelf=%s foi teletransportado para si mesmo em %.2f %.2f %.2f
+info.cofh.command.tpx.dimensionOtherToSelf=%s foi teletransportado para si mesmo em %2$s nas coordenadas %3$.2f %4$.2f %5$.2f
 
-info.cofh.command.reloadworldgen.success=Successfully reloaded World Generators.
+info.cofh.command.reloadworldgen.success=Geradores de Mundo recarregados com sucesso.
 
-info.cofh.command.replaceblocks.failure=No blocks to replace.
-info.cofh.command.replaceblocks.start=Replacing %s blocks from %s:%s:%s to %s:%s:%s with %s.
-info.cofh.command.replaceblocks.success=Successfully replaced %s blocks from %s:%s:%s to %s:%s:%s with %s.
+info.cofh.command.replaceblocks.failure=Nenhum bloco para substituir.
+info.cofh.command.replaceblocks.start=Substituindo %s blocos de %s:%s:%s até %s:%s:%s por %s.
+info.cofh.command.replaceblocks.success=%s blocos substituídos com sucesso de %s:%s:%s até %s:%s:%s por %s.
 
-info.cofh.command.clearblocks.failure=No blocks to clear.
-info.cofh.command.clearblocks.start=Clearing %s blocks from %s:%s:%s to %s:%s:%s.
-info.cofh.command.clearblocks.success=Successfully cleared %s blocks from %s:%s:%s to %s:%s:%s.
+info.cofh.command.clearblocks.failure=Nenhum bloco para limpar.
+info.cofh.command.clearblocks.start=Limpando %s blocos de %s:%s:%s até %s:%s:%s.
+info.cofh.command.clearblocks.success=%s blocos limpos com sucesso de %s:%s:%s até %s:%s:%s.
 
-info.cofh.command.countblocks.failure=No blocks exist in the area.
-info.cofh.command.countblocks.start=Counting %s blocks from %s:%s:%s to %s:%s:%s.
-info.cofh.command.countblocks.success=Found %s blocks from %s:%s:%s to %s:%s:%s.
+info.cofh.command.countblocks.failure=Não existem blocos na área.
+info.cofh.command.countblocks.start=Contando %s blocos de %s:%s:%s até %s:%s:%s.
+info.cofh.command.countblocks.success=Encontrados %s blocos de %s:%s:%s até %s:%s:%s.
 
-info.cofh.command.pregen.start=Pre-generating %s chunks from %s:%s to %s:%s.
+info.cofh.command.pregen.start=Pré-gerando %s chunks de %s:%s até %s:%s.
 
 info.cofh.command.unloadchunk.success=Descarregando Chunk em %s:%s
 
@@ -188,19 +188,19 @@ info.cofh.tutorial.fluxRequired=Requer Fluxo de Redstone para operar.
 info.cofh.tutorial.tabAugment=A guia de Melhorias permite adições modulares.
 info.cofh.tutorial.tabConfiguration.0=A guia de Configuração determina como os itens entram e saem deste dispositivo.
 info.cofh.tutorial.tabConfiguration.1=A guia de Configuração determina como a energia é transferida de e para este dispositivo.
-info.cofh.tutorial.tabConfiguration.2=The Configuration tab determines the operation modes for this device.
-info.cofh.tutorial.tabRedstone=The Redstone Control tab configures how this device reacts to redstone signals.
-info.cofh.tutorial.tabSecurity=The Security tab allows the owner to control who can access this device.
+info.cofh.tutorial.tabConfiguration.2=A aba Configuração determina os modos de operação deste dispositivo.
+info.cofh.tutorial.tabRedstone=A aba Controle de Redstone configura como este dispositivo reage a sinais de redstone.
+info.cofh.tutorial.tabSecurity=A aba Segurança permite que o dono controle quem pode acessar este dispositivo.
 
-item.invalid.name=Invalid Item (Destroy)
+item.invalid.name=Item Inválido (Destruir)
 
-key.cofh.category=CoFH Keys
-key.cofh.empower=Empower/Quell Item
-key.cofh.multimode=Cycle Item Mode
-key.cofh.augments=Open Player Augment GUI
+key.cofh.category=Teclas do CoFH
+key.cofh.empower=Potencializar/Suprimir Item
+key.cofh.multimode=Alternar Modo do Item
+key.cofh.augments=Abrir Interface de Aprimoramentos do Jogador
 
-tab.cofh.friend.0=Add/Remove Friends!
-tab.cofh.friend.1=Friends not provided.
+tab.cofh.friend.0=Adicionar/Remover Amigos!
+tab.cofh.friend.1=Amigos não informados.
 
 fluid.tile.water=Água
 fluid.tile.lava=Lava

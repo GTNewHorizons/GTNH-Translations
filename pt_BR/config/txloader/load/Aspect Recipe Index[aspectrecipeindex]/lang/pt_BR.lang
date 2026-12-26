@@ -26,50 +26,50 @@ aspectrecipeindex.research.researchName_rod=Pesquisa de Haste
 aspectrecipeindex.research.researchName_cap=Pesquisa de Ponteira
 aspectrecipeindex.research.prerequisites.parents=Pesquisa pré-requisito
 aspectrecipeindex.research.prerequisites.parentsHidden=Pesquisa pré-requisito oculta
-aspectrecipeindex.research.prerequisites.item=Escanear item
-aspectrecipeindex.research.prerequisites.entity=Escanear entidade
+aspectrecipeindex.research.prerequisites.item=Escanear objeto
+aspectrecipeindex.research.prerequisites.entity=Escanear criatura
 aspectrecipeindex.research.prerequisites.aspect=Escanear aspecto
 aspectrecipeindex.research.prerequisites.kill=Matar e Escanear
 aspectrecipeindex.research.prerequisites.allresearched=Você concluiu todas as pesquisas necessárias
-aspectrecipeindex.research.known=Click to see this item's research entry
-aspectrecipeindex.research.known.book=Have a Thaumonomicon in your hotbar and click to see this item's research
-aspectrecipeindex.research.unknown=Click to see the first required research
-aspectrecipeindex.research.unknown.book=Have a Thaumonomicon in your hotbar and click to see the first required research
+aspectrecipeindex.research.known=Clique para ver a entrada de pesquisa deste item
+aspectrecipeindex.research.known.book=Tenha um Thaumonomicon na sua barra de acesso rápido e clique para ver a pesquisa deste item
+aspectrecipeindex.research.unknown=Clique para ver a primeira pesquisa necessária
+aspectrecipeindex.research.unknown.book=Tenha um Taumonomicon na sua barra de acesso rápido e clique para ver a primeira pesquisa necessária
 
 aspectrecipeindex.gui.nei.seeAll=Ver Tudo
 
 aspectrecipeindex.aspect.undiscovered=%s (Não Descoberto)
 
-tc.research_name.CAP_iron=Taumaturgia Básica
-tc.research_name.ROD_wood=Taumaturgia Básica
+tc.research_name.CAP_iron=Criação Básica de Varinhas
+tc.research_name.ROD_wood=Criação Básica de Varinhas
 
 aspectrecipeindex.infernal_furnace_bonus.odds.1=Cada fole acoplado (até 3) tem
 aspectrecipeindex.infernal_furnace_bonus.odds.2=44% de chance de adicionar um item bônus.
 aspectrecipeindex.infernal_furnace_bonus.odds.3=25% de chance de bônus sem foles.
 
-aspectrecipeindex.chat.needClue=Scan one of the following things to get a clue for %s:
-aspectrecipeindex.chat.itemClue=  Object: %s
-aspectrecipeindex.chat.mobClue=  Creature: %s
-aspectrecipeindex.chat.aspectClue=  Object with Aspect: %s
-aspectrecipeindex.chat.killScanMob=Scan and kill one of the following creatures to get a clue for %s: %s
+aspectrecipeindex.chat.needClue=Escaneie uma das seguintes coisas para obter uma pista para %s:
+aspectrecipeindex.chat.itemClue=Objeto: %s
+aspectrecipeindex.chat.mobClue=Criatura: %s
+aspectrecipeindex.chat.aspectClue=Objeto com Aspecto: %s
+aspectrecipeindex.chat.killScanMob=Escaneie e mate uma das seguintes criaturas para obter uma pista para %s: %s
 
 # Thaumcraft
-research.trigger.desc.UNKNOWN=Found some unknown edge case for how to unlock research %s in category %s. Please report to Aspect Recipe Index and include which mod the research is from.
-research.trigger.desc.ELDRITCHMINOR=Have a minor revelation about the eldritch forces of the universe caused by having at least 26 non-temporary warp.
-research.trigger.desc.ELDRITCHMAJOR=Pierce the veil of your mind by having at least 51 non-temporary warp.
-research.trigger.desc.CRIMSON=Study the forbidden rites of the Crimson Cult.
-research.trigger.desc.ENTEROUTER=Perform the Apertis Oculis ritual at an Eldritch Obelisk.
-research.clue.desc.BATHSALTS=Find a clue to ease the aching in your mind caused by having at least 11 non-temporary warp.
+research.trigger.desc.UNKNOWN=Foi encontrado um caso desconhecido sobre como desbloquear a pesquisa %s na categoria %s. Por favor, reporte ao Aspect Recipe Index e inclua de qual mod é a pesquisa.
+research.trigger.desc.ELDRITCHMINOR=Tenha uma revelação menor sobre as forças ancestrais do universo causada por ter pelo menos 26 de distorção não temporária.
+research.trigger.desc.ELDRITCHMAJOR=Rompa o véu da sua mente tendo pelo menos 51 de distorção não temporária.
+research.trigger.desc.CRIMSON=Estude os ritos proibidos do Culto Carmesim.
+research.trigger.desc.ENTEROUTER=Realize o ritual Apertis Oculis em um Obelisco Ancestral.
+research.clue.desc.BATHSALTS=Encontre uma pista para aliviar a dor em sua mente causada por ter pelo menos 11 de distorção não temporária.
 # Not actually used, but it's here for completeness
-research.clue.desc.FOCUSPRIMAL=Find a clue by studying the mysterious properties of a Primal Charm by carrying it in your inventory.
+research.clue.desc.FOCUSPRIMAL=Encontre uma pista estudando as propriedades misteriosas de um Amuleto Primordial carregando-o no seu inventário.
 # Forbidden Magic
-research.trigger.desc.ROD_profane=Trade with a villager shunned for heresy to obtain a Profane Wand.
+research.trigger.desc.ROD_profane=Troque com um aldeão rejeitado por heresia para obter uma Varinha Profana.
 # Gadomancy
-research.trigger.desc.GADOMANCY.GROWING=Use a Node Manipulator to create a growing node.
-research.trigger.desc.GADOMANCY.GROWING_GROWTH=Feed a growing node.
-research.trigger.desc.GADOMANCY.GROWING_ATTACK=Witness a growing node destroy another aura node.
-research.trigger.desc.GADOMANCY.GROWING_AGGRESSION=Witness a growing node lash out at a nearby creature.
+research.trigger.desc.GADOMANCY.GROWING=Use um Manipulador de Nódulos para criar um nódulo crescente.
+research.trigger.desc.GADOMANCY.GROWING_GROWTH=Alimente um nódulo crescente.
+research.trigger.desc.GADOMANCY.GROWING_ATTACK=Testemunhe um nódulo crescente destruir outro nódulo de aura.
+research.trigger.desc.GADOMANCY.GROWING_AGGRESSION=Testemunhe um nódulo crescente atacar uma criatura próxima.
 # Tainted Magic
-research.trigger.desc.CREATION=Create a Shard of Creation.
+research.trigger.desc.CREATION=Crie um Fragmento da Criação.
 # Automagy
-research.trigger.desc.AVARICIOUS=Craft an Avarice Pearl and use it to gather items.
+research.trigger.desc.AVARICIOUS=Fabrique uma Pérola da Avareza e use-a para coletar itens.

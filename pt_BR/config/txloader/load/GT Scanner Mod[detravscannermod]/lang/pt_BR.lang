@@ -1,45 +1,45 @@
 detrav.scanner.mode.0=Modo: Minérios
-detrav.scanner.mode.1=Set Mode: Ores and Small Ores
-detrav.scanner.mode.2=Set Mode: Underground Fluids
-detrav.scanner.mode.3=Set Mode: Pollution
-detrav.scanner.mode.error=Set Mode: ERROR
+detrav.scanner.mode.1=Definir Modo: Minérios e Minérios Pequenos
+detrav.scanner.mode.2=Definir Modo: Fluidos Subterrâneos
+detrav.scanner.mode.3=Definir Modo: Poluição
+detrav.scanner.mode.error=Definir Modo: ERRO
 
-detrav.scanner.distance.texts.0= §nnext to you,§r
-detrav.scanner.distance.texts.1= §nclose to you,§r
-detrav.scanner.distance.texts.2= §nat medium range,§r
-detrav.scanner.distance.texts.3= §nat long range,§r
-detrav.scanner.distance.texts.4= §nfar away,§r
+detrav.scanner.distance.texts.0=§nao seu lado,§r
+detrav.scanner.distance.texts.1=§nperto de você,§r
+detrav.scanner.distance.texts.2=§na média distância,§r
+detrav.scanner.distance.texts.3=§na longa distância,§r
+detrav.scanner.distance.texts.4=§nmuito longe,§r
 
 detrav.scanner.small_ore.keyword=Insignificante
 
-detrav.scanner.found.texts.0=Found nothing of interest
-detrav.scanner.found.texts.1= §8traces§r.
-detrav.scanner.found.texts.2= §7small sample§r.
-detrav.scanner.found.texts.3= §2medium sample§r.
-detrav.scanner.found.texts.4= §elarge sample§r.
-detrav.scanner.found.texts.5= §dvery large sample§r.
-detrav.scanner.found.texts.6=Found 
+detrav.scanner.found.texts.0=Nada de interesse encontrado
+detrav.scanner.found.texts.1=§8vestígios§r.
+detrav.scanner.found.texts.2=§7pequena amostra§r.
+detrav.scanner.found.texts.3=§2amostra média§r.
+detrav.scanner.found.texts.4=§eamostra grande§r.
+detrav.scanner.found.texts.5=§damostra muito grande§r.
+detrav.scanner.found.texts.6=Encontrado
 
 # Don't translate "%badluck"
-detrav.scanner.success=All chunks scanned successfully!
-detrav.scanner.fail=Failed on %badluck chunks. Better luck next time!
+detrav.scanner.success=Todos os chunks escaneados com sucesso!
+detrav.scanner.fail=Falhou em %badluck chunks. Mais sorte na próxima vez!
 
-detrav.scanner.prospecting=Prospecting at
+detrav.scanner.prospecting=Prospectando em
 
 tooltip.detrav.scanner.durability=Durabilidade:
 tooltip.detrav.scanner.range=Chunks:
-tooltip.detrav.scanner.usage.0=Right click on rock for prospecting current chunk!
-tooltip.detrav.scanner.usage.1=Right click on bedrock for prospecting fluids!
-tooltip.detrav.scanner.usage.2=Right click on air for scanning!
-tooltip.detrav.scanner.usage.3=Shift + Right click on air to switch modes!
-tooltip.detrav.scanner.usage.4=Double click any entry to invert the background color!
-tooltip.detrav.scanner.success.chance=Chance of a successful scan:
-tooltip.detrav.scanner.distance.0=next to you (0 chunks away), close to you (1-2)
-tooltip.detrav.scanner.distance.1=at medium range (3-5), at long range (6-8), far away (9+)
+tooltip.detrav.scanner.usage.0=Clique com o botão direito na rocha para prospectar o chunk atual!
+tooltip.detrav.scanner.usage.1=Clique com o botão direito na rocha matriz para prospectar fluidos!
+tooltip.detrav.scanner.usage.2=Clique com o botão direito no ar para escanear!
+tooltip.detrav.scanner.usage.3=Shift + Clique com o botão direito no ar para alternar os modos!
+tooltip.detrav.scanner.usage.4=Clique duas vezes em qualquer entrada para inverter a cor de fundo!
+tooltip.detrav.scanner.success.chance=Chance de um escaneamento bem-sucedido:
+tooltip.detrav.scanner.distance.0=Ao seu lado (0 chunks de distância), perto de você (1-2)
+tooltip.detrav.scanner.distance.1=A média distância (3-5), a longa distância (6-8), muito longe (9+)
 
-gui.detrav.scanner.pollution=Pollution
-gui.detrav.scanner.unknown_fluid=Unknown Fluid name!
+gui.detrav.scanner.pollution=Poluição
+gui.detrav.scanner.unknown_fluid=Nome de fluido desconhecido!
 
-gui.detrav.scanner.tooltip.fluid_name=Fluid Name: 
+gui.detrav.scanner.tooltip.fluid_name=Nome do Fluido:
 gui.detrav.scanner.tooltip.fluid_amount=Quantidade de fluido:
-gui.detrav.scanner.tooltip.no_fluid=Empty
+gui.detrav.scanner.tooltip.no_fluid=Vazio

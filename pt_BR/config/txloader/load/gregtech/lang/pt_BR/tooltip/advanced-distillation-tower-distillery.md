@@ -1,6 +1,6 @@
-Stats dictated by tower mode
-Right click the controller with screwdriver to change mode
+Atributos ditados pelo modo da torre
+Clique com o botão direito no controlador com uma chave de fenda para alterar o modo
 {hr}
-{color_mode:Distillery Mode}
-Outputs only one fluid
-{color_parallel:(2 * floor(Height / 3)) * Voltage Tier} Parallels
+{color_mode:Modo Destilaria}
+Produz apenas um fluido
+{color_parallel:(2 * floor(Altura / 3)) * Nível de Voltagem} Paralelos

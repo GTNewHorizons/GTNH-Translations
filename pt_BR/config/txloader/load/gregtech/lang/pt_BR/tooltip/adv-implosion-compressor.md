@@ -1,2 +1,2 @@
-Factory Grade Advanced Implosion Compressor
-{color_parallel:1 + (Voltage Tier/2)} Parallels
+Compressor de Implosão Avançado de Grau Industrial
+{color_parallel:1 + (Nível de Voltagem/2)} Paralelos
