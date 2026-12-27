@@ -913,6 +913,11 @@ dashboard.status_effects.level_size=Size
 dashboard.status_effects.level_one=Level I
 dashboard.status_effects.level_outline=Level Outline
 
+# Counting sheep in bed; don't ask
+dashboard.counting_sheep.sleep=Go to Sleep
+dashboard.counting_sheep.counter=%s sheep
+dashboard.counting_sheep.enough=That's enough!
+
 # Bar themes
 dashboard.theme.vanilla=Vanilla
 
@@ -1032,6 +1037,12 @@ dashboard.config.editor.status_effect_pulse_seconds.tooltip=Pulse status effects
 dashboard.config.other=Other
 dashboard.config.other.tooltip=Settings you can only change here
 
+dashboard.config.other.esc_menu_button=Esc Menu Button
+dashboard.config.other.esc_menu_button.tooltip=Show a button in the Esc menu that opens the HUD editor
+dashboard.config.other.counting_sheep=Counting Sheep
+dashboard.config.other.counting_sheep.tooltip=For when you can't sleep
+dashboard.config.other.counting_sheep_chance=Counting Sheep Chance
+dashboard.config.other.counting_sheep_chance.tooltip=How often it happens, in percent
 dashboard.config.other.show_images=Show Pictures
 dashboard.config.other.show_images.tooltip=Show pictures from resource packs and the config/dashboard/images folder, toggled with a key
 dashboard.config.other.pickup_feed_seconds=Item Pickups Time
