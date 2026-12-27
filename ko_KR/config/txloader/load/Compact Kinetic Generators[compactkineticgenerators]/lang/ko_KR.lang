@@ -1,15 +1,15 @@
 # Creative Tab
-itemGroup.compactkineticgenerators=Compact Kinetic Generators
+itemGroup.compactkineticgenerators=소형 운동 발전기
 
 # Block
-tile.ckg:BlockCkg.name=Low Kinetic Wind Generator
-tile.ckg:BlockCkg1.name=Medium Kinetic Wind Generator
-tile.ckg:BlockCkg2.name=High Kinetic Wind Generator
-tile.ckg:BlockCkg3.name=Extreme Kinetic Wind Generator
-tile.ckg:BlockCkg4.name=Low Kinetic Water Generator
-tile.ckg:BlockCkg5.name=Medium Kinetic Water Generator
-tile.ckg:BlockCkg6.name=High Kinetic Water Generator
-tile.ckg:BlockCkg7.name=Extreme Kinetic Water Generator
+tile.ckg:BlockCkg.name=LV 풍력발전기
+tile.ckg:BlockCkg1.name=MV 풍력발전기
+tile.ckg:BlockCkg2.name=MV 풍력발전기
+tile.ckg:BlockCkg3.name=EV 풍력발전기
+tile.ckg:BlockCkg4.name=LV 수력발전기
+tile.ckg:BlockCkg5.name=LV 수력발전기
+tile.ckg:BlockCkg6.name=HV 수력발전기
+tile.ckg:BlockCkg7.name=HV 수력발전기
 tile.ckg:BlockCkg8.name=Low Kinetic Generator
 tile.ckg:BlockCkg9.name=Medium Kinetic Generator
 tile.ckg:BlockCkg10.name=High Kinetic Generator
@@ -22,10 +22,10 @@ item.compactkineticgenerators:IridiumBlade.name=Iridium Rotor Blade
 # tooltip
 tooltip.ckg.eu=Power Output: 0-%s EU/t max
 tooltip.ckg.outputScale=Output multiplier: ×%s
-tooltip.ckg.capacity=Capacity: %s
+tooltip.ckg.capacity=용량: %s
 
 # Config
-compactkineticgenerators.config.general=General
+compactkineticgenerators.config.general=일반
 compactkineticgenerators.config.general.tooltip=Energy tier and generator multipliers.
 compactkineticgenerators.config.extremeTier=Extreme Kinetic Generator tier
 compactkineticgenerators.config.extremeTier.tooltip=Energy tier of the Extreme Kinetic Generator. Tier 7 allows up to 131,072 EU/t.

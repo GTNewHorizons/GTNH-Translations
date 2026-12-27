@@ -255,6 +255,7 @@ betterquesting.cmd.default.help.set=/bq_admin default set <name>   Use a saved b
 betterquesting.cmd.default.help.exportlang=/bq_admin default exportlang [name]   Write template.lang for the current quests into DefaultQuests/ or saved_quests/<name>/.
 betterquesting.cmd.default.archivename=Choose a backup folder name without the .gz extension.
 betterquesting.cmd.default.reservedname=Choose another backup name. JSON is reserved for default load JSON.
+betterquesting.cmd.default.invalidname=Use a plain file or folder name.
 betterquesting.cmd.default.save=Quest database saved as default
 betterquesting.cmd.default.save2=Quest database saved to %s
 betterquesting.cmd.default.load=Reloaded default quest database
