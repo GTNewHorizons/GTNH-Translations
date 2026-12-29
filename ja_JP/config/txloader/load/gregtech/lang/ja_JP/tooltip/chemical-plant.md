@@ -1,11 +1,11 @@
-Heavy Industry, now right at your doorstep!
-{color_parallel:{var:parallels}} Parallels per {color_name:Pipe Casing} Tier
-{color_speed:0%} Speed {color_speed:+{var:speed}%} per {color_name:Heating Coil} Tier
-{color_mechanic:100%} Chance to damage catalyst {color_mechanic:-{var:catalyst_save}%} per {color_name:Pipe Casing} Tier
+重工業はすぐそこに！
+{color_name:パイプ外装}のTier毎に{color_parallel:{var:parallels}}の並列処理を得る
+{color_name:コイルブロック}のTier毎に{color_speed:0%}から{color_speed:+{var:speed}%}ずつ速度が増加
+{color_name:パイプ外装}のTier毎に{color_mechanic:100%}から{color_mechanic:-{var:catalyst_save}%}ずつ触媒破損確率が減少
 {hr}
-{color_name:Casing} Tier determines the Machine Tier and therefore the available recipes
-{color_name:Machine Casing} Tier determines the maximum Bus/Hatch Tier ({var:max_casing}§7 unlocks all)
-Neutronium Pipe Casings with at least {color_name:Awakened Draconium Coils} makes catalyst unbreakable
+{color_name:外装}のTierによって機械のTierと扱えるレシピを決定
+{color_name:マシン外装}のTierによってバス/ハッチの最大Tierを決定({var:max_casing}§7 ですべて解放)
+覚醒ﾄﾞﾗｺﾆｳﾑｺｲﾙと{color_name:ﾆｭｰﾄﾛﾆｳﾑ製ﾊﾟｲﾌﾟ外装}を使用すると触媒は壊れなくなる
 {hr}
-{color_mechanic:Catalysts} are unique, partially consumed items and stored in Catalyst Housing
-Each use reduces the catalyst's durability by one, scaling with the number of active parallels
+{color_mechanic:触媒}は部分的に消耗する特殊なアイテムであり、触媒用ハウジングに入れる
+1回の使用毎に耐久値が1消費され、並列処理数によって消費量が増加する
