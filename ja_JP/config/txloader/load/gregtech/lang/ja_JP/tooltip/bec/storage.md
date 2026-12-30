@@ -1,12 +1,12 @@
-Contained condensate is exposed to all Observation Arrays on the current network
-Condensate routing can be controlled by using a {gold:{item:gregtech:gt.blockmachines:15760}}
+格納された凝縮体は、現在のネットワーク上のすべての観測列で見える
+凝縮体のルーティングは{gold:{item:gregtech:gt.blockmachines:15760}}で操作可能
 {dark_gray:{hr}}
-Storage capacity is controlled by the field strength
-The field strength is configurable in the UI and can also be set by a computer
-{gold:1} unit of field strength can store {gold:1 {L}} of condensate, and consumes {gold:1} {EU/t}
-When multiple Containment Fields are present on a network, injected condensate is split proportionally to their field strengths
+容量は場の強度で変わる
+場の強度は本体のUIで変更可能
+強度{gold:1}毎に{gold:1{L}}の容量と{gold:1} {EU/t}の電力消費
+ネットワークに複数の格納場が存在する場合、それぞれの場の強度に比例して割り振られる
 {dark_gray:{hr}}
-When a Containment Field is overfilled, {red:{underline:11%}} of every condensate is deleted each second
-If a Containment Field shuts down at any point, its contents are {red:{underline:immediately voided}}
+格納場の容量を超えて格納すると、毎秒{red:{underline:11%}}の凝縮体が消去される
+格納場がシャットダウンした場合、内容は{red:{underline:即座に消去}}される
 {dark_gray:{hr}}
-The {gold:{item:gregtech:gt.blockmachines:15761}} can be used to detect stored condensate levels
+{gold:{item:gregtech:gt.blockmachines:15761}}で格納量を検知可能

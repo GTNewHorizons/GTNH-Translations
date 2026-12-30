@@ -1,13 +1,13 @@
-{aqua:{bold:Maxwell's Demon's Big Brother}}
-Controls the visibility and flow of condensate in the network
-Condensate on the left hatch's network is exposed to the right hatch's network, but not the other way around:
-A {gold:{item:gregtech:gt.blockmachines:15754}} can only push condensate from the right hatch to the left hatch
-A {gold:{item:gregtech:gt.blockmachines:15756}} can only pull condensate from the left hatch to the right hatch
+{aqua:{bold:マクスウェルの悪魔のお兄さん}}
+ネットワーク内の凝縮体の可視性と流れを制御
+左側のハッチのネットワーク上の凝縮体は右側のハッチのネットワークに見えるが、その逆は起こらない
+{gold:{item:gregtech:gt.blockmachines:15754}}は右のハッチから左のハッチへ凝縮体を押し出すことしかできない
+{gold:{item:gregtech:gt.blockmachines:15756}}は左のハッチから右のハッチへ凝縮体を引き込むことしかできない
 {dark_gray:{hr}}
-Condensate can be filtered in the parameters window, with one filter slot per condensate type
-When no filters are set, all condensate is allowed through
-Attaching fluid input hatches overrides the filters, mapping each contained fluid to its condensate
-Stocking input hatches use their configured fluids
+パラメータウィンドウで凝縮体のフィルターを設定でき、1つのスロットに1種類設定する
+フィルターが設定されてない場合、全ての凝縮体が通れる
+流体インプットハッチを付けた場合フィルターをオーバーライドし、格納流体の凝縮体に設定される
+ストッキング入力ハッチが使用可能
 {dark_gray:{hr}}
-Use a {white:{item:gregtech:gt.metaitem.01:32730}} to toggle the controller and therefore the flow
-Consumes {green:1A UIV} while active, regardless of either network's status
+{white:{item:gregtech:gt.metaitem.01:32730}}を使用してネットワークを切り替え
+ネットワークの状態にかかわらず、稼動には{green:UIV 1A}を消費

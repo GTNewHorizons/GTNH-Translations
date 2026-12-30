@@ -1,10 +1,10 @@
-Supplies nanites, power, and condensate to {gold:{item:gregtech:gt.blockmachines:15757}s}
-Nanites must be stored in a {gold:{item:gregtech:gt.blockmachines:9415}}
-Different types of nanites can be mixed, but the effective tier is the {underline:lowest} of all provided nanites
-Only {gold:{var:max-nanites}} nanites can be provided at once - any additional nanites are ignored
+ナナイト、電力、凝縮体を{gold:{item:gregtech:gt.blockmachines:15757}}に供給
+ナナイトは{gold:{item:gregtech:gt.blockmachines:9415}}に格納する
+異なる種類のナナイトを混ぜることが可能だが、tierは供給されたナナイトの{underline:最低}のみ有効
+一度に供給可能なナナイトは{gold:{var:max-nanites}}まで、超過分は無視される
 {dark_gray:{hr}}
-{gold:{item:gregtech:gt.blockmachines:15757}s} stall if they request more power than the Observation Array can provide
-A recipe's condensate can be supplied at any time during its crafting
-The recipe fails and voids if condensate is not supplied by the end
-Crafting speed is reduced if the network contains condensate that is not requested by the recipe
-If there are more than {red:3} unrequested condensates in the network while a teleportation node is running, then the craft {red:{underline:immediately fails}}
+観測列が供給可能な電力を超える電力要求は{gold:{item:gregtech:gt.blockmachines:15757}}を停止させる
+レシピの凝縮体は処理中であればいつでも供給可能
+処理終了時に凝縮体が供給されていない場合、レシピは失敗し素材は破棄される
+ネットワークに必要な凝縮体が格納されていない場合処理速度が低下する
+テレポーテーションノード稼動中に、{red:3種類}以上の不要な凝縮体がネットワーク中に存在する場合、処理は{red:{underline:即座に失敗}}する
