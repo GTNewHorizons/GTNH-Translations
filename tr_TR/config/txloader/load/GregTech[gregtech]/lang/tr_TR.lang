@@ -4779,6 +4779,7 @@ GT5U.armor.part.name.Terrasteel=Yükseltme: Karasal Güçlendirme
 GT5U.armor.part.name.Soulbound=Yükseltme: Ruh Bağı
 GT5U.armor.part.name.Cloak=Augment: Photon Diffraction Array
 GT5U.armor.part.name.Magnet=Augment: Item Attractor
+GT5U.armor.part.name.AutoFeeder=Augment: Nutrient Dispenser
 GT5U.armor.part.name.ApprenticeStriders=Yükseltme: Çırak Adımlayıcıları
 GT5U.armor.part.name.ArchmageStriders=Yükseltme: Başbüyücü Adımlayıcıları
 GT5U.armor.part.name.EldritchStriders=Yükseltme: Eldritch Adımlayıcıları
@@ -4809,6 +4810,7 @@ GT5U.armor.part.tooltip.Terrasteel=Kadimlerin İradesini verir. Etkiler şunlard
 GT5U.armor.part.tooltip.Soulbound=Ölümde bu zırh parçasının düşürülmesini önler
 GT5U.armor.part.tooltip.Cloak=Bends light around the wearer, granting invisibility while active
 GT5U.armor.part.tooltip.Magnet=Instantly picks up nearby items and XP while active
+GT5U.armor.part.tooltip.AutoFeeder=Feeds you Tin Cans when you're hungry. Link helmet once added in a ME Security Terminal to pull cans from your network.
 GT5U.armor.part.tooltip.ApprenticeStriders=Daha hızlı koşmanı ve daha yükseğe zıplamanı sağlar; basamak desteği ve vis indirimi kazandırır
 GT5U.armor.part.tooltip.ArchmageStriders=Daha hızlı koşmanı ve daha yükseğe zıplamanı sağlar; basamak desteği ve vis indirimi kazandırır
 GT5U.armor.part.tooltip.EldritchStriders=Daha hızlı koşmanı ve daha yükseğe zıplamanı sağlar; basamak desteği ve vis indirimi kazandırır
@@ -4842,6 +4844,7 @@ GT5U.armor.behavior.Soulbound=Ruh Bağı
 GT5U.armor.behavior.Levitation=Yükselme modu
 GT5U.armor.behavior.Cloak=Cloak
 GT5U.armor.behavior.Magnet=Magnet
+GT5U.armor.behavior.AutoFeeder=Auto-Feeder
 
 GT5U.armor.message.enabled=%s §aEtkin§r
 GT5U.armor.message.disabled=%s §cDevre Dışı§r
@@ -4850,6 +4853,8 @@ GT5U.armor.message.systems_online=Zırh Sistemleri Çevrimiçi... Etkin tuş ata
 GT5U.armor.message.speed_set=§6Yeni hız:§r %s
 GT5U.armor.message.jump_boost_set=§6Yeni zıplama güçlendirmesi:§r %s
 
+GT5U.armor.tooltip.me_linked=Linked to ME System
+GT5U.armor.tooltip.me_not_linked=Not Linked to ME System
 GT5U.armor.tooltip.hold_shift=Daha fazla bilgi için Shift'e bas
 GT5U.armor.tooltip.armorframe=Zırh Çerçevesi: %s
 GT5U.armor.tooltip.energycorelabel=Enerji Çekirdeği: %s
@@ -5751,6 +5756,12 @@ gt.item.item_filter.import.tooltip=Filtreyi ayarlamak için bir eşyayla sağ t�
 ## Fluid Limiter Cover
 gt.item.cover.fluid_limiter.name=Sıvı Sınırlayıcı Kapak
 gt.item.cover.fluid_limiter.tooltip=Doluluk seviyesine göre sıvı girişini sınırlar
+gt.item.tin_can.empty.name=Tin Can
+gt.item.tin_can.empty.tooltip=Empty CanNH
+gt.item.tin_can.filled.name=Tin Can (Filled)
+gt.item.tin_can.filled.tooltip=Canned FoodNH: A standardized and efficient food format
+gt.item.tin_can.spoiled.name=Tin Can (Spoiled)
+gt.item.tin_can.spoiled.tooltip=Ew, what did you put in this?
 
 ## Conveyor Modules
 gt.item.conveyor_module.lv.name=Konveyör Modülü (LV)
