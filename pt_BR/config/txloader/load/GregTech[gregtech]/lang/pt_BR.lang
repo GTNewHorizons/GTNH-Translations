@@ -4779,6 +4779,7 @@ GT5U.armor.part.name.Terrasteel=Aprimoramento: Aprimoramento Terrestre
 GT5U.armor.part.name.Soulbound=Aprimoramento: Vínculo de Alma
 GT5U.armor.part.name.Cloak=Aprimoramento: Matriz de Difração de Fótons
 GT5U.armor.part.name.Magnet=Aprimoramento: Atrator de Itens
+GT5U.armor.part.name.AutoFeeder=Augment: Nutrient Dispenser
 GT5U.armor.part.name.ApprenticeStriders=Aprimoramento: Passos de Aprendiz
 GT5U.armor.part.name.ArchmageStriders=Aprimoramento: Passos de Arquimago
 GT5U.armor.part.name.EldritchStriders=Aprimoramento: Passos Eldritch
@@ -4809,6 +4810,7 @@ GT5U.armor.part.tooltip.Terrasteel=Concede a Vontade dos Antigos. Os efeitos inc
 GT5U.armor.part.tooltip.Soulbound=Impede que esta peça de armadura seja derrubada ao morrer
 GT5U.armor.part.tooltip.Cloak=Dobra a luz ao redor do usuário, concedendo invisibilidade enquanto ativo
 GT5U.armor.part.tooltip.Magnet=Coleta instantaneamente itens próximos e XP enquanto ativo
+GT5U.armor.part.tooltip.AutoFeeder=Feeds you Tin Cans when you're hungry. Link helmet once added in a ME Security Terminal to pull cans from your network.
 GT5U.armor.part.tooltip.ApprenticeStriders=Permite ao usuário correr mais rápido, pular mais alto, concede assistência de passo e desconto de vis
 GT5U.armor.part.tooltip.ArchmageStriders=Permite ao usuário correr mais rápido, pular mais alto, concede assistência de passo e desconto de vis
 GT5U.armor.part.tooltip.EldritchStriders=Permite ao usuário correr mais rápido, pular mais alto, concede assistência de passo e desconto de vis
@@ -4842,6 +4844,7 @@ GT5U.armor.behavior.Soulbound=Vinculado à Alma
 GT5U.armor.behavior.Levitation=Modo de Levitação
 GT5U.armor.behavior.Cloak=Camuflagem
 GT5U.armor.behavior.Magnet=Ímã
+GT5U.armor.behavior.AutoFeeder=Auto-Feeder
 
 GT5U.armor.message.enabled=%s §aAtivado§r
 GT5U.armor.message.disabled=%s §cDesativado§r
@@ -4850,6 +4853,8 @@ GT5U.armor.message.systems_online=Sistemas de Armadura Online... Atalhos ativos:
 GT5U.armor.message.speed_set=§6Nova velocidade:§r %s
 GT5U.armor.message.jump_boost_set=§6Novo aumento de salto:§r %s
 
+GT5U.armor.tooltip.me_linked=Linked to ME System
+GT5U.armor.tooltip.me_not_linked=Not Linked to ME System
 GT5U.armor.tooltip.hold_shift=Segure Shift para mais informações
 GT5U.armor.tooltip.armorframe=Estrutura da Armadura: %s
 GT5U.armor.tooltip.energycorelabel=Núcleo de Energia: %s
@@ -5751,6 +5756,12 @@ gt.item.item_filter.import.tooltip=Clique direito com um item para definir o fil
 ## Fluid Limiter Cover
 gt.item.cover.fluid_limiter.name=Tampa Limitadora de Fluido
 gt.item.cover.fluid_limiter.tooltip=Limita a entrada de fluido dependendo do nível de preenchimento
+gt.item.tin_can.empty.name=Tin Can
+gt.item.tin_can.empty.tooltip=Empty CanNH
+gt.item.tin_can.filled.name=Tin Can (Filled)
+gt.item.tin_can.filled.tooltip=Canned FoodNH: A standardized and efficient food format
+gt.item.tin_can.spoiled.name=Tin Can (Spoiled)
+gt.item.tin_can.spoiled.tooltip=Ew, what did you put in this?
 
 ## Conveyor Modules
 gt.item.conveyor_module.lv.name=Módulo de Esteira (LV)
