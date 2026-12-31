@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: 타우믹 복제기 NEI 핸들러
+  title: 사우믹 복제기 NEI 핸들러
   parent: magic_nei.md
   icon: minecraft:clay
 categories:

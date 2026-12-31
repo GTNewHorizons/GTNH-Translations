@@ -1,16 +1,16 @@
 # RecipeMaps
 gtnhlanth.recipe.digester=소화조
-gtnhlanth.recipe.disstank=Dissolution Tank
+gtnhlanth.recipe.disstank=용해 탱크
 gtnhlanth.recipe.tc=Target Chamber
 gtnhlanth.recipe.sc=Source Chamber
 
-gtnhlanth.tt.beaminfo=Use a §bportable scanner §7for info about the input/output of this multiblock
-gtnhlanth.tt.blueprint=Follow the §9Structure§2Lib §7hologram projector to build the main structure.
+gtnhlanth.tt.beaminfo=§b휴대용 스캐너§f를 사용해 §7이 멀티블록의 입력/출력 정보를 확인하십시오.
+gtnhlanth.tt.blueprint=메인 구조물을 건설하려면 §9Structure§2Lib §7홀로그램 프로젝터의 안내를 따르십시오.
 
-gtnhlanth.tt.hintNumber=Hint block with number %s
+gtnhlanth.tt.hintNumber=번호가 %s인 힌트 블록
 
 # Digester
-gtnhlanth.tt.digester.machinetype=Digester
+gtnhlanth.tt.digester.machinetype=소화조
 gtnhlanth.tt.digester.structure.any_casing=Any tungstensteel casing
 gtnhlanth.tt.digester.structure.air=Interior and top of the structure
 gtnhlanth.tt.disstank.structure.any_casing=Any stainless steel casing
@@ -27,7 +27,7 @@ gtnhlanth.tt.synch.structure.beam_output_pos=Right and back of controller
 gtnhlanth.tt.tc.structure.input_bus_pos=2nd top center casing from front (masks) and back (wafers)
 
 # Dissolution Tank
-gtnhlanth.tt.disstank.machinetype=Dissolution Tank
+gtnhlanth.tt.disstank.machinetype=용해 탱크
 
 # Source Chamber
 gtnhlanth.tt.sc.machinetype=Particle Source
@@ -40,7 +40,7 @@ gtnhlanth.tt.linac.machinetype=Particle Accelerator, LINAC
 gtnhlanth.tt.synch.machinetype=Particle Accelerator
 
 # Target Chamber
-gtnhlanth.tt.tc.machinetype=Collision Chamber
+gtnhlanth.tt.tc.machinetype=충돌 챔버
 
 # Beam Coolant
 gtnhlanth.tt.coolant.oxygen=§bLiquid Oxygen§f: 90 K
@@ -68,24 +68,24 @@ GT5U.gui.text.shutdown_reason.gtnhlanth.noparticle=Particle absent (rate is 0)!
 GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=Not enough booster fluid supplied!
 
 # NEI
-value.disstank=Ratio: %s:1
+value.disstank=비율: %s:1
 
 fluid.Antimony Pentafluoride Solution=오플루오린화 안티모니
-fluid.Hafnium Tetrachloride Solution=Hafnium Tetrachloride Solution
-fluid.Zirconium Tetrachloride Solution=Zirconium Tetrachloride Solution
+fluid.Hafnium Tetrachloride Solution=하프늄 사염화물 용액
+fluid.Zirconium Tetrachloride Solution=사염화 지르코늄 용액
 fluid.Iodine=아이오딘
 fluid.Muddy Monazite Rare Earth Solution=진흙질 모나자이트 희토류 용액
 fluid.Diluted Monazite Rare Earth Mud=희석된 모나자이트 희토류 진흙
 fluid.Diluted Monazite Sulfate=희석된 황산 모나자이트
-fluid.Nitrogenated Monazite Rare Earth Concentrate=Nitrogenated Monazite Rare Earth Concentrate
-fluid.Nitric Monazite Leached Concentrate=Nitric Monazite Leached Concentrate
+fluid.Nitrogenated Monazite Rare Earth Concentrate=질소 처리된 모나자이트 희토류 농축액
+fluid.Nitric Monazite Leached Concentrate=질산 침출 모나자이트 농축액
 fluid.Ammonium Nitrate Solution=질산 암모늄 용액
-fluid.Seaweed Concentrate=Seaweed Concentrate
-fluid.Potassium Permanganate Solution=Potassium Permanganate Solution
-fluid.Seaweed Byproducts=Seaweed Byproducts
-fluid.Nitric-Leached Monazite Mixture=Nitric-Leached Monazite Mixture
+fluid.Seaweed Concentrate=해초 농축액
+fluid.Potassium Permanganate Solution=과망가니즈산 칼륨 용액
+fluid.Seaweed Byproducts=해초 부산물
+fluid.Nitric-Leached Monazite Mixture=질산 침출 모나자이트 혼합물
 fluid.Muddy Bastnasite Rare Earth Solution=진흙질 바스트나사이트 희토류 용액
-fluid.Sodiumfluorosilicate=Sodiumfluorosilicate
+fluid.Sodiumfluorosilicate=플루오로규산나트륨
 fluid.Steam-Cracked Bastnasite Mud=증기분해된 바스트나사이트 진흙
 fluid.Conditioned Bastnasite Mud=컨디셔닝된 바스트나사이트 진흙
 fluid.Diluted Bastnasite Mud=희석된 바스트나사이트 진흙
@@ -93,34 +93,34 @@ fluid.Filtered Bastnasite Mud=여과된 바스트나사이트 진흙
 fluid.Nitrogenated Bastnasite Rarer Earth Oxides=질화 바스트나사이트 극희토류 산화물
 fluid.Bastnasite Rarer Earth Oxide Suspension=바스트나사이트 극희토류 산화물 현탁액
 fluid.Calcium Fluoride=플루오린화 칼슘
-fluid.Tetrahydrofuran=Tetrahydrofuran
+fluid.Tetrahydrofuran=테트라하이드로푸란
 "fluid.1,4-Butanediol"="1,4-뷰테인다이올"
-"fluid.Acidicised 1,4-Butanediol"="acidicised 1,4-butanediol"
-fluid.Polytetrahydrofuran=Polytetrahydrofuran
-fluid.Tungstophosphoric Acid=Tungstophosphoric Acid
-fluid.Toluene Diisocyanate=Toluene Diisocyanate
-fluid.Dinitrotoluene=Dinitrotoluene
-fluid.Diaminotoluene=Diaminotoluene
-fluid.Toluene Tetramethyl Diisocyanate=Toluene Tetramethyl Diisocyanate
-fluid.Diluted Acetone=Diluted Acetone
+"fluid.Acidicised 1,4-Butanediol"=산성화된 1,4-부탄다이올
+fluid.Polytetrahydrofuran=폴리테트라하이드로푸란
+fluid.Tungstophosphoric Acid=포스포텅스텐산
+fluid.Toluene Diisocyanate=톨루엔 다이아이소시아네이트
+fluid.Dinitrotoluene=디니트로톨루엔
+fluid.Diaminotoluene=디아미노톨루엔
+fluid.Toluene Tetramethyl Diisocyanate=톨루엔 테트라메틸 디이소시아네이트
+fluid.Diluted Acetone=희석된 아세톤
 
-tile.casing.shielded_accelerator_glass.name=Shielded Accelerator Glass
-casing.electrode.name=Electrode Casing
-casing.coolant_delivery.name=Coolant Delivery Casing
-casing.antenna_t1.name=Antenna Casing (T1)
-casing.antenna_t2.name=Antenna Casing (T2)
-casing.niobium_cavity.name=Niobium Cavity Machine Casing
-casing.focus_manipulator.name=Focus Manipulator
-casing.focus_holder.name=Focus Holder
-casing.target_receptacle.name=Target Receptacle
-casing.target_holder.name=Target Holder
-casing.shielded_accelerator.name=Shielded Accelerator Casing
+tile.casing.shielded_accelerator_glass.name=차폐 가속기 유리
+casing.electrode.name=전극 케이싱
+casing.coolant_delivery.name=냉각수 공급 케이싱
+casing.antenna_t1.name=안테나 케이싱 (T1)
+casing.antenna_t2.name=안테나 케이싱 (T2)
+casing.niobium_cavity.name=니오븀 캐비티 기계 케이싱
+casing.focus_manipulator.name=초점 조작기
+casing.focus_holder.name=초점 고정대
+casing.target_receptacle.name=대상 수용기
+casing.target_holder.name=표적 거치대
+casing.shielded_accelerator.name=차폐 가속기 케이싱
 
-item.capillary_exchange.name=Capillary Exchange
-item.mm_lattice.name=Mu-Metal Lattice
-item.iron_quartz_plate.name=Iron Quartz Plate
-item.mask_substrate.name=Mask Substrate
-item.etched_mask1.name=Etched Mask
+item.capillary_exchange.name=모세관 교환
+item.mm_lattice.name=뮤메탈 격자
+item.iron_quartz_plate.name=철 석영 판
+item.mask_substrate.name=마스크 기판
+item.etched_mask1.name=새겨진 가면
 item.substrate_precursor.name=Substrate Precursor
 item.masked_mask_substrate.name=Processed Mask Substrate
 
