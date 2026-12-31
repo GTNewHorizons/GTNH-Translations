@@ -29,6 +29,8 @@ dashboard.editor.title=Dashboard HUD Editor
 ## Buttons
 dashboard.editor.button.done=Done
 dashboard.editor.button.reset=Reset
+dashboard.editor.reset_tooltip=Hold to reset every element shown in the editor
+dashboard.editor.reset_tooltip.locked=Locked elements stay as they are
 dashboard.editor.button.customize=Customize
 dashboard.editor.customize_tooltip=Change how the HUD looks
 dashboard.editor.button.info_text=Info Text
@@ -146,7 +148,7 @@ dashboard.element.armor.helmet_durability=Armor: Helmet Durability
 dashboard.element.armor.chestplate_durability=Armor: Chestplate Durability
 dashboard.element.armor.leggings_durability=Armor: Leggings Durability
 dashboard.element.armor.boots_durability=Armor: Boots Durability
-dashboard.element.armor.description=\nArmor slots placed right next to each other join into one strip.\n§6Hold [%s]§7 while dragging to snap it into place.\n§6[%s]§7 to attach it to another piece, so they move together.\nHidden by default.
+dashboard.element.armor.description=\nArmor slots placed right next to each other join into one strip.\n§6Hold [%1$s]§7 while dragging to snap it into place.\n§6[%3$s]§7 to attach it to another piece, so they move together.\nHidden by default.
 
 ## Item Pickups (added by Dashboard)
 dashboard.element.pickup_feed=Item Pickups
@@ -156,6 +158,8 @@ dashboard.element.info_text=Info Text: %s
 dashboard.info_text.title=Info Text
 dashboard.info_text.new_block=Add new block
 dashboard.info_text.remove_block=Remove block
+dashboard.info_text.remove_block.tooltip=Hold to remove this block and all its lines
+dashboard.info_text.remove_block.tooltip.content=This can't be undone
 dashboard.info_text.block_name=Block %s
 dashboard.info_text.align=Align
 dashboard.info_text.align.left=Left
@@ -483,16 +487,25 @@ dashboard.info_text.format.lowercase=In small letters: Creative shows creative
 dashboard.info_text.format.uppercase=In capital letters: Creative shows CREATIVE
 dashboard.info_text.format.capitalize=Starts with a capital letter: rain shows Rain
 dashboard.info_text.format.copy=Underlined while chat is open.\nClick it there to copy it\nShift + click copies the whole line
+dashboard.info_text.format.run=Underlined while chat is open.\nClick it there to run the command, like typing it in chat\nAlso for icons: {icon:clock|run=/home}
 dashboard.info_text.click_copy=Click to copy
 dashboard.info_text.click_copy.shift=Shift + click copies the whole line
 dashboard.info_text.click_copy.line=Click to copy the whole line
 dashboard.info_text.click_copy.done=Copied: %s
+dashboard.info_text.click_run=Click to run
+dashboard.info_text.click_run.too_long=Too long for chat, which takes up to %s characters
 
 ### Tags API
 #### Blood Magic
 dashboard.info_text.group.bloodmagic=Blood Magic
 dashboard.info_text.tag.bloodmagic.lp=Life Points (LP) in your Soul Network.\nNeeds Blood Magic
 dashboard.info_text.tag.bloodmagic.max_lp=The most LP your Soul Network can hold, set by the best Blood Orb you bound.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.incense=Your incense from an Incense Crucible, up to 3500.\nEvery 10 gives 1% more LP when you sacrifice, which uses it all up.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.reagent=The reagent powering your Omega armor, like aquasalus.\nEmpty when there is none.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.reagent_amount=How much reagent your Omega armor has left.\nThe armor turns back when it runs out.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.max_reagent_amount=How much reagent your Omega armor started with.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.extra_health=The extra health your Omega armor gives you right now.\nNeeds Blood Magic
+dashboard.info_text.tag.bloodmagic.max_extra_health=The most extra health your Omega armor can give you.\nNeeds Blood Magic
 
 #### GregTech
 dashboard.info_text.group.gregtech=GregTech
@@ -534,6 +547,11 @@ dashboard.info_text.mistake.needs_angelica=Needs Angelica, left out without it: 
 dashboard.info_text.mistake.needs_angelica_color=Needs Angelica, the closest Minecraft color is used without it: %s
 dashboard.info_text.mistake.bad_gradient=A gradient needs two colors, like {gradient #FF0000 #00FF00}
 dashboard.info_text.mistake.bad_decimals=decimals= needs a whole number from 0 to %s
+dashboard.info_text.mistake.bad_command=run= needs a command that starts with /, like run=/home
+dashboard.info_text.mistake.command_character=A command can't have color codes or other characters that chat doesn't allow
+dashboard.info_text.mistake.two_commands=A value can have only one run=
+dashboard.info_text.mistake.copy_and_run=A value can have copy or run=, not both
+dashboard.info_text.mistake.icon_format=An icon can only have run=, like {icon:clock|run=/home}
 
 ### Presets
 dashboard.info_text.panel.preset_lines.tooltip=Ready-made lines
