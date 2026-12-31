@@ -4779,6 +4779,7 @@ GT5U.armor.part.name.Terrasteel=Улучшение: Сила земли
 GT5U.armor.part.name.Soulbound=Улучшение: Привязка к душе
 GT5U.armor.part.name.Cloak=Улучшение: Дифракционная решётка для фотонов
 GT5U.armor.part.name.Magnet=Улучшение: Притягиватель предметов
+GT5U.armor.part.name.AutoFeeder=Augment: Nutrient Dispenser
 GT5U.armor.part.name.ApprenticeStriders=Аугмент: скороходы ученика
 GT5U.armor.part.name.ArchmageStriders=Аугмент: скороходы архимага
 GT5U.armor.part.name.EldritchStriders=Аугмент: скороходы Древних
@@ -4809,6 +4810,7 @@ GT5U.armor.part.tooltip.Terrasteel=Дарует волю древних. Эфф�
 GT5U.armor.part.tooltip.Soulbound=Этот элемент брони не выпадает при смерти
 GT5U.armor.part.tooltip.Cloak=Пока улучшение активно, свет огибает владельца, делая его невидимым
 GT5U.armor.part.tooltip.Magnet=Мгновенно собирает ближайшие предметы и опыт, пока активно
+GT5U.armor.part.tooltip.AutoFeeder=Feeds you Tin Cans when you're hungry. Link helmet once added in a ME Security Terminal to pull cans from your network.
 GT5U.armor.part.tooltip.ApprenticeStriders=Позволяет быстрее бегать, выше прыгать и автоматически подниматься на блоки. Снижает расход вис
 GT5U.armor.part.tooltip.ArchmageStriders=Позволяет быстрее бегать, выше прыгать и автоматически подниматься на блоки. Снижает расход вис
 GT5U.armor.part.tooltip.EldritchStriders=Позволяет быстрее бегать, выше прыгать и автоматически подниматься на блоки. Снижает расход вис
@@ -4842,6 +4844,7 @@ GT5U.armor.behavior.Soulbound=Печать души
 GT5U.armor.behavior.Levitation=Левитация
 GT5U.armor.behavior.Cloak=Маскировка
 GT5U.armor.behavior.Magnet=Магнит
+GT5U.armor.behavior.AutoFeeder=Auto-Feeder
 
 GT5U.armor.message.enabled=%s §aвключён§r
 GT5U.armor.message.disabled=%s §cотключён§r
@@ -4850,6 +4853,8 @@ GT5U.armor.message.systems_online=Системы брони онлайн... Ак
 GT5U.armor.message.speed_set=§6Новая скорость:§r %s
 GT5U.armor.message.jump_boost_set=§6Новое усиление прыжка:§r %s
 
+GT5U.armor.tooltip.me_linked=Linked to ME System
+GT5U.armor.tooltip.me_not_linked=Not Linked to ME System
 GT5U.armor.tooltip.hold_shift=Удерживайте shift для дополнительной информации
 GT5U.armor.tooltip.armorframe=Каркас брони: %s
 GT5U.armor.tooltip.energycorelabel=Энергетическое ядро: %s
@@ -5751,6 +5756,12 @@ gt.item.item_filter.import.tooltip=ПКМ с предметом в руке дл
 ## Fluid Limiter Cover
 gt.item.cover.fluid_limiter.name=Модуль ограничения жидкости
 gt.item.cover.fluid_limiter.tooltip=Ограничивает подачу жидкости в зависимости от уровня заполнения
+gt.item.tin_can.empty.name=Tin Can
+gt.item.tin_can.empty.tooltip=Empty CanNH
+gt.item.tin_can.filled.name=Tin Can (Filled)
+gt.item.tin_can.filled.tooltip=Canned FoodNH: A standardized and efficient food format
+gt.item.tin_can.spoiled.name=Tin Can (Spoiled)
+gt.item.tin_can.spoiled.tooltip=Ew, what did you put in this?
 
 ## Conveyor Modules
 gt.item.conveyor_module.lv.name=Конвейерный модуль (LV)
