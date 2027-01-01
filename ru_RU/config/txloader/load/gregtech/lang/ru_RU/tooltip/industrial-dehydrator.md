@@ -1,5 +1,5 @@
 Вакуумная печь заводского класса
 Может переключать рабочую температуру с помощью {color_name:отвёртки}
 Все рецепты Дегидратора являются рецептами при низкой температуре
-Снижает {color_eu_usage:расход {EU}} на {color_efficiency:5%} за каждые {color_heat:{var:discount_heat}{K}} выше требований рецепта
-Каждые {color_heat:{var:perfect_oc_heat}{K}} выше требований рецепта дают {color_mechanic:1 идеальный разгон}
+Снижает {color_eu_usage:расход {EU}} на {color_efficiency:5%} за каждые {color_heat:{var:discount_heat} {K}} выше требований рецепта
+Каждые {color_heat:{var:perfect_oc_heat} {K}} выше требований рецепта дают {color_mechanic:1 идеальный разгон}
