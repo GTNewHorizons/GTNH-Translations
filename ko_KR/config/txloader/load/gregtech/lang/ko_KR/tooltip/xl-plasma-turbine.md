@@ -1,6 +1,6 @@
-Same throughput as 16 LPT with only 12 turbines
-Generates power from Plasma based on the turbine and fitting
-Outputs 1 {L} of fluid for every 1 {L} of Plasma
+터빈 12개만으로 LPT 16개와 동일한 처리량
+터빈과 조임에 따라 플라즈마로부터 전력을 생성합니다
+플라즈마 1 {L}당 유체 1 {L}를 출력합니다
 #include:gregtech:xl-turbine-fitting
-Plasma fuel efficiency is lower for high tier turbines when using low-grade plasmas
-Fuel Efficiency Multiplier = min(1, (Fuel Value [{EU}/{L}] / 200)² / Optimal {EU/t} per Turbine)
+저등급 플라즈마를 사용할 경우 고티어 터빈의 연료 효율이 낮습니다
+연료 효율 배수 = min(1, (연료 값 [{EU}/{L}] / 200)² / 터빈당 최적 {EU/t})

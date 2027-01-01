@@ -1,12 +1,12 @@
-Tier of the machine determines the available recipes
-Each tier and upgrade requires additional structures
-Power consumption is multiplied by {color_formula:Sqrt(structures)}
-Tier 2 and 3 allow parallel by using extra nanites
-Nanites have to be placed in a Nanite Containment Bus
-The formula for parallels is the {color_formula:amount of nanites^{var:exponent}}, rounded up
-Maximum parallel is {color_parallel:{var:max_parallel}}
-Recipes require a cooling upgrade to be overclocked
-Liquid Cooling uses {color_cold:{var:coolant} {L}/s} of {color_cold:distilled water} and enables default overclocks
-Thermosink uses {aqua:{var:coolant} {L}/s} of {aqua:Super Coolant} and enables {light_purple:perfect overclocks}
-Trace size can be changed to modify the material usage and machine speed
-Configure Trace Size in UI
+기계의 티어에 따라 사용 가능한 레시피가 결정됩니다.
+각 티어와 업그레이드에는 추가 구조물이 필요합니다.
+전력 소모량은 {color_formula:Sqrt(structures)}만큼 곱해집니다.
+티어 2와 3에서는 나나이트를 추가로 사용해 병렬 작업을 수행할 수 있습니다.
+나나이트는 나나이트 격리 버스에 넣어야 합니다.
+병렬 작업 수는 {color_formula:나나이트 수^{var:exponent}}이며, 올림 처리됩니다.
+최대 병렬 작업 수는 {color_parallel:{var:max_parallel}}입니다.
+레시피를 오버클럭하려면 냉각 업그레이드가 필요합니다.
+액체 냉각은 {color_cold:{var:coolant} {L}/s}의 {color_cold:증류수}를 사용하며 기본 오버클럭을 활성화합니다.
+열 싱크는 {aqua:{var:coolant} {L}/s}의 {aqua:초냉각수}를 사용하며 {light_purple:완벽한 오버클럭}을 활성화합니다.
+재료 사용량과 기계 속도를 조정하려면 트레이스 크기를 변경할 수 있습니다.
+UI에서 트레이스 크기를 설정하십시오.

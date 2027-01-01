@@ -8,7 +8,6 @@
 {aqua:반물질}과 {gold:물질}의 비율이 맞지 않으면{red: 효율이 감소합니다!}
 효율 공식: Min({aqua:반물질}/{gold:물질}, {gold:물질}/{aqua:반물질})
 초과 생성된 {EU}는 모두 {red:비워집니다!}
-주기당 {green:{var:max_output}} {EU}보다 많은 양을 생성할 수 없습니다.
 {hr}
 에너지 생산 공식: {green:{bold:{underline:A}}} * ({aqua:반물질} ^ {gold:{bold:{underline:E}}}) {EU}/주기
 {green:{bold:{underline:A}}}{green: 반물질 에너지} 기본값: {green:{var:fuel_value}} {EU}/{L}
