@@ -1,8 +1,8 @@
 neiintegration.yes=Sim
 neiintegration.no=Não
 
-neiintegration.shaped=Shaped
-neiintegration.shapeless=Shapeless
+neiintegration.shaped=Com Formato
+neiintegration.shapeless=Sem Formato
 
 neiintegration.chance=Chance: %s
 neiintegration.chance.never=Nunca
@@ -11,85 +11,85 @@ neiintegration.chance.lessThan1=<1%
 neiintegration.ticks=%s ticks
 
 neiintegration.tooltip.internalName=ID:
-neiintegration.tooltip.unlocalizedName=Unloc. name:
-neiintegration.tooltip.maxstack=Maximum stack size:
+neiintegration.tooltip.unlocalizedName=Nome não loc.:
+neiintegration.tooltip.maxstack=Tamanho máximo de pilha:
 neiintegration.tooltip.burntime=Tempo de queima:
-neiintegration.tooltip.oredict=Ore Dictionary names:
-neiintegration.tooltip.fluidreg=Fluid Registry info:
-neiintegration.tooltip.fluidreg.empty=Empty Container
+neiintegration.tooltip.oredict=Nomes no Dicionário de Minérios:
+neiintegration.tooltip.fluidreg=Info. do Registro de Fluidos:
+neiintegration.tooltip.fluidreg.empty=Recipiente Vazio
 
-neiintegration.config.title=NEI Integration Configuration
-neiintegration.config.integrations=Mod Integrations settings
-neiintegration.config.integrations.tooltip=Enable or disable all recipe handlers for certain mods.
-neiintegration.config.handlers=Recipe Handler settings
-neiintegration.config.handlers.tooltip=Enable or disable some of the recipe handlers this mod adds.
-neiintegration.config.tooltips=Item Tooltip Settings
-neiintegration.config.tooltips.tooltip=No tooltip defined. How ironic.
+neiintegration.config.title=Configuração do NEI Integration
+neiintegration.config.integrations=Configurações de integrações de mods
+neiintegration.config.integrations.tooltip=Ativa ou desativa todos os manipuladores de receitas de determinados mods.
+neiintegration.config.handlers=Configurações de manipuladores de receitas
+neiintegration.config.handlers.tooltip=Ativa ou desativa alguns dos manipuladores de receitas adicionados por este mod.
+neiintegration.config.tooltips=Configurações de Dicas de Itens
+neiintegration.config.tooltips.tooltip=Nenhuma dica definida. Que irônico.
 
 nei.options.tools.dump.neiintegration=NEI Integration
-nei.options.tools.dump.neiintegration.chestloots=Chest Loot
-nei.options.tools.dump.neiintegration.chestloot=Chest Loot
-nei.options.tools.dump.neiintegration.dimension=Dimension
+nei.options.tools.dump.neiintegration.chestloots=Espólio de Baús
+nei.options.tools.dump.neiintegration.chestloot=Espólio de Baús
+nei.options.tools.dump.neiintegration.dimension=Dimensão
 nei.options.tools.dump.neiintegration.dimensions=Dimensões
-nei.options.tools.dump.neiintegration.entity=Entity
-nei.options.tools.dump.neiintegration.entitys=Entities
-nei.options.tools.dump.neiintegration.fluid=Fluid
-nei.options.tools.dump.neiintegration.fluids=Fluids
-nei.options.tools.dump.neiintegration.fluidcontainer=Fluid Container
-nei.options.tools.dump.neiintegration.fluidcontainers=Fluid Containers
-nei.options.tools.dump.neiintegration.inventory=Player Inventory
-nei.options.tools.dump.neiintegration.inventorys=Player Inventory
-nei.options.tools.dump.neiintegration.loadedmod=Loaded Mod
-nei.options.tools.dump.neiintegration.loadedmods=Loaded Mods
-nei.options.tools.dump.neiintegration.oredict=Ore Dictionary
-nei.options.tools.dump.neiintegration.oredicts=Ore Dictionary
-nei.options.tools.dump.neiintegration.recipehandler=Recipe Handler
-nei.options.tools.dump.neiintegration.recipehandlers=Recipe Handlers
-nei.options.tools.dump.neiintegration.tileentity=Tile Entity
-nei.options.tools.dump.neiintegration.tileentitys=Tile Entities
+nei.options.tools.dump.neiintegration.entity=Entidade
+nei.options.tools.dump.neiintegration.entitys=Entidades
+nei.options.tools.dump.neiintegration.fluid=Fluido
+nei.options.tools.dump.neiintegration.fluids=Fluidos
+nei.options.tools.dump.neiintegration.fluidcontainer=Recipiente de Fluido
+nei.options.tools.dump.neiintegration.fluidcontainers=Recipientes de Fluido
+nei.options.tools.dump.neiintegration.inventory=Inventário do Jogador
+nei.options.tools.dump.neiintegration.inventorys=Inventário do Jogador
+nei.options.tools.dump.neiintegration.loadedmod=Mod Carregado
+nei.options.tools.dump.neiintegration.loadedmods=Mods Carregados
+nei.options.tools.dump.neiintegration.oredict=Dicionário de Minérios
+nei.options.tools.dump.neiintegration.oredicts=Dicionário de Minérios
+nei.options.tools.dump.neiintegration.recipehandler=Manipulador de Receitas
+nei.options.tools.dump.neiintegration.recipehandlers=Manipuladores de Receitas
+nei.options.tools.dump.neiintegration.tileentity=Entidade de Bloco
+nei.options.tools.dump.neiintegration.tileentitys=Entidades de Bloco
 
 # Forge
-neiintegration.handler.fluidRegistry=Fluid Registry
+neiintegration.handler.fluidRegistry=Registro de Fluidos
 neiintegration.handler.fluidRegistry.id=ID:
-neiintegration.handler.fluidRegistry.state=State:
-neiintegration.handler.fluidRegistry.state.gaseous=Gaseous
-neiintegration.handler.fluidRegistry.state.liquid=Liquid
-neiintegration.handler.fluidRegistry.placeable=Can be placed:
+neiintegration.handler.fluidRegistry.state=Estado:
+neiintegration.handler.fluidRegistry.state.gaseous=Gasoso
+neiintegration.handler.fluidRegistry.state.liquid=Líquido
+neiintegration.handler.fluidRegistry.placeable=Pode ser colocado:
 neiintegration.handler.fluidRegistry.temperature=Temperatura:
-neiintegration.handler.fluidRegistry.luminosity=Luminosity:
-neiintegration.handler.fluidRegistry.density=Density:
-neiintegration.handler.fluidRegistry.viscosity=Viscosity:
+neiintegration.handler.fluidRegistry.luminosity=Luminosidade:
+neiintegration.handler.fluidRegistry.density=Densidade:
+neiintegration.handler.fluidRegistry.viscosity=Viscosidade:
 
-neiintegration.handler.oreDictionary=Ore Dictionary
-neiintegration.handler.oreDictionary.warning=Can take a while to load!
+neiintegration.handler.oreDictionary=Dicionário de Minérios
+neiintegration.handler.oreDictionary.warning=Pode levar um tempo para carregar!
 
 # BuildCraft
-neiintegration.handler.refinery.energyRate=%d RF at %d RF/t
+neiintegration.handler.refinery.energyRate=%d RF a %d RF/t
 
 # Electrical Age
 neiintegration.handler.electricalage.compressor=Compressor (ELN)
-neiintegration.handler.electricalage.macerator=Macerator (ELN)
-neiintegration.handler.electricalage.magnetizer=Magnetizer
-neiintegration.handler.electricalage.plateMachine=Plate Machine
+neiintegration.handler.electricalage.macerator=Macerador (ELN)
+neiintegration.handler.electricalage.magnetizer=Magnetizador
+neiintegration.handler.electricalage.plateMachine=Máquina de Placas
 
 # Forestry
-neiintegration.handler.forestry.shaped=Forestry Shaped
-neiintegration.handler.forestry.fabricator.worth=Worth:
+neiintegration.handler.forestry.shaped=Com Formato (Forestry)
+neiintegration.handler.forestry.fabricator.worth=Valor:
 
 # MineFactory Reloaded
-neiintegration.handler.bioreactor.efficiency=Efficiency
-neiintegration.handler.bioreactor.efficiency.1=Depends of the amount of
-neiintegration.handler.bioreactor.efficiency.2=different items being processed.
-neiintegration.handler.bioreactor.efficiency.3=More efficiency means more BioFuel.
+neiintegration.handler.bioreactor.efficiency=Eficiência
+neiintegration.handler.bioreactor.efficiency.1=Depende da quantidade de
+neiintegration.handler.bioreactor.efficiency.2=itens diferentes sendo processados.
+neiintegration.handler.bioreactor.efficiency.3=Mais eficiência significa mais Biocombustível.
 neiintegration.handler.grinder.mobs=Mobs
-neiintegration.handler.grinder.mobs.1=Mobs that drop more XP
-neiintegration.handler.grinder.mobs.2=produce more Essence.
-neiintegration.handler.harvester.harvestables=Harvestable blocks
-neiintegration.handler.harvester.harvestables.1=Sludge is a byproduct of harvesting.
-neiintegration.handler.laserdrill.focus=Focus
-neiintegration.handler.sewer.animals=Animals or villagers
-neiintegration.handler.sewer.animals.1=Larger animals produce more sewage.
-neiintegration.handler.sewer.xp=Experience Orbs
-neiintegration.handler.sewer.xp.1=XP gets converted into Essence.
-neiintegration.handler.slaughterhouse.animals=Animals
-neiintegration.handler.slaughterhouse.animals.1=Larger animals produce more meat.
+neiintegration.handler.grinder.mobs.1=Mobs que soltam mais XP
+neiintegration.handler.grinder.mobs.2=produzem mais Essência.
+neiintegration.handler.harvester.harvestables=Blocos colhíveis
+neiintegration.handler.harvester.harvestables.1=Lodo é um subproduto da colheita.
+neiintegration.handler.laserdrill.focus=Foco
+neiintegration.handler.sewer.animals=Animais ou aldeões
+neiintegration.handler.sewer.animals.1=Animais maiores produzem mais esgoto.
+neiintegration.handler.sewer.xp=Orbes de Experiência
+neiintegration.handler.sewer.xp.1=XP é convertido em Essência.
+neiintegration.handler.slaughterhouse.animals=Animais
+neiintegration.handler.slaughterhouse.animals.1=Animais maiores produzem mais carne.

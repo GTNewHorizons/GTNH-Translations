@@ -1,240 +1,240 @@
 # RecipeMaps
-gtnhlanth.recipe.digester=Digester
-gtnhlanth.recipe.disstank=Dissolution Tank
-gtnhlanth.recipe.tc=Target Chamber
-gtnhlanth.recipe.sc=Source Chamber
+gtnhlanth.recipe.digester=Digestor
+gtnhlanth.recipe.disstank=Tanque de Dissolução
+gtnhlanth.recipe.tc=Câmara de Alvo
+gtnhlanth.recipe.sc=Câmara de Fonte
 
-gtnhlanth.tt.beaminfo=Use a §bportable scanner §7for info about the input/output of this multiblock
-gtnhlanth.tt.blueprint=Follow the §9Structure§2Lib §7hologram projector to build the main structure.
+gtnhlanth.tt.beaminfo=Use um §bescaneador portátil §7para ver informações sobre a entrada/saída deste multibloco
+gtnhlanth.tt.blueprint=Siga o projetor de hologramas do §9Structure§2Lib §7para construir a estrutura principal.
 
-gtnhlanth.tt.hintNumber=Hint block with number %s
+gtnhlanth.tt.hintNumber=Bloco de dica com o número %s
 
 # Digester
-gtnhlanth.tt.digester.machinetype=Digester
-gtnhlanth.tt.digester.structure.any_casing=Any tungstensteel casing
-gtnhlanth.tt.digester.structure.air=Interior and top of the structure
-gtnhlanth.tt.disstank.structure.any_casing=Any stainless steel casing
-gtnhlanth.tt.linac.structure.hatch_pos=Any bottom edge casing 3-8 blocks from front
-gtnhlanth.tt.linac.structure.input_hatch_pos=Top center casing 8th block from front
-gtnhlanth.tt.linac.structure.output_hatch_pos=Top center casing 8th block from back
-gtnhlanth.tt.sc.structure.output_pos=Behind controller
-gtnhlanth.tt.synch.structure.antenna_casing=Antenna Casing
-gtnhlanth.tt.synch.structure.energy_pos=Above each antenna casing
-gtnhlanth.tt.synch.structure.input_hatch_pos=Between the energy hatches
-gtnhlanth.tt.synch.structure.output_hatch_pos=Opposite the input hatches
-gtnhlanth.tt.synch.structure.beam_input_pos=Left of controller
-gtnhlanth.tt.synch.structure.beam_output_pos=Right and back of controller
-gtnhlanth.tt.tc.structure.input_bus_pos=2nd top center casing from front (masks) and back (wafers)
+gtnhlanth.tt.digester.machinetype=Digestor
+gtnhlanth.tt.digester.structure.any_casing=Qualquer invólucro de aço-tungstênio
+gtnhlanth.tt.digester.structure.air=Interior e topo da estrutura
+gtnhlanth.tt.disstank.structure.any_casing=Qualquer invólucro de aço inoxidável
+gtnhlanth.tt.linac.structure.hatch_pos=Qualquer invólucro da borda inferior a 3-8 blocos da frente
+gtnhlanth.tt.linac.structure.input_hatch_pos=Invólucro central superior no 8º bloco a partir da frente
+gtnhlanth.tt.linac.structure.output_hatch_pos=Invólucro central superior no 8º bloco a partir de trás
+gtnhlanth.tt.sc.structure.output_pos=Atrás do controlador
+gtnhlanth.tt.synch.structure.antenna_casing=Invólucro de Antena
+gtnhlanth.tt.synch.structure.energy_pos=Acima de cada invólucro de antena
+gtnhlanth.tt.synch.structure.input_hatch_pos=Entre as válvulas de energia
+gtnhlanth.tt.synch.structure.output_hatch_pos=Oposto às válvulas de entrada
+gtnhlanth.tt.synch.structure.beam_input_pos=À esquerda do controlador
+gtnhlanth.tt.synch.structure.beam_output_pos=À direita e atrás do controlador
+gtnhlanth.tt.tc.structure.input_bus_pos=2º invólucro central superior a partir da frente (máscaras) e de trás (wafers)
 
 # Dissolution Tank
-gtnhlanth.tt.disstank.machinetype=Dissolution Tank
+gtnhlanth.tt.disstank.machinetype=Tanque de Dissolução
 
 # Source Chamber
-gtnhlanth.tt.sc.machinetype=Particle Source
-gtnhlanth.tt.sc.input=§cRequires 1 input bus OR 1 input hatch
+gtnhlanth.tt.sc.machinetype=Fonte de Partículas
+gtnhlanth.tt.sc.input=§cRequer 1 barramento de entrada OU 1 válvula de entrada
 
 # Linear Accelerator
-gtnhlanth.tt.linac.machinetype=Particle Accelerator, LINAC
+gtnhlanth.tt.linac.machinetype=Acelerador de Partículas, LINAC
 
 # Synchrotron
-gtnhlanth.tt.synch.machinetype=Particle Accelerator
+gtnhlanth.tt.synch.machinetype=Acelerador de Partículas
 
 # Target Chamber
-gtnhlanth.tt.tc.machinetype=Collision Chamber
+gtnhlanth.tt.tc.machinetype=Câmara de Colisão
 
 # Beam Coolant
-gtnhlanth.tt.coolant.oxygen=§bLiquid Oxygen§f: 90 K
-gtnhlanth.tt.coolant.nitrogen=§bLiquid Nitrogen§f: 77 K
-gtnhlanth.tt.coolant.coolant=§bCoolant§f: 60 K
-gtnhlanth.tt.coolant.Scoolant=§bSuper Coolant§f: 1 K
+gtnhlanth.tt.coolant.oxygen=§bOxigênio Líquido§f: 90 K
+gtnhlanth.tt.coolant.nitrogen=§bNitrogênio Líquido§f: 77 K
+gtnhlanth.tt.coolant.coolant=§bRefrigerante§f: 60 K
+gtnhlanth.tt.coolant.Scoolant=§bSuper-Refrigerante§f: 1 K
 
 # Beam Hatches
-gtnhlanth.tt.hatch.beaminput=Beam Input Hatch
-gtnhlanth.tt.hatch.beamoutput=Beam Output Hatch
-gtnhlanth.tt.hatch.beamoutputfiltered=Filtered Beam Output Hatch
-gtnhlanth.tt.hatch.focus=Focus Input Bus
+gtnhlanth.tt.hatch.beaminput=Válvula de Entrada de Feixe
+gtnhlanth.tt.hatch.beamoutput=Válvula de Saída de Feixe
+gtnhlanth.tt.hatch.beamoutputfiltered=Válvula de Saída de Feixe Filtrada
+gtnhlanth.tt.hatch.focus=Barramento de Entrada de Foco
 
-GT5U.gui.text.shutdown_reason.gtnhlanth.nocoolant=No coolant present in machine!
-GT5U.gui.text.shutdown_reason.gtnhlanth.inscoolant=Insufficient coolant in machine!
-GT5U.gui.text.shutdown_reason.gtnhlanth.noaccel=Particle type can't be accelerated!
-GT5U.gui.text.shutdown_reason.gtnhlanth.low_input_eut=Input EU/t too low to produce photons!
-GT5U.gui.text.shutdown_reason.gtnhlanth.scerror=Math error, broken recipe?
-GT5U.gui.text.shutdown_reason.gtnhlanth.inputinterrupt=Input Beam must not be interrupted or changed!
-GT5U.gui.text.recipe_result.dissolution_ratio=§7Wrong fluid input ratio!
-GT5U.gui.text.recipe_result.gtnhlanth.wrongparticle=Incorrect Particle!
-GT5U.gui.text.recipe_result.gtnhlanth.toolowenergy=Below Required Energy!
-GT5U.gui.text.recipe_result.gtnhlanth.toohighenergy=Above Required Energy!
-GT5U.gui.text.shutdown_reason.gtnhlanth.noparticle=Particle absent (rate is 0)!
-GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=Not enough booster fluid supplied!
+GT5U.gui.text.shutdown_reason.gtnhlanth.nocoolant=Nenhum refrigerante presente na máquina!
+GT5U.gui.text.shutdown_reason.gtnhlanth.inscoolant=Refrigerante insuficiente na máquina!
+GT5U.gui.text.shutdown_reason.gtnhlanth.noaccel=O tipo de partícula não pode ser acelerado!
+GT5U.gui.text.shutdown_reason.gtnhlanth.low_input_eut=Entrada de UE/t baixa demais para produzir fótons!
+GT5U.gui.text.shutdown_reason.gtnhlanth.scerror=Erro de cálculo, receita quebrada?
+GT5U.gui.text.shutdown_reason.gtnhlanth.inputinterrupt=O Feixe de Entrada não deve ser interrompido nem alterado!
+GT5U.gui.text.recipe_result.dissolution_ratio=§7Proporção de entrada de fluido incorreta!
+GT5U.gui.text.recipe_result.gtnhlanth.wrongparticle=Partícula Incorreta!
+GT5U.gui.text.recipe_result.gtnhlanth.toolowenergy=Abaixo da Energia Necessária!
+GT5U.gui.text.recipe_result.gtnhlanth.toohighenergy=Acima da Energia Necessária!
+GT5U.gui.text.shutdown_reason.gtnhlanth.noparticle=Partícula ausente (taxa é 0)!
+GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=Fluido impulsionador insuficiente!
 
 # NEI
-value.disstank=Ratio: %s:1
+value.disstank=Proporção: %s:1
 
-fluid.Antimony Pentafluoride Solution=Antimony Pentafluoride Solution
-fluid.Hafnium Tetrachloride Solution=Hafnium Tetrachloride Solution
-fluid.Zirconium Tetrachloride Solution=Zirconium Tetrachloride Solution
-fluid.Iodine=Iodine
-fluid.Muddy Monazite Rare Earth Solution=Muddy Monazite Rare Earth Solution
-fluid.Diluted Monazite Rare Earth Mud=Diluted Monazite Rare Earth Mud
-fluid.Diluted Monazite Sulfate=Diluted Monazite Sulfate
-fluid.Nitrogenated Monazite Rare Earth Concentrate=Nitrogenated Monazite Rare Earth Concentrate
-fluid.Nitric Monazite Leached Concentrate=Nitric Monazite Leached Concentrate
-fluid.Ammonium Nitrate Solution=Ammonium Nitrate Solution
-fluid.Seaweed Concentrate=Seaweed Concentrate
-fluid.Potassium Permanganate Solution=Potassium Permanganate Solution
-fluid.Seaweed Byproducts=Seaweed Byproducts
-fluid.Nitric-Leached Monazite Mixture=Nitric-Leached Monazite Mixture
-fluid.Muddy Bastnasite Rare Earth Solution=Muddy Bastnasite Rare Earth Solution
-fluid.Sodiumfluorosilicate=Sodiumfluorosilicate
-fluid.Steam-Cracked Bastnasite Mud=Steam-Cracked Bastnasite Mud
-fluid.Conditioned Bastnasite Mud=Conditioned Bastnasite Mud
-fluid.Diluted Bastnasite Mud=Diluted Bastnasite Mud
-fluid.Filtered Bastnasite Mud=Filtered Bastnasite Mud
-fluid.Nitrogenated Bastnasite Rarer Earth Oxides=Nitrogenated Bastnasite Rarer Earth Oxides
-fluid.Bastnasite Rarer Earth Oxide Suspension=Bastnasite Rarer Earth Oxide Suspension
-fluid.Calcium Fluoride=Calcium Fluoride
-fluid.Tetrahydrofuran=Tetrahydrofuran
-"fluid.1,4-Butanediol"="1,4-butanediol"
-"fluid.Acidicised 1,4-Butanediol"="acidicised 1,4-butanediol"
-fluid.Polytetrahydrofuran=Polytetrahydrofuran
-fluid.Tungstophosphoric Acid=Tungstophosphoric Acid
-fluid.Toluene Diisocyanate=Toluene Diisocyanate
-fluid.Dinitrotoluene=Dinitrotoluene
-fluid.Diaminotoluene=Diaminotoluene
-fluid.Toluene Tetramethyl Diisocyanate=Toluene Tetramethyl Diisocyanate
-fluid.Diluted Acetone=Diluted Acetone
+fluid.Antimony Pentafluoride Solution=Solução de Pentafluoreto de Antimônio
+fluid.Hafnium Tetrachloride Solution=Solução de Tetracloreto de Háfnio
+fluid.Zirconium Tetrachloride Solution=Solução de Tetracloreto de Zircônio
+fluid.Iodine=Iodo
+fluid.Muddy Monazite Rare Earth Solution=Solução Lamacenta de Terras Raras de Monazita
+fluid.Diluted Monazite Rare Earth Mud=Lama Diluída de Terras Raras de Monazita
+fluid.Diluted Monazite Sulfate=Sulfato de Monazita Diluído
+fluid.Nitrogenated Monazite Rare Earth Concentrate=Concentrado Nitrogenado de Terras Raras de Monazita
+fluid.Nitric Monazite Leached Concentrate=Concentrado de Monazita de Lixiviação Nítrica
+fluid.Ammonium Nitrate Solution=Solução de Nitrato de Amônio
+fluid.Seaweed Concentrate=Concentrado de Algas Marinhas
+fluid.Potassium Permanganate Solution=Solução de Permanganato de Potássio
+fluid.Seaweed Byproducts=Subprodutos de Algas Marinhas
+fluid.Nitric-Leached Monazite Mixture=Mistura de Monazita de Lixiviação Nítrica
+fluid.Muddy Bastnasite Rare Earth Solution=Solução Lamacenta de Terras Raras de Bastnasita
+fluid.Sodiumfluorosilicate=Fluorsilicato de Sódio
+fluid.Steam-Cracked Bastnasite Mud=Lama de Bastnasita Craqueada a Vapor
+fluid.Conditioned Bastnasite Mud=Lama de Bastnasita Condicionada
+fluid.Diluted Bastnasite Mud=Lama de Bastnasita Diluída
+fluid.Filtered Bastnasite Mud=Lama de Bastnasita Filtrada
+fluid.Nitrogenated Bastnasite Rarer Earth Oxides=Óxidos Nitrogenados de Terras Mais Raras de Bastnasita
+fluid.Bastnasite Rarer Earth Oxide Suspension=Suspensão de Óxido de Terras Mais Raras de Bastnasita
+fluid.Calcium Fluoride=Fluoreto de Cálcio
+fluid.Tetrahydrofuran=Tetra-hidrofurano
+"fluid.1,4-Butanediol"="1,4-butanodiol"
+"fluid.Acidicised 1,4-Butanediol"="1,4-butanodiol acidificado"
+fluid.Polytetrahydrofuran=Politetra-hidrofurano
+fluid.Tungstophosphoric Acid=Ácido Tungstofosfórico
+fluid.Toluene Diisocyanate=Diisocianato de Tolueno
+fluid.Dinitrotoluene=Dinitrotolueno
+fluid.Diaminotoluene=Diaminotolueno
+fluid.Toluene Tetramethyl Diisocyanate=Diisocianato de Tetrametiltolueno
+fluid.Diluted Acetone=Acetona Diluída
 
-tile.casing.shielded_accelerator_glass.name=Shielded Accelerator Glass
-casing.electrode.name=Electrode Casing
-casing.coolant_delivery.name=Coolant Delivery Casing
-casing.antenna_t1.name=Antenna Casing (T1)
-casing.antenna_t2.name=Antenna Casing (T2)
-casing.niobium_cavity.name=Niobium Cavity Machine Casing
-casing.focus_manipulator.name=Focus Manipulator
-casing.focus_holder.name=Focus Holder
-casing.target_receptacle.name=Target Receptacle
-casing.target_holder.name=Target Holder
-casing.shielded_accelerator.name=Shielded Accelerator Casing
+tile.casing.shielded_accelerator_glass.name=Vidro de Acelerador Blindado
+casing.electrode.name=Invólucro de Eletrodo
+casing.coolant_delivery.name=Invólucro de Fornecimento de Refrigerante
+casing.antenna_t1.name=Invólucro de Antena (T1)
+casing.antenna_t2.name=Invólucro de Antena (T2)
+casing.niobium_cavity.name=Invólucro de Máquina de Cavidade de Nióbio
+casing.focus_manipulator.name=Manipulador de Foco
+casing.focus_holder.name=Suporte de Foco
+casing.target_receptacle.name=Receptáculo de Alvo
+casing.target_holder.name=Suporte de Alvo
+casing.shielded_accelerator.name=Invólucro de Acelerador Blindado
 
-item.capillary_exchange.name=Capillary Exchange
-item.mm_lattice.name=Mu-Metal Lattice
-item.iron_quartz_plate.name=Iron Quartz Plate
-item.mask_substrate.name=Mask Substrate
-item.etched_mask1.name=Etched Mask
-item.substrate_precursor.name=Substrate Precursor
-item.masked_mask_substrate.name=Processed Mask Substrate
+item.capillary_exchange.name=Trocador Capilar
+item.mm_lattice.name=Malha de Mu-Metal
+item.iron_quartz_plate.name=Placa de Quartzo de Ferro
+item.mask_substrate.name=Substrato de Máscara
+item.etched_mask1.name=Máscara Gravada
+item.substrate_precursor.name=Precursor de Substrato
+item.masked_mask_substrate.name=Substrato de Máscara Processado
 
 
-beamline.info=Machine Information
-beamline.info.hdr=§lMachine Information: §r
+beamline.info=Informações da Máquina
+beamline.info.hdr=§lInformações da Máquina: §r
 
-beamline.in_pre=Multiblock Beam Line Input
-beamline.in_pre.hdr=§lMultiblock Beam Line Input: §r
-beamline.particle=Particle
-beamline.particle.fmt=Particle: §6%s (%s)§r
-beamline.nei.energy_range=Energy: %s-%s eV
-beamline.energy.eV.fmt=Energy: §4%s§r eV
-beamline.energy.keV.fmt=Energy: §4%s§r keV
-beamline.nei.focus=Focus: %s
-beamline.nei.minimum_focus=Focus: >=%s
-beamline.focus.fmt=Focus: §9%s§r
-beamline.nei.amount=Amount: %s
+beamline.in_pre=Entrada de Linha de Feixe para Multiblocos
+beamline.in_pre.hdr=§lEntrada de Linha de Feixe para Multiblocos: §r
+beamline.particle=Partícula
+beamline.particle.fmt=Partícula: §6%s (%s)§r
+beamline.nei.energy_range=Energia: %s-%s eV
+beamline.energy.eV.fmt=Energia: §4%s§r eV
+beamline.energy.keV.fmt=Energia: §4%s§r keV
+beamline.nei.focus=Foco: %s
+beamline.nei.minimum_focus=Foco: >=%s
+beamline.focus.fmt=Foco: §9%s§r
+beamline.nei.amount=Quantidade: %s
 beamline.amount.fmt=Quantidade: §d%s§r
-beamline.nei.rate=Rate: %s
-beamline.nei.material_energy=Max Material Energy: %s keV
-beamline.nei.particle_energy=Max Particle Energy: %s keV
-beamline.nei.energy_ratio=Energy Ratio: %s
-beamline.temperature=Temperature
+beamline.nei.rate=Taxa: %s
+beamline.nei.material_energy=Energia Máx. do Material: %s keV
+beamline.nei.particle_energy=Energia Máx. da Partícula: %s keV
+beamline.nei.energy_ratio=Proporção de Energia: %s
+beamline.temperature=Temperatura
 beamline.temperature.fmt=Temperatura: §4%s§r K
-beamline.coolusage=Coolant Usage
-beamline.coolusage.fmt=Coolant Usage: §b%s§r/s
+beamline.coolusage=Uso de Refrigerante
+beamline.coolusage.fmt=Uso de Refrigerante: §b%s§r/s
 
-beamline.out_pre=Multiblock Beam Line Output
-beamline.out_pre.hdr=§lMultiblock Beam Line Output: §r
+beamline.out_pre=Saída de Linha de Feixe para Multiblocos
+beamline.out_pre.hdr=§lSaída de Linha de Feixe para Multiblocos: §r
 
-gt.blockmachines.beamline_pipe.name=Beam Pipe
+gt.blockmachines.beamline_pipe.name=Cano de Feixe
 
-beamline.pipe.desc.0=Transport for particles
-beamline.pipe.desc.1=Beams cannot cross or bend
+beamline.pipe.desc.0=Transporte para partículas
+beamline.pipe.desc.1=Feixes não podem cruzar nem fazer curvas
 
 
-tile.recipe.tc=Target Chamber
-tile.recipe.sc=Source Chamber
+tile.recipe.tc=Câmara de Alvo
+tile.recipe.sc=Câmara de Fonte
 
-item.particle.name=Particle
+item.particle.name=Partícula
 particle.name.fmt=%s (%s)
-particle.photon=Photon
-particle.zboson=Z Boson
-particle.wboson=W Boson
-particle.glueball=Glueball
-particle.higgs=Higgs Boson
-particle.graviton=Graviton
-particle.electron=Electron
-particle.muon=Muon
+particle.photon=Fóton
+particle.zboson=Bóson Z
+particle.wboson=Bóson W
+particle.glueball=Bola de Glúons
+particle.higgs=Bóson de Higgs
+particle.graviton=Gráviton
+particle.electron=Elétron
+particle.muon=Múon
 particle.tau=Tau
-particle.electron_neutrino=Electron Neutrino
-particle.muon_neutrino=Muon Neutrino
-particle.tau_neutrino=Tau Neutrino
-particle.proton=Proton
-particle.neutron=Neutron
+particle.electron_neutrino=Neutrino do Elétron
+particle.muon_neutrino=Neutrino do Múon
+particle.tau_neutrino=Neutrino do Tau
+particle.proton=Próton
+particle.neutron=Nêutron
 particle.lambda=Lambda
-particle.omega=Omega
+particle.omega=Ômega
 particle.eta=Eta
 particle.jpsi=J/Psi
-particle.upsilon=Upsilon
-particle.pion=Pion
-particle.alpha=Alpha
+particle.upsilon=Úpsilon
+particle.pion=Píon
+particle.alpha=Alfa
 
-beamcrafting.energy_A=min Energy 1
-beamcrafting.energy_B=min Energy 2
-beamcrafting.nei.amount_A=Amount 1: %s
-beamcrafting.nei.amount_B=Amount 2: %s
+beamcrafting.energy_A=Energia mín. 1
+beamcrafting.energy_B=Energia mín. 2
+beamcrafting.nei.amount_A=Quantidade 1: %s
+beamcrafting.nei.amount_B=Quantidade 2: %s
 
-tooltip.gtnhlanth.particle.rest_mass=Rest Mass: %f MeV
-tooltip.gtnhlanth.particle.charge=Charge: %s e
-tooltip.gtnhlanth.photomask.desc_spectrum=Suitable for the %s segment of the electromagnetic spectrum and lower
-tooltip.gtnhlanth.photomask.max_uses=Max Uses: %d
+tooltip.gtnhlanth.particle.rest_mass=Massa de Repouso: %f MeV
+tooltip.gtnhlanth.particle.charge=Carga: %s e
+tooltip.gtnhlanth.photomask.desc_spectrum=Adequado para o segmento %s do espectro eletromagnético e inferiores
+tooltip.gtnhlanth.photomask.max_uses=Usos Máx.: %d
 
 # Multiblocks
-gt.blockmachines.digester.name=Digester
-gt.blockmachines.dissolution_tank.name=Dissolution Tank
-gt.blockmachines.linear_accelerator.name=Linear Accelerator
-gt.blockmachines.source_chamber.name=Source Chamber
-gt.blockmachines.synchrotron.name=Synchrotron
-gt.blockmachines.target_chamber.name=Target Chamber
+gt.blockmachines.digester.name=Digestor
+gt.blockmachines.dissolution_tank.name=Tanque de Dissolução
+gt.blockmachines.linear_accelerator.name=Acelerador Linear
+gt.blockmachines.source_chamber.name=Câmara de Fonte
+gt.blockmachines.synchrotron.name=Síncrotron
+gt.blockmachines.target_chamber.name=Câmara de Alvo
 
 # Photolithographic Masks
-item.photomask.acc.name=Mask (Advanced Crystal Chip)
-item.photomask.asoc.name=Mask (Advanced SoC)
-item.photomask.blank1.name=Mask (T1 Blank)
-item.photomask.blank2.name=Mask (T2 Blank)
-item.photomask.blank3.name=Mask (T3 Blank)
-item.photomask.cblank.name=Mask (Crystal)
-item.photomask.ccpu.name=Mask (Crystal Central Processing Unit)
-item.photomask.cpu.name=Mask (Central Processing Unit)
-item.photomask.csoc.name=Mask (Crystal SoC)
-item.photomask.elc.name=Mask (Engraved Lapotron Chip)
-item.photomask.fpic.name=Mask (FPIC)
-item.photomask.hpic.name=Mask (High Power IC)
-item.photomask.ilc.name=Mask (Logic IC)
-item.photomask.lcc.name=Mask (Living Crystal Chip)
-item.photomask.lpic.name=Mask (Low Power IC)
-item.photomask.nand.name=Mask (NAND)
-item.photomask.ncpu.name=Mask (NanoCPU)
-item.photomask.nor.name=Mask (NOR)
-item.photomask.npic.name=Mask (Nano Power IC)
-item.photomask.pic.name=Mask (Power IC)
-item.photomask.ppic.name=Mask (PPIC)
-item.photomask.prcpu.name=Mask (Prepared Central Processing Unit)
-item.photomask.prhpic.name=Mask (Prepared High Power IC)
-item.photomask.prncpu.name=Mask (Prepared NanoCPU)
-item.photomask.prnpic.name=Mask (Prepared Nano Power IC)
-item.photomask.prpic.name=Mask (Prepared Power IC)
-item.photomask.prqpic.name=Mask (Prepared Quantum Power IC)
-item.photomask.qbit.name=Mask (QBit)
-item.photomask.qpic.name=Mask (QPIC)
-item.photomask.ram.name=Mask (Random Access Memory)
-item.photomask.soc.name=Mask (SoC)
-item.photomask.ssoc.name=Mask (Simple SoC)
-item.photomask.uhpic.name=Mask (Ultra High Power IC)
-item.photomask.ulpic.name=Mask (Ultra Low Power IC)
+item.photomask.acc.name=Máscara (Chip de Cristal Avançado)
+item.photomask.asoc.name=Máscara (SoC Avançado)
+item.photomask.blank1.name=Máscara (Em Branco T1)
+item.photomask.blank2.name=Máscara (Em Branco T2)
+item.photomask.blank3.name=Máscara (Em Branco T3)
+item.photomask.cblank.name=Máscara (Cristal)
+item.photomask.ccpu.name=Máscara (Unidade Central de Processamento de Cristal)
+item.photomask.cpu.name=Máscara (Unidade Central de Processamento)
+item.photomask.csoc.name=Máscara (SoC de Cristal)
+item.photomask.elc.name=Máscara (Chip de Lapotron Gravado)
+item.photomask.fpic.name=Máscara (FPIC)
+item.photomask.hpic.name=Máscara (CI de Alta Potência)
+item.photomask.ilc.name=Máscara (CI Lógico)
+item.photomask.lcc.name=Máscara (Chip de Cristal Vivo)
+item.photomask.lpic.name=Máscara (CI de Baixa Potência)
+item.photomask.nand.name=Máscara (NAND)
+item.photomask.ncpu.name=Máscara (NanoCPU)
+item.photomask.nor.name=Máscara (NOR)
+item.photomask.npic.name=Máscara (CI de Potência Nano)
+item.photomask.pic.name=Máscara (CI de Potência)
+item.photomask.ppic.name=Máscara (PPIC)
+item.photomask.prcpu.name=Máscara (Unidade Central de Processamento Preparada)
+item.photomask.prhpic.name=Máscara (CI de Alta Potência Preparado)
+item.photomask.prncpu.name=Máscara (NanoCPU Preparada)
+item.photomask.prnpic.name=Máscara (CI de Potência Nano Preparado)
+item.photomask.prpic.name=Máscara (CI de Potência Preparado)
+item.photomask.prqpic.name=Máscara (CI de Potência Quântica Preparado)
+item.photomask.qbit.name=Máscara (QBit)
+item.photomask.qpic.name=Máscara (QPIC)
+item.photomask.ram.name=Máscara (Memória de Acesso Aleatório)
+item.photomask.soc.name=Máscara (SoC)
+item.photomask.ssoc.name=Máscara (SoC Simples)
+item.photomask.uhpic.name=Máscara (CI de Ultra-Alta Potência)
+item.photomask.ulpic.name=Máscara (CI de Ultrabaixa Potência)
